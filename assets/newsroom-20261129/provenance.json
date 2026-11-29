@@ -1,0 +1,110 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-11-29",
+  "rights_basis": "TCGplayer catalogue references (exact product card images, credited; card artwork © Pokémon), composed on the owner-locked BuyTrigger.Cards brand canvas. Prices from TCGCSV (TCGplayer marketPrice, 29 Nov 2026 update last-modified 20:03:27 GMT) plus dated TCGCSV archives in the public site market cache. GBP from the ECB reference rate via Frankfurter, as of 27 Nov 2026. No generated or redrawn franchise characters. No third-party slab photos.",
+  "credit_line": "Card images: TCGplayer · Artwork © Pokémon · Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size",
+    "390px phone width",
+    "72x64 rail thumbnail",
+    "48x40 rail thumbnail"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/nr20261129-work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261129/classic-lugia-just-lost-61-percent-hero.webp",
+      "sha256": "4bdf6184b28fa30a41da6b9f200b85b209ac7073f2e0ce69750cb4ae55a2dab6",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261129-work/src/tcg-714386.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/714386_in_1000x1000.jpg",
+          "sha256": "bd8dc3095ea1f27cdd31afb213dc895b32026ea02100124f62d8a9eb97f209cd",
+          "class": "permitted-media (TCGplayer catalogue reference)",
+          "bytes": 121450
+        },
+        {
+          "path": "/workspace/nr20261129-work/src/tcg-714372.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/714372_in_1000x1000.jpg",
+          "sha256": "80fbbccfb625e62d3b29c39f1a263efb201527333723773b5e8888995eb228ce",
+          "class": "permitted-media (TCGplayer catalogue reference)",
+          "bytes": 135487
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset",
+          "bytes": 116277
+        },
+        {
+          "path": "assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset",
+          "bytes": 6311
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261129/classic-lugia-149-147.webp",
+      "sha256": "9adfc1bf8fcc3819e6ec6ee478b478f6d0e3887a326ead82ead859bc9a83e982",
+      "size_px": [
+        720,
+        1000
+      ],
+      "class": "permitted-media (TCGplayer catalogue reference, webp transcode)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261129-work/src/tcg-714386.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/714386_in_1000x1000.jpg",
+          "sha256": "bd8dc3095ea1f27cdd31afb213dc895b32026ea02100124f62d8a9eb97f209cd",
+          "class": "permitted-media (TCGplayer catalogue reference)",
+          "bytes": 121450
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261129/classic-charizard-4-102.webp",
+      "sha256": "f8673d33c761df477ebbe61b5c97100de5af3948f86181eb495f9935a4c5b51f",
+      "size_px": [
+        717,
+        1000
+      ],
+      "class": "permitted-media (TCGplayer catalogue reference, webp transcode)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261129-work/src/tcg-714372.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/714372_in_1000x1000.jpg",
+          "sha256": "80fbbccfb625e62d3b29c39f1a263efb201527333723773b5e8888995eb228ce",
+          "class": "permitted-media (TCGplayer catalogue reference)",
+          "bytes": 135487
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261129/classic-magikarp-203-193.webp",
+      "sha256": "eb0cc60273ef7f9c00bc7486f7f64ef9606af5465470ec615a5e196271d584b1",
+      "size_px": [
+        660,
+        920
+      ],
+      "class": "permitted-media (TCGplayer catalogue reference, webp transcode)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261129-work/src/tcg-716210.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/716210_in_1000x1000.jpg",
+          "sha256": "711bdf9aac78b7fa4b434e2224ed882e0bb3e9aebc6d89e803c210d895e74bff",
+          "class": "permitted-media (TCGplayer catalogue reference)",
+          "bytes": 232322
+        }
+      ]
+    }
+  ]
+}

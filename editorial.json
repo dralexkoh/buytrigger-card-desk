@@ -2544,6 +2544,74 @@
   ],
   "wire": [
     {
+      "id": "classic-lugia-just-lost-61-percent-2026-11-29",
+      "eventKey": "classic-lugia-charizard-off-september-highs-2026-11-29",
+      "date": "2026-11-29",
+      "displayDate": "29 Nov · Price guide",
+      "category": "Price action",
+      "kind": "Market price guide",
+      "title": "Classic Lugia Just Lost 61%",
+      "summary": "Classic Collection Lugia has lost 61% since late September, on the 29 Nov guide.\n\nThe raw guide for this reprint is now $151, about £115.\n\nClassic Charizard, the set’s other top chase, is $130, or just under £100.\n\nLugia is down from $389 on 28 September. Charizard is down from $208 on the same day.\n\nBoth found mid-November lows around $112 and $104, and have risen since then.\n\nThey remain the two most expensive cards in the Classic Collection.\n\nA cheaper Celebration Lugia exists too. This story is about the Classic Collection card.\n\nWhy it matters: two of the big 30th reprint chases are well off those highs, even after that bounce.\n\nUsual note: these are guide prices for raw, mixed-condition copies, not actual sales.\n\nThe numbers\n\nAs of 29 Nov 2026. TCGplayer market price via TCGCSV, raw (ungraded), US dollars, holofoil. English ME: 30th Celebration Classic Collection, released 16 Sep 2026. Sterling equivalents use the ECB reference rate of £1 = US$1.3122, as of 27 Nov 2026 (latest published business-day rate, via Frankfurter).\n\nLugia 149/147: US$210.79 (16 Sep, release day) → high US$389.31 (28 Sep) → low US$112.42 (21 Nov) → US$150.76 (29 Nov). Versus the 28 Sep high: −61.3% (−US$238.55). GBP equivalent on 29 Nov: £114.89.\n\nCharizard 4/102: US$192.50 (16 Sep, release day) → high US$207.72 (28 Sep) → low US$103.74 (22 Nov) → US$129.61 (29 Nov). Versus the 28 Sep high: −37.6% (−US$78.11). GBP equivalent on 29 Nov: £98.77.\n\nRanking, as of 29 Nov: they are the two most expensive of the 30 Classic Collection cards (3rd is Magikarp 203/193 at US$66.93). On the 195-card English 30th Anniversary raw list they rank 4th and 5th, behind the three ME: 30th Celebration RGB Mews.\n\nThe public /prices/thirtieth-anniversary/ page still shows the 28 Nov guides (Lugia US$151.86, Charizard US$125.66) and will refresh at 14:30 London on 30 Nov.\n\nMethod: 29 Nov figures from the live TCGCSV group 24837 prices file, last-modified 29 Nov 2026 20:03:27 GMT. Earlier dated points from the public TCGCSV archives stored in the site market cache (thirtieth-initial, sourceDate 4 Nov, and thirtieth-current, sourceDate 28 Nov). The public cache has a gap between 5 and 20 Nov; a 16 Nov research pull recorded Lugia US$118.93 and Charizard US$111.26 as of 14 Nov, both above the later lows. Measure: marketPrice, holofoil. These are guide prices, not completed sales. No buy or sell advice.",
+      "sourceLabel": "TCGplayer market price via TCGCSV",
+      "url": "https://tcgcsv.com/tcgplayer/3/24837/prices",
+      "checkedAt": "2026-11-29T22:56:39Z",
+      "sourcePublishedAt": "2026-11-29",
+      "ctaUrl": "/prices/thirtieth-anniversary/",
+      "ctaLabel": "Open the 30th Anniversary price page →",
+      "visual": "source-media",
+      "image": "assets/newsroom-20261129/classic-lugia-just-lost-61-percent-hero.webp",
+      "imageAlt": "Curated graphic of the official English 30th Anniversary Classic Collection Lugia 149/147 and Charizard 4/102 card images. As of 29 November 2026 the TCGplayer market guide via TCGCSV is about US$151 for Lugia, down 61% from US$389 on 28 September 2026, and about US$130 for Charizard. Sterling equivalents use the ECB rate as of 27 November 2026. Raw, ungraded.",
+      "imageCredit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards",
+      "imageSourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/714386_in_1000x1000.jpg",
+      "author": {
+        "id": "elliot-reed",
+        "name": "Elliot Reed",
+        "type": "named_ai_correspondent",
+        "label": "Correspondent",
+        "beat": "Markets & auctions"
+      },
+      "newsRevision": 1,
+      "chase_cards": [
+        {
+          "name": "Lugia",
+          "image": "assets/newsroom-20261129/classic-lugia-149-147.webp",
+          "alt": "Exact English 30th Anniversary Classic Collection Lugia 149/147 catalogue reference.",
+          "set": "ME: 30th Celebration Classic Collection",
+          "number": "149/147",
+          "link": "https://www.tcgplayer.com/product/714386"
+        },
+        {
+          "name": "Charizard",
+          "image": "assets/newsroom-20261129/classic-charizard-4-102.webp",
+          "alt": "Exact English 30th Anniversary Classic Collection Charizard 4/102 catalogue reference.",
+          "set": "ME: 30th Celebration Classic Collection",
+          "number": "4/102",
+          "link": "https://www.tcgplayer.com/product/714372"
+        },
+        {
+          "name": "Magikarp",
+          "image": "assets/newsroom-20261129/classic-magikarp-203-193.webp",
+          "alt": "Exact English 30th Anniversary Classic Collection Magikarp 203/193 catalogue reference.",
+          "set": "ME: 30th Celebration Classic Collection",
+          "number": "203/193",
+          "link": "https://www.tcgplayer.com/product/716210"
+        }
+      ],
+      "chase_cards_credit": "Card image: TCGplayer. Card artwork © Pokémon.",
+      "ebay_cards": [
+        {
+          "name": "Lugia",
+          "number": "149/147",
+          "set": "30th Celebration"
+        },
+        {
+          "name": "Charizard",
+          "number": "4/102",
+          "set": "30th Celebration"
+        }
+      ]
+    },
+    {
       "id": "psa-stops-grading-english-mega-hyper-rares-2026-11-26",
       "eventKey": "psa-stops-grading-english-mega-hyper-rares-2026-11-25",
       "date": "2026-11-25",
