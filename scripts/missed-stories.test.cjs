@@ -32,15 +32,15 @@ test('missed-stories rail uses the newest published Features and skips the featu
   assert.deepEqual(cards.map(a=>a.slug),['newest','middle','older']);
 });
 
-test('current edition rail is the three newest published Features after Bubble Mew',()=>{
+test('current edition rail is the three newest published Features after the homepage Feature',()=>{
   const editorial=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial.json'),'utf8'));
-  assert.equal(editorial.featuredArticle,'next-1000-dollar-pokemon-card-bubble-mew-test');
+  assert.equal(editorial.featuredArticle,'why-pay-50-for-psa');
   const cards=select(editorial);
   assert.equal(cards.length,3);
   assert.deepEqual(cards.map(a=>a.slug),[
-    'why-pay-50-for-psa',
     'modern-card-prices-is-it-just-bad-copies',
     'delta-reign-top-10-chase-raikou-beats-rayquaza',
+    'thirtieth-celebration-psa10-prices-halve',
   ]);
   assert.ok(cards.every(a=>a.slug!==editorial.featuredArticle&&a.status==='published'));
   const stamps=cards.map(a=>a.publishedAt);
