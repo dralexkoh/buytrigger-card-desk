@@ -106,9 +106,9 @@ test('current edition more-features rail and week filters follow live editorial 
   const api=select(editorial);
   assert.equal(api.desk,'psa-value-returns');
   assert.deepEqual(api.more.map(a=>a.slug),[
+    'why-pay-50-for-psa',
     'modern-card-prices-is-it-just-bad-copies',
     'delta-reign-top-10-chase-raikou-beats-rayquaza',
-    'thirtieth-celebration-psa10-prices-halve',
   ]);
   assert.ok(api.more.every(a=>a.slug!==editorial.featuredArticle&&a.slug!==api.desk&&a.status==='published'));
   assert.deepEqual(api.weeks,[
@@ -116,5 +116,6 @@ test('current edition more-features rail and week filters follow live editorial 
     ['2026-11-02','2–8 Nov'],
     ['2026-11-09','9–15 Nov'],
     ['2026-11-16','16–22 Nov'],
+    ['2026-11-23','23–29 Nov'],
   ]);
 });

@@ -76,3 +76,52 @@
 .editorial-page .reading-image .story-cover.full-image{height:auto;min-height:0;padding:0;display:block;background:#f6f3ec}
 .editorial-page .reading-image .story-cover.full-image img{position:static;display:block;width:100%;height:auto!important;max-width:100%;padding:0;object-fit:contain!important;object-position:center}
 .editorial-page .reading-image .story-cover.full-image:after{display:none}
+
+/* Native video, comparison chart and sale tables for the London CGC returns. */
+.cgc-return { min-width: 0; container-type: inline-size; }
+.cgc-return .metrics { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-block: 2px solid #171719; margin: 1.5rem 0; }
+.cgc-return .metrics > div { padding: .9rem .65rem; }
+.cgc-return .metrics > div + div { border-left: 1px solid #cecec9; }
+.cgc-return .metrics b { display: block; font: 700 clamp(1.65rem,4vw,2.6rem)/1.1 Georgia,serif; }
+.cgc-return .metrics span { display: block; font-size: .85rem; line-height: 1.3; margin-top: .3rem; }
+.cgc-return .eyebrow { font-weight: 700; font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: #9b1a20; }
+.cgc-return .clips { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(.6rem,2vw,1.6rem); max-width: 47.5rem; margin: 1rem auto; }
+.cgc-return .clips figure { margin: 0; min-width: 0; }
+.cgc-return .clips video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: #171719; }
+.cgc-return .clips h3 { margin: .5rem 0 .2rem; }
+.cgc-return figcaption,.cgc-return .sources { font-size: .82em; line-height: 1.45; }
+.cgc-return .labelpair img { width: 100%; height: auto; display: block; }
+.cgc-return .pricechart { padding: 1rem clamp(.65rem,2vw,1.75rem); border-block: 3px solid #171719; border-top-color: #df242b; background: #fff; }
+.cgc-return .plotrow,.cgc-return .axis { display: grid; grid-template-columns: minmax(5.6rem,25%) 1fr minmax(3rem,15%); gap: .65rem; align-items: center; }
+.cgc-return .plotrow { min-height: 3.2rem; border-top: 1px solid #d5d5d0; }
+.cgc-return .plotrow .series,.cgc-return .plotrow .value { font-weight: 700; }
+.cgc-return .plotrow .value { text-align: right; }
+.cgc-return .rail { position: relative; height: 1px; background: #a7a7a0; }
+.cgc-return .point { position: absolute; left: var(--left); top: 50%; width: .72rem; height: .72rem; border-radius: 50%; background: #333338; transform: translate(-50%,-50%); }
+.cgc-return .actual .point { background: #c3a041; outline: 2px solid #6d530e; }
+.cgc-return .black .point { background: #df242b; }
+.cgc-return .axis { align-items: start; min-height: 1.5rem; font-size: .68rem; }
+.cgc-return .ticks { position: relative; }
+.cgc-return .ticks span { position: absolute; left: var(--left); transform: translateX(-50%); white-space: nowrap; }
+.cgc-return .plotfoot,.cgc-return .desc { font-size: .9rem; }
+.cgc-return .jump,.cgc-return .actions { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .9rem 0; }
+.cgc-return .ledger { margin: 1.5rem 0; }
+.cgc-return .ledger table { width: 100%; border-collapse: collapse; table-layout: fixed; background: white; }
+.cgc-return .ledger th,.cgc-return .ledger td { padding: .6rem .38rem; text-align: left; border-bottom: 1px solid #d1d1cc; vertical-align: middle; }
+.cgc-return .ledger th:first-child { width: 28%; }
+.cgc-return .ledger thead th { font-size: .78rem; line-height: 1.2; color: white; background: #242426; }
+.cgc-return .ledger small { display: block; font-size: .73rem; font-weight: 400; line-height: 1.3; color: #525256; }
+.cgc-return .ledger tbody td { font-size: .9rem; }
+.cgc-return .ledger .current { background: #f8f3e5; }
+.cgc-return .mhead { display: none; }
+@container (max-width: 680px) {
+  .cgc-return .ledger table,.cgc-return .ledger tbody { display: block; }
+  .cgc-return .ledger thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+  .cgc-return .ledger tbody tr { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); margin: 0 0 .6rem; border: 1px solid #cecec7; border-top: 3px solid #242426; }
+  .cgc-return .ledger tbody th:first-child { width: auto; grid-column: 1/4; border: 0; padding: .52rem; }
+  .cgc-return .ledger .current { grid-column: 4; grid-row: 1; }
+  .cgc-return .ledger tbody td { padding: .45rem .27rem; border: 0; border-top: 1px solid #d8d8d2; }
+  .cgc-return .ledger small { font-size: .66rem; }
+  .cgc-return .ledger .mhead { display: block; min-height: 1.7rem; font-size: .62rem; line-height: 1.12; font-weight: 700; text-transform: uppercase; }
+  .cgc-return .ledger .unknown { font-size: .72rem; }
+}
