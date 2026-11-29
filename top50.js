@@ -7,7 +7,7 @@ const era=c=>c.era==='classic'||c.era==='modern'?c.era:(c.releaseDate&&c.release
 const viewLabel=curated?'BLUECHIP':location.pathname.endsWith('/bluechip-raw-archive.html')?'RAW RESEARCH ARCHIVE':'BLUECHIP / RAW RESEARCH';
 const cards=data.cards,grades=['Raw','PSA 9','PSA 10'],$=s=>root.querySelector(s),$$=s=>[...root.querySelectorAll(s)];
 function indexBuy(c){const api=window.BTCommerce;if(!api?.ebayCardBlock||!window.BT_COMMERCE)return '';return api.ebayCardBlock({name:c.name,number:c.number,set:c.set},window.BT_COMMERCE,{placement:'index',variant:'shop'});}
-const state={grade:'Raw',period:'All',cohort:'history',view:'gallery',query:'',set:'all',era:'all',sort:'rank'};
+const state={grade:'Raw',period:'All',cohort:curated?'current':'history',view:'gallery',query:'',set:'all',era:'all',sort:'rank'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=(n,currency='USD',precise=false)=>M.positive(n)?new Intl.NumberFormat('en-US',{style:'currency',currency,maximumFractionDigits:precise?2:0}).format(n):'—';
 const pct=n=>n==null?'—':(n>=0?'+':'−')+Math.abs(n).toFixed(2)+'%';
@@ -54,12 +54,14 @@ function renderChart(){
  const s=series(),points=selectedPoints(),b=bounds(points),raw=state.grade==='Raw';
  press('[data-grade]','grade',state.grade);press('[data-period]','period',state.period);press('[data-cohort]','cohort',state.cohort);
  $('#chart').innerHTML=raw?chartSVG(points,{width:Math.max(220,$('#chart').clientWidth),height:Math.max(180,$('#chart').clientHeight),label:`Retrospective Raw USD history for ${s.ids.length} cards`}):'<div class="chart-unavailable"><b>This Raw archive does not chart graded prices.</b><span>PSA 10 last sales are shown on the modern index where a reviewed figure is available. PSA 9 is not shown.</span><a href="#graded-status">See price coverage &amp; sources →</a></div>';
- $('#series-label').textContent=raw?`RAW USD · ${s.ids.length} CARDS`:state.grade+' / NOT CONNECTED';
- $('#index-level').textContent=raw&&b.last?b.last.value.toFixed(2):'—';$('#index-return').textContent=raw?pct(M.observedChange(b.first,b.last)):'Pending';
- $('#period-description').textContent=raw&&b.first?`${date(b.first.date)} → ${date(b.last.date)} · chart dates, not trade dates`:'No supported performance series';
- $('#cohort-description').textContent=curated?'Five printings with a real guide on every sampled date since 8 February 2024. The gallery has all 50 cards and their own histories.':state.cohort==='history'?`${s.ids.length} cards with history from February 2024. All 50 cards and their individual histories are below. Retrospective view.`:`All ${cards.length} cards, with a shared history from ${date(s.baseDate)}. A return needs two complete dates. Retrospective view.`;
+ $('#series-label').textContent=raw?(state.cohort==='current'?'50-CARD BASKET / BASE 100':(curated?'5-CARD 2024 HISTORY / BASE 100':`RAW USD · ${s.ids.length} CARDS`)):state.grade+' / NOT CONNECTED';
+ const completeToday=raw&&b.last&&b.last.date===(data.release.sourceDate||'');
+ $('#index-level').textContent=raw&&b.last?b.last.value.toFixed(2):'—';
+ $('#index-return').textContent=raw&&b.first&&b.last&&b.first.date!==b.last.date?pct(M.observedChange(b.first,b.last)):(raw&&b.last?'One complete date':'—');
+ $('#period-description').textContent=raw&&b.last?(state.cohort==='current'?`50-card Raw basket · latest complete date ${date(b.last.date)}${completeToday?'':' (source date is not a complete day)'}`:`${date(b.first.date)} → ${date(b.last.date)} · chart dates, not trade dates`):'No complete date in this view';
+ $('#cohort-description').textContent=curated&&state.cohort==='current'?`All 50 selected printings. A day enters the index only when every card with a current guide is priced that day. Latest complete date: ${b.last?date(b.last.date):'none yet'}. The 5-card 2024 history is a separate optional view.`:(curated?'Optional 5-card view: printings with a real guide on every sampled date since 8 February 2024. This is not the 50-card BlueChip Index. The gallery has all 50 cards and their own histories.':state.cohort==='history'?`${s.ids.length} cards with history from February 2024. All 50 cards and their individual histories are below. Retrospective view.`:`All ${cards.length} cards, with a shared history from ${date(s.baseDate)}. A return needs two complete dates. Retrospective view.`);
  $('#metric-high').textContent=raw&&b.valid.length?Math.max(...b.valid.map(p=>p.value)).toFixed(2):'—';$('#metric-days').textContent=raw?`${b.valid.length} / ${points.length}`:'—';$('#metric-members').textContent=raw?`${s.ids.length} / 50`:'—';
- $('.periods').hidden=!raw;$('.cohort-controls').hidden=!raw||curated;$('.scrubber-label').hidden=!raw;$('#chart-scrub').hidden=!raw||!points.length;
+ $('.periods').hidden=!raw;$('.cohort-controls').hidden=!raw;$('.scrubber-label').hidden=!raw;$('#chart-scrub').hidden=!raw||!points.length;
  $('#chart-scrub').max=Math.max(0,points.length-1);$('#chart-scrub').value=Math.max(0,points.length-1);inspect(points.length-1);
 }
 function searchTerm(s){return s.toLowerCase().trim().replace(/first\s+edition/g,'1st edition').replace(/gold\s*star/g,'star');}

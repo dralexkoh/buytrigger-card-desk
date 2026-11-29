@@ -99,6 +99,57 @@ class RebuildTests(unittest.TestCase):
                 price_release.rebuild_price_snapshots(root)
 
 
+
+    def test_a_single_missing_release_guide_keeps_the_last_dated_price(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data' / 'prices').mkdir(parents=True)
+            (root / 'data' / 'market-cache').mkdir(parents=True)
+            (root / 'refresh-status.json').write_text(json.dumps({'sourceDate': '2026-11-29'}))
+            snapshot = {
+                'set_name': 'Fusion Strike',
+                'set_slug': 'fusion-strike',
+                'source_date': '2026-11-28',
+                'cards': [{
+                    'name': 'Elesa\'s Sparkle',
+                    'number': '233/264',
+                    'raw_price_usd': 0.2,
+                    'tcgplayer_product_id': '253106',
+                }, {
+                    'name': 'Farewell Bell',
+                    'number': '234/264',
+                    'raw_price_usd': 0.1,
+                    'tcgplayer_product_id': '253107',
+                }],
+            }
+            cache = {
+                'sourceDate': '2026-11-29',
+                'sourceBuildAt': '2026-11-29T20:03:00Z',
+                'cards': [
+                    {'productId': '253106', 'points': [
+                        {'day': '2026-11-28', 'usd': 0.2, 'status': 'ok'},
+                        {'day': '2026-11-29', 'usd': 0.21, 'status': 'ok'},
+                    ]},
+                    {'productId': '253107', 'points': [
+                        {'day': '2026-11-28', 'usd': 0.1, 'status': 'ok'},
+                        {'day': '2026-11-29', 'usd': None, 'status': 'no_price'},
+                    ]},
+                ],
+            }
+            (root / 'data' / 'prices' / 'fusion-strike.json').write_text(json.dumps(snapshot))
+            (root / 'data' / 'market-cache' / 'fusion-strike-current.json').write_text(json.dumps(cache))
+            written = price_release.rebuild_price_snapshots(root)
+            self.assertEqual(written, ['data/prices/fusion-strike.json'])
+            updated = json.loads((root / 'data' / 'prices' / 'fusion-strike.json').read_text())
+            self.assertEqual(updated['source_date'], '2026-11-29')
+            self.assertEqual(updated['generated_at'], '2026-11-29T20:03:00Z')
+            self.assertEqual(updated['cards'][0]['raw_price_usd'], 0.21)
+            self.assertNotIn('raw_price_day', updated['cards'][0])
+            self.assertEqual(updated['cards'][1]['raw_price_usd'], 0.1)
+            self.assertEqual(updated['cards'][1]['raw_price_day'], '2026-11-28')
+            self.assertEqual([card['tcgplayer_product_id'] for card in updated['cards']], ['253106', '253107'])
+
+
 class LiveReleaseTests(unittest.TestCase):
     def test_committed_price_pages_match_the_daily_release(self):
         release = price_release.release_date(ROOT)
@@ -112,7 +163,15 @@ class LiveReleaseTests(unittest.TestCase):
             for card in snapshot['cards']:
                 pid = str(card['tcgplayer_product_id'])
                 point = price_release._guide(by_id[pid][0], release)
-                self.assertEqual(card['raw_price_usd'], point['usd'], f'{slug} {pid}')
+                usd = None if point is None else point.get('usd')
+                if point and point.get('status') == 'ok' and price_release._positive(usd):
+                    self.assertEqual(card['raw_price_usd'], usd, f'{slug} {pid}')
+                    self.assertNotIn('raw_price_day', card)
+                    continue
+                last = price_release._latest_ok(by_id[pid][0])
+                self.assertIsNotNone(last, f'{slug} {pid} has no usable dated guide')
+                self.assertEqual(card['raw_price_usd'], last['usd'], f'{slug} {pid}')
+                self.assertEqual(card.get('raw_price_day'), last['day'], f'{slug} {pid}')
 
 
 if __name__ == '__main__':

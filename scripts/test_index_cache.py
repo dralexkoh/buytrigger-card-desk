@@ -119,15 +119,46 @@ class IndexCacheTests(unittest.TestCase):
                          [('2026-11-12', 12.5, 'ok'), ('2026-11-13', None, 'no_price')])
         self.assertEqual(cache['sourceDate'], '2026-11-13')
 
-    def test_absent_row_omits_the_day_instead_of_writing_zero(self):
+    def test_absent_row_omits_a_mid_window_day_instead_of_writing_zero(self):
         self.seed([
             ('2026-11-12', [row(CARD, 'accepted', 9)]),
             ('2026-11-13', []),
+            ('2026-11-14', [row(CARD, 'accepted', 10)]),
         ])
         points = index_cache.build(self.root, roster(CARD))['cards'][0]['points']
-        self.assertEqual(points[0]['day'], '2026-11-12')
-        self.assertEqual(points[0]['usd'], 9)
-        self.assertEqual([p['day'] for p in points], ['2026-11-12'])
+        self.assertEqual([(p['day'], p['usd'], p['status']) for p in points],
+                         [('2026-11-12', 9, 'ok'), ('2026-11-14', 10, 'ok')])
+
+    def test_seeded_history_is_kept_when_a_later_day_is_collected(self):
+        other = dict(CARD, productId='590027', name='Pikachu ex', number='238/191')
+        self.seed([('2026-11-28', [row(CARD, 'accepted', 1.2), row(other, 'accepted', 204.89)])], cards=(CARD, other), index='surging-sparks')
+        seed_point = {
+            'day': '2026-11-27', 'usd': 1.15, 'status': 'ok',
+            'source': 'https://tcgcsv.com/tcgplayer/3/2377/prices', 'sourceSha256': SHA,
+        }
+        prior = {
+            'schemaVersion': 1, 'index': 'surging-sparks',
+            'cards': [{**CARD, 'points': [seed_point]}],
+        }
+        (self.root / 'data/market-cache').mkdir(parents=True, exist_ok=True)
+        (self.root / 'data/market-cache/surging-sparks-current.json').write_text(json.dumps(prior))
+        cache = index_cache.build(self.root, roster(CARD, other, index='surging-sparks'))
+        by_id = {c['productId']: c for c in cache['cards']}
+        self.assertEqual([(p['day'], p['usd'], p['status']) for p in by_id['183899']['points']],
+                         [('2026-11-27', 1.15, 'ok'), ('2026-11-28', 1.2, 'ok')])
+        self.assertEqual([(p['day'], p['usd'], p['status']) for p in by_id['590027']['points']],
+                         [('2026-11-28', 204.89, 'ok')])
+        self.assertEqual(cache['sourceDate'], '2026-11-28')
+
+    def test_latest_day_without_a_row_is_no_price_and_does_not_drop_earlier_guides(self):
+        self.seed([
+            ('2026-11-28', [row(CARD, 'accepted', 0.1)]),
+            ('2026-11-29', []),
+        ])
+        cache = index_cache.build(self.root, roster(CARD))
+        self.assertEqual([(p['day'], p['usd'], p['status']) for p in cache['cards'][0]['points']],
+                         [('2026-11-28', 0.1, 'ok'), ('2026-11-29', None, 'no_price')])
+        self.assertEqual(cache['sourceDate'], '2026-11-29')
 
     def test_held_positive_amount_is_an_anomaly_and_non_positive_hold_is_not_a_price(self):
         self.seed([('2026-11-13', [row(CARD, 'held', 40)])])
