@@ -30,6 +30,8 @@ INDEX_FOLDER = {
     'paldean-fates': 'paldean-fates',
     'crown-zenith': 'crown-zenith',
     'fusion-strike': 'fusion-strike',
+    'surging-sparks': 'surging-sparks',
+    'destined-rivals': 'destined-rivals',
     'thirtieth-anniversary': 'thirtieth',
 }
 SET_JPG = re.compile(r'^assets/[a-z0-9-]+/\d+\.jpg$')

@@ -19,6 +19,8 @@ from prismatic_evolutions_prices import publish_price_page as publish_prismatic_
 from paldean_fates_prices import publish_price_page as publish_paldean_fates_prices, PRICE_PAGE_URL as PALDEAN_FATES_PRICE_URL, source_date as paldean_fates_source_date
 from crown_zenith_prices import publish_price_page as publish_crown_zenith_prices, PRICE_PAGE_URL as CROWN_ZENITH_PRICE_URL, source_date as crown_zenith_source_date
 from fusion_strike_prices import publish_price_page as publish_fusion_strike_prices, PRICE_PAGE_URL as FUSION_STRIKE_PRICE_URL, source_date as fusion_strike_source_date
+from surging_sparks_prices import publish_price_page as publish_surging_sparks_prices, PRICE_PAGE_URL as SURGING_SPARKS_PRICE_URL, source_date as surging_sparks_source_date
+from destined_rivals_prices import publish_price_page as publish_destined_rivals_prices, PRICE_PAGE_URL as DESTINED_RIVALS_PRICE_URL, source_date as destined_rivals_source_date
 from raw_price_page import absolutize_document_nav, root_absolute_href
 
 def absolutize_story_links(page):
@@ -62,7 +64,7 @@ FILES+=['bluechip-raw-archive.html','bluechip-engine.js','bluechip.js','bluechip
 FILES+=['bluechip-collection-data.js','bluechip-collection-sources.json']
 FILES+=['grading-calculator.js','grading-calculator.css']
 FILES+=['thirtieth-engine.js','thirtieth.js','thirtieth.css','thirtieth-catalogue.json','thirtieth-release.json']
-FILES+=['set-index-engine.js','delta-reign.js','delta-reign-market-snapshot.json','sv-151.js','sv-151-market-snapshot.json','prismatic-evolutions.js','prismatic-evolutions-market-snapshot.json','thirtieth-market-snapshot.json','paldean-fates.js','paldean-fates-market-snapshot.json','crown-zenith.js','crown-zenith-market-snapshot.json','fusion-strike.js','fusion-strike-market-snapshot.json']
+FILES+=['set-index-engine.js','delta-reign.js','delta-reign-market-snapshot.json','sv-151.js','sv-151-market-snapshot.json','prismatic-evolutions.js','prismatic-evolutions-market-snapshot.json','thirtieth-market-snapshot.json','paldean-fates.js','paldean-fates-market-snapshot.json','crown-zenith.js','crown-zenith-market-snapshot.json','fusion-strike.js','fusion-strike-market-snapshot.json','surging-sparks.js','surging-sparks-market-snapshot.json','destined-rivals.js','destined-rivals-market-snapshot.json']
 FILES+=['prices-table.js','prices-table.css']
 for name in FILES:shutil.copy2(P/name,D/name)
 bluechip=json.loads((P/'bluechip-release.json').read_text())
@@ -131,7 +133,7 @@ soup.select_one('main').clear();soup.select_one('main').append(BeautifulSoup('<s
 (D/'drops.html').write_text(str(soup))
 release_day=datetime.strptime(json.loads((P/'refresh-status.json').read_text())['sourceDate'],'%Y-%m-%d')
 release_as_of=f'{release_day.day} {release_day.strftime("%B")} {release_day.year}'
-for route, filename, title, description in [('calculator','grading-calculator.html','Grading Calculator','Compare selling a card raw with grading. Calculate what you keep, break-even sale prices and a buy limit for each grade.'),('market','market.html','Market','Explore the existing card benchmarks and set trackers.'),('thirtieth','30th-anniversary-index.html','30th Anniversary Index','All 195 English 30th Anniversary cards, with a Raw market-guide total dated with the daily release. Chase cards, the 30 Pikachu and the RGB Mews keep their own charts. As of '+release_as_of+'.'),('delta-reign','delta-reign-index.html','Delta Reign Index','Follow all 141 English ME06: Delta Reign cards, with a Raw market-guide index starting at 100 on 6 November 2026 and dated prices as of '+release_as_of+'.'),('sv-151','sv-151-index.html','SV 151 Index','Follow all 207 English Scarlet & Violet 151 cards, with a Raw market-guide index and dated prices as of '+release_as_of+'.'),('prismatic-evolutions','prismatic-evolutions-index.html','Prismatic Evolutions Index','Follow 180 English Prismatic Evolutions cards, with a Raw market-guide index and dated prices as of '+release_as_of+'. The roster is the 180 English base printings, leaving out Poké Ball and Master Ball pattern versions.'),('paldean-fates','paldean-fates-index.html','Paldean Fates Index','All 245 English Paldean Fates cards, including the Shiny Vault, with a Raw market-guide total dated with the daily release as of '+release_as_of+'.'),('crown-zenith','crown-zenith-index.html','Crown Zenith Index','All 230 English Crown Zenith cards, including all 70 Galarian Gallery cards, with a Raw market-guide total dated with the daily release as of '+release_as_of+'.'),('fusion-strike','fusion-strike-index.html','Fusion Strike Index','All 284 English Fusion Strike cards, including Gengar VMAX 271/264, with a Raw market-guide total dated with the daily release as of '+release_as_of+'.')]:
+for route, filename, title, description in [('calculator','grading-calculator.html','Grading Calculator','Compare selling a card raw with grading. Calculate what you keep, break-even sale prices and a buy limit for each grade.'),('market','market.html','Market','Explore the existing card benchmarks and set trackers.'),('thirtieth','30th-anniversary-index.html','30th Anniversary Index','All 195 English 30th Anniversary cards, with a Raw market-guide total dated with the daily release. Chase cards, the 30 Pikachu and the RGB Mews keep their own charts. As of '+release_as_of+'.'),('delta-reign','delta-reign-index.html','Delta Reign Index','Follow all 141 English ME06: Delta Reign cards, with a Raw market-guide index starting at 100 on 6 November 2026 and dated prices as of '+release_as_of+'.'),('sv-151','sv-151-index.html','SV 151 Index','Follow all 207 English Scarlet & Violet 151 cards, with a Raw market-guide index and dated prices as of '+release_as_of+'.'),('prismatic-evolutions','prismatic-evolutions-index.html','Prismatic Evolutions Index','Follow 180 English Prismatic Evolutions cards, with a Raw market-guide index and dated prices as of '+release_as_of+'. The roster is the 180 English base printings, leaving out Poké Ball and Master Ball pattern versions.'),('paldean-fates','paldean-fates-index.html','Paldean Fates Index','All 245 English Paldean Fates cards, including the Shiny Vault, with a Raw market-guide total dated with the daily release as of '+release_as_of+'.'),('crown-zenith','crown-zenith-index.html','Crown Zenith Index','All 230 English Crown Zenith cards, including all 70 Galarian Gallery cards, with a Raw market-guide total dated with the daily release as of '+release_as_of+'.'),('fusion-strike','fusion-strike-index.html','Fusion Strike Index','All 284 English Fusion Strike cards, including Gengar VMAX 271/264, with a Raw market-guide total dated with the daily release as of '+release_as_of+'.'),('surging-sparks','surging-sparks-index.html','Surging Sparks Index','All 252 English Surging Sparks cards, including Pikachu ex 238/191, with a Raw market-guide total dated with the daily release as of '+release_as_of+'.'),('destined-rivals','destined-rivals-index.html','Destined Rivals Index','All 244 English Destined Rivals cards, including Team Rocket\'s Mewtwo ex 231/182, with a Raw market-guide total dated with the daily release as of '+release_as_of+'.')]:
  soup=BeautifulSoup((P/'index.html').read_text(),'html.parser');soup.body['data-route']=route
  soup.title.string=title+' · '+BRAND
  soup.select_one('link[rel=canonical]')['href']=BASE+filename
@@ -227,6 +229,8 @@ publish_prismatic_evolutions_prices(P, D)
 publish_paldean_fates_prices(P, D)
 publish_crown_zenith_prices(P, D)
 publish_fusion_strike_prices(P, D)
+publish_surging_sparks_prices(P, D)
+publish_destined_rivals_prices(P, D)
 advertise_description='Advertising and sponsorship on BuyTrigger.Cards for shops and brands serving Pokémon TCG collectors. Audience figures coming soon.'
 soup=BeautifulSoup((P/'index.html').read_text(),'html.parser');soup.body['data-route']='advertise';soup.head.insert(0,soup.new_tag('base',href='../'))
 soup.title.string='Advertise / Sponsor · '+BRAND;url=BASE+'advertise/'
@@ -260,7 +264,7 @@ main=soup.select_one('main');main.clear();main.append(BeautifulSoup(bf.hub_html(
 absolutize_story_links(soup);absolutize_document_nav(soup)
 (D/'deals'/'index.html').write_text(str(soup))
 
-static_urls=[BASE,BASE+'grading-calculator.html',BASE+'undervalued.html',BASE+'undervalued-japanese.html',BASE+'market.html',BASE+'30th-anniversary-index.html',BASE+'delta-reign-index.html',BASE+'sv-151-index.html',BASE+'prismatic-evolutions-index.html',BASE+'paldean-fates-index.html',BASE+'crown-zenith-index.html',BASE+'fusion-strike-index.html',BASE+'drops.html',BASE+'tcg-modern-index.html',BASE+'top-50.html',BASE+'bluechip-raw-archive.html',BASE+'advertise/',BASE+'deals/',bf.URL]
+static_urls=[BASE,BASE+'grading-calculator.html',BASE+'undervalued.html',BASE+'undervalued-japanese.html',BASE+'market.html',BASE+'30th-anniversary-index.html',BASE+'delta-reign-index.html',BASE+'sv-151-index.html',BASE+'prismatic-evolutions-index.html',BASE+'paldean-fates-index.html',BASE+'crown-zenith-index.html',BASE+'fusion-strike-index.html',BASE+'surging-sparks-index.html',BASE+'destined-rivals-index.html',BASE+'drops.html',BASE+'tcg-modern-index.html',BASE+'top-50.html',BASE+'bluechip-raw-archive.html',BASE+'advertise/',BASE+'deals/',bf.URL]
 sitemap_entries=seo.collect_sitemap_entries(e,static_urls)
 sitemap_entries.append({'url':THIRTIETH_PRICE_URL,'lastmod':thirtieth_source_date(P)})
 sitemap_entries.append({'url':MODERN_PRICE_URL,'lastmod':modern_source_date(P)})
@@ -270,6 +274,8 @@ sitemap_entries.append({'url':PRISMATIC_EVOLUTIONS_PRICE_URL,'lastmod':prismatic
 sitemap_entries.append({'url':PALDEAN_FATES_PRICE_URL,'lastmod':paldean_fates_source_date(P)})
 sitemap_entries.append({'url':CROWN_ZENITH_PRICE_URL,'lastmod':crown_zenith_source_date(P)})
 sitemap_entries.append({'url':FUSION_STRIKE_PRICE_URL,'lastmod':fusion_strike_source_date(P)})
+sitemap_entries.append({'url':SURGING_SPARKS_PRICE_URL,'lastmod':surging_sparks_source_date(P)})
+sitemap_entries.append({'url':DESTINED_RIVALS_PRICE_URL,'lastmod':destined_rivals_source_date(P)})
 (D/'sitemap.xml').write_text(seo.urlset_xml(sitemap_entries))
 (D/'news-sitemap.xml').write_text(seo.news_sitemap_xml(seo.collect_news_entries(e)))
 (D/'robots.txt').write_text(seo.robots_txt())

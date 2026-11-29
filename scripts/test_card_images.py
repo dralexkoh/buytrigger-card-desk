@@ -36,6 +36,7 @@ class CardImages(unittest.TestCase):
         self.assertEqual(self.images[UMBREON], 'assets/prismatic-evolutions/610516.jpg')
         self.assertEqual(self.images['Charizard ex|199/165|Scarlet & Violet 151'], 'assets/sv-151/517045.jpg')
         self.assertEqual(self.images['Mega Rayquaza ex|138/103|Delta Reign'], 'assets/delta-reign/728061.jpg')
+        self.assertEqual(self.images['Pikachu ex|238/191|Surging Sparks'], 'assets/surging-sparks/590027.jpg')
         self.assertEqual(self.images['Charizard|4/102|30th Celebration'], 'assets/thirtieth/714372.jpg')
         self.assertEqual(self.images['Lugia|149/147|30th Celebration'], 'assets/thirtieth/714386.jpg')
         self.assertIsNone(image_for(ROOT, 'Charizard', '4/102', 'Base Set'))
@@ -45,7 +46,6 @@ class CardImages(unittest.TestCase):
         self.assertEqual(self.images['Umbreon VMAX|215/203|Evolving Skies'], 'assets/modern-006-low.webp')
         self.assertEqual(self.images['Rayquaza VMAX|218/203|Evolving Skies'], 'assets/modern-010-low.webp')
         self.assertEqual(self.images['Lugia V|186/195|Silver Tempest'], 'assets/modern-049-low.webp')
-        self.assertEqual(self.images['Pikachu ex|238/191|Surging Sparks'], 'assets/modern-092-low.webp')
 
     def test_a_pattern_card_uses_the_one_shipped_file_named_with_its_product(self):
         path = self.images['Umbreon (Master Ball Pattern)|059/131|Prismatic Evolutions']

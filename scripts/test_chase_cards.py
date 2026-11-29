@@ -20,6 +20,8 @@ import tcg_modern_prices
 import paldean_fates_prices
 import crown_zenith_prices
 import fusion_strike_prices
+import surging_sparks_prices
+import destined_rivals_prices
 from chase_cards import render_chase_cards, validate_chase_cards
 from editorial_visuals import validate_editorial_visuals
 
@@ -31,6 +33,8 @@ KEEPER = {
     'paldean-fates': ['534919', '535090', '535085', '534522', '534683', '535193', '535527', '534483', '535191', '535215'],
     'crown-zenith': ['478100', '477057', '478101', '478099', '478097', '477060', '478027', '478077', '477061', '478067'],
     'fusion-strike': ['253266', '253265', '253177', '253147', '253176', '253138', '253146', '253371', '253155', '253171'],
+    'surging-sparks': ['590027', '589985', '590006', '593169', '589967', '589930', '589987', '590026', '589860', '589973'],
+    'destined-rivals': ['633031', '633032', '633030', '633033', '633029', '633040', '632993', '633034', '633036', '633041'],
 }
 MODULES = {
     'delta-reign': delta_reign_prices,
@@ -39,6 +43,8 @@ MODULES = {
     'paldean-fates': paldean_fates_prices,
     'crown-zenith': crown_zenith_prices,
     'fusion-strike': fusion_strike_prices,
+    'surging-sparks': surging_sparks_prices,
+    'destined-rivals': destined_rivals_prices,
 }
 
 

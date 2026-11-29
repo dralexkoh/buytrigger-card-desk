@@ -211,12 +211,14 @@ test('Prismatic Evolutions index resolves to its own route',()=>{
   assert.deepEqual(A.resolveRoute('https://buytrigger.cards/index.html#prismatic-evolutions',config,data),expected);
   assert.deepEqual(A.resolveRoute(base+'prismatic-evolutions-index.html',config,data),expected);
 });
-test('Paldean Fates, Crown Zenith and Fusion Strike resolve to their own routes',()=>{
+test('Paldean Fates, Crown Zenith, Fusion Strike, Surging Sparks and Destined Rivals resolve to their own routes',()=>{
   const data={articles:[]};
   for(const [slug,title,indexTitle] of [
     ['paldean-fates','Paldean Fates raw prices','Paldean Fates Index'],
     ['crown-zenith','Crown Zenith raw prices','Crown Zenith Index'],
     ['fusion-strike','Fusion Strike raw prices','Fusion Strike Index'],
+    ['surging-sparks','Surging Sparks raw prices','Surging Sparks Index'],
+    ['destined-rivals','Destined Rivals raw prices','Destined Rivals Index'],
   ]){
     assert.deepEqual(A.resolveRoute('https://buytrigger.cards/prices/'+slug+'/',config,data),{id:'prices:'+slug,url:'/prices/'+slug+'/',title});
     assert.deepEqual(A.resolveRoute('https://buytrigger.cards/'+slug+'-index.html',config,data),{id:slug,url:'/'+slug,title:indexTitle});
