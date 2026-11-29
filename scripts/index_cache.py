@@ -81,6 +81,51 @@ def _check(cache):
             if not SHA.fullmatch(p.get('sourceSha256') or '') or not _source_ok(p.get('source'), c['groupId'], p['day']): raise ValueError('Invalid source observation')
     return cache
 
+def _prior_points(root, index):
+    path=root/'data/market-cache'/f'{index}-current.json'
+    if not path.is_file(): return {}
+    try:
+        prior=json.loads(path.read_text())
+    except (OSError, json.JSONDecodeError):
+        return {}
+    if prior.get('index')!=index or prior.get('schemaVersion')!=1 or not isinstance(prior.get('cards'), list):
+        return {}
+    found={}
+    for card in prior['cards']:
+        pid=card.get('productId')
+        if pid is None: continue
+        found[pid]=card
+        found[str(pid)]=card
+    return found
+
+def _merge_points(prior_card, incoming, source_date):
+    """Keep earlier dated cache points when a later collect only has new days.
+
+    Incoming observations for a day win. Points after the new source date are dropped.
+    Invalid retained rows are skipped rather than failing the whole index.
+    """
+    by_day={}
+    for point in (prior_card or {}).get('points') or []:
+        day=point.get('day') if isinstance(point, dict) else None
+        if not DAY.fullmatch(day or '') or day>source_date:
+            continue
+        try:
+            _check_point(point)
+        except ValueError:
+            continue
+        by_day[day]=point
+    for point in incoming:
+        by_day[point['day']]=point
+    return [by_day[day] for day in sorted(by_day)][-366:]
+
+def _check_point(p):
+    if not DAY.fullmatch(p.get('day') or ''): raise ValueError('Invalid source observation')
+    if p.get('status') not in ('ok','no_price','source_anomaly'): raise ValueError('Invalid source observation')
+    usd=p.get('usd')
+    if (p['status']=='ok')!=(usd is not None) or (usd is not None and not _positive(usd)): raise ValueError('Invalid mixed-condition source value')
+    if p.get('reportedUsd') is not None and not _positive(p['reportedUsd']): raise ValueError('Invalid mixed-condition source value')
+    if not SHA.fullmatch(p.get('sourceSha256') or ''): raise ValueError('Invalid source observation')
+
 def build(root, roster):
     root=Path(root)
     index=roster.get('index')
@@ -91,6 +136,7 @@ def build(root, roster):
     if not days: raise ValueError('No observations')
     t30_path=root/'data/market-cache/thirtieth-current.json'
     t30={c['productId']:c for c in json.loads(t30_path.read_text())['cards']} if t30_path.exists() else {}
+    existing=_prior_points(root, index)
     out=[]
     for c in cards:
         ident={k:c[k] for k in ['productId','groupId','name','set','number','language','printing','image']}
@@ -102,13 +148,19 @@ def build(root, roster):
         if shared:
             print(f"index cache warning: product {c['productId']} matches a 30th product but set, number, language or printing differ; not copying that history")
         url=f"https://tcgcsv.com/tcgplayer/3/{c['groupId']}/prices"; key=f"{c['productId']}|{c['printing']}"; pts=[]
+        latest=days[-1][0]
         for day,obs,src,_ in days:
             o=obs.get(key); sha=src.get(url)
+            if o is None and sha and day==latest:
+                p={'day':day,'usd':None,'status':'no_price'}
+                p.update(source=url,sourceSha256=sha); pts.append(p)
+                continue
             if o is None or sha is None: continue
             if o['status']=='accepted' and _positive(o['amount']): p={'day':day,'usd':o['amount'],'status':'ok'}
             elif o['status']=='held' and _positive(o['amount']): p={'day':day,'usd':None,'status':'source_anomaly','reportedUsd':o['amount']}
             else: p={'day':day,'usd':None,'status':'no_price'}
             p.update(source=url,sourceSha256=sha); pts.append(p)
+        pts=_merge_points((existing or {}).get(c['productId']) or (existing or {}).get(str(c['productId'])), pts, latest)
         if not pts: raise ValueError(f'No observations for {key}')
         out.append({**ident,'points':pts})
     day,_,_,build_at=days[-1]

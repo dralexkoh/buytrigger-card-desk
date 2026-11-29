@@ -57,6 +57,19 @@ def _guide(card: dict, day: str):
     return None
 
 
+def _positive(value) -> bool:
+    return isinstance(value, (int, float)) and not isinstance(value, bool) and value > 0
+
+
+def _latest_ok(card: dict):
+    """Last dated positive guide, keeping its own day. Never invents a new-day price."""
+    found = None
+    for point in card.get('points') or []:
+        if point.get('status') == 'ok' and _positive(point.get('usd')):
+            found = point
+    return found
+
+
 def _rows_by_product(cache: dict) -> dict:
     found: dict[str, list] = {}
     for card in cache.get('cards') or []:
@@ -100,9 +113,18 @@ def rebuild_price_snapshots(root: Path) -> list[str]:
                 raise ValueError(f'{slug} product {pid} has {len(options)} daily rows')
             point = _guide(options[0], release)
             usd = None if point is None else point.get('usd')
-            if not point or point.get('status') != 'ok' or isinstance(usd, bool) or not isinstance(usd, (int, float)) or usd <= 0:
-                raise ValueError(f'{slug} product {pid} has no {release} guide')
-            card['raw_price_usd'] = usd
+            if point and point.get('status') == 'ok' and _positive(usd):
+                card['raw_price_usd'] = usd
+                card.pop('raw_price_day', None)
+                continue
+            last = _latest_ok(options[0])
+            if not last:
+                raise ValueError(f'{slug} product {pid} has no usable dated guide')
+            # A missing or non-positive guide on the release day must not abort
+            # the public edition. Keep the last valid dated price; do not write 0
+            # or treat that older price as a fresh quote for the release day.
+            card['raw_price_usd'] = last['usd']
+            card['raw_price_day'] = last['day']
         snapshot['source_date'] = release
         if cache.get('sourceBuildAt'):
             snapshot['generated_at'] = cache['sourceBuildAt']
