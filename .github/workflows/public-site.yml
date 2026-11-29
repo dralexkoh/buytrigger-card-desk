@@ -45,8 +45,26 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Historical archive extractor
         run: command -v 7z || command -v 7zz || (sudo apt-get update && sudo apt-get install -y 7zip)
+      - name: Select the requested publication mode
+        id: edition
+        env:
+          HEAD_MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ "$(git rev-parse HEAD)" = "$GITHUB_SHA" ] && printf '%s\n' "$HEAD_MESSAGE" | grep -Fxq 'Release: reviewed editorial edition'; then
+            echo 'committed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Validate and build the editorial edition with committed price history
+        if: steps.edition.outputs.committed == 'true'
+        run: |
+          npm test
+          npm run typecheck
+          npm run build
+          npm run check:artifact
+          mkdir -p "$RUNNER_TEMP/public-pages"
+          cp -R dist/. "$RUNNER_TEMP/public-pages/"
       - name: Collect, validate and build isolated public edition
         id: pipeline
+        if: steps.edition.outputs.committed != 'true'
         env:
           EVENT_NAME: ${{ github.event_name }}
         run: |
@@ -54,6 +72,7 @@ jobs:
           if [ "$EVENT_NAME" = schedule ]; then RUN_KIND=schedule; fi
           python scripts/run_daily_pipeline.py --dist-out "$RUNNER_TEMP/public-pages" --receipt "$RUNNER_TEMP/public-refresh-receipt.json" --cache-dir "$RUNNER_TEMP/tcgcsv-cache" --run-kind "$RUN_KIND" --activate
       - name: Save validated history and status
+        if: steps.edition.outputs.committed != 'true'
         run: python scripts/commit_refresh.py --receipt "$RUNNER_TEMP/public-refresh-receipt.json"
       - name: Configure Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
