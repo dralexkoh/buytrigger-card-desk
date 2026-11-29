@@ -1,0 +1,2547 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "surging-sparks",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-surging-sparks-589939-normal",
+      "name": "Exeggcute - 001/191",
+      "set": "SV08: Surging Sparks",
+      "number": "001/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589939.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589940-normal",
+      "name": "Exeggcute - 002/191",
+      "set": "SV08: Surging Sparks",
+      "number": "002/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589940.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589942-normal",
+      "name": "Exeggutor",
+      "set": "SV08: Surging Sparks",
+      "number": "003/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589942.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589928-holofoil",
+      "name": "Durant ex - 004/191",
+      "set": "SV08: Surging Sparks",
+      "number": "004/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589928.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-590039-normal",
+      "name": "Scatterbug",
+      "set": "SV08: Surging Sparks",
+      "number": "005/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590039.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590061-normal",
+      "name": "Spewpa",
+      "set": "SV08: Surging Sparks",
+      "number": "006/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590061.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590089-normal",
+      "name": "Vivillon - 007/191",
+      "set": "SV08: Surging Sparks",
+      "number": "007/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590089.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590009-normal",
+      "name": "Morelull",
+      "set": "SV08: Surging Sparks",
+      "number": "008/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590009.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590045-normal",
+      "name": "Shiinotic - 009/191",
+      "set": "SV08: Surging Sparks",
+      "number": "009/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590045.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589917-normal",
+      "name": "Dhelmise",
+      "set": "SV08: Surging Sparks",
+      "number": "010/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589917.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590099-holofoil",
+      "name": "Zarude",
+      "set": "SV08: Surging Sparks",
+      "number": "011/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590099.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-589886-normal",
+      "name": "Capsakid",
+      "set": "SV08: Surging Sparks",
+      "number": "012/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589886.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590035-normal",
+      "name": "Rellor",
+      "set": "SV08: Surging Sparks",
+      "number": "013/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590035.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590033-holofoil",
+      "name": "Rabsca",
+      "set": "SV08: Surging Sparks",
+      "number": "014/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590033.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-590095-normal",
+      "name": "Wo-Chien",
+      "set": "SV08: Surging Sparks",
+      "number": "015/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590095.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590092-normal",
+      "name": "Vulpix",
+      "set": "SV08: Surging Sparks",
+      "number": "016/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590092.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590010-normal",
+      "name": "Ninetales",
+      "set": "SV08: Surging Sparks",
+      "number": "017/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590010.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590014-normal",
+      "name": "Paldean Tauros - 018/191",
+      "set": "SV08: Surging Sparks",
+      "number": "018/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590014.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589964-normal",
+      "name": "Ho-Oh",
+      "set": "SV08: Surging Sparks",
+      "number": "019/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589964.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589887-normal",
+      "name": "Castform Sunny Form - 020/191",
+      "set": "SV08: Surging Sparks",
+      "number": "020/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589887.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590087-normal",
+      "name": "Victini",
+      "set": "SV08: Surging Sparks",
+      "number": "021/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590087.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590020-normal",
+      "name": "Pansear",
+      "set": "SV08: Surging Sparks",
+      "number": "022/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590020.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590049-normal",
+      "name": "Simisear",
+      "set": "SV08: Surging Sparks",
+      "number": "023/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590049.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589981-normal",
+      "name": "Larvesta - 024/191",
+      "set": "SV08: Surging Sparks",
+      "number": "024/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589981.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590091-normal",
+      "name": "Volcarona",
+      "set": "SV08: Surging Sparks",
+      "number": "025/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590091.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590012-normal",
+      "name": "Oricorio - 026/191",
+      "set": "SV08: Surging Sparks",
+      "number": "026/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590012.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590050-normal",
+      "name": "Sizzlipede",
+      "set": "SV08: Surging Sparks",
+      "number": "027/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590050.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589889-normal",
+      "name": "Centiskorch",
+      "set": "SV08: Surging Sparks",
+      "number": "028/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589889.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589952-normal",
+      "name": "Fuecoco",
+      "set": "SV08: Surging Sparks",
+      "number": "029/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589952.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589908-normal",
+      "name": "Crocalor",
+      "set": "SV08: Surging Sparks",
+      "number": "030/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589908.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590053-holofoil",
+      "name": "Skeledirge",
+      "set": "SV08: Surging Sparks",
+      "number": "031/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590053.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-589896-normal",
+      "name": "Charcadet - 032/191",
+      "set": "SV08: Surging Sparks",
+      "number": "032/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589896.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589897-normal",
+      "name": "Charcadet - 033/191",
+      "set": "SV08: Surging Sparks",
+      "number": "033/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589897.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589870-normal",
+      "name": "Armarouge",
+      "set": "SV08: Surging Sparks",
+      "number": "034/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589870.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589890-normal",
+      "name": "Ceruledge - 035/191",
+      "set": "SV08: Surging Sparks",
+      "number": "035/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589890.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589892-holofoil",
+      "name": "Ceruledge ex",
+      "set": "SV08: Surging Sparks",
+      "number": "036/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589892.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-590040-holofoil",
+      "name": "Scovillain ex - 037/191",
+      "set": "SV08: Surging Sparks",
+      "number": "037/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590040.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-589958-holofoil",
+      "name": "Gouging Fire",
+      "set": "SV08: Surging Sparks",
+      "number": "038/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589958.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-590015-normal",
+      "name": "Paldean Tauros - 039/191",
+      "set": "SV08: Surging Sparks",
+      "number": "039/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590015.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589996-normal",
+      "name": "Mantine",
+      "set": "SV08: Surging Sparks",
+      "number": "040/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589996.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589943-normal",
+      "name": "Feebas - 041/191",
+      "set": "SV08: Surging Sparks",
+      "number": "041/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589943.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590004-holofoil",
+      "name": "Milotic ex - 042/191",
+      "set": "SV08: Surging Sparks",
+      "number": "042/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590004.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-590062-normal",
+      "name": "Spheal - 043/191",
+      "set": "SV08: Surging Sparks",
+      "number": "043/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590062.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590043-normal",
+      "name": "Sealeo",
+      "set": "SV08: Surging Sparks",
+      "number": "044/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590043.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590093-normal",
+      "name": "Walrein",
+      "set": "SV08: Surging Sparks",
+      "number": "045/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590093.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590044-normal",
+      "name": "Shellos",
+      "set": "SV08: Surging Sparks",
+      "number": "046/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590044.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589909-normal",
+      "name": "Cryogonal",
+      "set": "SV08: Surging Sparks",
+      "number": "047/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589909.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589874-holofoil",
+      "name": "Black Kyurem ex - 048/191",
+      "set": "SV08: Surging Sparks",
+      "number": "048/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589874.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-589883-normal",
+      "name": "Bruxish - 049/191",
+      "set": "SV08: Surging Sparks",
+      "number": "049/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589883.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590031-normal",
+      "name": "Quaxly",
+      "set": "SV08: Surging Sparks",
+      "number": "050/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590031.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590032-normal",
+      "name": "Quaxwell",
+      "set": "SV08: Surging Sparks",
+      "number": "051/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590032.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590030-normal",
+      "name": "Quaquaval",
+      "set": "SV08: Surging Sparks",
+      "number": "052/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590030.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589895-normal",
+      "name": "Cetoddle",
+      "set": "SV08: Surging Sparks",
+      "number": "053/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589895.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589893-normal",
+      "name": "Cetitan - 054/191",
+      "set": "SV08: Surging Sparks",
+      "number": "054/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589893.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589969-normal",
+      "name": "Iron Bundle",
+      "set": "SV08: Surging Sparks",
+      "number": "055/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589969.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589898-holofoil",
+      "name": "Chien-Pao",
+      "set": "SV08: Surging Sparks",
+      "number": "056/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589898.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-590025-holofoil",
+      "name": "Pikachu ex - 057/191",
+      "set": "SV08: Surging Sparks",
+      "number": "057/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590025.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-589992-normal",
+      "name": "Magnemite",
+      "set": "SV08: Surging Sparks",
+      "number": "058/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589992.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589993-normal",
+      "name": "Magneton",
+      "set": "SV08: Surging Sparks",
+      "number": "059/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589993.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589994-normal",
+      "name": "Magnezone",
+      "set": "SV08: Surging Sparks",
+      "number": "060/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589994.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590036-normal",
+      "name": "Rotom",
+      "set": "SV08: Surging Sparks",
+      "number": "061/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590036.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589876-normal",
+      "name": "Blitzle",
+      "set": "SV08: Surging Sparks",
+      "number": "062/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589876.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590100-normal",
+      "name": "Zebstrika",
+      "set": "SV08: Surging Sparks",
+      "number": "063/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590100.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590064-normal",
+      "name": "Stunfisk - 064/191",
+      "set": "SV08: Surging Sparks",
+      "number": "064/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590064.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590071-holofoil",
+      "name": "Tapu Koko",
+      "set": "SV08: Surging Sparks",
+      "number": "065/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590071.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-590094-normal",
+      "name": "Wattrel",
+      "set": "SV08: Surging Sparks",
+      "number": "066/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590094.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589976-normal",
+      "name": "Kilowattrel",
+      "set": "SV08: Surging Sparks",
+      "number": "067/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589976.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589977-holofoil",
+      "name": "Kilowattrel ex",
+      "set": "SV08: Surging Sparks",
+      "number": "068/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589977.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-590008-normal",
+      "name": "Miraidon",
+      "set": "SV08: Surging Sparks",
+      "number": "069/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590008.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590079-normal",
+      "name": "Togepi",
+      "set": "SV08: Surging Sparks",
+      "number": "070/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590079.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590080-normal",
+      "name": "Togetic",
+      "set": "SV08: Surging Sparks",
+      "number": "071/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590080.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590078-holofoil",
+      "name": "Togekiss",
+      "set": "SV08: Surging Sparks",
+      "number": "072/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590078.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-589997-normal",
+      "name": "Marill",
+      "set": "SV08: Surging Sparks",
+      "number": "073/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589997.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589872-normal",
+      "name": "Azumarill",
+      "set": "SV08: Surging Sparks",
+      "number": "074/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589872.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590059-normal",
+      "name": "Smoochum",
+      "set": "SV08: Surging Sparks",
+      "number": "075/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590059.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589983-holofoil",
+      "name": "Latias ex - 076/191",
+      "set": "SV08: Surging Sparks",
+      "number": "076/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589983.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-589986-normal",
+      "name": "Latios - 077/191",
+      "set": "SV08: Surging Sparks",
+      "number": "077/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589986.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590084-normal",
+      "name": "Uxie",
+      "set": "SV08: Surging Sparks",
+      "number": "078/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590084.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590002-normal",
+      "name": "Mesprit - 079/191",
+      "set": "SV08: Surging Sparks",
+      "number": "079/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590002.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589871-normal",
+      "name": "Azelf",
+      "set": "SV08: Surging Sparks",
+      "number": "080/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589871.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590048-normal",
+      "name": "Sigilyph",
+      "set": "SV08: Surging Sparks",
+      "number": "081/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590048.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590097-normal",
+      "name": "Yamask",
+      "set": "SV08: Surging Sparks",
+      "number": "082/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590097.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589905-holofoil",
+      "name": "Cofagrigus",
+      "set": "SV08: Surging Sparks",
+      "number": "083/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589905.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-589936-normal",
+      "name": "Espurr",
+      "set": "SV08: Surging Sparks",
+      "number": "084/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589936.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590001-normal",
+      "name": "Meowstic",
+      "set": "SV08: Surging Sparks",
+      "number": "085/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590001.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590069-holofoil",
+      "name": "Sylveon ex",
+      "set": "SV08: Surging Sparks",
+      "number": "086/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590069.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-589914-normal",
+      "name": "Dedenne",
+      "set": "SV08: Surging Sparks",
+      "number": "087/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589914.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590096-normal",
+      "name": "Xerneas",
+      "set": "SV08: Surging Sparks",
+      "number": "088/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590096.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590013-normal",
+      "name": "Oricorio - 089/191",
+      "set": "SV08: Surging Sparks",
+      "number": "089/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590013.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590038-normal",
+      "name": "Sandygast",
+      "set": "SV08: Surging Sparks",
+      "number": "090/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590038.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590018-holofoil",
+      "name": "Palossand ex - 091/191",
+      "set": "SV08: Surging Sparks",
+      "number": "091/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590018.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-590072-holofoil",
+      "name": "Tapu Lele",
+      "set": "SV08: Surging Sparks",
+      "number": "092/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590072.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-589968-normal",
+      "name": "Indeedee",
+      "set": "SV08: Surging Sparks",
+      "number": "093/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589968.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589948-normal",
+      "name": "Flittle",
+      "set": "SV08: Surging Sparks",
+      "number": "094/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589948.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589935-normal",
+      "name": "Espathra",
+      "set": "SV08: Surging Sparks",
+      "number": "095/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589935.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589949-normal",
+      "name": "Flutter Mane",
+      "set": "SV08: Surging Sparks",
+      "number": "096/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589949.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589955-normal",
+      "name": "Gimmighoul",
+      "set": "SV08: Surging Sparks",
+      "number": "097/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589955.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589995-normal",
+      "name": "Mankey",
+      "set": "SV08: Surging Sparks",
+      "number": "098/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589995.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590029-normal",
+      "name": "Primeape",
+      "set": "SV08: Surging Sparks",
+      "number": "099/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590029.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589863-normal",
+      "name": "Annihilape",
+      "set": "SV08: Surging Sparks",
+      "number": "100/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589863.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590016-normal",
+      "name": "Paldean Tauros - 101/191",
+      "set": "SV08: Surging Sparks",
+      "number": "101/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590016.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590023-normal",
+      "name": "Phanpy - 102/191",
+      "set": "SV08: Surging Sparks",
+      "number": "102/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590023.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589919-normal",
+      "name": "Donphan",
+      "set": "SV08: Surging Sparks",
+      "number": "103/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589919.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590081-normal",
+      "name": "Trapinch",
+      "set": "SV08: Surging Sparks",
+      "number": "104/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590081.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590085-normal",
+      "name": "Vibrava - 105/191",
+      "set": "SV08: Surging Sparks",
+      "number": "105/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590085.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589950-holofoil",
+      "name": "Flygon ex - 106/191",
+      "set": "SV08: Surging Sparks",
+      "number": "106/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589950.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-589953-holofoil",
+      "name": "Gastrodon",
+      "set": "SV08: Surging Sparks",
+      "number": "107/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589953.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-589926-normal",
+      "name": "Drilbur",
+      "set": "SV08: Surging Sparks",
+      "number": "108/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589926.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589938-normal",
+      "name": "Excadrill",
+      "set": "SV08: Surging Sparks",
+      "number": "109/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589938.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589980-holofoil",
+      "name": "Landorus",
+      "set": "SV08: Surging Sparks",
+      "number": "110/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589980.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-590022-normal",
+      "name": "Passimian",
+      "set": "SV08: Surging Sparks",
+      "number": "111/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590022.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589903-normal",
+      "name": "Clobbopus - 112/191",
+      "set": "SV08: Surging Sparks",
+      "number": "112/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589903.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589960-normal",
+      "name": "Grapploct",
+      "set": "SV08: Surging Sparks",
+      "number": "113/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589960.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589956-normal",
+      "name": "Glimmet",
+      "set": "SV08: Surging Sparks",
+      "number": "114/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589956.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589957-normal",
+      "name": "Glimmora",
+      "set": "SV08: Surging Sparks",
+      "number": "115/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589957.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589979-normal",
+      "name": "Koraidon",
+      "set": "SV08: Surging Sparks",
+      "number": "116/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589979.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589916-normal",
+      "name": "Deino",
+      "set": "SV08: Surging Sparks",
+      "number": "117/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589916.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590101-normal",
+      "name": "Zweilous",
+      "set": "SV08: Surging Sparks",
+      "number": "118/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590101.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589965-holofoil",
+      "name": "Hydreigon ex - 119/191",
+      "set": "SV08: Surging Sparks",
+      "number": "119/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589965.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-590047-normal",
+      "name": "Shroodle",
+      "set": "SV08: Surging Sparks",
+      "number": "120/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590047.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589959-normal",
+      "name": "Grafaiai",
+      "set": "SV08: Surging Sparks",
+      "number": "121/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589959.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589855-normal",
+      "name": "Alolan Diglett",
+      "set": "SV08: Surging Sparks",
+      "number": "122/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589855.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589856-normal",
+      "name": "Alolan Dugtrio - 123/191",
+      "set": "SV08: Surging Sparks",
+      "number": "123/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589856.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590051-normal",
+      "name": "Skarmory - 124/191",
+      "set": "SV08: Surging Sparks",
+      "number": "124/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590051.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590034-normal",
+      "name": "Registeel",
+      "set": "SV08: Surging Sparks",
+      "number": "125/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590034.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589882-normal",
+      "name": "Bronzor",
+      "set": "SV08: Surging Sparks",
+      "number": "126/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589882.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589881-normal",
+      "name": "Bronzong",
+      "set": "SV08: Surging Sparks",
+      "number": "127/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589881.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589978-normal",
+      "name": "Klefki",
+      "set": "SV08: Surging Sparks",
+      "number": "128/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589978.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589927-normal",
+      "name": "Duraludon",
+      "set": "SV08: Surging Sparks",
+      "number": "129/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589927.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589867-holofoil",
+      "name": "Archaludon ex - 130/191",
+      "set": "SV08: Surging Sparks",
+      "number": "130/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589867.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-589954-normal",
+      "name": "Gholdengo",
+      "set": "SV08: Surging Sparks",
+      "number": "131/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589954.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589970-holofoil",
+      "name": "Iron Crown",
+      "set": "SV08: Surging Sparks",
+      "number": "132/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589970.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-589858-holofoil",
+      "name": "Alolan Exeggutor ex - 133/191",
+      "set": "SV08: Surging Sparks",
+      "number": "133/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589858.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-589861-normal",
+      "name": "Altaria",
+      "set": "SV08: Surging Sparks",
+      "number": "134/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589861.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589918-holofoil",
+      "name": "Dialga",
+      "set": "SV08: Surging Sparks",
+      "number": "135/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589918.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-590017-holofoil",
+      "name": "Palkia",
+      "set": "SV08: Surging Sparks",
+      "number": "136/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590017.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-590082-normal",
+      "name": "Turtonator",
+      "set": "SV08: Surging Sparks",
+      "number": "137/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590082.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589866-normal",
+      "name": "Applin",
+      "set": "SV08: Surging Sparks",
+      "number": "138/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589866.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589946-normal",
+      "name": "Flapple - 139/191",
+      "set": "SV08: Surging Sparks",
+      "number": "139/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589946.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589864-normal",
+      "name": "Appletun - 140/191",
+      "set": "SV08: Surging Sparks",
+      "number": "140/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589864.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589937-holofoil",
+      "name": "Eternatus",
+      "set": "SV08: Surging Sparks",
+      "number": "141/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589937.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-590073-holofoil",
+      "name": "Tatsugiri ex - 142/191",
+      "set": "SV08: Surging Sparks",
+      "number": "142/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590073.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-589932-normal",
+      "name": "Eevee",
+      "set": "SV08: Surging Sparks",
+      "number": "143/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589932.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590060-normal",
+      "name": "Snorlax",
+      "set": "SV08: Surging Sparks",
+      "number": "144/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590060.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590056-normal",
+      "name": "Slakoth - 145/191",
+      "set": "SV08: Surging Sparks",
+      "number": "145/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590056.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590088-normal",
+      "name": "Vigoroth",
+      "set": "SV08: Surging Sparks",
+      "number": "146/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590088.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590054-holofoil",
+      "name": "Slaking ex - 147/191",
+      "set": "SV08: Surging Sparks",
+      "number": "147/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590054.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-590068-normal",
+      "name": "Swablu",
+      "set": "SV08: Surging Sparks",
+      "number": "148/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590068.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590098-normal",
+      "name": "Zangoose",
+      "set": "SV08: Surging Sparks",
+      "number": "149/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590098.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589974-normal",
+      "name": "Kecleon - 150/191",
+      "set": "SV08: Surging Sparks",
+      "number": "150/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589974.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589877-normal",
+      "name": "Bouffalant",
+      "set": "SV08: Surging Sparks",
+      "number": "151/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589877.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590037-normal",
+      "name": "Rufflet",
+      "set": "SV08: Surging Sparks",
+      "number": "152/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590037.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589878-normal",
+      "name": "Braviary - 153/191",
+      "set": "SV08: Surging Sparks",
+      "number": "153/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589878.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589963-normal",
+      "name": "Helioptile",
+      "set": "SV08: Surging Sparks",
+      "number": "154/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589963.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589962-normal",
+      "name": "Heliolisk",
+      "set": "SV08: Surging Sparks",
+      "number": "155/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589962.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590011-normal",
+      "name": "Oranguru",
+      "set": "SV08: Surging Sparks",
+      "number": "156/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590011.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-590070-normal",
+      "name": "Tandemaus",
+      "set": "SV08: Surging Sparks",
+      "number": "157/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590070.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589998-normal",
+      "name": "Maushold",
+      "set": "SV08: Surging Sparks",
+      "number": "158/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589998.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589910-holofoil",
+      "name": "Cyclizar ex - 159/191",
+      "set": "SV08: Surging Sparks",
+      "number": "159/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589910.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-589945-holofoil",
+      "name": "Flamigo ex",
+      "set": "SV08: Surging Sparks",
+      "number": "160/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589945.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-surging-sparks-590077-holofoil",
+      "name": "Terapagos",
+      "set": "SV08: Surging Sparks",
+      "number": "161/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590077.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-surging-sparks-589862-holofoil",
+      "name": "Amulet of Hope",
+      "set": "SV08: Surging Sparks",
+      "number": "162/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589862.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-surging-sparks-589873-normal",
+      "name": "Babiri Berry",
+      "set": "SV08: Surging Sparks",
+      "number": "163/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589873.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589880-holofoil",
+      "name": "Brilliant Blender",
+      "set": "SV08: Surging Sparks",
+      "number": "164/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589880.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-surging-sparks-589885-normal",
+      "name": "Call Bell",
+      "set": "SV08: Surging Sparks",
+      "number": "165/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589885.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589899-normal",
+      "name": "Chill Teaser Toy",
+      "set": "SV08: Surging Sparks",
+      "number": "166/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589899.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589900-normal",
+      "name": "Clemont's Quick Wit - 167/191",
+      "set": "SV08: Surging Sparks",
+      "number": "167/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589900.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589906-normal",
+      "name": "Colbur Berry",
+      "set": "SV08: Surging Sparks",
+      "number": "168/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589906.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589907-normal",
+      "name": "Counter Gain",
+      "set": "SV08: Surging Sparks",
+      "number": "169/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589907.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589912-normal",
+      "name": "Cyrano - 170/191",
+      "set": "SV08: Surging Sparks",
+      "number": "170/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589912.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589915-normal",
+      "name": "Deduction Kit",
+      "set": "SV08: Surging Sparks",
+      "number": "171/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589915.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589920-normal",
+      "name": "Dragon Elixir",
+      "set": "SV08: Surging Sparks",
+      "number": "172/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589920.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589921-normal",
+      "name": "Drasna - 173/191",
+      "set": "SV08: Surging Sparks",
+      "number": "173/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589921.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-surging-sparks-589923-normal",
+      "name": "Drayton - 174/191",
+      "set": "SV08: Surging Sparks",
+      "number": "174/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589923.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589931-normal",
+      "name": "Dusk Ball",
+      "set": "SV08: Surging Sparks",
+      "number": "175/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589931.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589933-holofoil",
+      "name": "Energy Search Pro",
+      "set": "SV08: Surging Sparks",
+      "number": "176/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589933.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-surging-sparks-589961-normal",
+      "name": "Gravity Mountain",
+      "set": "SV08: Surging Sparks",
+      "number": "177/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589961.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589971-normal",
+      "name": "Jasmine's Gaze - 178/191",
+      "set": "SV08: Surging Sparks",
+      "number": "178/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589971.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589988-normal",
+      "name": "Lisia's Appeal - 179/191",
+      "set": "SV08: Surging Sparks",
+      "number": "179/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589988.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589991-normal",
+      "name": "Lively Stadium",
+      "set": "SV08: Surging Sparks",
+      "number": "180/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589991.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589999-normal",
+      "name": "Meddling Memo",
+      "set": "SV08: Surging Sparks",
+      "number": "181/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/589999.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590000-holofoil",
+      "name": "Megaton Blower",
+      "set": "SV08: Surging Sparks",
+      "number": "182/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590000.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-surging-sparks-590007-holofoil",
+      "name": "Miracle Headset",
+      "set": "SV08: Surging Sparks",
+      "number": "183/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590007.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-surging-sparks-590021-normal",
+      "name": "Passho Berry",
+      "set": "SV08: Surging Sparks",
+      "number": "184/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590021.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590028-holofoil",
+      "name": "Precious Trolley",
+      "set": "SV08: Surging Sparks",
+      "number": "185/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590028.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-surging-sparks-590042-holofoil",
+      "name": "Scramble Switch",
+      "set": "SV08: Surging Sparks",
+      "number": "186/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590042.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-surging-sparks-590066-normal",
+      "name": "Surfer - 187/191",
+      "set": "SV08: Surging Sparks",
+      "number": "187/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590066.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590075-normal",
+      "name": "Technical Machine: Fluorite",
+      "set": "SV08: Surging Sparks",
+      "number": "188/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590075.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590076-normal",
+      "name": "Tera Orb",
+      "set": "SV08: Surging Sparks",
+      "number": "189/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590076.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-590083-normal",
+      "name": "Tyme",
+      "set": "SV08: Surging Sparks",
+      "number": "190/191",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/surging-sparks/590083.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-surging-sparks-589934-holofoil",
+      "name": "Enriching Energy",
+      "set": "SV08: Surging Sparks",
+      "number": "191/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589934.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-surging-sparks-589941-holofoil",
+      "name": "Exeggcute - 192/191",
+      "set": "SV08: Surging Sparks",
+      "number": "192/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589941.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-590090-holofoil",
+      "name": "Vivillon - 193/191",
+      "set": "SV08: Surging Sparks",
+      "number": "193/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590090.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-590046-holofoil",
+      "name": "Shiinotic - 194/191",
+      "set": "SV08: Surging Sparks",
+      "number": "194/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590046.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589888-holofoil",
+      "name": "Castform Sunny Form - 195/191",
+      "set": "SV08: Surging Sparks",
+      "number": "195/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589888.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589982-holofoil",
+      "name": "Larvesta - 196/191",
+      "set": "SV08: Surging Sparks",
+      "number": "196/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589982.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589891-holofoil",
+      "name": "Ceruledge - 197/191",
+      "set": "SV08: Surging Sparks",
+      "number": "197/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589891.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589944-holofoil",
+      "name": "Feebas - 198/191",
+      "set": "SV08: Surging Sparks",
+      "number": "198/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589944.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-590063-holofoil",
+      "name": "Spheal - 199/191",
+      "set": "SV08: Surging Sparks",
+      "number": "199/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590063.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589884-holofoil",
+      "name": "Bruxish - 200/191",
+      "set": "SV08: Surging Sparks",
+      "number": "200/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589884.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589894-holofoil",
+      "name": "Cetitan - 201/191",
+      "set": "SV08: Surging Sparks",
+      "number": "201/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589894.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-590065-holofoil",
+      "name": "Stunfisk - 202/191",
+      "set": "SV08: Surging Sparks",
+      "number": "202/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590065.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589987-holofoil",
+      "name": "Latios - 203/191",
+      "set": "SV08: Surging Sparks",
+      "number": "203/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589987.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-590003-holofoil",
+      "name": "Mesprit - 204/191",
+      "set": "SV08: Surging Sparks",
+      "number": "204/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590003.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-590024-holofoil",
+      "name": "Phanpy - 205/191",
+      "set": "SV08: Surging Sparks",
+      "number": "205/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590024.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-590086-holofoil",
+      "name": "Vibrava - 206/191",
+      "set": "SV08: Surging Sparks",
+      "number": "206/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590086.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589904-holofoil",
+      "name": "Clobbopus - 207/191",
+      "set": "SV08: Surging Sparks",
+      "number": "207/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589904.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589857-holofoil",
+      "name": "Alolan Dugtrio - 208/191",
+      "set": "SV08: Surging Sparks",
+      "number": "208/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589857.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-590052-holofoil",
+      "name": "Skarmory - 209/191",
+      "set": "SV08: Surging Sparks",
+      "number": "209/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590052.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589947-holofoil",
+      "name": "Flapple - 210/191",
+      "set": "SV08: Surging Sparks",
+      "number": "210/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589947.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589865-holofoil",
+      "name": "Appletun - 211/191",
+      "set": "SV08: Surging Sparks",
+      "number": "211/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589865.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-590057-holofoil",
+      "name": "Slakoth - 212/191",
+      "set": "SV08: Surging Sparks",
+      "number": "212/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590057.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589975-holofoil",
+      "name": "Kecleon - 213/191",
+      "set": "SV08: Surging Sparks",
+      "number": "213/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589975.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589879-holofoil",
+      "name": "Braviary - 214/191",
+      "set": "SV08: Surging Sparks",
+      "number": "214/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589879.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589929-holofoil",
+      "name": "Durant ex - 215/191",
+      "set": "SV08: Surging Sparks",
+      "number": "215/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589929.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-590041-holofoil",
+      "name": "Scovillain ex - 216/191",
+      "set": "SV08: Surging Sparks",
+      "number": "216/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590041.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-590005-holofoil",
+      "name": "Milotic ex - 217/191",
+      "set": "SV08: Surging Sparks",
+      "number": "217/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590005.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589875-holofoil",
+      "name": "Black Kyurem ex - 218/191",
+      "set": "SV08: Surging Sparks",
+      "number": "218/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589875.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-590026-holofoil",
+      "name": "Pikachu ex - 219/191",
+      "set": "SV08: Surging Sparks",
+      "number": "219/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590026.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589984-holofoil",
+      "name": "Latias ex - 220/191",
+      "set": "SV08: Surging Sparks",
+      "number": "220/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589984.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-590019-holofoil",
+      "name": "Palossand ex - 221/191",
+      "set": "SV08: Surging Sparks",
+      "number": "221/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590019.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589951-holofoil",
+      "name": "Flygon ex - 222/191",
+      "set": "SV08: Surging Sparks",
+      "number": "222/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589951.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589966-holofoil",
+      "name": "Hydreigon ex - 223/191",
+      "set": "SV08: Surging Sparks",
+      "number": "223/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589966.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589868-holofoil",
+      "name": "Archaludon ex - 224/191",
+      "set": "SV08: Surging Sparks",
+      "number": "224/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589868.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589859-holofoil",
+      "name": "Alolan Exeggutor ex - 225/191",
+      "set": "SV08: Surging Sparks",
+      "number": "225/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589859.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-590074-holofoil",
+      "name": "Tatsugiri ex - 226/191",
+      "set": "SV08: Surging Sparks",
+      "number": "226/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590074.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-590055-holofoil",
+      "name": "Slaking ex - 227/191",
+      "set": "SV08: Surging Sparks",
+      "number": "227/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590055.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589911-holofoil",
+      "name": "Cyclizar ex - 228/191",
+      "set": "SV08: Surging Sparks",
+      "number": "228/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589911.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589901-holofoil",
+      "name": "Clemont's Quick Wit - 229/191",
+      "set": "SV08: Surging Sparks",
+      "number": "229/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589901.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589913-holofoil",
+      "name": "Cyrano - 230/191",
+      "set": "SV08: Surging Sparks",
+      "number": "230/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589913.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589922-holofoil",
+      "name": "Drasna - 231/191",
+      "set": "SV08: Surging Sparks",
+      "number": "231/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589922.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589924-holofoil",
+      "name": "Drayton - 232/191",
+      "set": "SV08: Surging Sparks",
+      "number": "232/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589924.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589972-holofoil",
+      "name": "Jasmine's Gaze - 233/191",
+      "set": "SV08: Surging Sparks",
+      "number": "233/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589972.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589989-holofoil",
+      "name": "Lisia's Appeal - 234/191",
+      "set": "SV08: Surging Sparks",
+      "number": "234/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589989.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-590067-holofoil",
+      "name": "Surfer - 235/191",
+      "set": "SV08: Surging Sparks",
+      "number": "235/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590067.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-surging-sparks-589930-holofoil",
+      "name": "Durant ex - 236/191",
+      "set": "SV08: Surging Sparks",
+      "number": "236/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589930.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-590006-holofoil",
+      "name": "Milotic ex - 237/191",
+      "set": "SV08: Surging Sparks",
+      "number": "237/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590006.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-590027-holofoil",
+      "name": "Pikachu ex - 238/191",
+      "set": "SV08: Surging Sparks",
+      "number": "238/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/590027.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589985-holofoil",
+      "name": "Latias ex - 239/191",
+      "set": "SV08: Surging Sparks",
+      "number": "239/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589985.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589967-holofoil",
+      "name": "Hydreigon ex - 240/191",
+      "set": "SV08: Surging Sparks",
+      "number": "240/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589967.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589869-holofoil",
+      "name": "Archaludon ex - 241/191",
+      "set": "SV08: Surging Sparks",
+      "number": "241/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589869.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589860-holofoil",
+      "name": "Alolan Exeggutor ex - 242/191",
+      "set": "SV08: Surging Sparks",
+      "number": "242/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589860.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589902-holofoil",
+      "name": "Clemont's Quick Wit - 243/191",
+      "set": "SV08: Surging Sparks",
+      "number": "243/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589902.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589925-holofoil",
+      "name": "Drayton - 244/191",
+      "set": "SV08: Surging Sparks",
+      "number": "244/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589925.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589973-holofoil",
+      "name": "Jasmine's Gaze - 245/191",
+      "set": "SV08: Surging Sparks",
+      "number": "245/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589973.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-589990-holofoil",
+      "name": "Lisia's Appeal - 246/191",
+      "set": "SV08: Surging Sparks",
+      "number": "246/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/589990.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-surging-sparks-593169-holofoil",
+      "name": "Pikachu ex - 247/191",
+      "set": "SV08: Surging Sparks",
+      "number": "247/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/593169.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-surging-sparks-593855-holofoil",
+      "name": "Alolan Exeggutor ex - 248/191",
+      "set": "SV08: Surging Sparks",
+      "number": "248/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/593855.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-surging-sparks-593856-holofoil",
+      "name": "Counter Gain - 249/191",
+      "set": "SV08: Surging Sparks",
+      "number": "249/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/593856.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-surging-sparks-593857-holofoil",
+      "name": "Gravity Mountain - 250/191",
+      "set": "SV08: Surging Sparks",
+      "number": "250/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/593857.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-surging-sparks-593859-holofoil",
+      "name": "Night Stretcher - 251/191",
+      "set": "SV08: Surging Sparks",
+      "number": "251/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/593859.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-surging-sparks-593861-holofoil",
+      "name": "Jet Energy",
+      "set": "SV08: Surging Sparks",
+      "number": "252/191",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/surging-sparks/593861.jpg",
+      "rarity": "Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-11-27",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-11-27",
+      "url": "https://tcgcsv.com/tcgplayer/3/23651/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2024-11-08",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-11-27. The index start date is 8 November 2024. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "68bff3e530d0b6665591f918d80d4e9251ca5d49f0410c84060e50c4a1fbdbc3"
+}
