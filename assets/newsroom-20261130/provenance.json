@@ -7,7 +7,8 @@
     "full-size",
     "390px phone width",
     "72x64 rail thumbnail",
-    "48x40 rail thumbnail"
+    "48x40 rail thumbnail",
+    "full-size 1600x900"
   ],
   "generation_prompt": null,
   "tool": "Pillow composition (/workspace/nr20261130-work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
@@ -162,6 +163,60 @@
           "post_url": "https://x.com/GoldinCo/status/2127265670383464792"
         }
       ]
+    },
+    {
+      "path": "assets/newsroom-20261130/costco-uk-ascended-heroes-mini-tin-bundles-unconfirmed-hero.webp",
+      "sha256": "feb36aedee71cb9b2bdeb19e6ec490afcdb80a183583cc063b628835f0f6bb50",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/workspace/newsroom-costco-work/src/me2pt5-mini-tins-169.png",
+          "source_url": "https://www.pokemon.com/static-assets/content-assets/cms2/img/trading-card-game/series/incrementals/2026/me2pt5-mini-tins/me2pt5-mini-tins-169.png",
+          "source_page": "https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-evolution-ascended-heroes-mini-tin",
+          "sha256": "0217b647e58ebd43c7ac002a0492e9bd85522f78ae6c6d45389487e95032a644",
+          "class": "permitted-media (official Pokémon Company product image, pokemon.com)",
+          "bytes": 322203,
+          "size_px": [
+            578,
+            325
+          ]
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset",
+          "bytes": 116277
+        },
+        {
+          "path": "/workspace/newsroom-costco-20261130-desk/assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset",
+          "bytes": 6311
+        }
+      ]
+    }
+  ],
+  "additional_reviews": [
+    {
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-11-30",
+      "rights_basis": "Official Pokémon TCG Mega Evolution—Ascended Heroes Mini Tin product image from pokemon.com (me2pt5-mini-tins-169.png, 578×325, the only official product image published on the UK product page), used unchanged for editorial identification, composed on the owner-locked BuyTrigger.Cards brand canvas with a visible UNCONFIRMED label. No generated or redrawn franchise characters. No retailer photos. Official Pokémon logos appear only as printed on the official product photo, not added by us.",
+      "credit_line": "Product image: The Pokémon Company / pokemon.com. Graphic: BuyTrigger.Cards",
+      "crops_checked": [
+        "full-size 1600x900",
+        "390px phone width",
+        "72x64 rail thumbnail",
+        "48x40 rail thumbnail"
+      ],
+      "generation_prompt": null,
+      "tool": "Pillow composition (/workspace/newsroom-costco-work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
+      "output_path": "assets/newsroom-20261130/costco-uk-ascended-heroes-mini-tin-bundles-unconfirmed-hero.webp"
     }
   ]
 }
