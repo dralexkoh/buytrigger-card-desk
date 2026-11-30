@@ -1,0 +1,3065 @@
+{
+ "slug": "cgc-pristine-10-vs-psa-10",
+ "checkedAt": "2026-11-30",
+ "fx": {
+  "GBPUSD": 1.3122,
+  "date": "2026-11-27",
+  "source": "https://api.frankfurter.dev/v1/latest?from=GBP&to=USD (ECB reference)",
+  "fetched": "2026-11-30"
+ },
+ "gradingFees": {
+  "cgcEconomyGbp": 15,
+  "psaStandardGbp": 50,
+  "where": "Fanatics Collectibles, Regent Street, London",
+  "basis": "Alex's own receipts and the shop price guide, published in 'Why pay £50 for PSA?' (29 Nov 2026)",
+  "url": "https://buytrigger.cards/stories/why-pay-50-for-psa/",
+  "turnaroundNote": "CGC Economy 50+ business days; PSA Standard 90–100 business days (shop guide); Alex's CGC orders took 43 calendar days (12 Oct–24 Nov 2026)",
+  "recheckBeforePublish": true
+ },
+ "charizard199Psa9": {
+  "medianUsd": 309.0,
+  "medianGbp": 235.48,
+  "basis": "median of latest 10 PSA 9 sales, 25–27 Nov 2026",
+  "recordedSalesTotal": 7130,
+  "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-mew-en-151/2023-pokemon-mew-en-151-charizard-ex-special-illustration-rare-199"
+ },
+ "gradingStandards": {
+  "psa10": {
+   "text": "Gem Mint 10: virtually perfect; centering not to exceed approximately 55/45 front and 75/25 reverse; allowance for a slight printing imperfection",
+   "url": "https://www.psacard.com/gradingstandards"
+  },
+  "cgcPristine10": {
+   "text": "Virtually flawless to the naked eye; centering 50/50; flawless colour and registration; special gold label. CGC Gem Mint 10 allows approx 55/45 front, 75/25 reverse",
+   "url": "https://www.cgccards.com/card-grading/grading-scale/"
+  },
+  "cgcLabelHistory": {
+   "text": "CGC Cards launched July 2023 (CGC Trading Cards + CSG); Perfect 10 no longer assigned; Pristine 10 became top grade with a gold label; Gem Mint 9.5 became Gem Mint 10",
+   "url": "https://www.cgcvideogames.com/en-US/news-and-events/news/lets-go-cgc-cards-now-accepting-submissions/x0l3lrz4lr6qjvfpxao0ufde",
+   "date": "2023-07-11"
+  },
+  "bgsBlackLabel": {
+   "text": "Pristine 10 with all four subgrades (centering, corners, edges, surface) at 10; centering 50/50 all around on front, 55/45 or better on back; black label for 'Perfect Pristine 10s'",
+   "url": "https://beckett.com/grading",
+   "note": "beckett.com is JS-rendered; text read via search index on 2026-11-30 and matched by slabbyprep.com archive of 2026-07-14"
+  }
+ },
+ "cards": [
+  {
+   "id": "charizard-ex-199",
+   "language": "en",
+   "name": "Charizard ex",
+   "number": "199/165",
+   "set": "Scarlet & Violet 151 · Special Illustration Rare",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-mew-en-151/2023-pokemon-mew-en-151-charizard-ex-special-illustration-rare-199",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 1042.5,
+    "medianGbp": 794.47,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-24",
+    "to": "2026-11-27",
+    "recordedSalesTotal": 5995,
+    "sales": [
+     {
+      "date": "2026-11-27",
+      "usd": 1075.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 1000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 1100.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 1030.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 1055.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 1075.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 977.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 1075.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 980.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 1001.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 1500.0,
+    "medianGbp": 1143.12,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 10,
+    "thin": false,
+    "lowUsd": 900.0,
+    "highUsd": 1721.0,
+    "lastSale": {
+     "date": "2026-11-27",
+     "usd": 1500.0,
+     "source": "eBay"
+    },
+    "recordedSalesTotal": 85,
+    "sales": [
+     {
+      "date": "2026-11-27",
+      "usd": 1500.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 900.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-15",
+      "usd": 1350.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-07",
+      "usd": 1500.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-01",
+      "usd": 1476.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-27",
+      "usd": 1500.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-08",
+      "usd": 1381.0,
+      "source": "Alt"
+     },
+     {
+      "date": "2026-10-07",
+      "usd": 1625.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-04",
+      "usd": 1632.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-04",
+      "usd": 1721.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 442.5,
+    "n90": 10,
+    "recordedSalesTotal": 679,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 1,
+    "latest": {
+     "date": "2026-04-13",
+     "usd": 72000.0,
+     "source": "PWCC"
+    },
+    "sales": [
+     {
+      "date": "2026-04-13",
+      "usd": 72000.0,
+      "source": "PWCC"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 1.44,
+   "gapUsd": 457.5,
+   "gapGbp": 348.65,
+   "pristineSalesAsPctOfPsa10Sales": 1.4,
+   "artwork": {
+    "path": "art/en-charizard-ex-199.png",
+    "url": "https://assets.pokemon.com/assets/cms2/img/cards/web/SV3PT5/SV3PT5_EN_199.png",
+    "credit": "Card image: The Pokémon Company International (pokemon.com card database)"
+   }
+  },
+  {
+   "id": "lugia-v-186",
+   "language": "en",
+   "name": "Lugia V",
+   "number": "186/195",
+   "set": "Silver Tempest · Alternate Art",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-sword-shield-silver-tempest/2022-pokemon-sword-shield-silver-tempest-full-art-lugia-v-186",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 922.5,
+    "medianGbp": 703.02,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-26",
+    "to": "2026-11-27",
+    "recordedSalesTotal": 4711,
+    "sales": [
+     {
+      "date": "2026-11-27",
+      "usd": 925.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 950.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 900.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 930.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 940.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 900.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 920.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 880.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 926.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 890.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 1372.0,
+    "medianGbp": 1045.57,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 10,
+    "thin": false,
+    "lowUsd": 875.0,
+    "highUsd": 1950.0,
+    "lastSale": {
+     "date": "2026-11-20",
+     "usd": 1200.0,
+     "source": "eBay"
+    },
+    "recordedSalesTotal": 89,
+    "sales": [
+     {
+      "date": "2026-11-20",
+      "usd": 1200.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-18",
+      "usd": 1450.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-02",
+      "usd": 1225.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-28",
+      "usd": 875.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-18",
+      "usd": 1600.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-08",
+      "usd": 1350.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-04",
+      "usd": 1350.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-01",
+      "usd": 1950.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-09-27",
+      "usd": 1650.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-09-24",
+      "usd": 1394.0,
+      "source": "Alt"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 600.5,
+    "n90": 10,
+    "recordedSalesTotal": 333,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 15,
+    "latest": {
+     "date": "2026-09-23",
+     "usd": 20001.0,
+     "source": "eBay"
+    },
+    "sales": [
+     {
+      "date": "2026-09-23",
+      "usd": 20001.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-21",
+      "usd": 34200.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-06-07",
+      "usd": 18459.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-05-17",
+      "usd": 21600.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-05-10",
+      "usd": 19800.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-02-22",
+      "usd": 12500.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-12-04",
+      "usd": 8394.0,
+      "source": "Alt"
+     },
+     {
+      "date": "2025-11-23",
+      "usd": 9000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2024-12-15",
+      "usd": 5800.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2024-10-13",
+      "usd": 3550.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 1.49,
+   "gapUsd": 449.5,
+   "gapGbp": 342.55,
+   "pristineSalesAsPctOfPsa10Sales": 1.9,
+   "artwork": {
+    "path": "art/en-lugia-v-186.png",
+    "url": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH12/SWSH12_EN_186.png",
+    "credit": "Card image: The Pokémon Company International (pokemon.com card database)"
+   }
+  },
+  {
+   "id": "pikachu-ex-238",
+   "language": "en",
+   "name": "Pikachu ex",
+   "number": "238/191",
+   "set": "Surging Sparks · Special Illustration Rare",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-ssp-en-surging-sparks/2024-pokemon-ssp-en-surging-sparks-pikachu-ex-special-illustration-rare-238",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 631.5,
+    "medianGbp": 481.25,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-24",
+    "to": "2026-11-27",
+    "recordedSalesTotal": 2285,
+    "sales": [
+     {
+      "date": "2026-11-27",
+      "usd": 750.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 632.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 622.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 625.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 585.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 631.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 685.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 620.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 685.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 680.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 900.0,
+    "medianGbp": 685.87,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 6,
+    "thin": false,
+    "lowUsd": 834.0,
+    "highUsd": 1000.0,
+    "lastSale": {
+     "date": "2026-11-02",
+     "usd": 834.0,
+     "source": "eBay"
+    },
+    "recordedSalesTotal": 50,
+    "sales": [
+     {
+      "date": "2026-11-02",
+      "usd": 834.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-30",
+      "usd": 850.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-02",
+      "usd": 980.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-09-06",
+      "usd": 930.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-09-06",
+      "usd": 870.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-09-01",
+      "usd": 1000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-08-22",
+      "usd": 1470.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-08-18",
+      "usd": 880.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-08-18",
+      "usd": 999.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-08-13",
+      "usd": 885.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 320.0,
+    "n90": 10,
+    "recordedSalesTotal": 197,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": null,
+   "ratioPristineToPsa10": 1.43,
+   "gapUsd": 268.5,
+   "gapGbp": 204.62,
+   "pristineSalesAsPctOfPsa10Sales": 2.2,
+   "artwork": null
+  },
+  {
+   "id": "sylveon-ex-156",
+   "language": "en",
+   "name": "Sylveon ex",
+   "number": "156/131",
+   "set": "Prismatic Evolutions · Special Illustration Rare",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-pre-en-prismatic-evolutions/2025-pokemon-pre-en-prismatic-evolutions-sylveon-ex-special-illustration-rare",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 932.5,
+    "medianGbp": 710.64,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-20",
+    "to": "2026-11-25",
+    "recordedSalesTotal": 910,
+    "sales": [
+     {
+      "date": "2026-11-25",
+      "usd": 949.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 920.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 950.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 940.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-22",
+      "usd": 925.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-21",
+      "usd": 1195.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-20",
+      "usd": 910.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-20",
+      "usd": 1000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-20",
+      "usd": 823.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-20",
+      "usd": 920.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 1320.0,
+    "medianGbp": 1005.94,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 9,
+    "thin": false,
+    "lowUsd": 1050.0,
+    "highUsd": 1440.0,
+    "lastSale": {
+     "date": "2026-11-15",
+     "usd": 1050.0,
+     "source": "PWCC"
+    },
+    "recordedSalesTotal": 23,
+    "sales": [
+     {
+      "date": "2026-11-15",
+      "usd": 1050.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-10",
+      "usd": 1199.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-05",
+      "usd": 1050.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-25",
+      "usd": 1140.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-11",
+      "usd": 1320.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-11",
+      "usd": 1400.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-06",
+      "usd": 1350.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-05",
+      "usd": 1415.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-04",
+      "usd": 1440.0,
+      "source": "PWCC"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 385.0,
+    "n90": 10,
+    "recordedSalesTotal": 104,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": null,
+   "ratioPristineToPsa10": 1.42,
+   "gapUsd": 387.5,
+   "gapGbp": 295.31,
+   "pristineSalesAsPctOfPsa10Sales": 2.5,
+   "artwork": null
+  },
+  {
+   "id": "mew-ex-232",
+   "language": "en",
+   "name": "Mew ex (Bubble Mew)",
+   "number": "232/091",
+   "set": "Paldean Fates · Special Illustration Rare",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/paldean-fates-paf-en-english/2024-paldean-fates-paf-en-english-mew-ex-special-illustration-rare-holo-232-091",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 2037.5,
+    "medianGbp": 1552.74,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-23",
+    "to": "2026-11-27",
+    "recordedSalesTotal": 4032,
+    "sales": [
+     {
+      "date": "2026-11-27",
+      "usd": 1951.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 2050.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 2000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 2100.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 2850.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 1990.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 1989.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 2100.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 2500.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 2025.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 2707.5,
+    "medianGbp": 2063.33,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 10,
+    "thin": false,
+    "lowUsd": 1800.0,
+    "highUsd": 2915.0,
+    "lastSale": {
+     "date": "2026-11-15",
+     "usd": 1800.0,
+     "source": "PWCC"
+    },
+    "recordedSalesTotal": 111,
+    "sales": [
+     {
+      "date": "2026-11-15",
+      "usd": 1800.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-14",
+      "usd": 2175.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-09",
+      "usd": 2800.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-05",
+      "usd": 1981.0,
+      "source": "Alt"
+     },
+     {
+      "date": "2026-10-30",
+      "usd": 2775.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-28",
+      "usd": 2800.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-23",
+      "usd": 2799.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-22",
+      "usd": 1980.0,
+      "source": "Alt"
+     },
+     {
+      "date": "2026-09-27",
+      "usd": 2640.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-09-26",
+      "usd": 2915.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 1000.0,
+    "n90": 10,
+    "recordedSalesTotal": 640,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": null,
+   "ratioPristineToPsa10": 1.33,
+   "gapUsd": 670.0,
+   "gapGbp": 510.59,
+   "pristineSalesAsPctOfPsa10Sales": 2.8,
+   "artwork": {
+    "path": "art/en-mew-ex-232.png",
+    "url": "https://assets.pokemon.com/assets/cms2/img/cards/web/SV4PT5/SV4PT5_EN_232.png",
+    "credit": "Card image: The Pokémon Company International (pokemon.com card database)"
+   }
+  },
+  {
+   "id": "gengar-vmax-271",
+   "language": "en",
+   "name": "Gengar VMAX",
+   "number": "271/264",
+   "set": "Fusion Strike · Alternate Art",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2021-pokemon-sword-shield-fusion-strike/2021-pokemon-sword-shield-fusion-strike-full-art-gengar-vmax-secret-271",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 1900.0,
+    "medianGbp": 1447.95,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-23",
+    "to": "2026-11-27",
+    "recordedSalesTotal": 2760,
+    "sales": [
+     {
+      "date": "2026-11-27",
+      "usd": 1999.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 1900.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 1900.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 2099.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 1850.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 1890.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 1876.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 1700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 1900.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 1950.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 2425.0,
+    "medianGbp": 1848.04,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 5,
+    "thin": false,
+    "lowUsd": 1620.0,
+    "highUsd": 2955.0,
+    "lastSale": {
+     "date": "2026-11-19",
+     "usd": 1620.0,
+     "source": "Alt"
+    },
+    "recordedSalesTotal": 48,
+    "sales": [
+     {
+      "date": "2026-11-19",
+      "usd": 1620.0,
+      "source": "Alt"
+     },
+     {
+      "date": "2026-11-11",
+      "usd": 2475.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-04",
+      "usd": 2425.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-04",
+      "usd": 2370.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-09-02",
+      "usd": 2955.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-08-23",
+      "usd": 2280.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-08-23",
+      "usd": 2760.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-08-13",
+      "usd": 2905.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-08-10",
+      "usd": 2928.0,
+      "source": "Goldin"
+     },
+     {
+      "date": "2026-08-06",
+      "usd": 2880.0,
+      "source": "Alt"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 1112.5,
+    "n90": 10,
+    "recordedSalesTotal": 194,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 3,
+    "latest": {
+     "date": "2026-10-23",
+     "usd": 36000.0,
+     "source": "PWCC"
+    },
+    "sales": [
+     {
+      "date": "2026-10-23",
+      "usd": 36000.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-05-03",
+      "usd": 27600.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2024-10-13",
+      "usd": 7900.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 1.28,
+   "gapUsd": 525.0,
+   "gapGbp": 400.09,
+   "pristineSalesAsPctOfPsa10Sales": 1.7,
+   "artwork": {
+    "path": "art/en-gengar-vmax-271.png",
+    "url": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH8/SWSH8_EN_271.png",
+    "credit": "Card image: The Pokémon Company International (pokemon.com card database)"
+   }
+  },
+  {
+   "id": "giratina-v-186",
+   "language": "en",
+   "name": "Giratina V",
+   "number": "186/196",
+   "set": "Lost Origin · Alternate Art",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-sword-shield-lost-origin/2022-pokemon-sword-shield-lost-origin-full-art-giratina-v-186",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 2670.0,
+    "medianGbp": 2034.75,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-19",
+    "to": "2026-11-25",
+    "recordedSalesTotal": 2348,
+    "sales": [
+     {
+      "date": "2026-11-25",
+      "usd": 2600.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 2800.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 2700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 2750.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-22",
+      "usd": 2640.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-22",
+      "usd": 2600.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-22",
+      "usd": 2475.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-21",
+      "usd": 2800.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-20",
+      "usd": 2750.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-19",
+      "usd": 2400.0,
+      "source": "Alt"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 3303.5,
+    "medianGbp": 2517.53,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 4,
+    "thin": true,
+    "lowUsd": 3176.0,
+    "highUsd": 3550.0,
+    "lastSale": {
+     "date": "2026-11-25",
+     "usd": 3550.0,
+     "source": "eBay"
+    },
+    "recordedSalesTotal": 29,
+    "sales": [
+     {
+      "date": "2026-11-25",
+      "usd": 3550.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-22",
+      "usd": 3176.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-18",
+      "usd": 3176.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-11",
+      "usd": 3431.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-08-23",
+      "usd": 4000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-21",
+      "usd": 4250.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-05-17",
+      "usd": 4128.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-03-15",
+      "usd": 2700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-01-19",
+      "usd": 2970.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-01-18",
+      "usd": 2650.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 1325.0,
+    "n90": 10,
+    "recordedSalesTotal": 147,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 1,
+    "latest": {
+     "date": "2026-10-26",
+     "usd": 183000.0,
+     "source": "Goldin"
+    },
+    "sales": [
+     {
+      "date": "2026-10-26",
+      "usd": 183000.0,
+      "source": "Goldin"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 1.24,
+   "gapUsd": 633.5,
+   "gapGbp": 482.78,
+   "pristineSalesAsPctOfPsa10Sales": 1.2,
+   "artwork": {
+    "path": "art/en-giratina-v-186.png",
+    "url": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH11/SWSH11_EN_186.png",
+    "credit": "Card image: The Pokémon Company International (pokemon.com card database)"
+   }
+  },
+  {
+   "id": "umbreon-vmax-215",
+   "language": "en",
+   "name": "Umbreon VMAX (Moonbreon)",
+   "number": "215/203",
+   "set": "Evolving Skies · Alternate Art",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2021-pokemon-sword-shield-evolving-skies/2021-pokemon-sword-shield-evolving-skies-full-art-umbreon-vmax-secret-215",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 3251.0,
+    "medianGbp": 2477.52,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-23",
+    "to": "2026-11-26",
+    "recordedSalesTotal": 3077,
+    "sales": [
+     {
+      "date": "2026-11-26",
+      "usd": 3499.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 3400.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 3150.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 3252.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 3250.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 3161.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 3595.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 3155.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 3750.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 3205.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 3710.0,
+    "medianGbp": 2827.31,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 10,
+    "thin": false,
+    "lowUsd": 3120.0,
+    "highUsd": 5700.0,
+    "lastSale": {
+     "date": "2026-11-08",
+     "usd": 3120.0,
+     "source": "PWCC"
+    },
+    "recordedSalesTotal": 89,
+    "sales": [
+     {
+      "date": "2026-11-08",
+      "usd": 3120.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-08",
+      "usd": 3800.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-01",
+      "usd": 3551.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-01",
+      "usd": 3600.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-15",
+      "usd": 3413.0,
+      "source": "Alt"
+     },
+     {
+      "date": "2026-10-13",
+      "usd": 4000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-11",
+      "usd": 3720.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-05",
+      "usd": 5700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-09-30",
+      "usd": 3700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-09-21",
+      "usd": 4330.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 2465.0,
+    "n90": 10,
+    "recordedSalesTotal": 154,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 32,
+    "latest": {
+     "date": "2026-10-11",
+     "usd": 29400.0,
+     "source": "PWCC"
+    },
+    "sales": [
+     {
+      "date": "2026-10-11",
+      "usd": 29400.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-04",
+      "usd": 30000.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-09-13",
+      "usd": 24389.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-08-10",
+      "usd": 27450.0,
+      "source": "Goldin"
+     },
+     {
+      "date": "2026-08-09",
+      "usd": 45000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-07-09",
+      "usd": 28300.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-15",
+      "usd": 34160.0,
+      "source": "Goldin"
+     },
+     {
+      "date": "2026-05-03",
+      "usd": 25500.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-04-26",
+      "usd": 26200.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-04-19",
+      "usd": 29600.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 1.14,
+   "gapUsd": 459.0,
+   "gapGbp": 349.79,
+   "pristineSalesAsPctOfPsa10Sales": 2.9,
+   "artwork": {
+    "path": "art/en-umbreon-vmax-215.png",
+    "url": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH7/SWSH7_EN_215.png",
+    "credit": "Card image: The Pokémon Company International (pokemon.com card database)"
+   }
+  },
+  {
+   "id": "charizard-v-154",
+   "language": "en",
+   "name": "Charizard V",
+   "number": "154/172",
+   "set": "Brilliant Stars · Alternate Art",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-sword-shield-brilliant-stars/2022-pokemon-sword-shield-brilliant-stars-full-art-charizard-v-154",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 682.5,
+    "medianGbp": 520.12,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-24",
+    "to": "2026-11-27",
+    "recordedSalesTotal": 2545,
+    "sales": [
+     {
+      "date": "2026-11-27",
+      "usd": 699.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 680.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 670.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 690.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 650.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 680.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 651.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 685.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 760.0,
+    "medianGbp": 579.18,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 6,
+    "thin": false,
+    "lowUsd": 620.0,
+    "highUsd": 858.0,
+    "lastSale": {
+     "date": "2026-11-01",
+     "usd": 620.0,
+     "source": "eBay"
+    },
+    "recordedSalesTotal": 49,
+    "sales": [
+     {
+      "date": "2026-11-01",
+      "usd": 620.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-23",
+      "usd": 770.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-04",
+      "usd": 780.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-09-16",
+      "usd": 858.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-09-16",
+      "usd": 750.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-09-13",
+      "usd": 690.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-07-09",
+      "usd": 1100.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-07-08",
+      "usd": 936.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-30",
+      "usd": 1100.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-28",
+      "usd": 990.0,
+      "source": "PWCC"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 354.5,
+    "n90": 10,
+    "recordedSalesTotal": 257,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 3,
+    "latest": {
+     "date": "2026-09-23",
+     "usd": 25100.0,
+     "source": "eBay"
+    },
+    "sales": [
+     {
+      "date": "2026-09-23",
+      "usd": 25100.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-16",
+      "usd": 18500.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2024-06-16",
+      "usd": 6000.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 1.11,
+   "gapUsd": 77.5,
+   "gapGbp": 59.06,
+   "pristineSalesAsPctOfPsa10Sales": 1.9,
+   "artwork": {
+    "path": "art/en-charizard-v-154.png",
+    "url": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH9/SWSH9_EN_154.png",
+    "credit": "Card image: The Pokémon Company International (pokemon.com card database)"
+   }
+  },
+  {
+   "id": "rayquaza-vmax-218",
+   "language": "en",
+   "name": "Rayquaza VMAX",
+   "number": "218/203",
+   "set": "Evolving Skies · Alternate Art",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2021-pokemon-sword-shield-evolving-skies/2021-pokemon-sword-shield-evolving-skies-full-art-rayquaza-vmax-secret-218",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 1690.0,
+    "medianGbp": 1287.91,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-24",
+    "to": "2026-11-27",
+    "recordedSalesTotal": 2825,
+    "sales": [
+     {
+      "date": "2026-11-27",
+      "usd": 1745.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 1750.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 1680.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 1700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 1635.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 1750.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 1600.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 1700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 1680.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 1550.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 1860.0,
+    "medianGbp": 1417.47,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 5,
+    "thin": false,
+    "lowUsd": 1590.0,
+    "highUsd": 2400.0,
+    "lastSale": {
+     "date": "2026-11-22",
+     "usd": 1860.0,
+     "source": "PWCC"
+    },
+    "recordedSalesTotal": 46,
+    "sales": [
+     {
+      "date": "2026-11-22",
+      "usd": 1860.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-15",
+      "usd": 1620.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-01",
+      "usd": 1936.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-25",
+      "usd": 1590.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-09-27",
+      "usd": 2400.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-07-26",
+      "usd": 2370.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-07-19",
+      "usd": 2880.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-07-05",
+      "usd": 2750.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-07",
+      "usd": 2755.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-05-24",
+      "usd": 2624.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 1140.0,
+    "n90": 10,
+    "recordedSalesTotal": 140,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 10,
+    "latest": {
+     "date": "2026-11-19",
+     "usd": 32699.0,
+     "source": "eBay"
+    },
+    "sales": [
+     {
+      "date": "2026-11-19",
+      "usd": 32699.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-09-06",
+      "usd": 32400.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-08-12",
+      "usd": 30988.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-07-23",
+      "usd": 30300.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-06-21",
+      "usd": 48000.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2025-12-19",
+      "usd": 10601.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-05-20",
+      "usd": 7100.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2024-09-27",
+      "usd": 3050.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2024-08-18",
+      "usd": 3840.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2024-08-03",
+      "usd": 3549.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 1.1,
+   "gapUsd": 170.0,
+   "gapGbp": 129.55,
+   "pristineSalesAsPctOfPsa10Sales": 1.6,
+   "artwork": {
+    "path": "art/en-rayquaza-vmax-218.png",
+    "url": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH7/SWSH7_EN_218.png",
+    "credit": "Card image: The Pokémon Company International (pokemon.com card database)"
+   }
+  },
+  {
+   "id": "pikachu-grey-felt-hat-085",
+   "language": "en",
+   "name": "Pikachu with Grey Felt Hat",
+   "number": "SVP 085",
+   "set": "SV Black Star Promo · Van Gogh Museum",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-svp-en-sv-black-star-promo/2023-pokemon-svp-en-sv-black-star-promo-pikachu-with-grey-felt-hat-pokemon-x",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 2247.5,
+    "medianGbp": 1712.77,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-23",
+    "to": "2026-11-27",
+    "recordedSalesTotal": 8576,
+    "sales": [
+     {
+      "date": "2026-11-27",
+      "usd": 2245.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 2026.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 2000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 2084.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 2250.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 2313.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 2700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 2175.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 2351.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 2525.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 2437.0,
+    "medianGbp": 1857.19,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 10,
+    "thin": false,
+    "lowUsd": 1850.0,
+    "highUsd": 3000.0,
+    "lastSale": {
+     "date": "2026-11-22",
+     "usd": 1860.0,
+     "source": "PWCC"
+    },
+    "recordedSalesTotal": 309,
+    "sales": [
+     {
+      "date": "2026-11-22",
+      "usd": 1860.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-28",
+      "usd": 1850.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-23",
+      "usd": 2875.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-18",
+      "usd": 2250.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-12",
+      "usd": 2662.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-11",
+      "usd": 2324.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-08",
+      "usd": 2550.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-08",
+      "usd": 2100.0,
+      "source": "Alt"
+     },
+     {
+      "date": "2026-09-27",
+      "usd": 2700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-09-26",
+      "usd": 3000.0,
+      "source": "PWCC"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 1184.5,
+    "n90": 10,
+    "recordedSalesTotal": 1053,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 1,
+    "latest": {
+     "date": "2026-10-23",
+     "usd": 150000.0,
+     "source": "PWCC"
+    },
+    "sales": [
+     {
+      "date": "2026-10-23",
+      "usd": 150000.0,
+      "source": "PWCC"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 1.08,
+   "gapUsd": 189.5,
+   "gapGbp": 144.41,
+   "pristineSalesAsPctOfPsa10Sales": 3.6,
+   "artwork": {
+    "path": "art/en-pikachu-grey-felt-hat-svp085.png",
+    "url": "https://assets.pokemon.com/assets/cms2/img/cards/web/SVP/SVP_EN_85.png",
+    "credit": "Card image: The Pokémon Company International (pokemon.com card database)"
+   }
+  },
+  {
+   "id": "charizard-ex-201-sv2a",
+   "language": "ja",
+   "name": "Charizard ex (Japanese)",
+   "number": "201/165",
+   "set": "Pokémon Card 151 (SV2a) · SAR",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv2a-pokemon-151/2023-pokemon-japanese-sv2a-pokemon-151-charizard-ex-special-art-rare-201",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 467.5,
+    "medianGbp": 356.27,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-22",
+    "to": "2026-11-26",
+    "recordedSalesTotal": 3861,
+    "sales": [
+     {
+      "date": "2026-11-26",
+      "usd": 430.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 480.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 450.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 480.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 530.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 480.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 599.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-22",
+      "usd": 455.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-22",
+      "usd": 444.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-22",
+      "usd": 449.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 512.5,
+    "medianGbp": 390.57,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 10,
+    "thin": false,
+    "lowUsd": 372.0,
+    "highUsd": 695.0,
+    "lastSale": {
+     "date": "2026-11-24",
+     "usd": 470.0,
+     "source": "eBay"
+    },
+    "recordedSalesTotal": 195,
+    "sales": [
+     {
+      "date": "2026-11-24",
+      "usd": 470.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-15",
+      "usd": 530.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-15",
+      "usd": 372.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-05",
+      "usd": 599.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-03",
+      "usd": 515.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-02",
+      "usd": 510.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-01",
+      "usd": 504.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-01",
+      "usd": 550.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-26",
+      "usd": 695.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-25",
+      "usd": 468.0,
+      "source": "PWCC"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 322.5,
+    "n90": 10,
+    "recordedSalesTotal": 316,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 1,
+    "latest": {
+     "date": "2025-10-12",
+     "usd": 7451.0,
+     "source": "eBay"
+    },
+    "sales": [
+     {
+      "date": "2025-10-12",
+      "usd": 7451.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 1.1,
+   "gapUsd": 45.0,
+   "gapGbp": 34.29,
+   "pristineSalesAsPctOfPsa10Sales": 5.1,
+   "artwork": {
+    "path": "art/jp-charizard-ex-201-sv2a.jpg",
+    "url": "https://www.pokemon-card.com/assets/images/card_images/large/SV2a/043986_P_RIZADONEX.jpg",
+    "credit": "Card image: The Pokémon Company (pokemon-card.com)"
+   }
+  },
+  {
+   "id": "reds-pikachu-270",
+   "language": "ja",
+   "name": "Red's Pikachu (Japanese)",
+   "number": "270/SM-P",
+   "set": "SM-P promo · Pokémon Center 20th anniversary",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2018-pokemon-japanese-sm-promo/red-s-pikachu-pokemon-center-20th-anniversary-campaign-270",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 943.5,
+    "medianGbp": 719.02,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-17",
+    "to": "2026-11-26",
+    "recordedSalesTotal": 2244,
+    "sales": [
+     {
+      "date": "2026-11-26",
+      "usd": 937.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-22",
+      "usd": 870.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-21",
+      "usd": 998.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-20",
+      "usd": 950.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-20",
+      "usd": 975.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-19",
+      "usd": 950.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-19",
+      "usd": 1000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-19",
+      "usd": 925.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-18",
+      "usd": 898.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-17",
+      "usd": 899.0,
+      "source": "PWCC"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 1000.0,
+    "medianGbp": 762.08,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 5,
+    "thin": false,
+    "lowUsd": 960.0,
+    "highUsd": 1200.0,
+    "lastSale": {
+     "date": "2026-11-12",
+     "usd": 1000.0,
+     "source": "eBay"
+    },
+    "recordedSalesTotal": 58,
+    "sales": [
+     {
+      "date": "2026-11-12",
+      "usd": 1000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-04",
+      "usd": 965.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-24",
+      "usd": 1050.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-18",
+      "usd": 960.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-09-20",
+      "usd": 1200.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-08-13",
+      "usd": 1275.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-07-26",
+      "usd": 1026.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-20",
+      "usd": 1799.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-17",
+      "usd": 1250.0,
+      "source": "PWCC"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 593.0,
+    "n90": 4,
+    "recordedSalesTotal": 88,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 33,
+    "latest": {
+     "date": "2026-08-27",
+     "usd": 7200.0,
+     "source": "Alt"
+    },
+    "sales": [
+     {
+      "date": "2026-08-27",
+      "usd": 7200.0,
+      "source": "Alt"
+     },
+     {
+      "date": "2026-06-23",
+      "usd": 9100.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-04",
+      "usd": 10000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-03",
+      "usd": 12651.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-05-17",
+      "usd": 6600.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-03-02",
+      "usd": 4800.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-02-23",
+      "usd": 3800.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-02-08",
+      "usd": 3840.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-02-01",
+      "usd": 3000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-12-12",
+      "usd": 2999.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 1.06,
+   "gapUsd": 56.5,
+   "gapGbp": 43.06,
+   "pristineSalesAsPctOfPsa10Sales": 2.6,
+   "artwork": {
+    "path": "art/jp-reds-pikachu-270.jpg",
+    "url": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/035399_P_REDDONOPIKACHUU.jpg",
+    "credit": "Card image: The Pokémon Company (pokemon-card.com)"
+   }
+  },
+  {
+   "id": "yu-nagaba-pikachu-208",
+   "language": "ja",
+   "name": "Yu Nagaba Pikachu (Japanese)",
+   "number": "208/S-P",
+   "set": "S-P promo · Yu Nagaba campaign",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2021-pokemon-japanese-s-promo/pikachu-yu-nagaba-x-pokemon-card-game-campaign-208",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 251.0,
+    "medianGbp": 191.28,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-24",
+    "to": "2026-11-27",
+    "recordedSalesTotal": 3921,
+    "sales": [
+     {
+      "date": "2026-11-27",
+      "usd": 242.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 270.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 215.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 260.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 236.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 240.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 270.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 270.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 240.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-24",
+      "usd": 261.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 257.0,
+    "medianGbp": 195.85,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 9,
+    "thin": false,
+    "lowUsd": 198.0,
+    "highUsd": 300.0,
+    "lastSale": {
+     "date": "2026-11-16",
+     "usd": 223.0,
+     "source": "eBay"
+    },
+    "recordedSalesTotal": 214,
+    "sales": [
+     {
+      "date": "2026-11-16",
+      "usd": 223.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-15",
+      "usd": 257.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-12",
+      "usd": 275.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-09",
+      "usd": 300.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-01",
+      "usd": 198.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-23",
+      "usd": 238.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-14",
+      "usd": 299.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-11",
+      "usd": 288.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-11",
+      "usd": 204.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 170.0,
+    "n90": 10,
+    "recordedSalesTotal": 200,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 21,
+    "latest": {
+     "date": "2026-08-02",
+     "usd": 3383.0,
+     "source": "eBay"
+    },
+    "sales": [
+     {
+      "date": "2026-08-02",
+      "usd": 3383.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-07-13",
+      "usd": 4270.0,
+      "source": "Goldin"
+     },
+     {
+      "date": "2026-06-07",
+      "usd": 5600.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-05-10",
+      "usd": 3840.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-02-22",
+      "usd": 2651.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-02-16",
+      "usd": 4100.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-12-14",
+      "usd": 3275.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-07-09",
+      "usd": 1650.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-07-07",
+      "usd": 950.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-05-25",
+      "usd": 1020.0,
+      "source": "PWCC"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 1.02,
+   "gapUsd": 6.0,
+   "gapGbp": 4.57,
+   "pristineSalesAsPctOfPsa10Sales": 5.5,
+   "artwork": {
+    "path": "art/jp-yu-nagaba-pikachu-208.jpg",
+    "url": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/039914_P_PIKACHUU.jpg",
+    "credit": "Card image: The Pokémon Company (pokemon-card.com)"
+   }
+  },
+  {
+   "id": "mewtwo-vstar-221-s12a",
+   "language": "ja",
+   "name": "Mewtwo VSTAR (Japanese)",
+   "number": "221/172",
+   "set": "VSTAR Universe (S12a) · SAR",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-japanese-sword-shield-vstar-universe/2022-pokemon-japanese-sword-shield-vstar-universe-full-art-mewtwo-vstar-221",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 162.0,
+    "medianGbp": 123.46,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-11-19",
+    "to": "2026-11-27",
+    "recordedSalesTotal": 2912,
+    "sales": [
+     {
+      "date": "2026-11-27",
+      "usd": 185.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 160.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 161.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 153.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 170.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 168.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-23",
+      "usd": 163.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-22",
+      "usd": 169.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-20",
+      "usd": 132.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-19",
+      "usd": 133.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 159.5,
+    "medianGbp": 121.55,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 10,
+    "thin": false,
+    "lowUsd": 123.0,
+    "highUsd": 239.0,
+    "lastSale": {
+     "date": "2026-11-15",
+     "usd": 138.0,
+     "source": "PWCC"
+    },
+    "recordedSalesTotal": 263,
+    "sales": [
+     {
+      "date": "2026-11-15",
+      "usd": 138.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-11",
+      "usd": 123.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-09",
+      "usd": 160.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-08",
+      "usd": 239.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-06",
+      "usd": 159.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-04",
+      "usd": 173.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-02",
+      "usd": 137.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-29",
+      "usd": 185.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-25",
+      "usd": 156.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-21",
+      "usd": 190.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": 105.7,
+    "n90": 10,
+    "recordedSalesTotal": 283,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 51,
+    "latest": {
+     "date": "2026-11-22",
+     "usd": 1650.0,
+     "source": "eBay"
+    },
+    "sales": [
+     {
+      "date": "2026-11-22",
+      "usd": 1650.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-22",
+      "usd": 1290.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-15",
+      "usd": 1680.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-08",
+      "usd": 2700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-04",
+      "usd": 3480.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-09-09",
+      "usd": 3100.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-07-26",
+      "usd": 2160.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-07-04",
+      "usd": 3000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-07-02",
+      "usd": 3000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-06-17",
+      "usd": 3250.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 0.98,
+   "gapUsd": -2.5,
+   "gapGbp": -1.91,
+   "pristineSalesAsPctOfPsa10Sales": 9.0,
+   "artwork": {
+    "path": "art/jp-mewtwo-vstar-221.jpg",
+    "url": "https://www.pokemon-card.com/assets/images/card_images/large/S12a/042871_P_MIXYUUTSUVSTAR.jpg",
+    "credit": "Card image: The Pokémon Company (pokemon-card.com)"
+   }
+  },
+  {
+   "id": "umbreon-vmax-095-s6a",
+   "language": "ja",
+   "name": "Umbreon VMAX (Japanese Moonbreon)",
+   "number": "095/069",
+   "set": "Eevee Heroes (S6a) · HR/SA",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2021-pokemon-japanese-sword-shield-eevee-heroes/2021-pokemon-japanese-sword-shield-eevee-heroes-full-art-umbreon-vmax-hyper-095",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 3975.0,
+    "medianGbp": 3029.26,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-10-31",
+    "to": "2026-11-23",
+    "recordedSalesTotal": 440,
+    "sales": [
+     {
+      "date": "2026-11-23",
+      "usd": 3800.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-19",
+      "usd": 3950.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-17",
+      "usd": 4250.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-16",
+      "usd": 3700.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-14",
+      "usd": 4050.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-14",
+      "usd": 4250.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-12",
+      "usd": 4000.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-08",
+      "usd": 3750.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-01",
+      "usd": 3850.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-31",
+      "usd": 4000.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 3350.0,
+    "medianGbp": 2552.96,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 1,
+    "thin": true,
+    "lowUsd": 3350.0,
+    "highUsd": 3350.0,
+    "lastSale": {
+     "date": "2026-11-16",
+     "usd": 3350.0,
+     "source": "eBay"
+    },
+    "recordedSalesTotal": 8,
+    "sales": [
+     {
+      "date": "2026-11-16",
+      "usd": 3350.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-04-30",
+      "usd": 5555.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-12-24",
+      "usd": 3060.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-12-08",
+      "usd": 2750.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-08-22",
+      "usd": 3500.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-06-01",
+      "usd": 2800.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-05-25",
+      "usd": 3016.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": null,
+    "n90": 0,
+    "recordedSalesTotal": 3,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": {
+    "recordedSalesTotal": 6,
+    "latest": {
+     "date": "2026-04-26",
+     "usd": 25622.0,
+     "source": "eBay"
+    },
+    "sales": [
+     {
+      "date": "2026-04-26",
+      "usd": 25622.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2025-05-11",
+      "usd": 9200.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2024-10-22",
+      "usd": 10000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2024-09-26",
+      "usd": 7700.0,
+      "source": "Alt"
+     },
+     {
+      "date": "2024-09-15",
+      "usd": 7475.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2024-04-30",
+      "usd": 10000.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "ratioPristineToPsa10": 0.84,
+   "gapUsd": -625.0,
+   "gapGbp": -476.3,
+   "pristineSalesAsPctOfPsa10Sales": 1.8,
+   "artwork": null
+  },
+  {
+   "id": "mario-pikachu-294",
+   "language": "ja",
+   "name": "Mario Pikachu (Japanese)",
+   "number": "294/XY-P",
+   "set": "XY-P promo · Mario Pikachu special box",
+   "sourceUrl": "https://courtyard.io/prices/pokemon/2016-pokemon-japanese-xy-promo/full-art-mario-pikachu-mario-pikachu-special-box-294",
+   "checkedAt": "2026-11-30",
+   "source": "Courtyard price guide (aggregated completed sales: eBay, PWCC, Alt, Goldin)",
+   "psa10": {
+    "medianUsd": 32400.0,
+    "medianGbp": 24691.36,
+    "basis": "median of latest 10 recorded PSA 10 sales",
+    "from": "2026-10-09",
+    "to": "2026-11-21",
+    "recordedSalesTotal": 291,
+    "sales": [
+     {
+      "date": "2026-11-21",
+      "usd": 30899.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-21",
+      "usd": 29250.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-19",
+      "usd": 29000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-11-08",
+      "usd": 30600.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-11-02",
+      "usd": 38000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-25",
+      "usd": 33000.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-23",
+      "usd": 36000.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-20",
+      "usd": 34801.0,
+      "source": "eBay"
+     },
+     {
+      "date": "2026-10-11",
+      "usd": 31800.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2026-10-09",
+      "usd": 35000.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgcPristine10": {
+    "medianUsd": 25800.0,
+    "medianGbp": 19661.64,
+    "basis": "median of recorded CGC Pristine 10 sales in the 90 days to 30 Nov 2026 (from latest 10 listed)",
+    "n90": 1,
+    "thin": true,
+    "lowUsd": 25800.0,
+    "highUsd": 25800.0,
+    "lastSale": {
+     "date": "2026-11-01",
+     "usd": 25800.0,
+     "source": "PWCC"
+    },
+    "recordedSalesTotal": 4,
+    "sales": [
+     {
+      "date": "2026-11-01",
+      "usd": 25800.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2025-06-01",
+      "usd": 13800.0,
+      "source": "PWCC"
+     },
+     {
+      "date": "2025-04-16",
+      "usd": 13000.0,
+      "source": "eBay"
+     }
+    ]
+   },
+   "cgc10NonPristine": {
+    "median90Usd": null,
+    "n90": 0,
+    "recordedSalesTotal": 6,
+    "note": "Courtyard 'CGC 10' grade bucket (non-Pristine label)"
+   },
+   "bgsBlackLabel": null,
+   "ratioPristineToPsa10": 0.8,
+   "gapUsd": -6600.0,
+   "gapGbp": -5029.72,
+   "pristineSalesAsPctOfPsa10Sales": 1.4,
+   "artwork": null
+  }
+ ]
+}

@@ -38,9 +38,9 @@ test('current edition rail is the three newest published Features after the home
   const cards=select(editorial);
   assert.equal(cards.length,3);
   assert.deepEqual(cards.map(a=>a.slug),[
+    'cgc-pristine-10-vs-psa-10',
     'modern-card-prices-is-it-just-bad-copies',
     'delta-reign-top-10-chase-raikou-beats-rayquaza',
-    'thirtieth-celebration-psa10-prices-halve',
   ]);
   assert.ok(cards.every(a=>a.slug!==editorial.featuredArticle&&a.status==='published'));
   const stamps=cards.map(a=>a.publishedAt);

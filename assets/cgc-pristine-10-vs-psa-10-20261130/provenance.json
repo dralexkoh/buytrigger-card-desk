@@ -1,0 +1,496 @@
+{
+ "slug": "cgc-pristine-10-vs-psa-10",
+ "created": "2026-11-30",
+ "outputs": [
+  {
+   "output": "figures/fig-15-vs-50-charizard-1080x1350.png",
+   "sha256": "82a49400aa8c823800a85bef81a290f4613795b4aa2cbdc4d7ee4e7036a17ba1",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": false,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size"
+   ]
+  },
+  {
+   "output": "figures/fig-15-vs-50-charizard-1600x900.png",
+   "sha256": "c92068aa4e22f589d0dedcf27d6d03c3fd0e3656b7bc76fbfed1b611a360905c",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": false,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size"
+   ]
+  },
+  {
+   "output": "figures/fig-grading-tiers-1080x1350.png",
+   "sha256": "c26a965cbd0e23fe3e2f5669bd5eb8350f65fa3c606addc479e790d6a098bf2c",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": false,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size"
+   ]
+  },
+  {
+   "output": "figures/fig-grading-tiers-1600x900.png",
+   "sha256": "8ce4ef7e6bc4b62242931f8b073ca7b25ce686ff68d8f2a438c6c769c5400634",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": false,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size"
+   ]
+  },
+  {
+   "output": "figures/fig-grail-premium-1080x1350.png",
+   "sha256": "1eef98d0bed3a6b6c484211be07fa4b1c9c3a7fb5cdc308df87ee9bd06b983a1",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": false,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size"
+   ]
+  },
+  {
+   "output": "figures/fig-grail-premium-1600x900.png",
+   "sha256": "f5bff77409e0e973de1556bacba6a060b96b2079e067d29b8697eff9fb858c98",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": false,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size"
+   ]
+  },
+  {
+   "output": "figures/fig-japan-1080x1350.png",
+   "sha256": "11f1a125d2d4d412a9de49d84b6684dac730b6b8ef8a990bde2667ecd080e573",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": false,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size"
+   ]
+  },
+  {
+   "output": "figures/fig-japan-1600x900.png",
+   "sha256": "21de6d8335259c6e7188ba280c3f177e688394a54c6039ee35e718bc2dcd11f8",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": false,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size"
+   ]
+  },
+  {
+   "output": "hero-1080x1350.png",
+   "sha256": "bd3300c26f3def8ff19fb4ea632205368b1d46490c752dd89c2e0d736b189330",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": true,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size",
+    "393px phone width",
+    "rail 72x64",
+    "rail 48x40",
+    "Instagram 3:4 grid (hero)"
+   ]
+  },
+  {
+   "output": "hero-1600x900.png",
+   "sha256": "08cf4cbec75abed8f0fc7a0cce818d759b30e9f1e452f8c7d59ebb3fb55b95b0",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": true,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size",
+    "393px phone width",
+    "rail 72x64",
+    "rail 48x40",
+    "Instagram 3:4 grid (hero)"
+   ]
+  },
+  {
+   "output": "live/hero-1080x1350.png",
+   "sha256": "01f24d2cc6da68d499789fd55284ffb0cab4e20c0d94f1552ffe82efa7bbd8c3",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": false,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size",
+    "393px phone width",
+    "rail 72x64",
+    "rail 48x40",
+    "Instagram 3:4 grid (hero)"
+   ]
+  },
+  {
+   "output": "live/hero-1600x900.png",
+   "sha256": "1e0f495e2bd590fa061b5da618f635e586417ea9a8caa303d2b0d868cea7ca2f",
+   "tool": "HTML/CSS template rendered with google-chrome headless (box); no image generation",
+   "generationPrompt": null,
+   "draftWatermark": false,
+   "inputs": "brand-asset badge + wordmark v2; official card images listed in artworkInputs where shown; data from facts.json",
+   "creditLine": "Graphic: BuyTrigger.Cards; card images: The Pokémon Company / The Pokémon Company International",
+   "reviewer": "Grok Bot executor (self-review)",
+   "reviewDate": "2026-11-30",
+   "cropsChecked": [
+    "full size",
+    "393px phone width",
+    "rail 72x64",
+    "rail 48x40",
+    "Instagram 3:4 grid (hero)"
+   ]
+  }
+ ],
+ "artworkInputs": [
+  {
+   "path": "art/en-charizard-ex-199.png",
+   "sha256": "18221703aea8d07a2e5e919e9481a4215746156b78bf7409a71005d1f45cd08d",
+   "class": "permitted-media",
+   "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/SV3PT5/SV3PT5_EN_199.png",
+   "accessed": "2026-11-30",
+   "card": "Charizard ex 199/165",
+   "credit": "Card image: The Pokémon Company International (pokemon.com card database)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/en-lugia-v-186.png",
+   "sha256": "eaf7815eec516b6c4f05fecba19e25ea9caf2cb44db22c24198a55ff43119bcd",
+   "class": "permitted-media",
+   "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH12/SWSH12_EN_186.png",
+   "accessed": "2026-11-30",
+   "card": "Lugia V 186/195",
+   "credit": "Card image: The Pokémon Company International (pokemon.com card database)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/en-mew-ex-232.png",
+   "sha256": "0fa07b69ef601e472331a96ae6ad9115beb8269a26eb4e1b2a6edeeab163fe5c",
+   "class": "permitted-media",
+   "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/SV4PT5/SV4PT5_EN_232.png",
+   "accessed": "2026-11-30",
+   "card": "Mew ex (Bubble Mew) 232/091",
+   "credit": "Card image: The Pokémon Company International (pokemon.com card database)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/en-gengar-vmax-271.png",
+   "sha256": "0511396df02b87ab69f81b4ddd3cf0b0136dbed98a1457f528564eb69b81563b",
+   "class": "permitted-media",
+   "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH8/SWSH8_EN_271.png",
+   "accessed": "2026-11-30",
+   "card": "Gengar VMAX 271/264",
+   "credit": "Card image: The Pokémon Company International (pokemon.com card database)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/en-giratina-v-186.png",
+   "sha256": "c85d56777c1727d5024daf8def504d158f1d4f96616348fbfd920684d4d7cbd5",
+   "class": "permitted-media",
+   "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH11/SWSH11_EN_186.png",
+   "accessed": "2026-11-30",
+   "card": "Giratina V 186/196",
+   "credit": "Card image: The Pokémon Company International (pokemon.com card database)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/en-umbreon-vmax-215.png",
+   "sha256": "62b8d0bda74c106c74ed50b4ced883e4cb6916b40d3b8e9155412df9ff3ba13f",
+   "class": "permitted-media",
+   "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH7/SWSH7_EN_215.png",
+   "accessed": "2026-11-30",
+   "card": "Umbreon VMAX (Moonbreon) 215/203",
+   "credit": "Card image: The Pokémon Company International (pokemon.com card database)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/en-charizard-v-154.png",
+   "sha256": "b5ac5b1cebe2caf12dc28b439a9de945c38dd418b160739b8a8589e5cccb8d72",
+   "class": "permitted-media",
+   "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH9/SWSH9_EN_154.png",
+   "accessed": "2026-11-30",
+   "card": "Charizard V 154/172",
+   "credit": "Card image: The Pokémon Company International (pokemon.com card database)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/en-rayquaza-vmax-218.png",
+   "sha256": "76abe0ba3741e6d006abfd308c65a6e81ffb79faa8dae317fcfc3ec1d6bcca7d",
+   "class": "permitted-media",
+   "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/SWSH7/SWSH7_EN_218.png",
+   "accessed": "2026-11-30",
+   "card": "Rayquaza VMAX 218/203",
+   "credit": "Card image: The Pokémon Company International (pokemon.com card database)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/en-pikachu-grey-felt-hat-svp085.png",
+   "sha256": "402ce224e23ba2935aaf1c178be6eca698c60945e90e2417dafe3e5f86d1600a",
+   "class": "permitted-media",
+   "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/SVP/SVP_EN_85.png",
+   "accessed": "2026-11-30",
+   "card": "Pikachu with Grey Felt Hat SVP 085",
+   "credit": "Card image: The Pokémon Company International (pokemon.com card database)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/jp-charizard-ex-201-sv2a.jpg",
+   "sha256": "69ef507cd5d46338e993d6885b3d2e1f36a9edb948e6af1c143e719530a0986e",
+   "class": "permitted-media",
+   "sourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV2a/043986_P_RIZADONEX.jpg",
+   "accessed": "2026-11-30",
+   "card": "Charizard ex (Japanese) 201/165",
+   "credit": "Card image: The Pokémon Company (pokemon-card.com)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/jp-reds-pikachu-270.jpg",
+   "sha256": "ab787fd5ecd25986c6f0666576884550df6277eda3500a9ad43b770d16553276",
+   "class": "permitted-media",
+   "sourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/035399_P_REDDONOPIKACHUU.jpg",
+   "accessed": "2026-11-30",
+   "card": "Red's Pikachu (Japanese) 270/SM-P",
+   "credit": "Card image: The Pokémon Company (pokemon-card.com)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/jp-yu-nagaba-pikachu-208.jpg",
+   "sha256": "a845a64739f557b8b0a3f6b738fd652626acde4ad6f33cba2632e768787a3a61",
+   "class": "permitted-media",
+   "sourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/039914_P_PIKACHUU.jpg",
+   "accessed": "2026-11-30",
+   "card": "Yu Nagaba Pikachu (Japanese) 208/S-P",
+   "credit": "Card image: The Pokémon Company (pokemon-card.com)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  },
+  {
+   "path": "art/jp-mewtwo-vstar-221.jpg",
+   "sha256": "3d15fe1eb96c51060551cbcdfca7356645166be08e1ed755b0fd6be95caeb189",
+   "class": "permitted-media",
+   "sourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12a/042871_P_MIXYUUTSUVSTAR.jpg",
+   "accessed": "2026-11-30",
+   "card": "Mewtwo VSTAR (Japanese) 221/172",
+   "credit": "Card image: The Pokémon Company (pokemon-card.com)",
+   "rightsBasis": "Official card image from the publisher's card database, used to identify the exact printing; third-party image, needs Alex's OK on rights (buytrigger-features rule)"
+  }
+ ],
+ "brandInputs": [
+  {
+   "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+   "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+   "class": "brand-asset"
+  },
+  {
+   "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-cards-wordmark-v2.svg",
+   "sha256": "5379189634f34830db980e66a7a6eebd6953188c30b223584d3ae4663ae0c040",
+   "class": "brand-asset",
+   "note": "Georgia not installed; rendered with metric-compatible Gelasio fallback (flagged per brand rule)"
+  }
+ ],
+ "dataSources": [
+  {
+   "what": "Courtyard price guide: Charizard ex 199/165",
+   "url": "https://courtyard.io/prices/pokemon/2023-pokemon-mew-en-151/2023-pokemon-mew-en-151-charizard-ex-special-illustration-rare-199",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Lugia V 186/195",
+   "url": "https://courtyard.io/prices/pokemon/2022-pokemon-sword-shield-silver-tempest/2022-pokemon-sword-shield-silver-tempest-full-art-lugia-v-186",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Pikachu ex 238/191",
+   "url": "https://courtyard.io/prices/pokemon/2024-pokemon-ssp-en-surging-sparks/2024-pokemon-ssp-en-surging-sparks-pikachu-ex-special-illustration-rare-238",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Sylveon ex 156/131",
+   "url": "https://courtyard.io/prices/pokemon/2025-pokemon-pre-en-prismatic-evolutions/2025-pokemon-pre-en-prismatic-evolutions-sylveon-ex-special-illustration-rare",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Mew ex (Bubble Mew) 232/091",
+   "url": "https://courtyard.io/prices/pokemon/paldean-fates-paf-en-english/2024-paldean-fates-paf-en-english-mew-ex-special-illustration-rare-holo-232-091",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Gengar VMAX 271/264",
+   "url": "https://courtyard.io/prices/pokemon/2021-pokemon-sword-shield-fusion-strike/2021-pokemon-sword-shield-fusion-strike-full-art-gengar-vmax-secret-271",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Giratina V 186/196",
+   "url": "https://courtyard.io/prices/pokemon/2022-pokemon-sword-shield-lost-origin/2022-pokemon-sword-shield-lost-origin-full-art-giratina-v-186",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Umbreon VMAX (Moonbreon) 215/203",
+   "url": "https://courtyard.io/prices/pokemon/2021-pokemon-sword-shield-evolving-skies/2021-pokemon-sword-shield-evolving-skies-full-art-umbreon-vmax-secret-215",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Charizard V 154/172",
+   "url": "https://courtyard.io/prices/pokemon/2022-pokemon-sword-shield-brilliant-stars/2022-pokemon-sword-shield-brilliant-stars-full-art-charizard-v-154",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Rayquaza VMAX 218/203",
+   "url": "https://courtyard.io/prices/pokemon/2021-pokemon-sword-shield-evolving-skies/2021-pokemon-sword-shield-evolving-skies-full-art-rayquaza-vmax-secret-218",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Pikachu with Grey Felt Hat SVP 085",
+   "url": "https://courtyard.io/prices/pokemon/2023-pokemon-svp-en-sv-black-star-promo/2023-pokemon-svp-en-sv-black-star-promo-pikachu-with-grey-felt-hat-pokemon-x",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Charizard ex (Japanese) 201/165",
+   "url": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv2a-pokemon-151/2023-pokemon-japanese-sv2a-pokemon-151-charizard-ex-special-art-rare-201",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Red's Pikachu (Japanese) 270/SM-P",
+   "url": "https://courtyard.io/prices/pokemon/2018-pokemon-japanese-sm-promo/red-s-pikachu-pokemon-center-20th-anniversary-campaign-270",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Yu Nagaba Pikachu (Japanese) 208/S-P",
+   "url": "https://courtyard.io/prices/pokemon/2021-pokemon-japanese-s-promo/pikachu-yu-nagaba-x-pokemon-card-game-campaign-208",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Mewtwo VSTAR (Japanese) 221/172",
+   "url": "https://courtyard.io/prices/pokemon/2022-pokemon-japanese-sword-shield-vstar-universe/2022-pokemon-japanese-sword-shield-vstar-universe-full-art-mewtwo-vstar-221",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Umbreon VMAX (Japanese Moonbreon) 095/069",
+   "url": "https://courtyard.io/prices/pokemon/2021-pokemon-japanese-sword-shield-eevee-heroes/2021-pokemon-japanese-sword-shield-eevee-heroes-full-art-umbreon-vmax-hyper-095",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "Courtyard price guide: Mario Pikachu (Japanese) 294/XY-P",
+   "url": "https://courtyard.io/prices/pokemon/2016-pokemon-japanese-xy-promo/full-art-mario-pikachu-mario-pikachu-special-box-294",
+   "accessed": "2026-11-30",
+   "fields": "PSA 10, CGC 10 Pristine, CGC 10, BGS 10 Black Label recorded sales (latest 10 listed per grade)"
+  },
+  {
+   "what": "FX GBPUSD 1.3122 (ECB reference 27 Nov 2026)",
+   "url": "https://api.frankfurter.dev/v1/latest?from=GBP&to=USD (ECB reference)",
+   "accessed": "2026-11-30"
+  },
+  {
+   "what": "Grading fees £15 CGC Economy / £50 PSA Standard at Fanatics Regent Street; Alex's own receipts",
+   "url": "https://buytrigger.cards/stories/why-pay-50-for-psa/",
+   "accessed": "2026-11-30"
+  },
+  {
+   "what": "PSA 10 standard (55/45 front, 75/25 reverse)",
+   "url": "https://www.psacard.com/gradingstandards",
+   "accessed": "2026-11-30"
+  },
+  {
+   "what": "CGC Pristine 10 standard (50/50, flawless colour and registration); Gem Mint 10 55/45, 75/25",
+   "url": "https://www.cgccards.com/card-grading/grading-scale/",
+   "accessed": "2026-11-30"
+  },
+  {
+   "what": "CGC Cards launch, Perfect 10 retired, gold Pristine 10 label (11 Jul 2023)",
+   "url": "https://www.cgcvideogames.com/en-US/news-and-events/news/lets-go-cgc-cards-now-accepting-submissions/x0l3lrz4lr6qjvfpxao0ufde",
+   "accessed": "2026-11-30"
+  },
+  {
+   "what": "BGS Black Label: Pristine 10 with four 10 subgrades; 50/50 front, 55/45 back",
+   "url": "https://beckett.com/grading",
+   "accessed": "2026-11-30",
+   "note": "JS-rendered page; text read via search index; corroborated by https://slabbyprep.com/standards/bgs/ (archive 14 Jul 2026)"
+  },
+  {
+   "what": "Japanese Moonbreon identity (095/069 = alt-art HR/SA)",
+   "url": "https://www.pricecharting.com/game/pokemon-japanese-eevee-heroes/umbreon-vmax-95",
+   "accessed": "2026-11-30"
+  },
+  {
+   "what": "Sylveon ex 156/131 SIR identity",
+   "url": "https://www.poke-life.com/sets/prismatic-evolutions/sylveon-ex-156/",
+   "accessed": "2026-11-30"
+  },
+  {
+   "what": "Japanese Charizard ex 201/165 SAR official page",
+   "url": "https://www.pokemon-card.com/card-search/details.php/card/43986",
+   "accessed": "2026-11-30"
+  }
+ ],
+ "excluded": [
+  "No eBay or affiliate URLs fetched (eBay-venue sales are read only as aggregated by Courtyard)",
+  "No PokemonPriceTracker data",
+  "No generated Pokémon art",
+  "No private holdings or budgets"
+ ],
+ "notes": [
+  "PSA 10 = median of latest 10 recorded sales (all Nov 2026 except Mario Pikachu, 9 Oct–21 Nov, 5 sales). CGC Pristine 10 = median of recorded sales within 90 days to 30 Nov from the latest 10 listed.",
+  "'CGC 10 (no gold label)' = Courtyard's separate 'CGC 10' bucket, read as non-Pristine CGC 10.",
+  "Pristine-share figures are recorded-sales counts on Courtyard, not population reports."
+ ]
+}
