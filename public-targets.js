@@ -282,22 +282,35 @@ function referenceBlock(c){
  const note=r.note?`<p>${esc(r.note)}</p>`:'';
  return `<div class="target-reference"><p>${psa}</p><p>${cgc}</p><p>${raw}</p>${note}</div>`;
 }
+function textRow(label,value,profit){
+ return `<div${profit?' class="target-profit"':''}><dt>${label}</dt><dd>${value}</dd></div>`;
+}
 function japanCard(c){
  const art='Official Pokémon card artwork';
  const printing=`${c.series} · ${c.number} · ${c.printing} · ${c.releaseYear}`;
- const psa=`<p>PSA 10 now: ${usdText(c.psa10.medianUsd)} median, ${saleCount(c.psa10.sales)} to ${date(c.psa10.lastSale)} (${sourceLink(c.psa10.sourceUrl,'Courtyard')})</p>`;
- let body;
- if(c.kind==='watch'){
-  body=`<p>Watch only: no raw guide set</p><p>${esc(c.benchmarkNote)}</p><div class="target-reference">${psa}<p>CGC Pristine 10: ${usdText(c.cgcPristine10.medianUsd)} (≈${gbpText(c.cgcPristine10.medianGbp)}) median, ${saleCount(c.cgcPristine10.sales)} in 90 days, last ${date(c.cgcPristine10.lastSale)}. ${sourceLink(c.cgcPristine10.sourceUrl,'Courtyard')}</p></div>`;
- }else{
-  const yen=c.kind==='stretch'?`stretch alert ${yenText(c.rawGuideJpy)}`:`Japan shop raw guide ${yenText(c.rawGuideJpy)}`;
-  const note=c.benchmarkNote?`<p>${esc(c.benchmarkNote)}</p>`:'';
-  body=`<p>${yen} (≈${gbpText(c.rawGuideGbp)}) + CGC grading £15. CGC Pristine 10 median ${usdText(c.cgcPristine10.medianUsd)} (≈${gbpText(c.cgcPristine10.medianGbp)}) from ${saleCount(c.cgcPristine10.sales)} to ${date(c.cgcPristine10.lastSale)}, leaving ≈${gbpText(c.cgcPristine10.leavingGbp)} before postage and selling costs. ${sourceLink(c.cgcPristine10.sourceUrl,'Courtyard')}</p>${note}<div class="target-reference">${psa}</div>`;
- }
+ const cgc=c.cgcPristine10;
+ const thin=cgc.sales<3?` Thin: ${saleCount(cgc.sales)}.`:'';
+ const watch=c.kind==='watch';
+ const badge=c.kind==='stretch'?'<span class="pill yellow">Stretch alert</span>':watch?'<span class="pill">Watch only</span>':'';
+ const rows=watch?[
+  textRow('CGC Pristine 10',usdText(cgc.medianUsd)),
+  textRow('Approx. in pounds',gbpText(cgc.medianGbp))
+ ]:[
+  textRow(c.kind==='stretch'?'Stretch alert':'Raw guide',yenText(c.rawGuideJpy)),
+  textRow('Approx. in pounds',gbpText(c.rawGuideGbp)),
+  textRow('CGC grading','£15.00'),
+  textRow('CGC Pristine 10',usdText(cgc.medianUsd)),
+  textRow('Est. margin after £15 CGC',gbpText(cgc.leavingGbp),true)
+ ];
+ const bench=c.benchmarkNote?` ${esc(c.benchmarkNote)}`:'';
+ const context=watch
+  ?`Watch only: no raw guide set. CGC Pristine 10 median from ${saleCount(cgc.sales)} to ${date(cgc.lastSale)}.${thin}${bench}`
+  :`CGC Pristine 10 median from ${saleCount(cgc.sales)} to ${date(cgc.lastSale)}, about ${gbpText(cgc.medianGbp)}.${thin} Margin excludes postage and selling costs.${bench}`;
+ const psa=`PSA 10 now: ${usdText(c.psa10.medianUsd)} median, ${saleCount(c.psa10.sales)} to ${date(c.psa10.lastSale)}.`;
  return `<article class="public-target" id="pick-${esc(c.id)}">
   <button type="button" class="target-picture" data-target-art="${esc(c.id)}" aria-label="Enlarge ${esc(c.name)} card artwork"><img src="${esc(c.image)}" alt="${esc(c.name+' · '+c.series+' · '+c.number)}"><span>View artwork ↗</span></button>
-  <div class="target-copy"><span class="kicker">JAPANESE · RESEARCH WATCH</span><h3>${esc(c.name)}</h3><p class="target-printing">${esc(printing)}</p></div>
-  <div class="target-outcomes">${body}<details><summary>Prices &amp; sources</summary><ul><li><a href="${esc(c.imageSourceUrl)}">${art}</a></li><li><a href="${esc(c.officialCardUrl)}">Official card page</a></li></ul></details></div>
+  <div class="target-copy"><span class="kicker">JAPANESE · RESEARCH WATCH</span>${badge}<h3>${esc(c.name)}</h3><p class="target-printing">${esc(printing)}</p><p class="target-summary">Shown if this copy earns CGC Pristine 10. The raw figure is a shop guide, not an offer. Its grade and the condition of the copy are unknown.</p><p class="target-date">Reference prices checked 30 Nov 2026</p></div>
+  <div class="target-outcomes"><dl class="target-upside-figures">${rows.join('')}</dl><p class="target-context">${context}</p><div class="target-reference"><p>${psa}</p></div><details><summary>Prices &amp; sources</summary><ul><li><a href="${esc(cgc.sourceUrl)}">Courtyard CGC Pristine 10</a></li><li><a href="${esc(c.psa10.sourceUrl)}">Courtyard PSA 10</a></li><li><a href="${esc(c.imageSourceUrl)}">${art}</a></li><li><a href="${esc(c.officialCardUrl)}">Official card page</a></li></ul></details></div>
  </article>`;
 }
 function japanSection(trip){
