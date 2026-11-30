@@ -52,19 +52,23 @@ class PublicHealth(unittest.TestCase):
         self.assertTrue(health.check_undervalued('<p>UK asks checked 2026-11-06</p>', NOW))
 
     def test_workflow_is_scheduled_read_only_and_has_no_secrets(self):
-        text = (ROOT / '.github/workflows/health.yml').read_text()
         source = (ROOT / 'scripts/public_health.py').read_text()
-        self.assertIn("cron: '20 15 * * *'", text)
-        self.assertIn('workflow_dispatch', text)
-        self.assertIn('contents: read', text)
-        self.assertNotIn('secrets.', text)
-        self.assertNotRegex(text, r'(?i)token|password|api_key')
         self.assertNotIn('Authorization', source)
         self.assertNotIn('supabase', source.lower())
         self.assertEqual(health.CACHES, (
             'thirtieth', 'tcg-modern', 'crown-zenith', 'delta-reign', 'destined-rivals',
             'fusion-strike', 'paldean-fates', 'prismatic-evolutions', 'surging-sparks', 'sv-151',
         ))
+        # The daily publisher tests a copy of the site that omits .github.
+        workflow = ROOT / '.github/workflows/health.yml'
+        if not workflow.is_file():
+            return
+        text = workflow.read_text()
+        self.assertIn("cron: '20 15 * * *'", text)
+        self.assertIn('workflow_dispatch', text)
+        self.assertIn('contents: read', text)
+        self.assertNotIn('secrets.', text)
+        self.assertNotRegex(text, r'(?i)token|password|api_key')
 
 
 if __name__ == '__main__':
