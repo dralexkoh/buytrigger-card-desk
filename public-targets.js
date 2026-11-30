@@ -387,7 +387,7 @@ function mount(language){
  let active=true,busy=false,timer,expiryTimer,controller,config,items=[],returnFocus;
  const dialog=document.createElement('dialog');dialog.className='target-art-dialog';dialog.setAttribute('aria-label','Card artwork');dialog.innerHTML='<button type="button" aria-label="Close card artwork">Close ×</button><img alt="">';document.body.append(dialog);
  const close=()=>dialog.close();dialog.querySelector('button').onclick=close;dialog.addEventListener('close',()=>{document.documentElement.classList.remove('target-art-open');returnFocus?.focus();});
- function click(e){const b=e.target.closest('[data-target-art]');if(b){const c=items.find(x=>x.id===b.dataset.targetArt);if(!c)return;returnFocus=b;const img=dialog.querySelector('img');img.src=c.image;img.alt=c.name+' · '+c.set+' · '+c.number;dialog.showModal();document.documentElement.classList.add('target-art-open');return;}if(e.target.closest('[data-target-retry]'))refresh();}
+ function click(e){const b=e.target.closest('[data-target-art]');if(b){const c=items.find(x=>x.id===b.dataset.targetArt);if(!c)return;returnFocus=b;const img=dialog.querySelector('img');img.src=c.image;img.alt=c.name+' · '+(c.set||c.series)+' · '+c.number;dialog.showModal();document.documentElement.classList.add('target-art-open');return;}if(e.target.closest('[data-target-retry]'))refresh();}
  host.addEventListener('click',click);
  function pictureErrors(){
   host.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{
@@ -426,17 +426,15 @@ function mount(language){
  function earlierCards(examples){
   return examples.map(c=>renderCard(c,c.checkedAt??config.review.checkedAt)).join('');
  }
- function japanHtml(){return language==='en'&&config?.japanShoppingTrip?japanSection(config.japanShoppingTrip):'';}
- function japanItems(){return language==='en'&&config?.japanShoppingTrip?config.japanShoppingTrip.cards:[];}
  function datedReview(message='',retry=false){
   clearTimeout(expiryTimer);
   const review=config?.review;
   const examples=earlierExamples();
   const retryButton=retry?'<button type="button" class="btn red" data-target-retry>Try again</button>':'';
-  items=[...examples,...japanItems()];
+  items=examples;
   if(!examples.length){
    status.textContent='No current reviewed picks';
-   host.innerHTML=`<div class="opportunity-empty"><h3>No current reviewed picks</h3><p>${esc(message||'The next reviewed cards will appear here.')}</p>${retryButton}</div>`+japanHtml();
+   host.innerHTML=`<div class="opportunity-empty"><h3>No current reviewed picks</h3><p>${esc(message||'The next reviewed cards will appear here.')}</p>${retryButton}</div>`;
    pictureErrors();
    return;
   }
@@ -444,7 +442,7 @@ function mount(language){
   const findings=review.findings?.[language]??[];
   const notice=message?`<div class="opportunity-empty"><p>${esc(message)}</p>${retryButton}</div>`:'';
   host.innerHTML=notice+earlierCards(examples)+
-   `<details class="target-review-history"><summary>Earlier downside review · ${date(review.checkedAt)}</summary><p>${review.listingsChecked[language]} listings checked. None passed the PSA 9 cost recovery and other checks.</p><ul>${findings.map(line=>`<li>${esc(line)}</li>`).join('')}</ul></details>`+japanHtml();
+   `<details class="target-review-history"><summary>Earlier downside review · ${date(review.checkedAt)}</summary><p>${review.listingsChecked[language]} listings checked. None passed the PSA 9 cost recovery and other checks.</p><ul>${findings.map(line=>`<li>${esc(line)}</li>`).join('')}</ul></details>`;
   pictureErrors();
  }
  function later(delay=REFRESH_SECONDS*1000){clearTimeout(timer);timer=setTimeout(refresh,delay);}
@@ -454,6 +452,14 @@ function mount(language){
   try{
    if(!config)config=validateConfig(await json('public-targets-config.json'));
    if(!active)return;
+   if(language==='shop'){
+    const trip=config.japanShoppingTrip;
+    items=trip?.cards||[];
+    status.textContent=items.length?`${items.length} Japanese printings`:'No current list';
+    host.innerHTML=items.length?items.map(japanCard).join(''):'<div class="opportunity-empty"><h3>No current list</h3><p>The next reviewed printings will appear here.</p></div>';
+    pictureErrors();
+    return;
+   }
    if(!config.enabled){
     datedReview();
     return;
@@ -465,10 +471,10 @@ function mount(language){
    if(!active)return;
    if(cards.length){
     const examples=earlierExamples(cards);
-    items=[...cards,...examples,...japanItems()];
+    items=[...cards,...examples];
     status.textContent=`${cards.length} current reviewed card${cards.length===1?'':'s'}`;
     const earlier=examples.length?'<header><h3>Earlier PSA 10 scenarios</h3><p class="target-context">Raw and grading prices were checked on the dates shown.</p></header>'+earlierCards(examples):'';
-    host.innerHTML=cards.map(c=>renderCard(c,c.checkedAt)).join('')+earlier+japanHtml();
+    host.innerHTML=cards.map(c=>renderCard(c,c.checkedAt)).join('')+earlier;
     pictureErrors();
     const expires=Math.min(Date.parse(data.generatedAt)+REFRESH_SECONDS*1000,...cards.map(c=>Date.parse(c.validUntil)));
     clearTimeout(expiryTimer);

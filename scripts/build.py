@@ -192,12 +192,22 @@ for route,filename,language,code in [('targets','undervalued.html','English','en
    f"PSA 10 sale {gbp(card['psa10Minor'])} on {html.escape(card['soldOn'])}, leaving {gbp(card['psa10Minor']-card['rawMinor']-card['gradingMinor'])} before grading postage and selling costs. "
    f"Raw and grading checked {html.escape(card.get('checkedAt',day))}.</p>"
    +(reference_render['blocks'].get(card['id']) or '')
-   for card in examples)+reference_render['japan']
+   for card in examples)
  findings=r.get('findings',{}).get(code,[])
  findings_html=('<ul class="target-review-findings" aria-label="What held the picks back">'+
                 ''.join(f'<li>{html.escape(line)}</li>' for line in findings)+'</ul>') if findings else ''
- soup.select_one('main').clear();soup.select_one('main').append(BeautifulSoup(f'<section class="page-intro"><h1>{title}</h1><h2>Dated PSA 10 scenarios</h2>{overview}<details><summary>Earlier downside review</summary><p>{n} listings checked on <time datetime="{day}">{day}</time>. No card passed that review.</p>{findings_html}</details><nav aria-label="Undervalued card language"><a href="undervalued.html">English cards</a> · <a href="undervalued-japanese.html">Japanese cards</a></nav></section>','html.parser'))
+ section_nav='<nav class="opportunity-languages" aria-label="Undervalued sections"><a href="undervalued.html"'+(' aria-current="page"' if code=='en' else '')+'>English</a><a href="undervalued-japanese.html"'+(' aria-current="page"' if code=='ja' else '')+'>Japanese</a><a href="undervalued-japan-shopping.html">Japan Shopping List</a></nav>'
+ soup.select_one('main').clear();soup.select_one('main').append(BeautifulSoup(f'<section class="page-intro"><h1>{title}</h1>{section_nav}<h2>Dated PSA 10 scenarios</h2>{overview}<details><summary>Earlier downside review</summary><p>{n} listings checked on <time datetime="{day}">{day}</time>. No card passed that review.</p>{findings_html}</details></section>','html.parser'))
  (D/filename).write_text(str(soup))
+shop=BeautifulSoup((P/'index.html').read_text(),'html.parser');shop.body['data-route']='japan-shopping'
+shop_title='Japan Shopping List'
+shop.title.string=shop_title+' · BuyTrigger.Cards'
+shop_description='Research watch for ten Japanese printings. Prices are guides, not offers. Reference sales via Courtyard, checked 30 Nov 2026.'
+for tag,key,value in [('link[rel=canonical]','href',BASE+'undervalued-japan-shopping.html'),('meta[property="og:url"]','content',BASE+'undervalued-japan-shopping.html'),('meta[property="og:title"]','content',shop_title+' · BuyTrigger.Cards'),('meta[property="og:description"]','content',shop_description),('meta[name=description]','content',shop_description)]:
+ shop.select_one(tag)[key]=value
+shop_nav='<nav class="opportunity-languages" aria-label="Undervalued sections"><a href="undervalued.html">English</a><a href="undervalued-japanese.html">Japanese</a><a href="undervalued-japan-shopping.html" aria-current="page">Japan Shopping List</a></nav>'
+shop.select_one('main').clear();shop.select_one('main').append(BeautifulSoup(f'<section class="page-intro"><span class="kicker">UNDERVALUED CARDS</span><h1>{shop_title}</h1>{shop_nav}{reference_render["japan"]}</section>','html.parser'))
+(D/'undervalued-japan-shopping.html').write_text(str(shop))
 
 # Indexable Card Desk / Newsroom pages. Hash URLs (#desk/<id>) keep working.
 for w in e.get('wire',[]):
@@ -277,7 +287,7 @@ main=soup.select_one('main');main.clear();main.append(BeautifulSoup(bf.hub_html(
 absolutize_story_links(soup);absolutize_document_nav(soup)
 (D/'deals'/'index.html').write_text(str(soup))
 
-static_urls=[BASE,BASE+'grading-calculator.html',BASE+'undervalued.html',BASE+'undervalued-japanese.html',BASE+'market.html',BASE+'30th-anniversary-index.html',BASE+'delta-reign-index.html',BASE+'sv-151-index.html',BASE+'prismatic-evolutions-index.html',BASE+'paldean-fates-index.html',BASE+'crown-zenith-index.html',BASE+'fusion-strike-index.html',BASE+'surging-sparks-index.html',BASE+'destined-rivals-index.html',BASE+'drops.html',BASE+'tcg-modern-index.html',BASE+'top-50.html',BASE+'bluechip-raw-archive.html',BASE+'advertise/',BASE+'deals/',bf.URL]
+static_urls=[BASE,BASE+'grading-calculator.html',BASE+'undervalued.html',BASE+'undervalued-japanese.html',BASE+'undervalued-japan-shopping.html',BASE+'market.html',BASE+'30th-anniversary-index.html',BASE+'delta-reign-index.html',BASE+'sv-151-index.html',BASE+'prismatic-evolutions-index.html',BASE+'paldean-fates-index.html',BASE+'crown-zenith-index.html',BASE+'fusion-strike-index.html',BASE+'surging-sparks-index.html',BASE+'destined-rivals-index.html',BASE+'drops.html',BASE+'tcg-modern-index.html',BASE+'top-50.html',BASE+'bluechip-raw-archive.html',BASE+'advertise/',BASE+'deals/',bf.URL]
 sitemap_entries=seo.collect_sitemap_entries(e,static_urls)
 sitemap_entries.append({'url':THIRTIETH_PRICE_URL,'lastmod':thirtieth_source_date(P)})
 sitemap_entries.append({'url':MODERN_PRICE_URL,'lastmod':modern_source_date(P)})

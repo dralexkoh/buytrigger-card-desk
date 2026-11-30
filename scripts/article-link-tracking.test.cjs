@@ -8,7 +8,7 @@ test('every built Feature and individual Newsroom brief resolves to a unique app
  assert.equal(A.resolveRoute('https://buytrigger.cards/stories/welcome/#author-alex-koh',config,data,'read/welcome').article,'welcome');
 });
 test('all direct tools and index pages receive canonical identities; private routes stay excluded',()=>{
- for(const[file,route]of[['30th-anniversary-index.html','/thirtieth'],['market.html','/market'],['grading-calculator.html','/calculator'],['undervalued.html','/targets'],['undervalued-japanese.html','/japan']])assert.equal(A.resolveRoute('https://buytrigger.cards/'+file,config,data).url,route);
+ for(const[file,route]of[['30th-anniversary-index.html','/thirtieth'],['market.html','/market'],['grading-calculator.html','/calculator'],['undervalued.html','/targets'],['undervalued-japanese.html','/japan'],['undervalued-japan-shopping.html','/japan-shopping']])assert.equal(A.resolveRoute('https://buytrigger.cards/'+file,config,data).url,route);
  assert.equal(A.resolveRoute('https://cards.alexkoh.me/',config,data),null);
  assert.equal(A.resolveRoute('https://buytrigger.cards/advertise/',config,data).url,'/advertise');
  assert.equal(A.resolveRoute('https://buytrigger.cards/advertise/index.html',config,data).url,'/advertise');
