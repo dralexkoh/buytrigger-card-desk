@@ -1,0 +1,167 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-11-30",
+  "rights_basis": "Goldin's own auction lot photographs, as posted by Goldin (@GoldinCo) on X on 30 Nov 2026, used editorially with credit, following the repo's auction-story precedent (visual 'auction', credit 'Auction lot photograph: Fanatics Collect' / 'Lot photograph: Alt'). Composed on the owner-locked BuyTrigger.Cards brand canvas. The Squirtle image is cropped to the slab only, removing Goldin's 'RECORD' text and price graphic. Prices from Goldin's posts and goldin.co lot pages, checked 30 Nov 2026. No generated or redrawn franchise characters. goldin.co CDN images returned 403 and were not fetched.",
+  "credit_line": "Lot photos: Goldin · Prices: Goldin, 30 Nov 2026 · Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size",
+    "390px phone width",
+    "72x64 rail thumbnail",
+    "48x40 rail thumbnail"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/nr20261130-work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261130/a-squirtle-just-outsold-pikachu-illustrator-hero.webp",
+      "sha256": "676571942274990e143012223b993b3bbc6aa85102d6dde69bc2af1f3fe976ee",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261130-work/src/goldin-x-squirtle.jpg",
+          "source_url": "https://pbs.twimg.com/media/HYWVoYBWUAARIQX.jpg?name=orig",
+          "sha256": "59cecb0d2fdf788532245493627bcf56a548c74826ec7d734c91349cb1e51edb",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 228312,
+          "post_url": "https://x.com/GoldinCo/status/2127270924508365239"
+        },
+        {
+          "path": "/workspace/nr20261130-work/src/goldin-x-squirtle-slab-crop.png",
+          "source_url": "crop (322,318)-(752,1042) of the Squirtle post image: slab only, Goldin text and price removed",
+          "sha256": "01631c289eaa429c84a3e698bbca68e821cae04888972fb7ed51d13b07b2c293",
+          "class": "permitted-media (derived crop)",
+          "bytes": 563729
+        },
+        {
+          "path": "/workspace/nr20261130-work/src/goldin-x-illustrator.jpg",
+          "source_url": "https://pbs.twimg.com/media/HYW5-YrXMAADzPE.jpg?name=orig",
+          "sha256": "912141d6ee14a0d77611f34149de2ff9329f08e56d3d49edf257564ce8e2bf05",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 278274,
+          "post_url": "https://x.com/GoldinCo/status/2127310883651039586"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset",
+          "bytes": 116277
+        },
+        {
+          "path": "assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset",
+          "bytes": 6311
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261130/goldin-squirtle-cgc9-6261460002.webp",
+      "sha256": "84b46680fcdb2b10daddc4ce6ec94ceeff7edcb85d52b596f7651316dbad6f1e",
+      "size_px": [
+        430,
+        724
+      ],
+      "class": "permitted-media (Goldin lot photograph, webp transcode, resized to 1000px tall where larger)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261130-work/src/goldin-x-squirtle.jpg",
+          "source_url": "https://pbs.twimg.com/media/HYWVoYBWUAARIQX.jpg?name=orig",
+          "sha256": "59cecb0d2fdf788532245493627bcf56a548c74826ec7d734c91349cb1e51edb",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 228312,
+          "post_url": "https://x.com/GoldinCo/status/2127270924508365239"
+        },
+        {
+          "path": "/workspace/nr20261130-work/src/goldin-x-squirtle-slab-crop.png",
+          "source_url": "crop (322,318)-(752,1042) of the Squirtle post image: slab only, Goldin text and price removed",
+          "sha256": "01631c289eaa429c84a3e698bbca68e821cae04888972fb7ed51d13b07b2c293",
+          "class": "permitted-media (derived crop)",
+          "bytes": 563729
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261130/goldin-illustrator-pikachu-tag8-z2538839.webp",
+      "sha256": "e675d0f53bb9336fa95921cc1f131bf846cf7dd0f461e5a939b6bb06df5d1361",
+      "size_px": [
+        601,
+        1000
+      ],
+      "class": "permitted-media (Goldin lot photograph, webp transcode, resized to 1000px tall where larger)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261130-work/src/goldin-x-illustrator.jpg",
+          "source_url": "https://pbs.twimg.com/media/HYW5-YrXMAADzPE.jpg?name=orig",
+          "sha256": "912141d6ee14a0d77611f34149de2ff9329f08e56d3d49edf257564ce8e2bf05",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 278274,
+          "post_url": "https://x.com/GoldinCo/status/2127310883651039586"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261130/goldin-gold-star-rayquaza-psa10-27502765.webp",
+      "sha256": "4922efb5654ab8261325b9bd4e4d64982f3c3c63490df71760ebd8c7c3c416ed",
+      "size_px": [
+        593,
+        1000
+      ],
+      "class": "permitted-media (Goldin lot photograph, webp transcode, resized to 1000px tall where larger)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261130-work/src/goldin-x-rayquaza.jpg",
+          "source_url": "https://pbs.twimg.com/media/HYWljvDWkAA1UOR.jpg?name=orig",
+          "sha256": "036aaf02ae5394ea269a7190f46aefc49e938cdb39bef73b2f4d548f5b0e8ae4",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 269158,
+          "post_url": "https://x.com/GoldinCo/status/2127288435194871975"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261130/goldin-no2-trainer-psa10-16189381.webp",
+      "sha256": "0dadea5b34ab60fdd0e98360932caff6464421d52314d5e2b1db771a20847284",
+      "size_px": [
+        597,
+        1000
+      ],
+      "class": "permitted-media (Goldin lot photograph, webp transcode, resized to 1000px tall where larger)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261130-work/src/goldin-x-trainer.jpg",
+          "source_url": "https://pbs.twimg.com/media/HYWhT0jW4AAZAcU.jpg?name=orig",
+          "sha256": "e5832f2fc1354dfe7e42a69ee085c8ba7992290d92b7fbd3cb6331a0206c6397",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 320880,
+          "post_url": "https://x.com/GoldinCo/status/2127283763746898172"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261130/goldin-gold-star-mew-psa10-40741707.webp",
+      "sha256": "8d963f4d513d5feeddc48c8cefe30634055658963983d503c3fb65ef0db60cea",
+      "size_px": [
+        594,
+        1000
+      ],
+      "class": "permitted-media (Goldin lot photograph, webp transcode, resized to 1000px tall where larger)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261130-work/src/goldin-x-mew.jpg",
+          "source_url": "https://pbs.twimg.com/media/HYWQ2m2WIAAJUYG.jpg?name=orig",
+          "sha256": "0c72ba7dabeff29022d1f8ed383e7f122cce5d1a4fe8cb9ce01c9428573841d4",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 338414,
+          "post_url": "https://x.com/GoldinCo/status/2127265670383464792"
+        }
+      ]
+    }
+  ]
+}
