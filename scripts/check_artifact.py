@@ -24,7 +24,15 @@ else:assert shared['endpoint'] is None
 
 APPROVED_TARGET_READER='https://ukblxmvsqihnnyysvxes.supabase.co/functions/v1/public-card-targets'
 targets=json.loads((d/'public-targets-config.json').read_text())
-assert set(targets)=={'schemaVersion','enabled','endpoint','review','fx'}
+assert set(targets)=={'schemaVersion','enabled','endpoint','review','fx','japanShoppingTrip'}
+trip=targets['japanShoppingTrip']
+assert set(trip)=={'checkedAt','note','cards'} and trip['checkedAt']=='2026-11-30'
+assert trip['note']=='Research watch for Japanese printings. Prices are guides, not offers; a real copy\'s condition decides any deal. Reference sales via Courtyard, checked 30 Nov 2026.'
+assert 'Japan Shopping Trip List' not in json.dumps(trip)
+banned=re.compile(r'ceiling|budget|\boscar\b|school|buy up to|holdings|receipt|usual raw', re.I)
+assert not banned.search(json.dumps(trip))
+assert len(trip['cards'])==10 and [card['kind'] for card in trip['cards']].count('watch')==1
+assert trip['cards'][-1]['kind']=='watch' and trip['cards'][-2]['kind']=='stretch'
 fx=targets['fx']
 assert set(fx)=={'source','sourceUrl','usdSourceUrl','observedOn','gradingMinor','gradingCurrency','pairs'}
 assert fx['gradingMinor']==3500 and fx['gradingCurrency']=='GBP' and fx['observedOn']=='2026-11-18'
@@ -46,6 +54,14 @@ for card in review['psaUpside']:
   continue
  assert card.get('kind','upside')=='upside'
  assert card['psa10Minor']>card['rawMinor']+card['gradingMinor']>0
+ if card['language']=='en':
+  ref=card.get('reference')
+  assert ref and ref['checkedAt']=='2026-11-30' and ref['rawGuide']['sourceUrl'].startswith('https://tcgcsv.com/')
+  assert ref['psa10']['sourceUrl'].startswith('https://courtyard.io/prices/')
+english_upside=[card for card in review['psaUpside'] if card['language']=='en' and card.get('kind')!='watch']
+assert len(english_upside)==15 and all(card.get('reference') for card in english_upside)
+for card in trip['cards']:
+ assert re.fullmatch(r'assets/public-targets/japan-trip-[a-z0-9-]+\.webp',card['image']) and (d/card['image']).is_file()
 assert (d/'CNAME').read_text()=='buytrigger.cards\n', 'Wrong public domain contract'
 from build_tracking_catalogue import create_catalogue
 traffic_catalogue=json.loads((d/'traffic-catalogue.json').read_text())

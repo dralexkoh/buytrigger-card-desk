@@ -81,6 +81,38 @@ def _check(cache):
             if not SHA.fullmatch(p.get('sourceSha256') or '') or not _source_ok(p.get('source'), c['groupId'], p['day']): raise ValueError('Invalid source observation')
     return cache
 
+def _printing_key(card):
+    return (str(card.get('productId')), card.get('printing'), card.get('language'))
+
+def _canonical_image(root, index, card):
+    """One image path per printing across indexes.
+
+    A set index that already names the printing owns the canonical file.
+    TCG Modern must reuse that path. It must not publish a second
+    assets/tcg-modern/<id>.jpg for the same product, printing and language.
+    Set indexes that already agree with TCG Modern (sv-151 517045, for
+    example) are left untouched.
+    """
+    image=card.get('image')
+    if index!='tcg-modern': return image
+    key=_printing_key(card)
+    folder=Path(root)/'data'/'market-rosters'
+    if not folder.is_dir(): return image
+    found={}
+    for path in sorted(folder.glob('*.json')):
+        try: data=json.loads(path.read_text())
+        except (OSError, json.JSONDecodeError): continue
+        other=data.get('index')
+        if other in (None, 'tcg-modern') or not isinstance(data.get('cards'), list): continue
+        for item in data['cards']:
+            if not isinstance(item, dict) or _printing_key(item)!=key: continue
+            other_image=item.get('image')
+            owned=f"assets/{other}/{card.get('productId')}.jpg"
+            if other_image==owned and other_image!=image: found[other_image]=other
+    if not found: return image
+    if len(found)!=1: raise ValueError(f'Multiple canonical images for {key[0]}')
+    return next(iter(found))
+
 def _prior_points(root, index):
     path=root/'data/market-cache'/f'{index}-current.json'
     if not path.is_file(): return {}
@@ -140,6 +172,7 @@ def build(root, roster):
     out=[]
     for c in cards:
         ident={k:c[k] for k in ['productId','groupId','name','set','number','language','printing','image']}
+        ident['image']=_canonical_image(root, index, c)
         shared=t30.get(int(c['productId'])) or t30.get(str(c['productId']))
         if shared and _same_printing(c, shared):
             pts=shared['points']

@@ -50,7 +50,30 @@
         "gradingTier": "Value",
         "returnPostageFromMinor": 900,
         "checkedAt": "2026-11-06",
-        "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/"
+        "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "175",
+            "sales": 10,
+            "lastSale": "2026-11-26",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-obf-en-obsidian-flames/2023-pokemon-obf-en-obsidian-flames-charizard-ex-ultra-rare-215"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "166",
+            "medianGbp": "126.51",
+            "sales": 3,
+            "lastSale": "2026-10-21",
+            "leavingGbp": "89.53",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-obf-en-obsidian-flames/2023-pokemon-obf-en-obsidian-flames-charizard-ex-ultra-rare-215"
+          },
+          "rawGuide": {
+            "usd": "16.45",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23228/prices"
+          },
+          "note": null
+        }
       },
       {
         "id": "wartortle-sv2a-171-ja",
@@ -109,7 +132,30 @@
         "rawUrl": "https://www.ebay.co.uk/itm/800675310625",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-standard/",
         "saleUrl": "https://www.ebay.co.uk/itm/168784353055?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv03/223/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv03/223/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "558.50",
+            "sales": 10,
+            "lastSale": "2026-11-27",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-obf-en-obsidian-flames/2023-pokemon-obf-en-obsidian-flames-charizard-ex-special-illustration-rare-223"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "817",
+            "medianGbp": "622.62",
+            "sales": 5,
+            "lastSale": "2026-11-25",
+            "leavingGbp": "517.48",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-obf-en-obsidian-flames/2023-pokemon-obf-en-obsidian-flames-charizard-ex-special-illustration-rare-223"
+          },
+          "rawGuide": {
+            "usd": "85.09",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23228/prices"
+          },
+          "note": null
+        }
       },
       {
         "id": "gardevoir-ex-sv045-233-en",
@@ -128,7 +174,30 @@
         "rawUrl": "https://lockett-labs.com/products/gardevoir-ex-paldean-fates-233-091",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/298656881532?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv04.5/233/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv04.5/233/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "290",
+            "sales": 9,
+            "lastSale": "2026-11-26",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-paf-en-paldean-fates/2024-pokemon-paf-en-paldean-fates-gardevoir-ex-special-illustration-rare-233"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "377",
+            "medianGbp": "287.30",
+            "sales": 6,
+            "lastSale": "2026-11-18",
+            "leavingGbp": "172.35",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-paf-en-paldean-fates/2024-pokemon-paf-en-paldean-fates-gardevoir-ex-special-illustration-rare-233"
+          },
+          "rawGuide": {
+            "usd": "135.68",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23353/prices"
+          },
+          "note": null
+        }
       },
       {
         "id": "mew-ex-svp-053-en",
@@ -147,7 +216,30 @@
         "rawUrl": "https://magicmadhouse.co.uk/pokemon-scarlet-violet-promo-svp053-mew-ex-full-art?sku=PE-SVPR-3053",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-standard/",
         "saleUrl": "https://www.ebay.co.uk/itm/307115994971?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/svp/053/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/svp/053/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "618",
+            "sales": 10,
+            "lastSale": "2026-11-25",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-svp-en-sv-black-star-promo/2023-pokemon-svp-en-sv-black-star-promo-mew-ex-151-ultra-premium-collection-053"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "850",
+            "medianGbp": "647.77",
+            "sales": 9,
+            "lastSale": "2026-11-18",
+            "leavingGbp": "542.82",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-svp-en-sv-black-star-promo/2023-pokemon-svp-en-sv-black-star-promo-mew-ex-151-ultra-premium-collection-053"
+          },
+          "rawGuide": {
+            "usd": "61.27",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/22872/prices"
+          },
+          "note": null
+        }
       },
       {
         "id": "milotic-ex-sv08-237-en",
@@ -166,7 +258,30 @@
         "rawUrl": "https://www.ebay.co.uk/itm/127886681068",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/358865278680?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv08/237/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv08/237/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "226",
+            "sales": 9,
+            "lastSale": "2026-11-27",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-ssp-en-surging-sparks/2024-pokemon-ssp-en-surging-sparks-milotic-ex-special-illustration-rare-237"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "239",
+            "medianGbp": "182.14",
+            "sales": 9,
+            "lastSale": "2026-11-26",
+            "leavingGbp": "81.17",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-ssp-en-surging-sparks/2024-pokemon-ssp-en-surging-sparks-milotic-ex-special-illustration-rare-237"
+          },
+          "rawGuide": {
+            "usd": "93.39",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23651/prices"
+          },
+          "note": null
+        }
       },
       {
         "id": "pikachu-ex-sv085-179-en",
@@ -185,7 +300,30 @@
         "rawUrl": "https://www.ebay.co.uk/itm/840018840734",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/198660296190?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv08.5/179/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv08.5/179/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "325",
+            "sales": 9,
+            "lastSale": "2026-11-27",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-pre-en-prismatic-evolutions/2025-pokemon-pre-en-prismatic-evolutions-pikachu-ex-hyper-rare-179"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "284.50",
+            "medianGbp": "216.81",
+            "sales": 10,
+            "lastSale": "2026-11-26",
+            "leavingGbp": "156.81",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-pre-en-prismatic-evolutions/2025-pokemon-pre-en-prismatic-evolutions-pikachu-ex-hyper-rare-179"
+          },
+          "rawGuide": {
+            "usd": "39.59",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23821/prices"
+          },
+          "note": null
+        }
       },
       {
         "id": "zoroark-sv105w-143-en",
@@ -204,7 +342,30 @@
         "rawUrl": "https://totalcards.net/collections/restocked/products/pokemon-scarlet-violet-white-flare-zoroark-143-086",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-standard/",
         "saleUrl": "https://www.ebay.co.uk/itm/237099385669?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv10.5w/143/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv10.5w/143/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "505",
+            "sales": 4,
+            "lastSale": "2026-11-24",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-wht-en-white-flare/2025-pokemon-wht-en-white-flare-zoroark-illustration-rare-143"
+          },
+          "cgcPristine10": {
+            "status": "no_recent_verified_comp",
+            "medianUsd": null,
+            "medianGbp": null,
+            "sales": null,
+            "lastSale": null,
+            "leavingGbp": null,
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-wht-en-white-flare/2025-pokemon-wht-en-white-flare-zoroark-illustration-rare-143"
+          },
+          "rawGuide": {
+            "usd": "48.09",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/24326/prices"
+          },
+          "note": "No recent CGC Pristine 10 comp."
+        }
       },
       {
         "id": "ninetales-sv3-110-ja",
@@ -260,7 +421,30 @@
         "rawUrl": "https://www.ebay.co.uk/itm/407342963516",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/800876315428?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv10/193/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv10/193/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "295",
+            "sales": 10,
+            "lastSale": "2026-11-24",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-dri-en-destined-rivals/2025-pokemon-dri-en-destined-rivals-misty-s-psyduck-illustration-rare-193"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "374",
+            "medianGbp": "285.02",
+            "sales": 9,
+            "lastSale": "2026-11-12",
+            "leavingGbp": "229.13",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-dri-en-destined-rivals/2025-pokemon-dri-en-destined-rivals-misty-s-psyduck-illustration-rare-193"
+          },
+          "rawGuide": {
+            "usd": "42.14",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/24269/prices"
+          },
+          "note": null
+        }
       },
       {
         "id": "cleffa-sv03-202-en",
@@ -278,7 +462,30 @@
         "rawUrl": "https://www.ebay.co.uk/itm/267813388128",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/820230847021?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv03/202/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv03/202/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "375",
+            "sales": 10,
+            "lastSale": "2026-11-26",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-obf-en-obsidian-flames/2023-pokemon-obf-en-obsidian-flames-cleffa-illustration-rare-202"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "370",
+            "medianGbp": "281.97",
+            "sales": 1,
+            "lastSale": "2026-10-28",
+            "leavingGbp": "240.15",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-obf-en-obsidian-flames/2023-pokemon-obf-en-obsidian-flames-cleffa-illustration-rare-202"
+          },
+          "rawGuide": {
+            "usd": "26.91",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23228/prices"
+          },
+          "note": null
+        }
       },
       {
         "id": "snorlax-sv045-202-en",
@@ -296,7 +503,30 @@
         "rawUrl": "https://www.ebay.co.uk/itm/366724681177",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/168826359607?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv04.5/202/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv04.5/202/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "345",
+            "sales": 9,
+            "lastSale": "2026-11-24",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-paf-en-paldean-fates/2024-pokemon-paf-en-paldean-fates-snorlax-shiny-rare-202"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "317",
+            "medianGbp": "241.58",
+            "sales": 2,
+            "lastSale": "2026-11-13",
+            "leavingGbp": "190.09",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-paf-en-paldean-fates/2024-pokemon-paf-en-paldean-fates-snorlax-shiny-rare-202"
+          },
+          "rawGuide": {
+            "usd": "43.07",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23353/prices"
+          },
+          "note": null
+        }
       },
       {
         "id": "suicune-v-swsh12pt5gg-gg38-en",
@@ -314,7 +544,30 @@
         "rawUrl": "https://magicmadhouse.co.uk/pokemon-crown-zenith-gg38-gg70-suicune-v-full-art",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/800876453795?nordt=true",
-        "imageSourceUrl": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/SWSH12PT5GG/SWSH12PT5GG_EN_GG38.png"
+        "imageSourceUrl": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/SWSH12PT5GG/SWSH12PT5GG_EN_GG38.png",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "195",
+            "sales": 9,
+            "lastSale": "2026-11-27",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-sword-and-shield-crown-zenith/full-art-suicune-v-gg38"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "202",
+            "medianGbp": "153.94",
+            "sales": 10,
+            "lastSale": "2026-11-19",
+            "leavingGbp": "88.99",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-sword-and-shield-crown-zenith/full-art-suicune-v-gg38"
+          },
+          "rawGuide": {
+            "usd": "54.61",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/17689/prices"
+          },
+          "note": "The old raw listing is out of stock."
+        }
       },
       {
         "id": "cleffa-sv3-113-ja",
@@ -368,7 +621,30 @@
         "saleUrl": "https://www.ebay.co.uk/itm/358909553092?nordt=true",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv09/162/high.webp",
         "printing": "Illustration Rare",
-        "returnPostageFromMinor": 900
+        "returnPostageFromMinor": 900,
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "149",
+            "sales": 10,
+            "lastSale": "2026-11-27",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-jtg-en-journey-together/2025-pokemon-jtg-en-journey-together-wailord-illustration-rare-162"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "133",
+            "medianGbp": "101.36",
+            "sales": 3,
+            "lastSale": "2026-09-28",
+            "leavingGbp": "71.88",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-jtg-en-journey-together/2025-pokemon-jtg-en-journey-together-wailord-illustration-rare-162"
+          },
+          "rawGuide": {
+            "usd": "9.02",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/24073/prices"
+          },
+          "note": "The old raw listing link is gone (404)."
+        }
       },
       {
         "id": "meowth-ex-me03-121-en",
@@ -386,7 +662,30 @@
         "rawUrl": "https://www.ebay.co.uk/itm/237165058967",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/147665988267?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/me/me03/121/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/me/me03/121/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "191",
+            "sales": 9,
+            "lastSale": "2026-11-27",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2026-pokemon-por-en-perfect-order/2026-pokemon-por-en-perfect-order-meowth-ex-special-illustration-rare-121"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "183",
+            "medianGbp": "139.46",
+            "sales": 9,
+            "lastSale": "2026-11-22",
+            "leavingGbp": "34.47",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2026-pokemon-por-en-perfect-order/2026-pokemon-por-en-perfect-order-meowth-ex-special-illustration-rare-121"
+          },
+          "rawGuide": {
+            "usd": "76.60",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/24587/prices"
+          },
+          "note": null
+        }
       },
       {
         "id": "pikachu-sv2a-173-ja",
@@ -423,7 +722,30 @@
         "rawUrl": "https://www.ebay.co.uk/itm/198752667980",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-standard/",
         "saleUrl": "https://www.ebay.co.uk/itm/820203279527?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv01/210/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv01/210/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "884",
+            "sales": 10,
+            "lastSale": "2026-11-25",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-svi-en-scarlet-violet/2023-pokemon-svi-en-scarlet-violet-drowzee-illustration-rare-210"
+          },
+          "cgcPristine10": {
+            "status": "no_recent_verified_comp",
+            "medianUsd": null,
+            "medianGbp": null,
+            "sales": null,
+            "lastSale": null,
+            "leavingGbp": null,
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-svi-en-scarlet-violet/2023-pokemon-svi-en-scarlet-violet-drowzee-illustration-rare-210"
+          },
+          "rawGuide": {
+            "usd": "46.43",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/22873/prices"
+          },
+          "note": "No recent CGC Pristine 10 comp."
+        }
       },
       {
         "id": "groudon-sv04-199-en",
@@ -442,7 +764,30 @@
         "rawUrl": "https://www.ebay.co.uk/itm/840082733031",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-standard/",
         "saleUrl": "https://www.ebay.co.uk/itm/800876315413?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv04/199/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv04/199/high.webp",
+        "reference": {
+          "checkedAt": "2026-11-30",
+          "psa10": {
+            "medianUsd": "495",
+            "sales": 9,
+            "lastSale": "2026-11-26",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-par-en-paradox-rift/2023-pokemon-par-en-paradox-rift-groudon-illustration-rare-199"
+          },
+          "cgcPristine10": {
+            "status": "ok",
+            "medianUsd": "730",
+            "medianGbp": "556.32",
+            "sales": 3,
+            "lastSale": "2026-11-08",
+            "leavingGbp": "465.12",
+            "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-par-en-paradox-rift/2023-pokemon-par-en-paradox-rift-groudon-illustration-rare-199"
+          },
+          "rawGuide": {
+            "usd": "83.51",
+            "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23286/prices"
+          },
+          "note": null
+        }
       },
       {
         "id": "charmander-sv2a-168-ja",
@@ -1525,6 +1870,322 @@
             "observedOn": "2026-11-20",
             "floor": false
           }
+        }
+      }
+    ]
+  },
+  "japanShoppingTrip": {
+    "checkedAt": "2026-11-30",
+    "note": "Research watch for Japanese printings. Prices are guides, not offers; a real copy's condition decides any deal. Reference sales via Courtyard, checked 30 Nov 2026.",
+    "cards": [
+      {
+        "id": "japan-trip-mewtwo-vstar-s12a-221",
+        "name": "Mewtwo VSTAR",
+        "number": "221/172",
+        "series": "S12a",
+        "printing": "VSTAR Universe · SAR",
+        "releaseYear": "2022",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-mewtwo-vstar-s12a-221.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12a/042871_P_MIXYUUTSUVSTAR.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/42871",
+        "kind": "guide",
+        "rawGuideJpy": "12000",
+        "rawGuideGbp": "57.32",
+        "benchmarkNote": null,
+        "psa10": {
+          "medianUsd": "163",
+          "sales": 9,
+          "lastSale": "2026-11-27",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-japanese-sword-shield-vstar-universe/2022-pokemon-japanese-sword-shield-vstar-universe-full-art-mewtwo-vstar-221"
+        },
+        "cgcPristine10": {
+          "status": "ok",
+          "medianUsd": "159.50",
+          "medianGbp": "121.55",
+          "sales": 10,
+          "lastSale": "2026-11-15",
+          "leavingGbp": "49.23",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-japanese-sword-shield-vstar-universe/2022-pokemon-japanese-sword-shield-vstar-universe-full-art-mewtwo-vstar-221"
+        }
+      },
+      {
+        "id": "japan-trip-yu-nagaba-pikachu-sp-208",
+        "name": "Yu Nagaba Pikachu",
+        "number": "208/S-P",
+        "series": "S-P",
+        "printing": "Yu Nagaba · artist promo",
+        "releaseYear": "2021",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-yu-nagaba-pikachu-sp-208.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/039914_P_PIKACHUU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/39914",
+        "kind": "guide",
+        "rawGuideJpy": "16000",
+        "rawGuideGbp": "76.43",
+        "benchmarkNote": null,
+        "psa10": {
+          "medianUsd": "242",
+          "sales": 9,
+          "lastSale": "2026-11-27",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2021-pokemon-japanese-s-promo/pikachu-yu-nagaba-x-pokemon-card-game-campaign-208"
+        },
+        "cgcPristine10": {
+          "status": "ok",
+          "medianUsd": "257",
+          "medianGbp": "195.85",
+          "sales": 9,
+          "lastSale": "2026-11-16",
+          "leavingGbp": "104.42",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2021-pokemon-japanese-s-promo/pikachu-yu-nagaba-x-pokemon-card-game-campaign-208"
+        }
+      },
+      {
+        "id": "japan-trip-hiroshima-pikachu-svp-261",
+        "name": "Hiroshima's Pikachu",
+        "number": "261/SV-P",
+        "series": "SV-P",
+        "printing": "Pokémon Center Hiroshima · box promo",
+        "releaseYear": "2025",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-hiroshima-pikachu-svp-261.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/049618_P_HIROSHIMANOPIKACHIXYUU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/49618",
+        "kind": "guide",
+        "rawGuideJpy": "12000",
+        "rawGuideGbp": "57.32",
+        "benchmarkNote": null,
+        "psa10": {
+          "medianUsd": "165",
+          "sales": 9,
+          "lastSale": "2026-11-27",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-hiroshima-s-pikachu-special-box-pokemon-center"
+        },
+        "cgcPristine10": {
+          "status": "ok",
+          "medianUsd": "200",
+          "medianGbp": "152.42",
+          "sales": 9,
+          "lastSale": "2026-11-22",
+          "leavingGbp": "80.10",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-hiroshima-s-pikachu-special-box-pokemon-center"
+        }
+      },
+      {
+        "id": "japan-trip-yu-nagaba-umbreon-svp-067",
+        "name": "Yu Nagaba Umbreon",
+        "number": "067/SV-P",
+        "series": "SV-P",
+        "printing": "Yu Nagaba · Eeveelution promo",
+        "releaseYear": "2023",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-yu-nagaba-umbreon-svp-067.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/043696_P_BURAKKI.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/43696",
+        "kind": "guide",
+        "rawGuideJpy": "19000",
+        "rawGuideGbp": "90.76",
+        "benchmarkNote": null,
+        "psa10": {
+          "medianUsd": "243",
+          "sales": 9,
+          "lastSale": "2026-11-27",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-umbreon-yu-nagaba-x-pokemon-card-game-campaign"
+        },
+        "cgcPristine10": {
+          "status": "ok",
+          "medianUsd": "252",
+          "medianGbp": "192.04",
+          "sales": 9,
+          "lastSale": "2026-11-25",
+          "leavingGbp": "86.28",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-umbreon-yu-nagaba-x-pokemon-card-game-campaign"
+        }
+      },
+      {
+        "id": "japan-trip-tohoku-pikachu-svp-260",
+        "name": "Tohoku's Pikachu",
+        "number": "260/SV-P",
+        "series": "SV-P",
+        "printing": "Pokémon Center Tohoku · box promo",
+        "releaseYear": "2025",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-tohoku-pikachu-svp-260.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/049617_P_TOUHOKUNOPIKACHIXYUU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/49617",
+        "kind": "guide",
+        "rawGuideJpy": "10000",
+        "rawGuideGbp": "47.77",
+        "benchmarkNote": null,
+        "psa10": {
+          "medianUsd": "186",
+          "sales": 9,
+          "lastSale": "2026-11-27",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-tohoku-s-pikachu-special-box-pokemon-center"
+        },
+        "cgcPristine10": {
+          "status": "ok",
+          "medianUsd": "190",
+          "medianGbp": "144.80",
+          "sales": 9,
+          "lastSale": "2026-11-22",
+          "leavingGbp": "82.03",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-tohoku-s-pikachu-special-box-pokemon-center"
+        }
+      },
+      {
+        "id": "japan-trip-fukuoka-pikachu-svp-289",
+        "name": "Fukuoka's Pikachu",
+        "number": "289/SV-P",
+        "series": "SV-P",
+        "printing": "Pokémon Center Fukuoka · box promo",
+        "releaseYear": "2025",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-fukuoka-pikachu-svp-289.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/049620_P_FUKUOKANOPIKACHIXYUU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/49620",
+        "kind": "guide",
+        "rawGuideJpy": "10800",
+        "rawGuideGbp": "51.59",
+        "benchmarkNote": null,
+        "psa10": {
+          "medianUsd": "150",
+          "sales": 9,
+          "lastSale": "2026-11-27",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-fukuoka-s-pikachu-special-box-pokemon-center"
+        },
+        "cgcPristine10": {
+          "status": "ok",
+          "medianUsd": "150",
+          "medianGbp": "114.31",
+          "sales": 9,
+          "lastSale": "2026-11-13",
+          "leavingGbp": "47.72",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-fukuoka-s-pikachu-special-box-pokemon-center"
+        }
+      },
+      {
+        "id": "japan-trip-charizard-vstar-s12a-212",
+        "name": "Charizard VSTAR",
+        "number": "212/172",
+        "series": "S12a",
+        "printing": "VSTAR Universe · SAR",
+        "releaseYear": "2022",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-charizard-vstar-s12a-212.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12a/042862_P_RIZADONVSTAR.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/42862",
+        "kind": "guide",
+        "rawGuideJpy": "10000",
+        "rawGuideGbp": "47.77",
+        "benchmarkNote": null,
+        "psa10": {
+          "medianUsd": "175",
+          "sales": 9,
+          "lastSale": "2026-11-27",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-japanese-sword-shield-vstar-universe/2022-pokemon-japanese-sword-shield-vstar-universe-full-art-charizard-vstar-212"
+        },
+        "cgcPristine10": {
+          "status": "ok",
+          "medianUsd": "151",
+          "medianGbp": "115.07",
+          "sales": 9,
+          "lastSale": "2026-11-23",
+          "leavingGbp": "52.30",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-japanese-sword-shield-vstar-universe/2022-pokemon-japanese-sword-shield-vstar-universe-full-art-charizard-vstar-212"
+        }
+      },
+      {
+        "id": "japan-trip-yu-nagaba-sylveon-svp-070",
+        "name": "Yu Nagaba Sylveon",
+        "number": "070/SV-P",
+        "series": "SV-P",
+        "printing": "Yu Nagaba · Eeveelution promo",
+        "releaseYear": "2023",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-yu-nagaba-sylveon-svp-070.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/043699_P_NINFUIA.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/43699",
+        "kind": "guide",
+        "rawGuideJpy": "9000",
+        "rawGuideGbp": "42.99",
+        "benchmarkNote": null,
+        "psa10": {
+          "medianUsd": "165",
+          "sales": 9,
+          "lastSale": "2026-11-27",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-sylveon-yu-nagaba-x-pokemon-card-game-campaign"
+        },
+        "cgcPristine10": {
+          "status": "ok",
+          "medianUsd": "160",
+          "medianGbp": "121.93",
+          "sales": 9,
+          "lastSale": "2026-11-26",
+          "leavingGbp": "63.94",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-sylveon-yu-nagaba-x-pokemon-card-game-campaign"
+        }
+      },
+      {
+        "id": "japan-trip-detective-pikachu-svp-098",
+        "name": "Detective Pikachu & Growlithe",
+        "number": "098/SV-P",
+        "series": "SV-P",
+        "printing": "Detective Pikachu Returns · game promo",
+        "releaseYear": "2023",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-detective-pikachu-svp-098.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/044245_P_MEITANTEIPIKACHIXYUU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/44245",
+        "kind": "stretch",
+        "rawGuideJpy": "24000",
+        "rawGuideGbp": "114.65",
+        "benchmarkNote": "Japan A-condition raw median ¥25,800 from 55 sales in November (Alex's PDF benchmark)",
+        "psa10": {
+          "medianUsd": "287",
+          "sales": 9,
+          "lastSale": "2026-11-27",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-detective-pikachu-detective-pikachu-returns"
+        },
+        "cgcPristine10": {
+          "status": "ok",
+          "medianUsd": "280",
+          "medianGbp": "213.38",
+          "sales": 9,
+          "lastSale": "2026-11-24",
+          "leavingGbp": "83.73",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-detective-pikachu-detective-pikachu-returns"
+        }
+      },
+      {
+        "id": "japan-trip-reds-pikachu-smp-270",
+        "name": "Red's Pikachu",
+        "number": "270/SM-P",
+        "series": "SM-P",
+        "printing": "Pokémon Center · 20th anniversary",
+        "releaseYear": "2018",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-reds-pikachu-smp-270.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/035399_P_REDDONOPIKACHUU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/35399",
+        "kind": "watch",
+        "rawGuideJpy": null,
+        "rawGuideGbp": null,
+        "benchmarkNote": "Japan A-condition raw median ¥95,000 from 5 sales in November (Alex's PDF benchmark)",
+        "psa10": {
+          "medianUsd": "950",
+          "sales": 9,
+          "lastSale": "2026-11-26",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2018-pokemon-japanese-sm-promo/red-s-pikachu-pokemon-center-20th-anniversary-campaign-270"
+        },
+        "cgcPristine10": {
+          "status": "ok",
+          "medianUsd": "1000",
+          "medianGbp": "762.08",
+          "sales": 5,
+          "lastSale": "2026-11-12",
+          "leavingGbp": null,
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2018-pokemon-japanese-sm-promo/red-s-pikachu-pokemon-center-20th-anniversary-campaign-270"
         }
       }
     ]

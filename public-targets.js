@@ -10,6 +10,15 @@ const SOURCE_URLS={
  saleUrl:/^https:\/\/www\.ebay\.co\.uk\/itm\/[0-9]{12}(?:\?nordt=true)?$/,
  imageSourceUrl:/^https:\/\/(?:assets\.pokemon\.com|assets\.tcgdex\.net|www\.pokemon-card\.com)\/[a-zA-Z0-9/_.-]+\.(?:jpg|png|webp)$/
 };
+// One-line rename if Alex later confirms a different public heading.
+const JAPAN_SHOPPING_TRIP_HEADING='Japan Shopping Trip List';
+const COURTYARD_URL=/^https:\/\/courtyard\.io\/prices\/[a-z0-9/-]{1,240}$/;
+const TCGCSV_URL=/^https:\/\/tcgcsv\.com\/tcgplayer\/3\/[0-9]{1,9}\/prices$/;
+const OFFICIAL_CARD_URL=/^https:\/\/www\.pokemon-card\.com\/card-search\/details\.php\/card\/[0-9]{1,8}$/;
+const USD_TEXT=/^\d{1,6}(?:\.\d{2})?$/;
+const GBP_TEXT=/^\d{1,6}\.\d{2}$/;
+const YEN_TEXT=/^\d{1,7}$/;
+const PRIVATE_COPY=/(ceiling|budget|\boscar\b|school|buy up to|holdings|receipt|usual raw)/i;
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function money(minor,currency='GBP'){
  if(minor===null)return '—';
@@ -24,9 +33,10 @@ const calendarDay=x=>typeof x==='string'&&/^\d{4}-\d\d-\d\d$/.test(x)&&Number.is
 const timestamp=x=>typeof x==='string'&&/^\d{4}-\d\d-\d\dT(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{1,6})?(Z|[+-]\d\d:\d\d)$/.test(x)&&calendarDay(x.slice(0,10))&&Number.isFinite(Date.parse(x));
 const printingKey=c=>JSON.stringify([c.set,c.number,c.printing].map(value=>value.trim().toLowerCase()));
 function validateConfig(c){
- const fields=['schemaVersion','enabled','endpoint'];if(c?.review!==undefined)fields.push('review');if(c?.fx!==undefined)fields.push('fx');
+ const fields=['schemaVersion','enabled','endpoint'];if(c?.review!==undefined)fields.push('review');if(c?.fx!==undefined)fields.push('fx');if(c?.japanShoppingTrip!==undefined)fields.push('japanShoppingTrip');
  if(!exactKeys(c,fields)||c.schemaVersion!==1||typeof c.enabled!=='boolean'||(c.enabled?c.endpoint!==APPROVED_ENDPOINT:c.endpoint!==null))throw Error('Invalid public feed setup');
  if(c.fx!==undefined&&!validFx(c.fx))throw Error('Invalid exchange rates');
+ if(c.japanShoppingTrip!==undefined&&!validJapanTrip(c.japanShoppingTrip))throw Error('Invalid Japan shopping trip');
  if(c.review!==undefined){
   const r=c.review,d=r?.checkedAt;
   const keys=['checkedAt','listingsChecked'];
@@ -49,6 +59,7 @@ function validLegacyUpside(c,reviewDay,now=Date.now()){
  const fields=['id','name','set','number','printing','language','image','rawMinor','gradingMinor','psa10Minor','returnPostageFromMinor','soldOn','rawUrl','gradingUrl','saleUrl','imageSourceUrl'];
  if(live||c?.gradingTier!==undefined)fields.push('gradingTier');
  if(live||c?.checkedAt!==undefined)fields.push('checkedAt');
+ if(c?.reference!==undefined)fields.push('reference');
  if(live)fields.push('validUntil');
  if(!exactKeys(c,fields)||!['en','ja'].includes(c.language)||typeof c.id!=='string'||!/^[a-z0-9-]{1,100}$/.test(c.id))return false;
  if(c.gradingTier!==undefined&&!['Value','Standard'].includes(c.gradingTier))return false;
@@ -63,6 +74,7 @@ function validLegacyUpside(c,reviewDay,now=Date.now()){
  const checkedDay=new Date(checkedAt).toISOString().slice(0,10);
  if(!calendarDay(c.soldOn)||c.soldOn>checkedDay)return false;
  if(!Object.entries(SOURCE_URLS).every(([key,pattern])=>typeof c[key]==='string'&&c[key].length<=500&&pattern.test(c[key])))return false;
+ if(c.reference!==undefined&&!validReference(c.reference,now))return false;
  return c.gradingUrl.endsWith('/psa-'+(c.gradingTier??'Value').toLowerCase()+'/')&&c.rawUrl!==c.saleUrl.split('?')[0];
 }
 const EXT_KEYS=['kind','currency','market','grading','liquidity'];
@@ -191,6 +203,107 @@ function validWatch(c,reviewDay,now){
  const market=c.market;
  return object(market)&&(Object.hasOwn(market,'rawGuide')||Object.hasOwn(market,'rawAsk'))&&(Object.hasOwn(market,'psa10Guide')||Object.hasOwn(market,'psa10Median30d'));
 }
+function publicCopy(value){return typeof value==='string'&&value.trim()&&value.length<=280&&!PRIVATE_COPY.test(value);}
+function dayNotFuture(day,now){return calendarDay(day)&&Date.parse(day)<=now;}
+function dayMonth(x){return new Date(x).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});}
+function usdText(value){
+ if(typeof value!=='string'||!USD_TEXT.test(value)||!(Number(value)>0))return null;
+ const [whole,frac]=value.split('.');
+ const grouped=Number(whole).toLocaleString('en-US');
+ return frac?'$'+grouped+'.'+frac:'$'+grouped;
+}
+function gbpText(value){
+ if(typeof value!=='string'||!GBP_TEXT.test(value)||!(Number(value)>0))return null;
+ const [whole,frac]=value.split('.');
+ return '£'+Number(whole).toLocaleString('en-GB')+'.'+frac;
+}
+function yenText(value){
+ if(typeof value!=='string'||!YEN_TEXT.test(value)||!(Number(value)>0))return null;
+ return '¥'+Number(value).toLocaleString('en-GB');
+}
+function saleCount(n){return validSales(n)?n+' sale'+(n===1?'':'s'):null;}
+function validSales(n){return Number.isSafeInteger(n)&&n>=1&&n<=9999;}
+function sourceLink(url,label){return `<a href="${esc(url)}">${esc(label)}</a>`;}
+function validCourtyard(url){return typeof url==='string'&&url.length<=500&&COURTYARD_URL.test(url);}
+function validGradeBlock(v,now,leavingRequired){
+ if(!exactKeys(v,['status','medianUsd','medianGbp','sales','lastSale','leavingGbp','sourceUrl'])||!validCourtyard(v.sourceUrl))return false;
+ if(v.status==='no_recent_verified_comp')return v.medianUsd===null&&v.medianGbp===null&&v.sales===null&&v.lastSale===null&&v.leavingGbp===null;
+ if(v.status!=='ok'||!usdText(v.medianUsd)||!gbpText(v.medianGbp)||!validSales(v.sales)||!dayNotFuture(v.lastSale,now))return false;
+ if(leavingRequired)return gbpText(v.leavingGbp)!==null;
+ return v.leavingGbp===null||gbpText(v.leavingGbp)!==null;
+}
+function validPsaNow(v,now){
+ return exactKeys(v,['medianUsd','sales','lastSale','sourceUrl'])&&usdText(v.medianUsd)&&validSales(v.sales)&&dayNotFuture(v.lastSale,now)&&validCourtyard(v.sourceUrl);
+}
+function validReference(r,now=Date.now()){
+ if(!exactKeys(r,['checkedAt','psa10','cgcPristine10','rawGuide','note'])||!dayNotFuture(r.checkedAt,now))return false;
+ if(r.note!==null&&!publicCopy(r.note))return false;
+ if(!validPsaNow(r.psa10,now)||!validGradeBlock(r.cgcPristine10,now,true))return false;
+ if(r.cgcPristine10.status==='ok'&&r.cgcPristine10.lastSale>r.checkedAt)return false;
+ if(r.psa10.lastSale>r.checkedAt)return false;
+ const raw=r.rawGuide;
+ return exactKeys(raw,['usd','sourceUrl'])&&usdText(raw.usd)&&typeof raw.sourceUrl==='string'&&raw.sourceUrl.length<=500&&TCGCSV_URL.test(raw.sourceUrl);
+}
+function validJapanCard(c,now){
+ const fields=['id','name','number','series','printing','releaseYear','language','image','imageSourceUrl','officialCardUrl','kind','rawGuideJpy','rawGuideGbp','benchmarkNote','psa10','cgcPristine10'];
+ if(!exactKeys(c,fields)||c.language!=='ja'||typeof c.id!=='string'||!/^japan-trip-[a-z0-9-]{1,80}$/.test(c.id))return false;
+ if(!['name','number','series','printing'].every(k=>typeof c[k]==='string'&&c[k].trim()&&c[k].length<=120&&!PRIVATE_COPY.test(c[k])))return false;
+ if(typeof c.releaseYear!=='string'||!/^\d{4}$/.test(c.releaseYear))return false;
+ if(typeof c.image!=='string'||!/^assets\/public-targets\/japan-trip-[a-z0-9-]+\.webp$/.test(c.image))return false;
+ if(typeof c.imageSourceUrl!=='string'||!SOURCE_URLS.imageSourceUrl.test(c.imageSourceUrl))return false;
+ if(typeof c.officialCardUrl!=='string'||!OFFICIAL_CARD_URL.test(c.officialCardUrl))return false;
+ if(!['guide','stretch','watch'].includes(c.kind)||!validPsaNow(c.psa10,now))return false;
+ const watch=c.kind==='watch';
+ if(watch){
+  if(c.rawGuideJpy!==null||c.rawGuideGbp!==null||!publicCopy(c.benchmarkNote))return false;
+  return validGradeBlock(c.cgcPristine10,now,false)&&c.cgcPristine10.status==='ok'&&c.cgcPristine10.leavingGbp===null;
+ }
+ if(!yenText(c.rawGuideJpy)||!gbpText(c.rawGuideGbp))return false;
+ if(c.kind==='stretch'? !publicCopy(c.benchmarkNote) : c.benchmarkNote!==null)return false;
+ return validGradeBlock(c.cgcPristine10,now,true)&&c.cgcPristine10.status==='ok'&&c.cgcPristine10.leavingGbp!==null;
+}
+function validJapanTrip(trip,now=Date.now()){
+ if(!exactKeys(trip,['checkedAt','note','cards'])||!dayNotFuture(trip.checkedAt,now)||!publicCopy(trip.note))return false;
+ if(!Array.isArray(trip.cards)||trip.cards.length!==10)return false;
+ if(new Set(trip.cards.map(card=>card&&card.id)).size!==10)return false;
+ return trip.cards.every(card=>validJapanCard(card,now));
+}
+function referenceBlock(c){
+ const r=c.reference;
+ if(!r)return '';
+ const psa=`PSA 10 now: ${usdText(r.psa10.medianUsd)} median, ${saleCount(r.psa10.sales)} to ${date(r.psa10.lastSale)} (${sourceLink(r.psa10.sourceUrl,'Courtyard')})`;
+ let cgc;
+ if(r.cgcPristine10.status==='no_recent_verified_comp')cgc=`CGC Pristine 10: ${sourceLink(r.cgcPristine10.sourceUrl,'no recent verified comp')}`;
+ else{
+  const thin=r.cgcPristine10.sales<3?` thin: ${saleCount(r.cgcPristine10.sales)}.`:'';
+  cgc=`CGC Pristine 10: ${usdText(r.cgcPristine10.medianUsd)} (≈${gbpText(r.cgcPristine10.medianGbp)}) median, ${saleCount(r.cgcPristine10.sales)} in 90 days, last ${date(r.cgcPristine10.lastSale)}.${thin} With £15 CGC grading, leaves ≈${gbpText(r.cgcPristine10.leavingGbp)} before postage and selling costs. ${sourceLink(r.cgcPristine10.sourceUrl,'Courtyard')}`;
+ }
+ const raw=`Raw guide today: ${usdText(r.rawGuide.usd)} (TCGplayer market via ${sourceLink(r.rawGuide.sourceUrl,'TCGCSV')}, ${dayMonth(r.checkedAt)})`;
+ const note=r.note?`<p>${esc(r.note)}</p>`:'';
+ return `<div class="target-reference"><p>${psa}</p><p>${cgc}</p><p>${raw}</p>${note}</div>`;
+}
+function japanCard(c){
+ const art='Official Pokémon card artwork';
+ const printing=`${c.series} · ${c.number} · ${c.printing} · ${c.releaseYear}`;
+ const psa=`<p>PSA 10 now: ${usdText(c.psa10.medianUsd)} median, ${saleCount(c.psa10.sales)} to ${date(c.psa10.lastSale)} (${sourceLink(c.psa10.sourceUrl,'Courtyard')})</p>`;
+ let body;
+ if(c.kind==='watch'){
+  body=`<p>Watch only: no raw guide set</p><p>${esc(c.benchmarkNote)}</p><div class="target-reference">${psa}<p>CGC Pristine 10: ${usdText(c.cgcPristine10.medianUsd)} (≈${gbpText(c.cgcPristine10.medianGbp)}) median, ${saleCount(c.cgcPristine10.sales)} in 90 days, last ${date(c.cgcPristine10.lastSale)}. ${sourceLink(c.cgcPristine10.sourceUrl,'Courtyard')}</p></div>`;
+ }else{
+  const yen=c.kind==='stretch'?`stretch alert ${yenText(c.rawGuideJpy)}`:`Japan shop raw guide ${yenText(c.rawGuideJpy)}`;
+  const note=c.benchmarkNote?`<p>${esc(c.benchmarkNote)}</p>`:'';
+  body=`<p>${yen} (≈${gbpText(c.rawGuideGbp)}) + CGC grading £15. CGC Pristine 10 median ${usdText(c.cgcPristine10.medianUsd)} (≈${gbpText(c.cgcPristine10.medianGbp)}) from ${saleCount(c.cgcPristine10.sales)} to ${date(c.cgcPristine10.lastSale)}, leaving ≈${gbpText(c.cgcPristine10.leavingGbp)} before postage and selling costs. ${sourceLink(c.cgcPristine10.sourceUrl,'Courtyard')}</p>${note}<div class="target-reference">${psa}</div>`;
+ }
+ return `<article class="public-target" id="pick-${esc(c.id)}">
+  <button type="button" class="target-picture" data-target-art="${esc(c.id)}" aria-label="Enlarge ${esc(c.name)} card artwork"><img src="${esc(c.image)}" alt="${esc(c.name+' · '+c.series+' · '+c.number)}"><span>View artwork ↗</span></button>
+  <div class="target-copy"><span class="kicker">JAPANESE · RESEARCH WATCH</span><h3>${esc(c.name)}</h3><p class="target-printing">${esc(printing)}</p></div>
+  <div class="target-outcomes">${body}<details><summary>Prices &amp; sources</summary><ul><li><a href="${esc(c.imageSourceUrl)}">${art}</a></li><li><a href="${esc(c.officialCardUrl)}">Official card page</a></li></ul></details></div>
+ </article>`;
+}
+function japanSection(trip){
+ const cards=trip.cards.map(japanCard).join('');
+ return `<section class="japan-trip" aria-labelledby="japan-trip-title"><h2 id="japan-trip-title">${esc(JAPAN_SHOPPING_TRIP_HEADING)}</h2><p class="target-reference" data-reference-checked="${esc(trip.checkedAt)}">${esc(trip.note)}</p><div class="public-target-list">${cards}</div></section>`;
+}
 function upsideCard(c,checkedAt,fx){
  const cost=c.rawMinor+c.gradingMinor;
  const margin=c.psa10Minor-cost;
@@ -208,7 +321,7 @@ function upsideCard(c,checkedAt,fx){
  return `<article class="public-target" id="pick-${esc(c.id)}">
   <button type="button" class="target-picture" data-target-art="${esc(c.id)}" aria-label="Enlarge ${esc(c.name)} card artwork"><img src="${esc(c.image)}" alt="${esc(c.name+' · '+c.set+' · '+c.number)}"><span>View artwork ↗</span></button>
   <div class="target-copy"><span class="kicker">PSA 10 UPSIDE · ${c.language==='ja'?'JAPANESE':'ENGLISH'}</span><h3>${esc(c.name)}</h3><p class="target-printing">${esc(c.set+' · '+c.number+' · '+c.printing)}</p><p class="target-summary">Profit shown if this card earns PSA 10. The seller lists the card as Raw. Its grade and the condition of the copy are unknown.</p><p class="target-date">Entry and grading checked ${date(checkedAt)}</p></div>
-  <div class="target-outcomes"><dl class="target-upside-figures">${figures}</dl><p class="target-context">PSA 10 sale on ${date(c.soldOn)}, excluding the buyer fee. Profit excludes grading postage and selling costs.${postageNote}${conversion}</p><details><summary>Prices &amp; sources</summary><ul><li><a href="${esc(c.rawUrl)}">Raw listing</a></li><li><a href="${esc(c.gradingUrl)}">PSA ${tier} fee and return postage</a></li><li><a href="${esc(c.saleUrl)}">UK PSA 10 sold listing</a></li><li><a href="${esc(c.imageSourceUrl)}">${artCredit}</a></li></ul></details></div>
+  <div class="target-outcomes"><dl class="target-upside-figures">${figures}</dl><p class="target-context">PSA 10 sale on ${date(c.soldOn)}, excluding the buyer fee. Profit excludes grading postage and selling costs.${postageNote}${conversion}</p>${referenceBlock(c)}<details><summary>Prices &amp; sources</summary><ul><li><a href="${esc(c.rawUrl)}">Raw listing</a></li><li><a href="${esc(c.gradingUrl)}">PSA ${tier} fee and return postage</a></li><li><a href="${esc(c.saleUrl)}">UK PSA 10 sold listing</a></li><li><a href="${esc(c.imageSourceUrl)}">${artCredit}</a></li></ul></details></div>
  </article>`;
 }
 function marketFigure(market,keys,currency){
@@ -313,22 +426,25 @@ function mount(language){
  function earlierCards(examples){
   return examples.map(c=>renderCard(c,c.checkedAt??config.review.checkedAt)).join('');
  }
+ function japanHtml(){return language==='en'&&config?.japanShoppingTrip?japanSection(config.japanShoppingTrip):'';}
+ function japanItems(){return language==='en'&&config?.japanShoppingTrip?config.japanShoppingTrip.cards:[];}
  function datedReview(message='',retry=false){
   clearTimeout(expiryTimer);
   const review=config?.review;
   const examples=earlierExamples();
   const retryButton=retry?'<button type="button" class="btn red" data-target-retry>Try again</button>':'';
-  items=examples;
+  items=[...examples,...japanItems()];
   if(!examples.length){
    status.textContent='No current reviewed picks';
-   host.innerHTML=`<div class="opportunity-empty"><h3>No current reviewed picks</h3><p>${esc(message||'The next reviewed cards will appear here.')}</p>${retryButton}</div>`;
+   host.innerHTML=`<div class="opportunity-empty"><h3>No current reviewed picks</h3><p>${esc(message||'The next reviewed cards will appear here.')}</p>${retryButton}</div>`+japanHtml();
+   pictureErrors();
    return;
   }
   status.textContent=`${examples.length} dated PSA 10 scenario${examples.length===1?'':'s'}`;
   const findings=review.findings?.[language]??[];
   const notice=message?`<div class="opportunity-empty"><p>${esc(message)}</p>${retryButton}</div>`:'';
   host.innerHTML=notice+earlierCards(examples)+
-   `<details class="target-review-history"><summary>Earlier downside review · ${date(review.checkedAt)}</summary><p>${review.listingsChecked[language]} listings checked. None passed the PSA 9 cost recovery and other checks.</p><ul>${findings.map(line=>`<li>${esc(line)}</li>`).join('')}</ul></details>`;
+   `<details class="target-review-history"><summary>Earlier downside review · ${date(review.checkedAt)}</summary><p>${review.listingsChecked[language]} listings checked. None passed the PSA 9 cost recovery and other checks.</p><ul>${findings.map(line=>`<li>${esc(line)}</li>`).join('')}</ul></details>`+japanHtml();
   pictureErrors();
  }
  function later(delay=REFRESH_SECONDS*1000){clearTimeout(timer);timer=setTimeout(refresh,delay);}
@@ -349,10 +465,10 @@ function mount(language){
    if(!active)return;
    if(cards.length){
     const examples=earlierExamples(cards);
-    items=[...cards,...examples];
+    items=[...cards,...examples,...japanItems()];
     status.textContent=`${cards.length} current reviewed card${cards.length===1?'':'s'}`;
     const earlier=examples.length?'<header><h3>Earlier PSA 10 scenarios</h3><p class="target-context">Raw and grading prices were checked on the dates shown.</p></header>'+earlierCards(examples):'';
-    host.innerHTML=cards.map(c=>renderCard(c,c.checkedAt)).join('')+earlier;
+    host.innerHTML=cards.map(c=>renderCard(c,c.checkedAt)).join('')+earlier+japanHtml();
     pictureErrors();
     const expires=Math.min(Date.parse(data.generatedAt)+REFRESH_SECONDS*1000,...cards.map(c=>Date.parse(c.validUntil)));
     clearTimeout(expiryTimer);
@@ -369,5 +485,5 @@ function mount(language){
  cleanup=()=>{active=false;controller?.abort();clearTimeout(timer);clearTimeout(expiryTimer);host.removeEventListener('click',click);document.removeEventListener('visibilitychange',visible);dialog.remove();document.documentElement.classList.remove('target-art-open');};
  refresh();
 }
-return {validateConfig,validateFeed,upsideCard,watchCard,mount,unmount};
+ return {validateConfig,validateFeed,upsideCard,watchCard,referenceBlock,japanSection,JAPAN_SHOPPING_TRIP_HEADING,mount,unmount};
 });

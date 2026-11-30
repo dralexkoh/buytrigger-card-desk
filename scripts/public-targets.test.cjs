@@ -1,6 +1,6 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
-const {validateConfig,validateFeed,upsideCard,watchCard}=require('../public-targets.js');
+const {validateConfig,validateFeed,upsideCard,watchCard,referenceBlock,japanSection,JAPAN_SHOPPING_TRIP_HEADING}=require('../public-targets.js');
 const datedConfig=require('../public-targets-config.json');
 const legacyConfig=require('./fixtures/public-targets/config-main-2026-11-18.json');
 const legacyHtml=require('./fixtures/public-targets/legacy-upside-html.json');
@@ -95,8 +95,11 @@ test('saved main config still validates and every legacy card renders byte-for-b
  }
 });
 
+function withoutReference(html){
+ return html.replace(/<div class="target-reference">[\s\S]*?<\/div>/,'');
+}
 test('widened config keeps the 25 legacy cards and renders 15 watch cards from saved figures',()=>{
- withClock(Date.parse('2026-11-20T00:00:00Z'),()=>{
+ withClock(Date.parse('2026-11-30T12:00:00Z'),()=>{
   assert.equal(validateConfig(datedConfig).review.psaUpside.length,40);
  });
  const watch=datedConfig.review.psaUpside.filter(entry=>entry.kind==='watch');
@@ -106,7 +109,8 @@ test('widened config keeps the 25 legacy cards and renders 15 watch cards from s
  assert.equal(watch.filter(entry=>entry.language==='en').length,7);
  assert.equal(watch.filter(entry=>entry.language==='ja').length,8);
  for(const entry of legacy){
-  assert.equal(upsideCard(entry,entry.checkedAt??datedConfig.review.checkedAt,fx),legacyHtml[entry.id],entry.id);
+  const html=upsideCard(entry,entry.checkedAt??datedConfig.review.checkedAt,fx);
+  assert.equal(entry.reference?withoutReference(html):html,legacyHtml[entry.id],entry.id);
  }
  const wartortle=upsideCard(legacy.find(entry=>entry.id==='wartortle-sv2a-171-ja'),'2026-11-06',fx);
  assert.match(wartortle,/Raw delivered<\/dt><dd>¥3,934<\/dd>/);
@@ -206,4 +210,59 @@ test('saved database packet cases match the public validator',()=>{
  assert.match(populated,/Raw delivered<\/dt><dd>US\$18\.51<\/dd>/);
  assert.match(populated,/Profit if PSA 10<\/dt><dd>US\$550\.40<\/dd>/);
  assert.doesNotMatch(populated,/1,234|Unavailable|Gem rate|evidence-line/);
+});
+
+test('English cards keep the UK line and add the 30 Nov reference block',()=>{
+ const fs=require('node:fs');
+ const path=require('node:path');
+ const site=fs.readFileSync(path.join(__dirname,'..','site.js'),'utf8');
+ assert.match(site,/UK asks and PSA 10 sales checked 5–6 Nov\. Reference prices checked 30 Nov 2026\./);
+ assert.match(site,/data-reference-checked="2026-11-30"/);
+ const english=datedConfig.review.psaUpside.filter(card=>card.language==='en'&&card.kind!=='watch');
+ assert.equal(english.length,15);
+ assert.equal(JAPAN_SHOPPING_TRIP_HEADING,'Japan Shopping Trip List');
+ const charizard=referenceBlock(english.find(card=>card.id==='charizard-ex-sv03-215-en'));
+ assert.match(charizard,/PSA 10 now: \$175 median, 10 sales to 26 Nov 2026 \(<a href="https:\/\/courtyard\.io\/prices\/pokemon\/2023-pokemon-obf-en-obsidian-flames\/2023-pokemon-obf-en-obsidian-flames-charizard-ex-ultra-rare-215">Courtyard<\/a>\)/);
+ assert.match(charizard,/CGC Pristine 10: \$166 \(≈£126\.51\) median, 3 sales in 90 days, last 21 Oct 2026\. With £15 CGC grading, leaves ≈£89\.53 before postage and selling costs\./);
+ assert.match(charizard,/Raw guide today: \$16\.45 \(TCGplayer market via <a href="https:\/\/tcgcsv\.com\/tcgplayer\/3\/23228\/prices">TCGCSV<\/a>, 30 Nov\)/);
+ const cleffa=referenceBlock(english.find(card=>card.id==='cleffa-sv03-202-en'));
+ assert.match(cleffa,/thin: 1 sale\./);
+ const snorlax=referenceBlock(english.find(card=>card.id==='snorlax-sv045-202-en'));
+ assert.match(snorlax,/thin: 2 sales\./);
+ const zoroark=referenceBlock(english.find(card=>card.id==='zoroark-sv105w-143-en'));
+ const cgc=zoroark.split('</p>')[1];
+ assert.match(cgc,/CGC Pristine 10: <a href="https:\/\/courtyard\.io\/[^"]+">no recent verified comp<\/a>$/);
+ assert.doesNotMatch(cgc,/\$|£/);
+ assert.match(referenceBlock(english.find(card=>card.id==='drowzee-sv01-210-en')),/No recent CGC Pristine 10 comp\./);
+ assert.match(referenceBlock(english.find(card=>card.id==='wailord-sv09-162-en')),/The old raw listing link is gone \(404\)\./);
+ assert.match(referenceBlock(english.find(card=>card.id==='suicune-v-swsh12pt5gg-gg38-en')),/The old raw listing is out of stock\./);
+ const broken={...english[0],reference:{...english[0].reference,rawGuide:{...english[0].reference.rawGuide,sourceUrl:'https://www.ebay.co.uk/itm/123456789012'}}};
+ withClock(Date.parse('2026-11-30T12:00:00Z'),()=>{
+  assert.throws(()=>validateConfig({...datedConfig,review:{...datedConfig.review,psaUpside:datedConfig.review.psaUpside.map(card=>card.id===broken.id?broken:card)}}));
+ });
+});
+
+test('Japan Shopping Trip List stays public-safe and uses the heading constant',()=>{
+ const trip=datedConfig.japanShoppingTrip;
+ assert.equal(trip.cards.length,10);
+ assert.deepEqual(trip.cards.map(card=>card.name),[
+  'Mewtwo VSTAR','Yu Nagaba Pikachu',"Hiroshima's Pikachu",'Yu Nagaba Umbreon',"Tohoku's Pikachu",
+  "Fukuoka's Pikachu",'Charizard VSTAR','Yu Nagaba Sylveon','Detective Pikachu & Growlithe',"Red's Pikachu"
+ ]);
+ const html=japanSection(trip);
+ assert.match(html,/<h2 id="japan-trip-title">Japan Shopping Trip List<\/h2>/);
+ assert.equal(JAPAN_SHOPPING_TRIP_HEADING,'Japan Shopping Trip List');
+ assert.match(html,/Research watch for Japanese printings\. Prices are guides, not offers; a real copy&#39;s condition decides any deal\. Reference sales via Courtyard, checked 30 Nov 2026\./);
+ assert.match(html,/data-reference-checked="2026-11-30"/);
+ assert.match(html,/Japan shop raw guide ¥12,000 \(≈£57\.32\) \+ CGC grading £15\. CGC Pristine 10 median \$159\.50 \(≈£121\.55\) from 10 sales to 15 Nov 2026, leaving ≈£49\.23 before postage and selling costs\./);
+ assert.match(html,/stretch alert ¥24,000 \(≈£114\.65\) \+ CGC grading £15\. CGC Pristine 10 median \$280 \(≈£213\.38\) from 9 sales to 24 Nov 2026, leaving ≈£83\.73 before postage and selling costs\./);
+ assert.match(html,/Japan A-condition raw median ¥25,800 from 55 sales in November \(Alex&#39;s PDF benchmark\)/);
+ const red=html.slice(html.indexOf('id="pick-japan-trip-reds-pikachu'));
+ assert.match(red,/Watch only: no raw guide set/);
+ assert.match(red,/Japan A-condition raw median ¥95,000 from 5 sales in November \(Alex&#39;s PDF benchmark\)/);
+ assert.match(red,/PSA 10 now: \$950 median, 9 sales to 26 Nov 2026/);
+ assert.match(red,/CGC Pristine 10: \$1,000 \(≈£762\.08\) median, 5 sales in 90 days, last 12 Nov 2026\./);
+ assert.doesNotMatch(red,/leaving|Japan shop raw guide/);
+ assert.doesNotMatch(html,/ceiling|budget|\bOscar\b|school|buy up to|holdings|receipt|usual raw|goldengem|pokedealfinder|fanaticscollect/i);
+ assert.doesNotMatch(html,/assets\/public-targets\/(?!japan-trip-)/);
 });

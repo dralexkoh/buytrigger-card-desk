@@ -11,6 +11,7 @@
 .target-upside-figures>div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #deded9}
 .target-upside-figures dd{margin:0;font-weight:700;white-space:nowrap}
 .target-upside-figures>div:last-child,.target-upside-figures>div.target-profit{font-weight:700;color:#b51c23}
+.target-reference{margin:10px 0 0;font-size:12px;line-height:1.45;color:#626269}.target-reference p{margin:0 0 6px;max-width:68ch;font-size:12px;line-height:1.45;color:#626269}.target-reference a{color:#626269;text-decoration:underline;text-underline-offset:3px}.japan-trip{grid-column:1/-1;margin-top:28px}.japan-trip h2{font:700 34px/1.05 'Barlow Condensed',sans-serif;letter-spacing:0;margin:0 0 8px}.japan-trip>.public-target-list{margin-top:16px}
 .target-review-history{padding:0 24px 14px;font-size:15px}
 .target-review-history summary{cursor:pointer;min-height:44px;align-content:center;font-weight:600}
 .target-review-history li+li{margin-top:8px}
