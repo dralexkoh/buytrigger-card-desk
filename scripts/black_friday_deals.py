@@ -39,7 +39,29 @@ TCGPLAYER_TERMS = (
 )
 PLACEMENT = "black-friday-deals"  # eBay placement becomes story-black-friday-deals
 TERMS_CHECKED = "28 November 2026"
-BASE_DAY = "2026-11-21"  # earliest day in both public daily caches
+PREFERRED_BASE_DAY = "2026-11-21"  # pre-sale comparison; daily cache may have rolled past it
+
+
+def cache_ok_days(cache: dict) -> set[str]:
+    days: set[str] = set()
+    for card in cache["cards"]:
+        for point in card["points"]:
+            if point.get("status") == "ok" and point.get("usd") is not None and point.get("day"):
+                days.add(point["day"])
+    return days
+
+
+def resolve_base_day(*caches: dict) -> str:
+    shared: set[str] | None = None
+    for cache in caches:
+        days = cache_ok_days(cache)
+        shared = days if shared is None else shared & days
+    shared = shared or set()
+    if PREFERRED_BASE_DAY in shared:
+        return PREFERRED_BASE_DAY
+    if shared:
+        return min(shared)
+    return PREFERRED_BASE_DAY
 
 # (set key, productId, name, number, set label, rarity, image, alt)
 DELTA = [
@@ -61,12 +83,12 @@ def esc(value) -> str:
 
 def pretty(day: str) -> str:
     d = datetime.strptime(day, "%Y-%m-%d")
-    return f"{d.day} November {d.year}"
+    return f"{d.day} {d.strftime('%B')} {d.year}"
 
 
 def short(day: str) -> str:
     d = datetime.strptime(day, "%Y-%m-%d")
-    return f"{d.day} Nov {d.year}"
+    return f"{d.day} {d.strftime('%b')} {d.year}"
 
 
 def usd(value: float) -> str:
@@ -90,11 +112,12 @@ class SetData:
     """Latest-day and base-day guides. Never raises on a gap, so a daily refresh
     problem cannot stop the site build; gaps are stated on the page instead."""
 
-    def __init__(self, root: Path, key: str, roster: int):
-        cache = load_cache(root, key)
+    def __init__(self, root: Path, key: str, roster: int, base_day: str, cache: dict | None = None):
+        cache = cache if cache is not None else load_cache(root, key)
         self.latest = cache["sourceDate"]
         self.latest_prices = day_prices(cache, self.latest)
-        self.base_prices = day_prices(cache, BASE_DAY)
+        self.base_day = base_day
+        self.base_prices = day_prices(cache, base_day)
         self.roster = roster
         both = set(self.latest_prices) & set(self.base_prices)
         self.count = len(both)
@@ -113,7 +136,7 @@ class SetData:
             return f"No market guide recorded on {short(self.latest)}."
         if then is None:
             return f"{usd(now)} as of {short(self.latest)}."
-        return f"{usd(now)} as of {short(self.latest)}, from {usd(then)} on {short(BASE_DAY)}."
+        return f"{usd(now)} as of {short(self.latest)}, from {usd(then)} on {short(self.base_day)}."
 
 
 def ebay_block(name: str, number: str, set_name: str) -> str:
@@ -140,7 +163,13 @@ def card_item(data: SetData, spec) -> str:
 
 
 def build_data(root: Path = ROOT):
-    return SetData(root, "delta-reign", 141), SetData(root, "sv-151", 207)
+    dr_cache = load_cache(root, "delta-reign")
+    sv_cache = load_cache(root, "sv-151")
+    base_day = resolve_base_day(dr_cache, sv_cache)
+    return (
+        SetData(root, "delta-reign", 141, base_day, dr_cache),
+        SetData(root, "sv-151", 207, base_day, sv_cache),
+    )
 
 
 def description(root: Path = ROOT) -> str:
@@ -156,7 +185,7 @@ def description(root: Path = ROOT) -> str:
 def page_html(root: Path = ROOT) -> str:
     dr, sv = build_data(root)
     as_of = pretty(max(dr.latest, sv.latest))
-    base = pretty(BASE_DAY)
+    base = pretty(dr.base_day)
     delta_cards = "".join(card_item(dr, s) for s in DELTA)
     sv_cards = "".join(card_item(sv, s) for s in SV151)
     return f'''<header class="reading-head">
