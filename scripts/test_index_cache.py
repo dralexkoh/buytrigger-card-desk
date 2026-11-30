@@ -104,9 +104,44 @@ class IndexCacheTests(unittest.TestCase):
             if card['productId'] in {'717607', '717608', '717609'}:
                 self.assertEqual(card['points'], shared[card['productId']]['points'])
                 self.assertEqual(card['image'], f"assets/thirtieth/{card['productId']}.jpg")
+            roster_card = next(item for item in approved['cards'] if item['productId'] == card['productId'])
+            self.assertEqual(card['image'], roster_card['image'])
+        ray = next(card for card in cache['cards'] if card['productId'] == '728061')
+        self.assertEqual(ray['image'], 'assets/delta-reign/728061.jpg')
+        self.assertNotEqual(ray['image'], 'assets/tcg-modern/728061.jpg')
+        published = json.loads((SITE / 'data/market-cache/tcg-modern-current.json').read_text())
+        published_ray = next(card for card in published['cards'] if card['productId'] == '728061')
+        self.assertEqual(published_ray['image'], 'assets/delta-reign/728061.jpg')
+        sv = json.loads((SITE / 'data/market-cache/sv-151-current.json').read_text())
+        self.assertEqual(
+            next(card for card in sv['cards'] if card['productId'] == '517045')['image'],
+            'assets/tcg-modern/517045.jpg',
+        )
+        seen = {}
+        for path in (SITE / 'data/market-cache').glob('*-current.json'):
+            document = json.loads(path.read_text())
+            for card in document['cards']:
+                key = (str(card['productId']), card['printing'], card['language'])
+                seen.setdefault(key, set()).add(card['image'])
+        conflicts = {key: paths for key, paths in seen.items() if len(paths) != 1}
+        self.assertEqual(conflicts, {})
         text = json.dumps(cache, separators=(',', ':'), sort_keys=True, allow_nan=False)
         self.assertNotRegex(text, r'"usd":0(?:\.0+)?(?![0-9.])')
         self.assertNotIn('"grade":"PSA', text)
+
+    def test_tcg_modern_adopts_the_set_index_image_when_the_roster_disagrees(self):
+        card = dict(CARD, productId='728061', groupId='24831', name='Mega Rayquaza ex - 138/103',
+                    set='ME06: Delta Reign', number='138/103', image='assets/tcg-modern/728061.jpg')
+        document = self.seed([('2026-11-29', [row(card, 'accepted', 4.5)])], cards=(card,))
+        earlier = dict(card, image='assets/delta-reign/728061.jpg')
+        D.write_json(self.root / 'data/market-rosters/delta-reign.json', roster(earlier, index='delta-reign'))
+        built = index_cache.build(self.root, document)
+        self.assertEqual(built['cards'][0]['image'], 'assets/delta-reign/728061.jpg')
+        agreed = dict(CARD)
+        agreed_doc = self.seed([('2026-11-29', [row(agreed, 'accepted', 1.1)])], cards=(agreed,))
+        shared = dict(agreed, image='assets/tcg-modern/183899.jpg')
+        D.write_json(self.root / 'data/market-rosters/sv-151.json', roster(shared, index='sv-151'))
+        self.assertEqual(index_cache.build(self.root, agreed_doc)['cards'][0]['image'], 'assets/tcg-modern/183899.jpg')
 
     def test_missing_and_zero_sources_keep_the_last_positive_price_and_date(self):
         self.seed([

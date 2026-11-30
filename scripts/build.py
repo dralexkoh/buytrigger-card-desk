@@ -144,6 +144,15 @@ for route, filename, title, description in [('calculator','grading-calculator.ht
  soup.select_one('main').clear();soup.select_one('main').append(BeautifulSoup('<section class="page-intro"><h1>'+title+'</h1><p>'+description+'</p></section>','html.parser'))
  (D/filename).write_text(str(soup))
 targets=json.loads((P/'public-targets-config.json').read_text())
+reference_render=json.loads(subprocess.check_output(['node','-e',"""
+const api=require('./public-targets.js');
+const cfg=JSON.parse(require('fs').readFileSync('public-targets-config.json','utf8'));
+const blocks={};
+for(const card of cfg.review.psaUpside||[]) if(card.reference) blocks[card.id]=api.referenceBlock(card);
+const trip=cfg.japanShoppingTrip||null;
+process.stdout.write(JSON.stringify({heading:api.JAPAN_SHOPPING_TRIP_HEADING,blocks,japan:trip?api.japanSection(trip):'',checked:trip&&trip.checkedAt}));
+"""],cwd=P))
+if reference_render['heading']!='Japan Shopping Trip List': raise SystemExit('Japan heading drifted from its one-line constant')
 for route,filename,language,code in [('targets','undervalued.html','English','en'),('japan','undervalued-japanese.html','Japanese','ja')]:
  soup=BeautifulSoup((P/'index.html').read_text(),'html.parser');soup.body['data-route']=route
  title=f'Undervalued {language} cards';description=f'Reviewed {language} Pokémon card opportunities, with exact-printing checks, delivered prices and UK sales evidence.'
@@ -174,12 +183,16 @@ for route,filename,language,code in [('targets','undervalued.html','English','en
    f"Raw and grading checked {html.escape(card.get('checkedAt',day))}.</p>"
    for card in examples)
  else:
-  overview=''.join(
+  checked=reference_render['checked']
+  checked_label=datetime.strptime(checked,'%Y-%m-%d').strftime('%-d %b %Y') if checked else ''
+  checked_note=(f'<p data-reference-checked="{html.escape(checked)}">UK asks and PSA 10 sales checked 5–6 Nov. Reference prices checked {html.escape(checked_label)}.</p>' if checked else '')
+  overview=checked_note+''.join(
    f"<p>{html.escape(card['name'])} {html.escape(card['number'])} · PSA 10 scenario. "
    f"Raw {gbp(card['rawMinor'])} delivered + PSA grading {gbp(card['gradingMinor'])}. "
    f"PSA 10 sale {gbp(card['psa10Minor'])} on {html.escape(card['soldOn'])}, leaving {gbp(card['psa10Minor']-card['rawMinor']-card['gradingMinor'])} before grading postage and selling costs. "
    f"Raw and grading checked {html.escape(card.get('checkedAt',day))}.</p>"
-   for card in examples)
+   +(reference_render['blocks'].get(card['id']) or '')
+   for card in examples)+reference_render['japan']
  findings=r.get('findings',{}).get(code,[])
  findings_html=('<ul class="target-review-findings" aria-label="What held the picks back">'+
                 ''.join(f'<li>{html.escape(line)}</li>' for line in findings)+'</ul>') if findings else ''
