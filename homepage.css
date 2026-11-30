@@ -60,8 +60,8 @@ body.editorial-page{font-family:'IBM Plex Sans',Arial,sans-serif;font-size:17px;
 .editorial-page .opportunity-intro{padding:42px 40px 0;max-width:1120px;margin:auto}
 .opportunity-intro h1{font-family:'Barlow Condensed',Arial,sans-serif;font-size:clamp(48px,5.4vw,76px);line-height:.98;letter-spacing:-1px;margin:16px 0 22px}
 .opportunity-intro>p{font-size:19px;line-height:1.55;max-width:700px;margin:0 0 27px;color:#626269}
-.opportunity-languages{display:flex;gap:8px;border-bottom:1px solid #deded9;padding-bottom:18px}
-.opportunity-languages a{display:inline-flex;align-items:center;min-height:44px;padding:10px 19px;border:1px solid #deded9;border-radius:5px;background:#fff;font-size:15px;font-weight:600;text-decoration:none}
+.opportunity-languages{display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid #deded9;padding-bottom:18px}
+.opportunity-languages a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 19px;border:1px solid #deded9;border-radius:5px;background:#fff;font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
 .opportunity-languages a[aria-current=page]{background:#171719;color:#fff;border-color:#171719}
 .opportunity-board{max-width:1040px;margin:24px auto 55px;border:1px solid #deded9;border-top:4px solid #df242b;border-radius:8px;background:#fff;overflow:hidden}
 .opportunity-board>header{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:25px 28px}
@@ -75,7 +75,7 @@ body.editorial-page{font-family:'IBM Plex Sans',Arial,sans-serif;font-size:17px;
 .opportunity-empty>span{font-size:13px;color:#626269}
 .opportunity-note{font-size:12px;color:#626269;margin:0;padding:15px 28px;border-top:1px solid #e9e7e2;line-height:1.6}
 @media(max-width:1100px){.opportunity-board{margin-inline:40px}}
-@media(max-width:650px){.editorial-page .opportunity-intro{padding:28px 20px 0}.opportunity-intro h1{font-size:55px}.opportunity-intro>p{font-size:17px}.opportunity-languages a{font-size:14px;padding:10px 14px}.opportunity-board{margin:22px 18px 38px}.opportunity-board>header{padding:20px;display:block}.shortlist-state{display:inline-block;margin-top:12px}.opportunity-board h2{font-size:30px}.opportunity-fields{padding:13px 20px;grid-template-columns:repeat(3,1fr);font-size:11px;gap:12px}.opportunity-empty{padding:30px 20px}.opportunity-empty h3{font-size:28px}.opportunity-empty p{font-size:16px}.opportunity-note{padding:14px 20px}}
+@media(max-width:650px){.editorial-page .opportunity-intro{padding:28px 20px 0}.opportunity-intro h1{font-size:55px}.opportunity-intro>p{font-size:17px}.opportunity-languages{display:grid;grid-template-columns:1fr 1fr}.opportunity-languages a{font-size:14px;padding:10px 14px}.opportunity-languages a:last-child{grid-column:1/-1}.opportunity-board{margin:22px 18px 38px}.opportunity-board>header{padding:20px;display:block}.shortlist-state{display:inline-block;margin-top:12px}.opportunity-board h2{font-size:30px}.opportunity-fields{padding:13px 20px;grid-template-columns:repeat(3,1fr);font-size:11px;gap:12px}.opportunity-empty{padding:30px 20px}.opportunity-empty h3{font-size:28px}.opportunity-empty p{font-size:16px}.opportunity-note{padding:14px 20px}}
 /* Keep long shortlist headings inside narrow screens during font loading. */
 .opportunity-intro h1,.opportunity-board h2{overflow-wrap:anywhere}
 

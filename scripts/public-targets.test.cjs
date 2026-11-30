@@ -218,6 +218,12 @@ test('English cards keep the UK line and add the 30 Nov reference block',()=>{
  const site=fs.readFileSync(path.join(__dirname,'..','site.js'),'utf8');
  assert.match(site,/UK asks and PSA 10 sales checked 5–6 Nov\. Reference prices checked 30 Nov 2026\./);
  assert.match(site,/data-reference-checked="2026-11-30"/);
+ assert.match(site,/undervalued\.html/);
+ assert.match(site,/undervalued-japanese\.html/);
+ assert.match(site,/undervalued-japan-shopping\.html/);
+ assert.match(site,/'English'/);
+ assert.match(site,/'Japanese'/);
+ assert.match(site,/'Japan Shopping List'/);
  const english=datedConfig.review.psaUpside.filter(card=>card.language==='en'&&card.kind!=='watch');
  assert.equal(english.length,15);
  assert.equal(JAPAN_SHOPPING_TRIP_HEADING,'Japan Shopping Trip List');
