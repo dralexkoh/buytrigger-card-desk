@@ -61,6 +61,75 @@
           "bytes": 6311
         }
       ]
+    },
+    {
+      "path": "assets/newsroom-20261201/modern-index-up-sword-shield-isnt-2026-12-01-hero.webp",
+      "sha256": "7a1b631d071bd49f7630f3fba333ba6c205809dce6730f0a4d2adc94115d9b9e",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "live-site screenshot + brand-asset composition",
+      "bytes": 48272,
+      "inputs": [
+        {
+          "path": "/workspace/nr-index-20261201-work/src/chart-panel.png",
+          "source_url": "https://buytrigger.cards/tcg-modern-index.html",
+          "source_page": "https://buytrigger.cards/tcg-modern-index.html",
+          "sha256": "810fc3c40794fa9e8f2bbb338ecf300d25adddcd0af3718db047275448d2f8c7",
+          "class": "permitted-media (screenshot of the live BuyTrigger.Cards TCG Modern Index, Raw, 2026-trend / 82-card official series, period All, as of 30 Nov 2026)",
+          "bytes": 143437,
+          "size_px": [
+            2528,
+            1432
+          ],
+          "captured": "2026-12-01T12:54:00Z",
+          "page_state": {
+            "level": "148.13",
+            "ret": "+48.13%",
+            "label": "RAW USD · 82 CARDS",
+            "periodDesc": "1 Jan 2026 → 30 Nov 2026 · index points",
+            "cohortDesc": "82 cards with history from January 2026. All 100 cards and their individual histories are below. Retrospective view.",
+            "rawPressed": "true",
+            "janPressed": "true",
+            "allPressed": "true",
+            "ytdPressed": "false",
+            "source": "Raw sources · 30 Nov 2026",
+            "chartHTML": "yes"
+          }
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset",
+          "bytes": 116277
+        },
+        {
+          "path": "/workspace/nr-index-explainer-20261201/assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset",
+          "bytes": 6311
+        }
+      ]
+    }
+  ],
+  "additional_reviews": [
+    {
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-01",
+      "rights_basis": "Screenshot of the live buytrigger.cards TCG Modern Index page (our own public chart), captured with headless Chrome on 1 Dec 2026, showing Raw, the 82-card 2026-trend official series, period All, reading 148.13 as of 30 Nov 2026. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper, red top rule, uncropped badge + wordmark). No card product photo, no generated faces or franchise characters, no eBay or affiliate artwork. Wordmark is the repo PNG (already set in the approved type); no Gelasio substitution.",
+      "credit_line": "Screenshot of the live TCG Modern Index. Raw, 82-card 2026-trend series, as of 30 Nov 2026. Graphic: BuyTrigger.Cards",
+      "crops_checked": [
+        "full-size 1600x900",
+        "393px phone width",
+        "72x64 rail thumbnail",
+        "48x40 rail thumbnail"
+      ],
+      "generation_prompt": null,
+      "tool": "Headless Chrome / puppeteer-core screenshot (/workspace/nr-index-20261201-work/screenshot-index.js) and Pillow composition (/workspace/nr-index-20261201-work/compose.py)",
+      "output_path": "assets/newsroom-20261201/modern-index-up-sword-shield-isnt-2026-12-01-hero.webp"
     }
   ]
 }
