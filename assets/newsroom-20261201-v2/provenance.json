@@ -1,0 +1,67 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-01",
+  "rights_basis": "Screenshot of the live buytrigger.cards TCG Modern Index page (our own public chart), captured with headless Chrome on 1 Dec 2026, showing Raw, the 82-card 2026-trend official series, period All, reading 148.13 as of 30 Nov 2026. The page's period-return element (#index-return) was hidden before capture under the standing hold (RULES.md: do not use the Modern Index year-to-date figure in posts until /market and /tcg-modern-index.html agree). Index level 148.13 and other chart figures were not altered or redrawn. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper, red top rule, uncropped badge + wordmark). No card product photo, no generated faces. Replaces assets/newsroom-20261201/modern-index-up-sword-shield-isnt-2026-12-01-hero.webp, which showed +48.13%.",
+  "credit_line": "Screenshot of the live TCG Modern Index. Raw, 82-card 2026-trend series, as of 30 Nov 2026. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size 1600x900",
+    "393px phone width",
+    "72x64 rail thumbnail",
+    "48x40 rail thumbnail"
+  ],
+  "generation_prompt": null,
+  "tool": "Headless Chrome / puppeteer-core (/workspace/nr-index-20261201-work/screenshot-index-noytd.js) and Pillow composition",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261201-v2/modern-index-up-sword-shield-isnt-2026-12-01-hero.webp",
+      "sha256": "0fc25d634b459f782d4701e7dbb997be6031538f81180e122706922aa086edc0",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "live-site screenshot + brand-asset composition",
+      "bytes": 47676,
+      "replaces": "assets/newsroom-20261201/modern-index-up-sword-shield-isnt-2026-12-01-hero.webp",
+      "inputs": [
+        {
+          "path": "/workspace/nr-index-20261201-work/src/chart-panel-noytd.png",
+          "source_url": "https://buytrigger.cards/tcg-modern-index.html",
+          "source_page": "https://buytrigger.cards/tcg-modern-index.html",
+          "sha256": "812674b407c9a4cf828717209fda7e358598ceb7706b65a8b79b2889b12d88c9",
+          "class": "permitted-media (screenshot of the live TCG Modern Index with #index-return hidden)",
+          "bytes": 140602,
+          "size_px": [
+            2528,
+            1432
+          ],
+          "captured": "2026-12-01T13:07:00Z",
+          "page_state": {
+            "level": "148.13",
+            "retHiddenText": "+48.13%",
+            "retVisibility": "hidden",
+            "label": "RAW USD · 82 CARDS",
+            "periodDesc": "1 Jan 2026 → 30 Nov 2026 · index points",
+            "rawPressed": "true",
+            "janPressed": "true",
+            "allPressed": "true"
+          }
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset",
+          "bytes": 116277
+        },
+        {
+          "path": "/workspace/nr-index-explainer-20261201/assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset",
+          "bytes": 6311
+        }
+      ]
+    }
+  ]
+}
