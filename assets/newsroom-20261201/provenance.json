@@ -1,0 +1,66 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-01",
+  "rights_basis": "Official Japanese Pokémon Card Game MEGA 30th CELEBRATION product images only: the expansion pack image from The Pokémon Company's official 30th anniversary site (30th.pokemon-card.com/product/m6a) and the booster box image from the official Pokémon Center Online lottery product page (9900000008284). Used unchanged for editorial identification (the box's plain white studio background made transparent; nothing cropped from the product), composed on the owner-locked BuyTrigger.Cards brand canvas (paper, red top rule, uncropped badge + wordmark). Dates on the graphic from the official PCO support and product pages, checked 1 Dec 2026. No generated or redrawn franchise characters. Pokémon logos appear only as printed on the official product images.",
+  "credit_line": "Product images: The Pokémon Company / pokemon-card.com, pokemoncenter-online.com · Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size 1600x900",
+    "390px phone width",
+    "72x64 rail thumbnail",
+    "48x40 rail thumbnail"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/nr20261201-work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261201/japan-30th-celebration-box-lottery-is-back-2026-12-01-hero.webp",
+      "sha256": "d7ed0d8568d91fa8cde6ec5fb69aec5d40e227c6eb9150868d7adaeb1bac1bbf",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261201-work/src/m6a_pillow_4f272152.webp",
+          "source_url": "https://www.30th.pokemon-card.com/images/m6a/m6a_pillow_4f272152.webp",
+          "source_page": "https://www.30th.pokemon-card.com/product/m6a",
+          "sha256": "b9ba59d4a4deacc27476f992ae44352088a4eceee216b02d71cfeab0fcb991d0",
+          "class": "permitted-media (official Pokémon Company product image, pokemon-card.com)",
+          "bytes": 437974,
+          "size_px": [
+            847,
+            1706
+          ]
+        },
+        {
+          "path": "/workspace/nr20261201-work/src/pco-box-L.jpg",
+          "source_url": "https://www.pokemoncenter-online.com/a/img/item/9900000008284/L/a14cc0392043215b995fdbdd41d9aa81030b791a403cdebfbbb4e908e30a64e5.jpg",
+          "source_page": "https://www.pokemoncenter-online.com/9900000008284.html",
+          "sha256": "969da8d5f927cdf36d3432427e77c8fb7bb91378de958b5d1846fd82389156a8",
+          "class": "permitted-media (official Pokémon Center Online product image)",
+          "bytes": 675137,
+          "size_px": [
+            1500,
+            1500
+          ]
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset",
+          "bytes": 116277
+        },
+        {
+          "path": "/workspace/nr2026-12-01/assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset",
+          "bytes": 6311
+        }
+      ]
+    }
+  ]
+}
