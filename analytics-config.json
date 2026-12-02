@@ -47,7 +47,12 @@
     "index",
     "top50",
     "guess-the-price",
-    "price-it-sunday"
+    "price-it-sunday",
+    "news",
+    "feature"
+  ],
+  "campaignContentPatterns": [
+    "^s12a-[a-z0-9]+(?:-[a-z0-9]+)*$"
   ],
   "collectorEndpoint": "https://brzawmbpwkdundruicca.supabase.co/functions/v1/cards-traffic-ingest"
 }
