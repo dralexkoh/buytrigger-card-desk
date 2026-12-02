@@ -240,8 +240,8 @@ test('reddit, discord, substack and embed are accepted campaign sources; an unli
   assert.equal(dropped.out[0].utm_campaign,undefined);
 });
 test('guess-the-price and price-it-sunday are accepted campaign content; an unlisted content value is dropped',()=>{
-  assert.deepEqual(require('../analytics-config.json').campaignContent,['launch','profile','story','index','top50','guess-the-price','price-it-sunday']);
-  for (const content of ['launch','profile','story','index','top50','guess-the-price','price-it-sunday']) {
+  assert.deepEqual(require('../analytics-config.json').campaignContent,['launch','profile','story','index','top50','guess-the-price','price-it-sunday','news','feature']);
+  for (const content of ['launch','profile','story','index','top50','guess-the-price','price-it-sunday','news','feature']) {
     const {out,controller:c}=controller('index.html?utm_source=x&utm_medium=social&utm_campaign=launch_2026_11&utm_content='+content);
     c.choose('granted');c.routeRendered();
     assert.equal(out[0].utm_content,content);
@@ -255,6 +255,30 @@ test('guess-the-price and price-it-sunday are accepted campaign content; an unli
   assert.equal(dropped.out[0].utm_source,'x');
   assert.equal(dropped.out[0].utm_medium,'social');
   assert.equal(dropped.out[0].utm_campaign,'launch_2026_11');
+});
+test('s12a card slugs are kept when they match the pattern within 48 characters; other content is dropped',()=>{
+  assert.deepEqual(require('../analytics-config.json').campaignContentPatterns,['^s12a-[a-z0-9]+(?:-[a-z0-9]+)*$']);
+  const withinLimit='s12a-'+'a'.repeat(43);
+  assert.equal(withinLimit.length,48);
+  const overLimit='s12a-'+'a'.repeat(44);
+  assert.equal(overLimit.length,49);
+  const query=content=>'index.html?utm_source=x&utm_medium=social&utm_campaign=launch_2026_11&utm_content='+encodeURIComponent(content);
+  for (const content of ['s12a-cynthia','s12a-mew-ex',withinLimit]) {
+    const {out,controller:c}=controller(query(content));
+    c.choose('granted');c.routeRendered();
+    assert.equal(out[0].utm_content,content);
+    assert.equal(out[0].utm_source,'x');
+    assert.equal(out[0].utm_medium,'social');
+    assert.equal(out[0].utm_campaign,'launch_2026_11');
+  }
+  for (const content of ['S12A-Cynthia','s12a-','s12a-<script>',overLimit,'unlisted-creative']) {
+    const dropped=controller(query(content));
+    dropped.controller.choose('granted');dropped.controller.routeRendered();
+    assert.equal(dropped.out[0].utm_content,undefined);
+    assert.equal(dropped.out[0].utm_source,'x');
+    assert.equal(dropped.out[0].utm_medium,'social');
+    assert.equal(dropped.out[0].utm_campaign,'launch_2026_11');
+  }
 });
 
 // Canonical route identities exclude private query content.

@@ -69,7 +69,8 @@ assert traffic_catalogue==create_catalogue(json.loads((p/'editorial.json').read_
 assert (d/'tracking-catalogue.js').read_text()=='window.BT_TRAFFIC_CATALOGUE='+json.dumps(traffic_catalogue,ensure_ascii=False).replace('</','<\\/')+';\n', 'Browser and receiver tracking directories differ'
 APPROVED_COLLECTOR='https://brzawmbpwkdundruicca.supabase.co/functions/v1/cards-traffic-ingest'
 analytics=json.loads((d/'analytics-config.json').read_text())
-assert set(analytics)=={'schemaVersion','enabled','provider','collectorEndpoint','privacyReviewed','consentVersion','origins','campaigns','campaignSources','campaignMediums','campaignContent'}
+assert set(analytics)=={'schemaVersion','enabled','provider','collectorEndpoint','privacyReviewed','consentVersion','origins','campaigns','campaignSources','campaignMediums','campaignContent','campaignContentPatterns'}
+assert analytics['campaignContentPatterns']==['^s12a-[a-z0-9]+(?:-[a-z0-9]+)*$']
 assert analytics['schemaVersion']==1 and analytics['provider']=='buytrigger-crm'
 assert analytics['collectorEndpoint']==APPROVED_COLLECTOR
 assert isinstance(analytics['enabled'],bool) and isinstance(analytics['privacyReviewed'],bool)

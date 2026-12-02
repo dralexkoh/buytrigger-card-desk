@@ -24,6 +24,14 @@
   });
   const safeSlug = value => typeof value === 'string' && /^[a-z0-9][a-z0-9-]{0,99}$/.test(value);
   const listed = (items, value) => Array.isArray(items) && items.includes(value);
+  const CONTENT_PATTERN_MAX = 48;
+  function patternedContent(patterns, value) {
+    if (typeof value !== 'string' || value.length > CONTENT_PATTERN_MAX || !Array.isArray(patterns)) return false;
+    return patterns.some(pattern => {
+      if (typeof pattern !== 'string' || !pattern) return false;
+      try { return new RegExp(pattern).test(value); } catch (_) { return false; }
+    });
+  }
   function storageFor(win,kind) { try { return win[kind]; } catch (_) { return null; } }
   function read(storage, key) { try { return storage?.getItem(key); } catch (_) { return null; } }
   function write(storage, key, value) { try { storage?.setItem(key, value); } catch (_) { /* Memory preference remains effective. */ } }
@@ -77,7 +85,7 @@
     const source = params.get('utm_source'), medium = params.get('utm_medium'), name = params.get('utm_campaign'), content = params.get('utm_content');
     if (!listed(config.campaignSources, source) || !listed(config.campaignMediums, medium) || !listed(config.campaigns, name)) return '';
     const clean = new URLSearchParams({utm_source:source,utm_medium:medium,utm_campaign:name});
-    if (listed(config.campaignContent, content) || data.articles.some(a => a.slug === content)) clean.set('utm_content', content);
+    if (listed(config.campaignContent, content) || data.articles.some(a => a.slug === content) || patternedContent(config.campaignContentPatterns, content)) clean.set('utm_content', content);
     return '?' + clean.toString();
   }
   function referrer(value, ownOrigin) {
