@@ -41,11 +41,22 @@ test('the published collection is 40 classics and 10 modern, ranked on TCGCSV gu
  assert.equal(data.cards.some(c=>c.productId===85668),false);
  assert.equal(data.cards.find(c=>c.productId===84186).printing,'Reverse Holofoil');
  assert.deepEqual(data.history.cohorts.history.members,[8,22,42,43,44]);
- const held=new Set(data.history.exclusions.filter(e=>data.history.cohorts.history.members.includes(e.cardId)).map(e=>e.cardId+e.date));
- for(const id of data.history.cohorts.history.members){
+ // A daily-factor-two review hold on a member is a normal, recorded outcome: it must never block the whole public refresh.
+ const members=data.history.cohorts.history.members;
+ const holds=data.history.exclusions.filter(e=>members.includes(e.cardId));
+ const held=new Set(holds.map(e=>e.cardId+'|'+e.date));
+ for(const e of holds){assert.ok(typeof e.reason==='string'&&e.reason.length>0);assert.ok(['pending','confirmed','rejected'].includes(e.reviewStatus)||e.reviewStatus===undefined);}
+ for(const id of members){
   const values=data.history.prices[String(id)];
   assert.equal(values.length,data.history.dates.length);
-  assert.ok(data.history.dates.every((day,i)=>typeof values[i]==='number'&&values[i]>0&&!held.has(id+day)));
+  assert.ok(data.history.dates.every((day,i)=>typeof values[i]==='number'&&values[i]>0));
+ }
+ const series=M.cohort(data,'history');
+ assert.ok(series.baseDate&&series.points.length>0);
+ for(const pt of series.points){
+  const anyHeld=series.ids.some(id=>held.has(id+'|'+pt.date));
+  if(anyHeld)assert.equal(pt.value,null);
+  else assert.equal(typeof pt.value,'number');
  }
  assert.equal(/pricecharting/i.test(JSON.stringify(data.cards)),false);
  assert.match(page,/50 CARDS · 40 CLASSICS \+ 10 MODERN/);
