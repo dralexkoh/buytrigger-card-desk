@@ -12,7 +12,7 @@ class DropsContract(unittest.TestCase):
         self.assertTrue(countries)
         self.assertNotIn('Asia', countries)
         self.assertNotIn('Worldwide', countries)
-        self.assertEqual(self.data['checkedAt'], '2026-12-01')
+        self.assertEqual(self.data['checkedAt'], '2026-12-04')
     def test_duplicate_region_and_vague_asia_rejected(self):
         self.data['items'].append(copy.deepcopy(self.data['items'][0]))
         with self.assertRaises(AssertionError): validate_drops(self.data,ROOT)
