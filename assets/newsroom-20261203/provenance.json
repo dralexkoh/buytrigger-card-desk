@@ -1,0 +1,220 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-03",
+  "rights_basis": "Official English card scans from The Pokémon Company (pokemon.com static card assets), used unchanged to identify English Mega Hyper Rares, composed on the owner-locked BuyTrigger.Cards brand canvas. No CGC wordmark or logo on our cover graphic. CGC Instagram slides used in the body only, credited as CGC Cards / Instagram, cropped to remove Instagram UI chrome. No generated or redrawn franchise characters.",
+  "credit_line": "Card images: The Pokémon Company / pokemon.com. Graphic: BuyTrigger.Cards. Body evidence: Image: CGC Cards / Instagram.",
+  "crops_checked": [
+    "full-size 1600x900",
+    "390px phone width",
+    "rail thumbnail 72x64",
+    "rail thumbnail 48x40",
+    "Instagram 1080x1350"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/nr20261203-cgc-mhr/work/compose_and_apply.py, helpers /workspace/nr1118b-work/compose_heroes.py). Wordmark rendered from publisher-logo-600x60.png; if a fallback serif was needed it would be Gelasio, flagged in the receipt.",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261203/cgc-will-only-authenticate-english-gold-megas-2026-12-03-hero.webp",
+      "sha256": "299fd419e254902f40cd6753f79802324cc980b51dfad960cf2a6947665616a5",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261126-work/official-src/ME01_EN_187.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME01/ME01_EN_187.png",
+          "sha256": "6e8470dc3512acab5921df999038b7428b170a7b8a22196749b60f11e9b2878f",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261126-work/official-src/ME01_EN_188.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME01/ME01_EN_188.png",
+          "sha256": "2d6bff80a39a94e2e3c57378d4ac04f155a08c9fb6f55d31c84bbaf478814547",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261126-work/official-src/ME02_EN_130.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME02/ME02_EN_130.png",
+          "sha256": "dc2a739f37659610de354537326a7f014710d6b170518d8831c1ba994dddff3f",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261126-work/official-src/ME2PT5_EN_294.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME2PT5/ME2PT5_EN_294.png",
+          "sha256": "843def224843b920ba8b0747166507f060434fdea872f6e7f9afe425f23cb22a",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261126-work/official-src/ME2PT5_EN_295.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME2PT5/ME2PT5_EN_295.png",
+          "sha256": "ba7d218b6a4d251b22a6e885dd309000aad3d79e8ca679079fe7ce6dab343b55",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261126-work/official-src/ME03_EN_124.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME03/ME03_EN_124.png",
+          "sha256": "1bb23b48f5cea902d118f83c5252b0b8178a66e1b620439d46fc39f09527a2dd",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261126-work/official-src/ME04_EN_122.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME04/ME04_EN_122.png",
+          "sha256": "1f093c32a628cff067b239626bb95ac221a7509ca622c924715ab8c36cb744f3",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261126-work/official-src/ME05_EN_120.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME05/ME05_EN_120.png",
+          "sha256": "aff1f7b90192b51811a224bb95d1cbad0310b9f75f3e2e104f21109bcd8c0971",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261126-work/official-src/ME06_EN_141.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME06/ME06_EN_141.png",
+          "sha256": "2e4864813901230c403ed9170c919a5462701436cf544035ad7e1033f76788ac",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset"
+        },
+        {
+          "path": "/workspace/nr20261203-cgc-mhr/desk/assets/publisher-logo-600x60.png",
+          "source_url": "owner brand asset",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset"
+        }
+      ]
+    },
+    {
+      "path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-03-01-cgc-english-megas-authentic-only.webp",
+      "sha256": "587ccd36a5b2f66a6c9e6f285b5036d1448e00147a1d17af15d8053e0403aeb7",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition (social hook, same collage as the hero)"
+    },
+    {
+      "path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-03-01-cgc-english-megas-authentic-only-ig-1080x1350.webp",
+      "sha256": "bd4bc8a902fb55f6e3f48db0a53930572914ab07ef353f2be3483319169d2ab3",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition (Instagram 1080x1350 reflow)",
+      "note": "3x3 reflow for Instagram portrait"
+    },
+    {
+      "path": "assets/newsroom-20261203/cgc-ig-slide-2-authentic-only.webp",
+      "sha256": "29cf327e53dba9672c622e67bf184ce7aa7b543de8693ea2b56f038c5a1011c3",
+      "size_px": [
+        425,
+        568
+      ],
+      "class": "permitted-media (cropped CGC Instagram slide, Instagram UI chrome removed as far as the crop allows)",
+      "crop_box": [
+        575,
+        50,
+        1000,
+        618
+      ],
+      "alt": "CGC Instagram slide, 3 December 2026: Effective immediately, CGC will certify English Mega Hyper Rare cards as Authentic (AU) only. The sample label shows Mega Charizard Y ex, Ascended Heroes 294/217, marked AUTHENTIC AU."
+    },
+    {
+      "path": "assets/newsroom-20261203/cgc-ig-slide-3-why-the-change.webp",
+      "sha256": "0208db2e56cdad213edc1cf847c4a9cc2764ee1f6b454d1d2806227b8ef001b8",
+      "size_px": [
+        425,
+        568
+      ],
+      "class": "permitted-media (cropped CGC Instagram slide, Instagram UI chrome removed as far as the crop allows)",
+      "crop_box": [
+        575,
+        50,
+        1000,
+        618
+      ],
+      "alt": "CGC Instagram slide, 3 December 2026: Why the change? Known manufacturing defects can cause deterioration of the gold finish."
+    },
+    {
+      "path": "assets/newsroom-20261203/cgc-ig-slide-4-japanese-cards.webp",
+      "sha256": "2737b3b342f56ac1bb515ff2056d33aa4ce6175f62513b483a1e318575b53f00",
+      "size_px": [
+        425,
+        568
+      ],
+      "class": "permitted-media (cropped CGC Instagram slide, Instagram UI chrome removed as far as the crop allows)",
+      "crop_box": [
+        575,
+        50,
+        1000,
+        618
+      ],
+      "alt": "CGC Instagram slide, 3 December 2026: What about Japanese cards? Japanese-language Mega Ultra Rare cards are not currently affected by this change. The sample label shows a Pristine 10."
+    },
+    {
+      "path": "assets/newsroom-20261203/cgc-ig-slide-5-important-to-know.webp",
+      "sha256": "63214970718b699bd66a2eb1541271f82fe73732449ecd921780dc8ca1288bb3",
+      "size_px": [
+        425,
+        568
+      ],
+      "class": "permitted-media (cropped CGC Instagram slide, Instagram UI chrome removed as far as the crop allows)",
+      "crop_box": [
+        575,
+        50,
+        1000,
+        618
+      ],
+      "alt": "CGC Instagram slide, 3 December 2026: Important to know. Due to the manufacturing defect, the CGC Guarantee covers authenticity only, not grade. Raw returns can be requested through customer service."
+    }
+  ],
+  "slide_inputs": [
+    {
+      "path": "/workspace/cgc-mhr/slide2_effective_immediately.png",
+      "source_url": "https://www.instagram.com/cgccards/p/DgfvkXhGO2i/",
+      "sha256": "41dc5c418f5d5bb25bcdc7699077dbb8efacf6632f389dc024d4c428cbecc7b8",
+      "size_px": [
+        1920,
+        1072
+      ],
+      "class": "permitted-media (CGC Cards official Instagram screenshot, cropped to the slide)"
+    },
+    {
+      "path": "/workspace/cgc-mhr/slide3_why_the_change.png",
+      "source_url": "https://www.instagram.com/cgccards/p/DgfvkXhGO2i/",
+      "sha256": "f75f0980aa2abe46bc4ee916e0127fb116d34db129e7ad9d407715d3a9814203",
+      "size_px": [
+        1920,
+        1072
+      ],
+      "class": "permitted-media (CGC Cards official Instagram screenshot, cropped to the slide)"
+    },
+    {
+      "path": "/workspace/cgc-mhr/slide4_japanese_cards.png",
+      "source_url": "https://www.instagram.com/cgccards/p/DgfvkXhGO2i/",
+      "sha256": "42a105a6de7581fc381abccefc1cafc2ae6e95e55eb5cd58778518c852906fcd",
+      "size_px": [
+        1920,
+        1072
+      ],
+      "class": "permitted-media (CGC Cards official Instagram screenshot, cropped to the slide)"
+    },
+    {
+      "path": "/workspace/cgc-mhr/slide5_important_to_know.png",
+      "source_url": "https://www.instagram.com/cgccards/p/DgfvkXhGO2i/",
+      "sha256": "82e1ee03015f429d63f8da6288e9dbb227f60494f6b3fd53e8938fe01e1a63b3",
+      "size_px": [
+        1920,
+        1072
+      ],
+      "class": "permitted-media (CGC Cards official Instagram screenshot, cropped to the slide)"
+    }
+  ]
+}
