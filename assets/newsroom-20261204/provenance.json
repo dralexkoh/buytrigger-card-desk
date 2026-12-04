@@ -1,0 +1,115 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-04",
+  "rights_basis": "Official English card scans from The Pokémon Company (pokemon.com static card assets), used unchanged as a decorative nod to Australia (Kangaskhan) on the owner-locked BuyTrigger.Cards brand canvas. No PSA logo, wordmark, share image or slab photo. No generated or redrawn franchise characters.",
+  "credit_line": "Card images: The Pokémon Company / pokemon.com. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size 1600x900",
+    "390px phone width",
+    "rail thumbnail 72x64",
+    "rail thumbnail 48x40",
+    "Instagram 1080x1350"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/nr20261204-psa-au/work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py). Wordmark from publisher-logo-600x60.png (no Gelasio fallback).",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261204/psa-sydney-receiving-centre-australia-2026-12-04-hero.webp",
+      "sha256": "5d2410a936696cf62e25cfb093b66133ba7806c58cd955a9d280c5a87ed3381a",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261204-psa-au/official-src/ME01_EN_104.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME01/ME01_EN_104.png",
+          "sha256": "d5177547f9f36d6270332c99770207be3683e63fd8cf7ac8805684f186f4fdfb",
+          "card": "Mega Kangaskhan ex 104/132 (Double Rare), Mega Evolution",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261204-psa-au/official-src/ME01_EN_182.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME01/ME01_EN_182.png",
+          "sha256": "2859ce387ae4f245343df8820506ca639b39e4afda1e83855ecf519b65951a7f",
+          "card": "Mega Kangaskhan ex 182/132 (Special Illustration Rare), Mega Evolution",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261204-psa-au/official-src/ME01_EN_164.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME01/ME01_EN_164.png",
+          "sha256": "e9bfb6d458f037e88dd504476767625b6fed146c7b5a35548164d53886558789",
+          "card": "Mega Kangaskhan ex 164/132 (Ultra Rare), Mega Evolution",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset"
+        },
+        {
+          "path": "/workspace/nr20261204-psa-au/desk/assets/publisher-logo-600x60.png",
+          "source_url": "owner brand asset",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset"
+        }
+      ]
+    },
+    {
+      "path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-04-01-psa-sydney-receiving-centre.webp",
+      "sha256": "73162eb56065f268e42e8d821eec43e93cc33ab0e11229d40a961519db0e8215",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "social hook, same as the hero"
+    },
+    {
+      "path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-04-01-psa-sydney-receiving-centre-ig-1080x1350.webp",
+      "sha256": "213d8f71043bbb44920426f496b5cf75dfa74c649d121619434b7291acf15281",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "Instagram 1080x1350 reflow",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261204-psa-au/official-src/ME01_EN_104.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME01/ME01_EN_104.png",
+          "sha256": "d5177547f9f36d6270332c99770207be3683e63fd8cf7ac8805684f186f4fdfb",
+          "card": "Mega Kangaskhan ex 104/132 (Double Rare), Mega Evolution",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261204-psa-au/official-src/ME01_EN_182.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME01/ME01_EN_182.png",
+          "sha256": "2859ce387ae4f245343df8820506ca639b39e4afda1e83855ecf519b65951a7f",
+          "card": "Mega Kangaskhan ex 182/132 (Special Illustration Rare), Mega Evolution",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/workspace/nr20261204-psa-au/official-src/ME01_EN_164.png",
+          "source_url": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/ME01/ME01_EN_164.png",
+          "sha256": "e9bfb6d458f037e88dd504476767625b6fed146c7b5a35548164d53886558789",
+          "card": "Mega Kangaskhan ex 164/132 (Ultra Rare), Mega Evolution",
+          "class": "permitted-media (official Pokémon Company card scan, pokemon.com)"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset"
+        },
+        {
+          "path": "/workspace/nr20261204-psa-au/desk/assets/publisher-logo-600x60.png",
+          "source_url": "owner brand asset",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset"
+        }
+      ]
+    }
+  ]
+}
