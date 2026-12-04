@@ -131,7 +131,7 @@ class EbayCardBlocks(unittest.TestCase):
 
     def test_site_js_inserts_the_unit_at_the_same_paragraph(self):
         src = (ROOT / 'site.js').read_text()
-        names = ('summaryParts', 'newsInsertAt', 'ebayBlock', 'ebayCards', 'chaseStrip', 'newsEbayUnit', 'newsParagraphs')
+        names = ('summaryParts', 'newsInsertAt', 'ebayBlock', 'ebayCards', 'chaseStrip', 'newsEvidence', 'newsEbayUnit', 'newsParagraphs')
         lines = []
         for name in names:
             line = next(row for row in src.splitlines() if row.startswith(f'function {name}('))
