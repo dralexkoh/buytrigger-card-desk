@@ -1,0 +1,57 @@
+{
+ "schemaVersion": 1,
+ "asOf": "2026-12-04",
+ "snapshotStamp": "2026-12-04T20:04:43+0000",
+ "measure": "TCGplayer market price, USD, via TCGCSV (daily snapshot)",
+ "source": "https://tcgcsv.com/",
+ "prices": {
+  "516566": {
+   "market": 6.57,
+   "low": 3.67
+  },
+  "517027": {
+   "market": 32.15,
+   "low": 22.99
+  },
+  "535527": {
+   "market": 31.17,
+   "low": 19.7
+  },
+  "542848": {
+   "market": 7.86,
+   "low": 3.99
+  },
+  "633013": {
+   "market": 17.8,
+   "low": 15.25
+  },
+  "692951": {
+   "market": 22.24,
+   "low": 20.0
+  },
+  "704178": {
+   "market": 22.38,
+   "low": 21.0
+  },
+  "704183": {
+   "market": 23.58,
+   "low": 21.02
+  },
+  "717603": {
+   "market": 41.67,
+   "low": 38.29
+  },
+  "253275": {
+   "market": 13.89,
+   "low": 11.01
+  },
+  "253371": {
+   "market": 39.68,
+   "low": 30.49
+  },
+  "270710": {
+   "market": 31.38,
+   "low": 39.99
+  }
+ }
+}

@@ -250,19 +250,21 @@ def page_html(root: Path = ROOT) -> str:
 </div>'''
 
 
-def hub_html() -> str:
+def hub_html(root: Path = ROOT) -> str:
+    import gift_guide
+    gift = gift_guide.hub_item(root)
     return f'''<section class="page-intro"><span class="kicker red-text">BUYTRIGGER.CARDS / DEALS</span>
 <h1>Deals</h1>
 <p>Seasonal promotions that matter to Pokémon card collectors, with the official terms, the dates and our own dated price context.</p>
 <p><a class="text-link" href="{PATH}">Black Friday Deals: TCGplayer’s Cyber Weekend, 10% store credit →</a></p>
-</section>'''
+{gift}</section>'''
 
 
 def write_js(path: Path, root: Path = ROOT) -> None:
     payload = (
         "window.BTBlackFridayDeals="
         + json.dumps(
-            {"title": TITLE, "description": description(root), "html": page_html(root), "hub": hub_html()},
+            {"title": TITLE, "description": description(root), "html": page_html(root), "hub": hub_html(root)},
             ensure_ascii=False,
         )
         + ";\nwindow.BTBlackFridayDeals.page=function(){return window.BTBlackFridayDeals.html;};"

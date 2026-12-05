@@ -16,14 +16,15 @@ NAMES += ['traffic-catalogue.json','tracking-catalogue.js']
 NAMES = list(dict.fromkeys(NAMES))
 NAMES += ['google794a81691b44d31d.html']
 
-NAMES += ['deals/black-friday/index.html','deals/index.html','black-friday-deals.js','market.html','30th-anniversary-index.html','shared-market.js','shared-market-engine.js','shared-market.css','shared-market-config.json','assets/30th-mewtwo-151-128.jpg']
+NAMES += ['deals/black-friday/index.html','deals/index.html','black-friday-deals.js','gift-guide.js','market.html','30th-anniversary-index.html','shared-market.js','shared-market-engine.js','shared-market.css','shared-market-config.json','assets/30th-mewtwo-151-128.jpg']
 
 NAMES += ['bluechip-raw-archive.html','bluechip-engine.js','bluechip.js','bluechip.css','bluechip-release.json','bluechip-data.js']
 NAMES += ['bluechip-collection-data.js','bluechip-collection-sources.json']
 NAMES += ['undervalued.html','undervalued-japanese.html','undervalued-japan-shopping.html','public-targets.js','public-targets.css','public-targets-config.json']
 
 def verify(dist,url=PRIMARY_URL,attempts=9,delay=10):
-    pending={n:hashlib.sha256((dist/n).read_bytes()).hexdigest() for n in NAMES}
+    names=list(NAMES)+(['deals/holiday-gift-guide/index.html'] if (dist/'deals/holiday-gift-guide/index.html').exists() else [])
+    pending={n:hashlib.sha256((dist/n).read_bytes()).hexdigest() for n in names}
     primary=urlsplit(PRIMARY_URL)
     for attempt in range(attempts):
         for name,expected in list(pending.items()):
