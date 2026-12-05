@@ -57,6 +57,24 @@ class EbayCitationTests(unittest.TestCase):
             'https://www.ebay.co.uk/itm/297721154258?campid=5339239680',
         )
 
+    def test_plain_sale_citations_stay_untagged(self):
+        original = (
+            '<p>CGC: <a href="https://www.ebay.com/itm/206716414621" '
+            'data-ebay-cite="plain" rel="noopener noreferrer" target="_blank">sold 28 Nov 2026</a>.</p>'
+            '<p>See <a href="https://www.ebay.com/itm/297721154258">another sale</a>.</p>'
+        )
+        tagged = tag_html(original, 'story-cgc-pristine-10-vs-psa-10-cite')
+        self.assertIn('href="https://www.ebay.com/itm/206716414621"', tagged)
+        self.assertNotIn('206716414621?', tagged)
+        self.assertIn('campid=5339239680', tagged)
+        self.assertIn('297721154258?mkevt=1', tagged.replace('&amp;','&'))
+        self.assertIn('>another sale</a>', tagged)
+        self.assertEqual(tagged.count('Affiliate link'), 1)
+        self.assertEqual(
+            untracked_hrefs('<a href="https://www.ebay.com/itm/206716414621" data-ebay-cite="plain">sold</a>'),
+            [],
+        )
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -169,6 +169,7 @@ function tagCitations(doc,win){
   for(const link of doc.querySelectorAll('a[href]')){
     let href=link.getAttribute('href');
     if(!href||!/https:\/\/[^/]*ebay\./.test(href))continue;
+    if(link.getAttribute('data-ebay-cite')==='plain')continue;
     if(!href.includes('campid=')){
       if(!placement)continue;
       const next=citeHref(href,config,placement);

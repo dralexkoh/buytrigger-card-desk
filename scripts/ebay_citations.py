@@ -19,6 +19,13 @@ ANCHOR = re.compile(
     re.I | re.S,
 )
 
+PLAIN_CITE = re.compile(r'\bdata-ebay-cite=(["\'])plain\1', re.I)
+
+
+def is_plain_cite(*parts):
+    """Sale citations marked plain must stay untagged (no EPN parameters)."""
+    return bool(PLAIN_CITE.search(''.join(parts or ())))
+
 
 def rotation_for(host):
     host = (host or '').lower()
@@ -110,7 +117,7 @@ def tag_html(markup, custom_id):
     def replace(match):
         before, quote, href, after, inner = match.groups()
         url = unescape(href)
-        if not is_ebay(url) or has_campid(url):
+        if is_plain_cite(before, after) or not is_ebay(url) or has_campid(url):
             return match.group(0)
         tracked = escape(add_tracking(url, custom_id), quote=True)
         opening = with_affiliate_rel(f'<a{before}href={quote}{tracked}{quote}{after}>')
@@ -152,6 +159,8 @@ def untracked_hrefs(markup):
     found = []
     for match in ANCHOR.finditer(markup):
         url = unescape(match.group(3))
+        if is_plain_cite(match.group(1), match.group(4)):
+            continue
         if is_ebay(url) and not has_campid(url):
             found.append(url)
     return found
