@@ -67,7 +67,7 @@ release={'version':'modern100-raw-v1','published':'2026-11-03','sourceDate':date
     'rawReferences':sum('Raw' in c['quotes'] for c in cards),'images':100,
     'historyStart':dates[0],'historyEnd':dates[-1],'archiveDays':history['complete_archive_days'],
     'expectedDays':len(dates),'incompleteArchiveDates':history['missing_archive_dates'],
-    'gradedStatus':'PSA 10: CardZ last sale (CC BY 4.0), reviewed 16 Nov 2026. PSA 9 not tracked (PSA 10 only).',
+    'gradedStatus':'PSA 10 reference price: CardZ Marketcap (CC BY 4.0), reviewed 16 Nov 2026. PSA 9 not tracked (PSA 10 only).',
     'basis':'Retrospective research of the current selected basket; not a fund, buy list or point-in-time trading strategy.'}
 payload={'cards':cards,'logo':'assets/logo.png','family':'assets/family.png','captured':captured,
     'coverage':{'Raw':release['rawReferences'],'PSA 10':sum('PSA 10' in c['quotes'] for c in cards)},'release':release}

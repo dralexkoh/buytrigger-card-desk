@@ -21,7 +21,7 @@ from digest_signup import digest_signup_html
 SOURCE_NAME = 'TCGCSV market price'
 SHARE_IMAGE = 'https://buytrigger.cards/assets/family-wide.jpg'
 STYLESHEET = 'prices-table.css'
-SCRIPTS = ('commerce.js', 'prices-table.js', 'analytics.js')
+SCRIPTS = ('psa10-public.js', 'commerce.js', 'prices-table.js', 'analytics.js')
 
 
 def load_snapshot(path: Path) -> dict:
@@ -299,6 +299,9 @@ def _row(card, spec, buys=''):
         f'<td class="price-number">{number}</td>'
         f'<td class="{spec["group_class"]}">{label}</td>'
         f'<td class="price-usd">{shown}</td>'
+        f'<td class="price-psa10"><div class="psa10-ref" data-psa10-product="{card["product_id"]}">'
+        f'<span class="psa10-label">PSA 10 reference price</span> '
+        f'<b class="psa10-amount">No PSA 10 data</b></div></td>'
         f'<td class="price-link"><span class="price-out">{buys}'
         f'<a class="price-check" href="{href}" rel="nofollow sponsored noopener" target="_blank">Check price</a>'
         f'</span></td>'
@@ -329,6 +332,7 @@ def _table_head(spec):
     number = _column_heading('Number', 'number' if spec.get('number_sort') else None)
     group = _column_heading(spec['group_header'], 'set' if spec.get('group_sort') else None)
     price = _column_heading(spec['price_header'], 'price', selected='descending', extra_class='price-usd-col')
+    psa = _column_heading('PSA 10 reference price', extra_class='price-psa10-col')
     return (
         '<thead><tr>'
         + _column_heading('Card', extra_class='price-card-col')
@@ -336,6 +340,7 @@ def _table_head(spec):
         + number
         + group
         + price
+        + psa
         + _column_heading('Buy')
         + '</tr></thead>'
     )
@@ -358,10 +363,22 @@ def absolutize_document_nav(page):
             link['href'] = root_absolute_href(link.get('href', ''))
 
 
+PSA10_PHRASES = ('PSA 10 reference price', 'No PSA 10 data')
+
+
+def without_psa10_reference(text: str) -> str:
+    """Drop the public reference-price label before the graded-language check."""
+    for phrase in PSA10_PHRASES:
+        text = text.replace(phrase, '')
+    return text
+
+
 def _guard_language(rendered: str, spec: dict):
     editorial = without_ebay_buttons(rendered)
-    if re.search(r'PSA', editorial):
+    if re.search(r'PSA', without_psa10_reference(editorial)):
         raise ValueError('Price page contains PSA')
+    if re.search(r'last sale|market cap|population', editorial, re.I):
+        raise ValueError('Price page contains a forbidden PSA 10 phrase')
     text = BeautifulSoup(editorial, 'html.parser').get_text(' ')
     if re.search(r'\b(buy|sell|accumulate|invest)\b', text, re.I):
         raise ValueError('Price page contains buy, sell, accumulate or invest wording')

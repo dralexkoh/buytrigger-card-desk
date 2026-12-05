@@ -4,12 +4,12 @@
 Always writes to a separate --output-dir; the caller validates and promotes the
 allowlisted outputs as one release. No private inputs, database, trading or image
 access. Raw stays a guide feed. PSA 10, when the public route agrees with the
-committed allow-list, is one CardZ last sale.
+committed allow-list, is one CardZ PSA 10 reference price.
 
 Output: catalogue.js, market-history.js, market-release.json, market-sources.json,
 top50-data.js, top50-release.json, top50-sources.json, refresh-status.json, and
 append-only data/refresh/{observations,receipts,review}/ plus state.json.
-PSA 10 last sales are read once from the public CardZ route (no key) and locked
+PSA 10 reference prices are read once from the public CardZ route (no key) and locked
 to data/psa10/cardz-approved.json. A route failure keeps the last PSA 10 quote.
 The data/refresh directory must be committed durably with each published update.
 Cache responses are optional accelerators, never the only copy of provenance.

@@ -54,7 +54,7 @@ function inspect(i){const p=selectedPoints()[i];$('#chart-inspect').textContent=
 function renderChart(){
  const s=series(),points=selectedPoints(),b=bounds(points),raw=state.grade==='Raw';
  press('[data-grade]','grade',state.grade);press('[data-period]','period',state.period);press('[data-cohort]','cohort',state.cohort);
- $('#chart').innerHTML=raw?chartSVG(points,{width:Math.max(220,$('#chart').clientWidth),height:Math.max(180,$('#chart').clientHeight),label:`Retrospective Raw USD history for ${s.ids.length} cards`}):'<div class="chart-unavailable"><b>This Raw archive does not chart graded prices.</b><span>PSA 10 last sales are shown on the modern index where a reviewed figure is available. PSA 9 is not shown.</span><a href="#graded-status">See price coverage &amp; sources →</a></div>';
+ $('#chart').innerHTML=raw?chartSVG(points,{width:Math.max(220,$('#chart').clientWidth),height:Math.max(180,$('#chart').clientHeight),label:`Retrospective Raw USD history for ${s.ids.length} cards`}):'<div class="chart-unavailable"><b>This Raw archive does not chart graded prices.</b><span>PSA 10 reference prices are shown on the modern index where a reviewed figure is available. PSA 9 is not shown.</span><a href="#graded-status">See price coverage &amp; sources →</a></div>';
  $('#series-label').textContent=raw?(state.cohort==='current'?'50-CARD BASKET / BASE 100':(curated?'5-CARD 2024 HISTORY / BASE 100':`RAW USD · ${s.ids.length} CARDS`)):state.grade+' / NOT CONNECTED';
  const completeToday=raw&&b.last&&b.last.date===(data.release.sourceDate||'');
  $('#index-level').textContent=raw&&b.last?b.last.value.toFixed(2):'—';

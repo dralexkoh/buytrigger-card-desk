@@ -50,7 +50,7 @@ class PageTests(unittest.TestCase):
         rows = self.page.select('#price-table tbody tr')
         self.assertEqual(len(rows), 207)
         editorial = raw_price_page.without_ebay_buttons(self.html)
-        self.assertNotIn('PSA', editorial)
+        self.assertNotIn('PSA', raw_price_page.without_psa10_reference(editorial))
         self.assertIsNone(re.search(r'(?<!un)graded', self.html, re.I))
         text = BeautifulSoup(editorial, 'html.parser').get_text(' ')
         date = prices.format_source_date(prices.load_snapshot(ROOT / prices.SNAPSHOT)['source_date'])
@@ -64,6 +64,14 @@ class PageTests(unittest.TestCase):
         bare = re.sub(r'BUYTRIGGER\.CARDS', '', bare)
         self.assertNotIn('BuyTrigger', bare)
         self.assertNotIn('BUYTRIGGER', bare)
+        cells = self.page.select('#price-table .psa10-ref')
+        self.assertEqual(len(cells), 207)
+        self.assertTrue(all('No PSA 10 data' in cell.get_text(' ', strip=True) for cell in cells))
+        self.assertEqual(self.page.select_one('th.price-psa10-col').get_text(strip=True), 'PSA 10 reference price')
+        self.assertIn('src="psa10-public.js"', self.html)
+        self.assertNotIn('last sale', editorial.lower())
+        self.assertNotIn('market cap', editorial.lower())
+        self.assertIsNotNone(self.page.select_one('[data-psa10-product="517045"]'))
 
     def test_metadata_canonical_and_footer(self):
         self.assertEqual(self.page.title.get_text(), 'Pokémon SV 151 raw prices · BuyTrigger.Cards')

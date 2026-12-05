@@ -211,7 +211,7 @@ class StoryChaseStripTests(unittest.TestCase):
         self.assertIn('Card image: TCGplayer.', html)
         index = next(a for a in editorial['articles'] if a['slug'] == 'how-the-index-works')
         index_text = json.dumps(index)
-        self.assertIn('PSA 10 last sales are shown where a reviewed figure is available.', index_text)
+        self.assertIn('PSA 10 reference prices are shown where a reviewed figure is available.', index_text)
         self.assertIn('PSA 9 is not shown.', index_text)
         for item in editorial['wire']:
             # Wire briefs may carry a strip; any that do must validate.
