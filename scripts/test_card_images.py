@@ -16,7 +16,6 @@ MISSING = {
     'Espeon (Master Ball Pattern)|033/131|Prismatic Evolutions',
     # CGC vs PSA update, 5 Dec 2026: the story shows these pictures in its own figures.
     'Charizard V|154/172|Brilliant Stars',
-    'Charizard ex|201/165|Pokemon Card 151',
     'Mewtwo VSTAR|221/172|VSTAR Universe',
     'Pikachu with Grey Felt Hat|085|Scarlet & Violet Promos',
 }
@@ -28,7 +27,7 @@ class CardImages(unittest.TestCase):
         self.images = card_images(ROOT)
 
     def test_blocks_match_shipped_files_and_leave_three_without_a_picture(self):
-        self.assertEqual(len(self.cards), 60)
+        self.assertEqual(len(self.cards), 59)
         self.assertEqual(len(self.images), 53)
         keys = {f"{card['name']}|{card['number']}|{card['set']}" for card in self.cards}
         self.assertEqual(set(self.images) | MISSING, keys)
