@@ -77,3 +77,20 @@
  .editorial-page .tcgplayer-banner .btn{min-height:36px;padding:7px 12px;font-size:13px}
  .tcgplayer-banner-disclosure{margin-top:5px;font-size:11px}
 }
+
+/* Holiday Gift Guide (/deals/holiday-gift-guide/) */
+.gift-grid,.article-body .gift-grid{list-style:none;margin:16px 0 28px;padding:0;max-width:none;width:100%;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.gift-pick{display:flex;flex-direction:column;background:#fff;border:1px solid #deded9;border-radius:7px;overflow:hidden}
+.gift-pick-photo{background:#f4f4f1;padding:14px 12px;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1}
+.gift-pick-photo img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
+.gift-pick-body{display:flex;flex-direction:column;gap:6px;padding:14px 14px 16px;flex:1 1 auto}
+.gift-pick-kind{font:700 11px/1 'IBM Plex Sans',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#df242b}
+.gift-pick h4{margin:0;font-family:'Barlow Condensed',Arial,sans-serif;font-size:24px;line-height:1.05;color:#171719}
+.gift-pick-meta{margin:0;font-size:13px;line-height:1.35;color:#626269}
+.gift-pick-price{margin:2px 0 0;font-size:13px;line-height:1.35;color:#626269}
+.gift-pick-price strong{display:block;font:700 26px/1.1 'Barlow Condensed',Arial,sans-serif;color:#171719}
+.gift-pick-note{margin:0;font-size:14px;line-height:1.45;flex:1 1 auto}
+.gift-pick .btn{align-self:flex-start;width:auto;min-height:40px;padding:8px 14px;font-size:14px;font-weight:700;margin-top:6px}
+.gift-pick-label{font-size:12px;line-height:1.3;color:#171719;font-weight:700}
+.gift-closed{border:1px solid #171719;background:#f5d331;border-radius:7px;padding:10px 14px}
+@media(max-width:560px){.gift-grid{grid-template-columns:1fr}.gift-pick{flex-direction:row}.gift-pick-photo{flex:0 0 120px;aspect-ratio:auto}.gift-pick-body{padding:12px}}
