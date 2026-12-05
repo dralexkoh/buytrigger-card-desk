@@ -151,5 +151,27 @@ class AffiliateDisclosureTests(unittest.TestCase):
         )
 
 
+class Psa10ReferenceCheck(unittest.TestCase):
+    CREDIT = (
+        '<p class="psa10-credit">PSA 10 reference price: '
+        '<a href="https://cardzmarketcap.com/data" target="_blank" rel="noopener noreferrer">'
+        'CardZ Marketcap (cardzmarketcap.com)</a>, data as of 4 Dec 2026. '
+        '<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">'
+        'CC BY 4.0</a>.</p>'
+    )
+
+    def test_the_reference_block_is_allowed_and_other_psa_wording_is_not(self):
+        approved = (
+            '<th>PSA 10 reference price</th>'
+            '<span class="psa10-label">PSA 10 reference price</span>'
+            '<b class="psa10-amount">No PSA 10 data</b>'
+            + self.CREDIT
+        )
+        self.assertNotIn('PSA', raw_price_page.without_psa10_reference(approved))
+        self.assertIn('PSA', raw_price_page.without_psa10_reference(approved + 'PSA 9'))
+        self.assertIn('PSA', raw_price_page.without_psa10_reference(approved + 'PSA 10 last sale'))
+        self.assertIn('PSA', raw_price_page.without_psa10_reference(approved + 'PSA population'))
+
+
 if __name__ == '__main__':
     unittest.main()
