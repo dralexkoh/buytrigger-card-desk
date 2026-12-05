@@ -86,7 +86,7 @@ for f in d.rglob('*'):
  s=f.read_text()
  if f.name in {'public-targets.js','public-targets-config.json'}:
   s=s.replace(APPROVED_TARGET_READER,'https://approved-public-target-reader.invalid')
- if f.name in {'shared-market-config.json','market-config.json'}:
+ if f.name in {'shared-market-config.json','market-config.json','psa10-public.js'}:
   s=s.replace(APPROVED_MARKET,'https://approved-public-market.invalid')
  if f.name in ['analytics.js','analytics-config.json']:
   s=re.sub(re.escape(APPROVED_COLLECTOR)+r'''(?=['"\s<>]|$)''','https://approved-public-card-traffic-collector.invalid',s)
