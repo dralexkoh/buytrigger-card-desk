@@ -10,6 +10,7 @@ from pathlib import Path
 import shutil
 import tempfile
 import unittest
+from datetime import date as dt_date
 
 SPEC = importlib.util.spec_from_file_location("daily_refresh", Path(__file__).with_name("daily_refresh.py"))
 D = importlib.util.module_from_spec(SPEC)
@@ -462,6 +463,80 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(plain["exclusions"], [])
         D.coverage_and_quotes(plain_data, plain, "2026-11-21")
         self.assertEqual(plain_card["quotes"]["Raw"]["price"], 820)
+
+    def test_reviewed_backup_and_release(self):
+        entry = {"cardId": 1, "productId": 85668, "printing": "Holofoil", "kind": "backup", "price": 950.0, "currency": "USD",
+                 "effectiveDate": "2026-12-05", "validThrough": "2026-12-19", "source": "Reviewed from recent sold listings",
+                 "basis": "median of 5 completed sales", "confidence": "medium", "reviewedAt": "2026-12-05"}
+        card = {"id": 1, "productId": 85668, "groupId": 1372, "printing": "Holofoil", "releaseDate": "2003-05-12",
+                "quotes": {"Raw": {"price": 800.0, "date": "2026-12-04", "currency": "USD",
+                                   "provider": "TCGplayer market via TCGCSV", "source": "https://tcgcsv.com/tcgplayer/3/1372/prices"}}}
+        review = self.root / "review-reviewed"
+        review.mkdir()
+
+        def day(date, amount, status):
+            hist_obs = {"id": "raw-" + date, "kind": "live", "sourceDate": date, "sources": [{"url": "https://tcgcsv.com/tcgplayer/3/1372/prices"}],
+                        "observations": [{"key": "85668|Holofoil", "amount": amount, "status": status, "sourceRow": {"marketPrice": amount}}]}
+            return hist_obs
+        hist = {"dates": ["2026-12-04"], "prices": {"1": [800.0]}, "exclusions": []}
+        data = {"cards": [card]}
+        # Missing guide, reviewed backup applies inside its window.
+        D.add_date(hist, "2026-12-05")
+        D.apply_observations(day("2026-12-05", None, "missing"), [("bluechip", data, hist)], review, [entry])
+        self.assertEqual(hist["prices"]["1"][-1], 950.0)
+        self.assertEqual(hist["exclusions"], [])
+        D.coverage_and_quotes(data, hist, "2026-12-05")
+        self.assertEqual(card["quotes"]["Raw"]["price"], 950.0)
+        self.assertTrue(card["quotes"]["Raw"]["provider"].startswith("Reviewed from recent sold listings"))
+        self.assertEqual(card["quotes"]["Raw"]["reviewedAt"], "2026-12-05")
+        self.assertEqual(card["rawRefresh"]["status"], "current")
+        # Expired entry does nothing; the label reverts when TCGplayer returns.
+        D.add_date(hist, "2026-12-20")
+        D.apply_observations(day("2026-12-20", None, "missing"), [("bluechip", data, hist)], review, [entry])
+        self.assertIsNone(hist["prices"]["1"][-1])
+        D.add_date(hist, "2026-12-21")
+        D.apply_observations(day("2026-12-21", 900.0, "accepted"), [("bluechip", data, hist)], review, [entry])
+        D.coverage_and_quotes(data, hist, "2026-12-21")
+        self.assertEqual(card["quotes"]["Raw"]["provider"], "TCGplayer market via TCGCSV")
+        self.assertNotIn("reviewedAt", card["quotes"]["Raw"])
+        # Release: a held guide inside the band is accepted; outside it stays held.
+        rel = dict(entry, kind="release", price=3000.0, effectiveDate="2026-12-05", validThrough="2026-12-31")
+        hist2 = {"dates": ["2026-12-04", "2026-12-05", "2026-12-06"], "prices": {"1": [1300.0, None, None]}, "exclusions": []}
+        card2 = dict(card, quotes={"Raw": dict(card["quotes"]["Raw"])})
+        held = {"cardId": 1}
+        row = day("2026-12-05", 2999.99, "accepted")
+        row["observations"][0]["review"] = {"reason": "test", "policy": D.POLICY["id"]}
+        row["observations"][0]["status"] = "held"
+        D.apply_observations(row, [("bluechip", {"cards": [card2]}, hist2)], review, [rel])
+        self.assertEqual(hist2["prices"]["1"][1], 2999.99)
+        self.assertEqual(hist2["exclusions"], [])
+        row = day("2026-12-06", 9000.0, "accepted")
+        row["observations"][0]["review"] = {"reason": "test", "policy": D.POLICY["id"]}
+        row["observations"][0]["status"] = "held"
+        D.apply_observations(row, [("bluechip", {"cards": [card2]}, hist2)], review, [rel])
+        self.assertEqual(len(hist2["exclusions"]), 1)
+        # Reviewed backups never apply outside BlueChip.
+        hist3 = {"dates": ["2026-12-04", "2026-12-05"], "prices": {"1": [800.0, None]}, "exclusions": []}
+        D.apply_observations(day("2026-12-05", None, "missing"), [("top50", {"cards": [dict(card)]}, hist3)], review, [entry])
+        self.assertIsNone(hist3["prices"]["1"][1])
+
+    def test_reviewed_file_validation(self):
+        folder = self.root / "reviewed-root"
+        (folder / "data/refresh").mkdir(parents=True)
+        self.assertEqual(D.load_reviewed(folder), [])
+        (folder / D.REVIEWED_FILE).write_text(json.dumps({"schemaVersion": 1, "policy": D.REVIEWED_POLICY, "entries": [{"kind": "backup", "price": -1}]}))
+        with self.assertRaises(D.RefreshError):
+            D.load_reviewed(folder)
+
+    def test_published_reviewed_entries_match_bluechip_identities(self):
+        root = Path(__file__).resolve().parents[1]
+        entries = D.load_reviewed(root)
+        cards = {c["id"]: c for c in D.read_js(root / "bluechip-collection-data.js", "window.BT_TOP50")["cards"]}
+        for entry in entries:
+            card = cards[entry["cardId"]]
+            self.assertEqual((card["productId"], card["printing"]), (entry["productId"], entry["printing"]))
+            self.assertLessEqual(entry["effectiveDate"], entry["validThrough"])
+            self.assertLessEqual((dt_date.fromisoformat(entry["validThrough"]) - dt_date.fromisoformat(entry["effectiveDate"])).days, 14)
 
 
 if __name__ == "__main__":

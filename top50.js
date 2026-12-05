@@ -14,6 +14,7 @@ const pct=n=>n==null?'—':(n>=0?'+':'−')+Math.abs(n).toFixed(2)+'%';
 const date=d=>d?new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}):'Unavailable';
 // The original selection is frozen; newer guide dates do not rerun the selection proof.
 const selectionDate=data.release.rankingSourceDate||data.release.selectionDate||'2026-11-02';
+const backupRaw=c=>String(c.quotes?.Raw?.provider||'').startsWith('Reviewed from recent sold listings');
 const staleRaw=c=>Boolean(c.rawRefresh&&c.rawRefresh.status!=='current');
 const noCurrent=c=>M.noCurrentPrice(data,c);
 const priceText=(c,precise)=>noCurrent(c)?'No current price':money(c.quotes.Raw?.price,'USD',precise);
@@ -21,7 +22,7 @@ const rawStatus=c=>{
  if(noCurrent(c))return 'No current price. The last accepted guide is more than 30 days before this release and is not shown.';
  return staleRaw(c)?`${c.rawRefresh.lastValidDate||c.quotes.Raw?.date?'Last valid '+date(c.rawRefresh.lastValidDate||c.quotes.Raw?.date):'No valid guide'} · ${c.rawRefresh.status==='held'?'held':'missing'} in ${date(c.rawRefresh.sourceDate)} source`:'';
 };
-const rawNotice=c=>noCurrent(c)?'<p class="data-note"><b>No current price.</b> The last accepted guide is more than 30 days older than this release, so the number is not shown and the card is left out of the index average.</p>':staleRaw(c)?`<p class="data-note"><b>${esc(rawStatus(c))}.</b> ${c.quotes.Raw?.price?'The retained guide keeps its original date; it is not a fresh quote.':'No prior usable guide is available.'} This source date remains a gap in the chart.</p>`:'';
+const rawNotice=c=>noCurrent(c)?'<p class="data-note"><b>No current price.</b> The last accepted guide is more than 30 days older than this release, so the number is not shown and the card is left out of the index average.</p>':staleRaw(c)?`<p class="data-note"><b>${esc(rawStatus(c))}.</b> ${c.quotes.Raw?.price?'The retained guide keeps its original date; it is not a fresh quote.':'No prior usable guide is available.'} This source date remains a gap in the chart.</p>`:backupRaw(c)?`<p class="data-note"><b>Reviewed from recent sold listings (${esc(date(c.quotes.Raw.reviewedAt||c.quotes.Raw.date))}).</b> TCGplayer has no usable market guide for this printing. This figure is our own review: ${esc(c.quotes.Raw.basis||'median of recent dated completed sales')}. It is not a TCGplayer guide.</p>`:'';
 const sourceLink=d=>data.history.sourceReceipts?.[d]||
  (d&&d<=(data.release.archiveThrough||data.release.selectionDate||'2026-11-02')
   ?data.history.archivePattern.replace('{date}',d):curated?'bluechip-collection-sources.json':'top50-sources.json');
@@ -99,12 +100,12 @@ function renderCards(){
    <div class="card-spark">${chartSVG(h.points,{width:280,height:60,small:true,label:c.name+' '+c.printing+' Raw USD history'})}</div>
    <div class="top50-history-stats"><div><small>Guide change</small><b>${pct(M.observedChange(h.first,h.last))}</b></div><div><small>First in this view</small><b>${h.first?money(h.first.value):'—'}</b></div></div>
    <p class="spark-caption">${h.first?`${date(h.first.date)} → ${date(h.last.date)} · ${h.valid.length} observed dates`:'No price observations in this period'}</p>
-   <div class="catalog-footer"><span>${noCurrent(c)?'No current price':staleRaw(c)?esc(rawStatus(c)):M.positive(q?.price)?'USD guide · '+date(q.date):'Current guide unavailable'}</span><button type="button" data-card="${c.id}">Card &amp; sources ↗</button></div></div>
+   <div class="catalog-footer"><span>${noCurrent(c)?'No current price':staleRaw(c)?esc(rawStatus(c)):M.positive(q?.price)?(backupRaw(c)?'Reviewed from recent sold listings · ':'USD guide · ')+date(backupRaw(c)?(q.reviewedAt||q.date):q.date):'Current guide unavailable'}</span><button type="button" data-card="${c.id}">Card &amp; sources ↗</button></div></div>
   </article>`;
  }).join('')||'<div class="empty-state"><h3>No matching cards.</h3><button type="button" id="reset-filters" class="button secondary">Clear filters</button></div>';
  else $('#card-table').innerHTML=`<table class="card-data-table"><thead><tr><th>${curated?'Exact card':'Rank / exact card'}</th><th>Printing</th><th>Raw USD</th>${curated?'':'<th>PSA 9</th><th>PSA 10</th>'}<th>Observed change</th><th>Observed period</th></tr></thead><tbody>${list.map(c=>{
   const h=cardWindow(c);
-  return `<tr><td><button type="button" class="table-card" data-card="${c.id}">${image(c)}<span><b>${curated?'':'#'+c.rank+' · '}${esc(c.name)}</b><small>${esc(c.set)} · ${esc(c.number)}</small></span></button></td><td>${esc(c.printing)}</td><td><b>${priceText(c,true)}</b><small class="currency-note">${noCurrent(c)?'No current price':esc(rawStatus(c)||date(c.quotes.Raw?.date))}</small></td>${curated?'':'<td>Pending</td><td>Pending</td>'}<td>${pct(M.observedChange(h.first,h.last))}</td><td>${h.first?date(h.first.date)+' → '+date(h.last.date):'Unavailable'}</td></tr>`;
+  return `<tr><td><button type="button" class="table-card" data-card="${c.id}">${image(c)}<span><b>${curated?'':'#'+c.rank+' · '}${esc(c.name)}</b><small>${esc(c.set)} · ${esc(c.number)}</small></span></button></td><td>${esc(c.printing)}</td><td><b>${priceText(c,true)}</b><small class="currency-note">${noCurrent(c)?'No current price':esc(rawStatus(c)||(backupRaw(c)?'Reviewed from recent sold listings · ':'')+date(backupRaw(c)?(c.quotes.Raw.reviewedAt||c.quotes.Raw.date):c.quotes.Raw?.date))}</small></td>${curated?'':'<td>Pending</td><td>Pending</td>'}<td>${pct(M.observedChange(h.first,h.last))}</td><td>${h.first?date(h.first.date)+' → '+date(h.last.date):'Unavailable'}</td></tr>`;
  }).join('')||`<tr><td colspan="${curated?5:7}">No matching cards.</td></tr>`}</tbody></table>`;
  imageFallback(state.view==='gallery'?$('#card-gallery'):$('#card-table'));
 }
