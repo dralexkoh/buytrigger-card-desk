@@ -1,0 +1,85 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-05",
+  "rights_basis": "Owner-inbox house illustration BT-ART-088 (conceptual blank slab, not evidence of a real card or grade) on the owner-locked BuyTrigger.Cards brand canvas. No official Pokémon or TCG logos. No generated franchise characters. No fake card faces.",
+  "credit_line": "Illustration: BuyTrigger.Cards. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size 1600x900",
+    "390px phone width",
+    "rail thumbnail 72x64",
+    "rail thumbnail 48x40",
+    "Instagram 1080x1350"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/nr20261205-quantum/work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py). Wordmark from publisher-logo-600x60.png (no Gelasio fallback).",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261205/pokemon-cards-arent-quantum-proof-its-a-joke-2026-12-05-hero.webp",
+      "sha256": "6f29c0230e17a68c7aed3c2a2b1fe0805530d4b1a04d3392a3e027df835837a3",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "owner-inbox + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/artwork-inbox/BuyTrigger-Artwork-Inbox/BT-ART-088-editorial-graded-slab-held-up-land1536.png",
+          "sha256": "4f0eb43909920a10e7bc31f2a923a6fb6715bf1c8908ef36f4ec6e8f7fd1b562",
+          "class": "owner-inbox",
+          "artwork_id": "BT-ART-088",
+          "title": "Editorial graded slab held up, land 1536",
+          "limits": "Conceptual house illustration; blank decorative slab, not a real card, grade, lot, price or product."
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset"
+        },
+        {
+          "path": "/workspace/nr20261205-quantum/desk/assets/publisher-logo-600x60.png",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset"
+        }
+      ]
+    },
+    {
+      "path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-05-01-quantum-proof-joke.webp",
+      "sha256": "bcd38f0b0b3adf8d28d012a8460910eeed07e350252fea4aeaa25afbdce55e8b",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "social hook, same as the hero"
+    },
+    {
+      "path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-05-01-quantum-proof-joke-ig-1080x1350.webp",
+      "sha256": "51549f5f0c40bc114f71a9b56bc6e2f68112a559bf22e6ad6726262814ab938d",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "Instagram 1080x1350 reflow",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/artwork-inbox/BuyTrigger-Artwork-Inbox/BT-ART-088-editorial-graded-slab-held-up-land1536.png",
+          "sha256": "4f0eb43909920a10e7bc31f2a923a6fb6715bf1c8908ef36f4ec6e8f7fd1b562",
+          "class": "owner-inbox",
+          "artwork_id": "BT-ART-088",
+          "title": "Editorial graded slab held up, land 1536",
+          "limits": "Conceptual house illustration; blank decorative slab, not a real card, grade, lot, price or product."
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset"
+        },
+        {
+          "path": "/workspace/nr20261205-quantum/desk/assets/publisher-logo-600x60.png",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset"
+        }
+      ]
+    }
+  ]
+}
