@@ -364,10 +364,24 @@ def absolutize_document_nav(page):
 
 
 PSA10_PHRASES = ('PSA 10 reference price', 'No PSA 10 data')
+# The credit sits in the same block: the label, the CardZ card or data link, the
+# price date, and the CC BY 4.0 link. Nothing else in that sentence says PSA.
+PSA10_CREDIT = re.compile(
+    r'PSA 10 reference price:\s*'
+    r'<a\b[^>]*>\s*CardZ Marketcap \(cardzmarketcap\.com\)\s*</a>'
+    r',\s*data as of \d{1,2} [A-Z][a-z]{2} \d{4}\.\s*'
+    r'<a\b[^>]*>\s*CC BY 4\.0\s*</a>\.'
+    r'(?: Shown in USD to the cent\.)?'
+)
 
 
 def without_psa10_reference(text: str) -> str:
-    """Drop the public reference-price label before the graded-language check."""
+    """Drop the approved PSA 10 reference price block before a graded-language check.
+
+    Allowed: the label, the "No PSA 10 data" empty state, and the CardZ credit
+    with its date and licence link. Any other PSA mention is left in place.
+    """
+    text = PSA10_CREDIT.sub('', text)
     for phrase in PSA10_PHRASES:
         text = text.replace(phrase, '')
     return text

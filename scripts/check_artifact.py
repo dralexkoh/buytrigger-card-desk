@@ -279,8 +279,12 @@ def assert_price_guide(slug, lead):
  shown=visible_as_of_dates(text)
  expected=format_source_date(release_date(p))
  assert shown=={expected}, slug+' as-of dates '+str(sorted(shown))+' != '+expected
- checked=without_psa10_reference(without_ebay_buttons(html))
- assert 'PSA' not in checked, slug+' price page must not mention PSA outside the eBay button and the PSA 10 reference-price column'
+ raw=without_ebay_buttons(html)
+ assert 'PSA 10 reference price' in raw, slug+' price page is missing the PSA 10 reference price'
+ assert 'No PSA 10 data' in raw, slug+' price page must say when the PSA 10 reference price is missing'
+ assert 'psa10-public.js' in html, slug+' price page is missing the PSA 10 reference script'
+ checked=without_psa10_reference(raw)
+ assert 'PSA' not in checked, slug+' price page must not mention PSA outside the eBay button and the PSA 10 reference price'
  assert not re.search(r'\b(buy|sell|accumulate|invest)\b', BeautifulSoup(checked,'html.parser').get_text(' '), re.I)
  by_id={str(card['tcgplayer_product_id']): card for card in snapshot['cards']}
  assert {row['data-id'] for row in rows}==set(by_id)
