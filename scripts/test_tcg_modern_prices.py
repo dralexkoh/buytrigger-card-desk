@@ -67,7 +67,7 @@ class PageTests(unittest.TestCase):
         self.assertIn('US-market references in USD, not sales or offers.', self.text)
         editorial_html = raw_price_page.without_ebay_buttons(self.html)
         editorial = BeautifulSoup(editorial_html, 'html.parser').get_text(' ')
-        self.assertNotIn('PSA', editorial_html)
+        self.assertNotIn('PSA', raw_price_page.without_psa10_reference(editorial_html))
         self.assertIsNone(re.search(r'(?<!un)graded', self.html, re.I))
         self.assertIsNone(re.search(r'\b(buy|sell|accumulate|invest)\b', editorial, re.I))
         self.assertIsNone(re.search(r'sale', re.sub(r'not sales or offers', '', self.text, flags=re.I), re.I))

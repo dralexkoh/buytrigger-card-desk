@@ -78,7 +78,7 @@ function esc(value) {
 }
 
 function usd(amount) {
-  return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(amount);
+  return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(amount);
 }
 
 function gbDate(iso) {
@@ -130,13 +130,15 @@ function boot(mutate) {
   if (mutate) mutate(page.window.MODERN_PREVIEW_DATA);
   page.data = page.window.MODERN_PREVIEW_DATA;
   vm.runInContext(fs.readFileSync(path.join(rootDir, 'market-history.js'), 'utf8'), context);
+  vm.runInContext(fs.readFileSync(path.join(rootDir, 'psa10-public.js'), 'utf8'), context);
+  context.window.BTPsa10 = context.BTPsa10;
   vm.runInContext(fs.readFileSync(path.join(rootDir, 'modern.js'), 'utf8'), context);
   page.click = node => page.root.listeners.click({ target: node });
   return page;
 }
 
 function psaCells(html) {
-  return [...html.matchAll(/<span>PSA 10 · last sale \(CardZ\)<\/span><b>([\s\S]*?)<\/b>/g)].map(match => match[1]);
+  return [...html.matchAll(/<span>PSA 10 reference price<\/span><b>([\s\S]*?)<\/b>/g)].map(match => match[1]);
 }
 
 test('PSA 10 gallery, table and dialog show CardZ sales, Pending and the credit line', () => {
@@ -148,54 +150,57 @@ test('PSA 10 gallery, table and dialog show CardZ sales, Pending and the credit 
   const gallery = page.get('#card-gallery').innerHTML;
   const cells = psaCells(gallery);
   assert.ok(cells.length >= 1);
-  assert.ok(cells.some(cell => cell.includes('Pending')));
+  assert.ok(cells.some(cell => cell.includes('No PSA 10 data')));
   assert.ok(cells.some(cell => cell.includes('$')));
   for (const cell of cells) assert.equal(cell.includes('—'), false);
   assert.match(page.get('#coverage-bars').innerHTML, new RegExp(`${priced} / ${total} priced`));
   const credit = page.get('#psa-credit').innerHTML;
-  assert.match(credit, /CardZ Marketcap, <a href="https:\/\/cardzmarketcap\.com"/);
-  assert.match(credit, new RegExp(`data as of ${escapeRegExp(fixture.effectiveDay)}`));
-  assert.match(credit, /CC BY 4\.0 \(<a href="https:\/\/creativecommons\.org\/licenses\/by\/4\.0\/"/);
+  assert.match(credit, /PSA 10 reference price: <a href="https:\/\/cardzmarketcap\.com\/data"/);
+  assert.match(credit, /CardZ Marketcap \(cardzmarketcap\.com\)/);
+  assert.match(credit, /data as of 16 Nov 2026/);
+  assert.match(credit, /<a href="https:\/\/creativecommons\.org\/licenses\/by\/4\.0\/"[^>]*>CC BY 4\.0<\/a>/);
 
   page.click(page.grades[1]);
-  assert.equal(page.get('#series-label').textContent, `PSA 10 · LAST SALE · ${priced} OF ${total} CARDS`);
+  assert.equal(page.get('#series-label').textContent, `PSA 10 REFERENCE PRICE · ${priced} OF ${total} CARDS`);
   assert.equal(page.get('#priced-only-hint').hidden, false);
   assert.equal(page.get('#priced-only').disabled, false);
   page.get('#card-search').listeners.input({ target: { value: fixture.pending.name } });
   assert.match(page.get('#card-gallery').innerHTML, new RegExp(escapeRegExp(esc(fixture.pending.name))));
-  assert.match(psaCells(page.get('#card-gallery').innerHTML)[0], /Pending/);
+  assert.match(psaCells(page.get('#card-gallery').innerHTML)[0], /No PSA 10 data/);
   page.get('#card-search').listeners.input({ target: { value: fixture.fresh.name } });
   const fresh = page.get('#card-gallery').innerHTML;
   assert.match(fresh, new RegExp(escapeRegExp(price)));
-  assert.match(fresh, new RegExp(escapeRegExp(fixture.quote.url)));
-  assert.match(fresh, /PSA 10 · last sale \(CardZ\)/);
+  assert.match(fresh, /https:\/\/cardzmarketcap\.com\/data/);
+  assert.match(fresh, /PSA 10 reference price/);
+  assert.match(fresh, /CC BY 4\.0/);
 
   const open = id => page.click({ dataset: { card: String(id) }, closest(sel) { return sel === '[data-card]' ? this : null; } });
   open(fixture.fresh.id);
   const dialog = page.get('#dialog-content').innerHTML;
   assert.match(dialog, new RegExp(escapeRegExp(esc(fixture.fresh.name))));
   assert.match(dialog, new RegExp(escapeRegExp(price)));
-  assert.match(dialog, new RegExp(`PSA 10: CardZ last sale · ${escapeRegExp(saleDay)} · confidence ${escapeRegExp(fixture.quote.confidence)}`));
+  assert.match(dialog, new RegExp(`PSA 10 reference price · ${escapeRegExp(saleDay)}`));
   assert.match(dialog, /PSA 9 not tracked/);
-  assert.match(dialog, new RegExp(`href="${escapeRegExp(fixture.quote.url)}"`));
+  assert.match(dialog, /href="https:\/\/cardzmarketcap\.com\/data"/);
   assert.match(dialog, /rel="noopener noreferrer"/);
-  assert.match(dialog, new RegExp(`data as of ${escapeRegExp(fixture.effectiveDay)}`));
+  assert.match(dialog, /data as of 16 Nov 2026/);
+  assert.equal(dialog.includes('cmc_735ae8ccb34ac2b25af3ef5e'), false);
   open(fixture.pending.id);
   const held = page.get('#dialog-content').innerHTML;
   assert.match(held, new RegExp(escapeRegExp(esc(fixture.pending.name))));
-  assert.match(held, /PSA 10: Pending review/);
+  assert.match(held, /PSA 10: No PSA 10 data/);
   assert.equal(held.includes('—</b>'), false);
 
   page.get('#card-search').listeners.input({ target: { value: '' } });
   page.click(page.views[1]);
   const table = page.get('#card-table').innerHTML;
-  assert.match(table, /<th>PSA 10 · last sale \(CardZ\)<\/th>/);
+  assert.match(table, /<th>PSA 10 reference price<\/th>/);
   assert.equal(table.includes('<th>PSA 9</th>'), false);
   assert.match(table, new RegExp(escapeRegExp(price)));
-  assert.match(table, new RegExp(escapeRegExp(fixture.quote.url.split('/').pop())));
+  assert.match(table, /cardzmarketcap\.com\/data/);
   const psaColumn = [...table.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].slice(1).map(row => [...row[1].matchAll(/<td>([\s\S]*?)<\/td>/g)][2][1]);
   assert.ok(psaColumn.some(cell => cell.includes(price)));
-  assert.ok(psaColumn.some(cell => cell.includes('price-pending">Pending')));
+  assert.ok(psaColumn.some(cell => cell.includes('price-pending">No PSA 10 data')));
   for (const cell of psaColumn) assert.equal(cell.includes('—'), false);
 });
 
@@ -215,6 +220,6 @@ test('a five-day PSA 10 sale says last priced and a 31-day sale is Pending', () 
   page.get('#card-search').listeners.input({ target: { value: fixture.agedOut.number } });
   const cells = psaCells(page.get('#card-gallery').innerHTML);
   assert.equal(cells.length, 1);
-  assert.match(cells[0], /Pending/);
+  assert.match(cells[0], /No PSA 10 data/);
   assert.equal(cells[0].includes('$'), false);
 });

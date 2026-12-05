@@ -65,7 +65,7 @@ FILES+=['bluechip-collection-data.js','bluechip-collection-sources.json']
 FILES+=['grading-calculator.js','grading-calculator.css']
 FILES+=['thirtieth-engine.js','thirtieth.js','thirtieth.css','thirtieth-catalogue.json','thirtieth-release.json']
 FILES+=['set-index-engine.js','delta-reign.js','delta-reign-market-snapshot.json','sv-151.js','sv-151-market-snapshot.json','prismatic-evolutions.js','prismatic-evolutions-market-snapshot.json','thirtieth-market-snapshot.json','paldean-fates.js','paldean-fates-market-snapshot.json','crown-zenith.js','crown-zenith-market-snapshot.json','fusion-strike.js','fusion-strike-market-snapshot.json','surging-sparks.js','surging-sparks-market-snapshot.json','destined-rivals.js','destined-rivals-market-snapshot.json']
-FILES+=['prices-table.js','prices-table.css']
+FILES+=['psa10-public.js','prices-table.js','prices-table.css']
 for name in FILES:shutil.copy2(P/name,D/name)
 bluechip=json.loads((P/'bluechip-release.json').read_text())
 bluechip_check=json.loads(subprocess.check_output(['node','-e',"const fs=require('node:fs'),B=require('./bluechip-engine.js');const d=JSON.parse(fs.readFileSync('bluechip-release.json'));process.stdout.write(JSON.stringify(B.review(d)));"],cwd=P))

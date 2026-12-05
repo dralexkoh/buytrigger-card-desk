@@ -24,9 +24,9 @@ ROUTE_URL = "https://ukblxmvsqihnnyysvxes.supabase.co/functions/v1/card-market-v
 USER_AGENT = "buytrigger-desk-refresh"
 MAX_BODY = 600_000
 REVIEW = "pricing/reviews/2026-11-16-cardz-public-outliers"
-GRADED_STATUS = "PSA 10: CardZ last sale (CC BY 4.0), reviewed 16 Nov 2026. PSA 9 not tracked (PSA 10 only)."
-METHOD = "Most recent PSA 10 sale carried forward by CardZ (one sale, not a median). Exact English printing match; reviewed 16 Nov 2026 against public PSA 10 sold comps."
-LABEL = "PSA 10 · last sale (CardZ)"
+GRADED_STATUS = "PSA 10 reference price: CardZ Marketcap (CC BY 4.0), reviewed 16 Nov 2026. PSA 9 not tracked (PSA 10 only)."
+METHOD = "PSA 10 reference price carried forward by CardZ (one figure, not a median). Exact English printing match; reviewed 16 Nov 2026 against public PSA 10 comps."
+LABEL = "PSA 10 reference price"
 HOME = "https://cardzmarketcap.com"
 LICENCE = "CC BY 4.0"
 LICENCE_URL = "https://creativecommons.org/licenses/by/4.0/"
@@ -62,7 +62,7 @@ class SourceUnavailable(Exception):
 
 def expected_credit(as_of):
     return (
-        "PSA 10 last sale: CardZ Marketcap, https://cardzmarketcap.com, "
+        "PSA 10 reference price: CardZ Marketcap (cardzmarketcap.com), "
         f"data as of {as_of}. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
     )
 

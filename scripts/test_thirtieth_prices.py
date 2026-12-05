@@ -51,7 +51,7 @@ class PageTests(unittest.TestCase):
         rows = self.page.select('#price-table tbody tr')
         self.assertEqual(len(rows), 195)
         editorial = raw_price_page.without_ebay_buttons(self.html)
-        self.assertNotIn('PSA', editorial)
+        self.assertNotIn('PSA', raw_price_page.without_psa10_reference(editorial))
         self.assertIsNone(re.search(r'(?<!un)graded', self.html, re.I))
         text = BeautifulSoup(editorial, 'html.parser').get_text(' ')
         snapshot = prices.load_snapshot(ROOT / prices.SNAPSHOT)

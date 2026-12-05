@@ -22,6 +22,11 @@
 .price-page .price-table th[aria-sort="ascending"] button,.price-page .price-table th[aria-sort="descending"] button{color:#df242b;box-shadow:inset 0 -3px 0 #df242b}
 .price-page .price-usd,.price-page .price-usd-col,.price-page .price-usd-col button{text-align:right;font-variant-numeric:tabular-nums}
 .price-page .price-usd{font-weight:800;white-space:nowrap}
+.price-page .price-psa10{min-width:220px;font-size:13px;line-height:1.35;vertical-align:top}
+.price-page .price-psa10 .psa10-label{display:block;font-size:11px;letter-spacing:.3px;text-transform:uppercase;color:#626269}
+.price-page .price-psa10 .psa10-amount{font-weight:800;font-variant-numeric:tabular-nums}
+.price-page .price-psa10 .psa10-date,.price-page .price-psa10 .psa10-credit{display:block;margin:4px 0 0;color:#626269;font-size:11px;line-height:1.4;font-weight:400}
+.price-page .price-psa10 a{color:inherit}
 .price-page .price-name{font-weight:700}
 .price-page .price-number,.price-page .price-subset,.price-page .price-set,.price-page .price-rarity{color:#171719}
 .price-page .price-card img{width:52px;height:auto;display:block;background:#fff;border-radius:4px}
@@ -48,7 +53,7 @@
  .price-page .price-table,.price-page .price-table tbody,.price-page .price-table tr,.price-page .price-table td{display:block}
  .price-page .price-table tr{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:12px;row-gap:3px;padding:14px 12px;border-bottom:1px solid #deded9;scroll-margin:72px}
  .price-page .price-table td{border:0;padding:0}
- .price-page .price-table .price-card{grid-row:1 / span 4}
+ .price-page .price-table .price-card{grid-row:1 / span 5}
  .price-page .price-table .price-card img{width:72px}
  .price-page .price-table .price-usd{font-size:18px}
  .price-page .price-table .price-link{grid-column:1 / -1;margin-top:8px}
