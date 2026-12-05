@@ -353,6 +353,58 @@ def bluechip_outlier(amount, last_accepted, source_row):
             "crossCheck": BLUECHIP_OUTLIER["crossCheck"]}
 
 
+REVIEWED_FILE = "data/refresh/reviewed-observations.json"
+REVIEWED_POLICY = "bluechip-reviewed-backup-v1"
+REVIEWED_LABEL = "Reviewed from recent sold listings"
+DEFAULT_QUOTE = {"provider": "TCGplayer market via TCGCSV",
+                 "method": "Exact printing mixed-condition market guide"}
+RELEASE_BAND = (0.8, 1.25)
+
+
+def load_reviewed(root):
+    """Owner-authorised, dated, reviewed BlueChip entries (never fetched by the pipeline).
+
+    kind "backup": TCGplayer has no usable guide (missing, or a held guide that
+    review rejected), so the reviewed price stands in until validThrough.
+    kind "release": a held guide was reviewed and confirmed; the reported guide
+    is accepted while it stays within RELEASE_BAND of the reviewed price.
+    Entries expire, so every stand-in forces a fresh review.
+    """
+    path = root / REVIEWED_FILE
+    if not path.is_file():
+        return []
+    payload = read_json(path)
+    if payload.get("schemaVersion") != 1 or payload.get("policy") != REVIEWED_POLICY:
+        raise RefreshError("Unexpected reviewed-observations file")
+    entries = payload.get("entries", [])
+    for entry in entries:
+        if (entry.get("kind") not in ("backup", "release") or not positive(entry.get("price"))
+                or entry.get("currency") != "USD" or not entry.get("effectiveDate")
+                or not entry.get("validThrough") or not entry.get("source") or not entry.get("basis")
+                or not entry.get("reviewedAt")):
+            raise RefreshError("Invalid reviewed observation entry")
+    return entries
+
+
+def reviewed_decision(entries, card, date, status, amount):
+    """Return the reviewed entry that applies to this missing or held BlueChip guide, if any."""
+    for entry in entries or []:
+        if entry["productId"] != card["productId"] or entry["printing"] != card["printing"]:
+            continue
+        if not (entry["effectiveDate"] <= date <= entry["validThrough"]):
+            continue
+        if entry["kind"] == "backup" and status in ("missing", "held"):
+            return entry
+        if entry["kind"] == "release" and status == "held" and positive(amount) \
+                and entry["price"] * RELEASE_BAND[0] <= amount <= entry["price"] * RELEASE_BAND[1]:
+            return entry
+    return None
+
+
+def reviewed_marks(hist):
+    return {(m["cardId"], m["date"]): m for m in hist.get("reviewedObservations", [])}
+
+
 def quote_age_days(source_date, quote_date):
     if not source_date or not quote_date:
         return None
@@ -542,7 +594,7 @@ def add_date(hist, date):
     return index
 
 
-def apply_observations(observation, datasets, review_root):
+def apply_observations(observation, datasets, review_root, reviewed=None):
     date = observation["sourceDate"]
     rows = {row["key"]: row for row in observation["observations"]}
     for name, data, hist in datasets:
@@ -554,7 +606,7 @@ def apply_observations(observation, datasets, review_root):
                 continue
             existing = hist["prices"][str(card["id"])][index]
             amount = row["amount"]
-            if existing is not None and existing != amount:
+            if existing is not None and existing != amount and (card["id"], date) not in reviewed_marks(hist):
                 raise RefreshError("A source-date revision cannot replace an immutable existing observation")
             if card.get("releaseDate") and date < card["releaseDate"]:
                 continue
@@ -565,6 +617,18 @@ def apply_observations(observation, datasets, review_root):
                 if outlier:
                     status = "held"
                     review = outlier
+            if name == "bluechip" and status in ("missing", "held"):
+                entry = reviewed_decision(reviewed, card, date, status, amount)
+                if entry:
+                    if entry["kind"] == "backup":
+                        amount = entry["price"]
+                    status, review = "accepted", None
+                    marks = hist.setdefault("reviewedObservations", [])
+                    if not any(m["cardId"] == card["id"] and m["date"] == date for m in marks):
+                        marks.append({"cardId": card["id"], "productId": card["productId"], "date": date, "kind": entry["kind"],
+                                      "price": amount, "currency": "USD", "provider": entry["source"], "basis": entry["basis"],
+                                      "confidence": entry.get("confidence"), "reviewedAt": entry["reviewedAt"],
+                                      "policy": REVIEWED_POLICY})
             hist["prices"][str(card["id"])][index] = amount if status != "missing" else None
             if status == "held" and review:
                 hold = {"cardId": card["id"], "productId": card["productId"], "date": date,
@@ -602,6 +666,16 @@ def coverage_and_quotes(data, hist, source_date):
                          "method": "Exact product and printing mixed-condition Raw USD guide"}
                 card.setdefault("quotes", {})["Raw"] = quote
             quote.update({"date": last[0], "price": last[1], "currency": "USD"})
+            mark = reviewed_marks(hist).get((card["id"], last[0]))
+            if mark and mark["kind"] == "backup":
+                quote.update({"provider": mark["provider"], "source": REVIEWED_FILE, "reviewedAt": mark["reviewedAt"],
+                              "basis": mark["basis"], "confidence": mark.get("confidence"),
+                              "method": "Our own review: median of recent dated completed sales of the exact printing; TCGplayer has no usable guide on this date"})
+            elif str(quote.get("provider", "")).startswith(REVIEWED_LABEL):
+                quote.update({"provider": DEFAULT_QUOTE["provider"], "method": DEFAULT_QUOTE["method"],
+                              "source": f"{BASE}/tcgplayer/3/{card['groupId']}/prices"})
+                for extra in ("reviewedAt", "basis", "confidence"):
+                    quote.pop(extra, None)
         elif quote:
             card["quotes"].pop("Raw", None)
     counts["references"] = sum("Raw" in c.get("quotes", {}) for c in data["cards"])
@@ -698,6 +772,7 @@ def run(args):
         sources["bluechip"] = read_json(site / COLLECTION_FILES[1])
         datasets.append((collection, collection["history"]))
         named.append(("bluechip", collection, collection["history"]))
+    reviewed = load_reviewed(output)
     now = iso(timestamp(args.now)) if args.now else iso(dt.datetime.now(UTC))
     state_path = output / "data/refresh/state.json"
     baseline_end = min(hist["dates"][-1] for _, hist in datasets)
@@ -795,7 +870,7 @@ def run(args):
                             immutable_json(output / f"data/refresh/review/revision-{observation_id}.json", observation)
                             raise RefreshError("Changed values in an already observed source date require explicit revision review")
             immutable_json(output / f"data/refresh/observations/{day}/{observation_id}.json", observation)
-            apply_observations(observation, named, output / "data/refresh/review")
+            apply_observations(observation, named, output / "data/refresh/review", reviewed)
             counts = {s: sum(r["status"] == s for r in rows) for s in ("accepted", "missing", "held")}
             held_notes = bluechip_hold_notes(named, day)
             receipt = {"schemaVersion": SCHEMA, "id": observation_id, "sourceDate": day,
