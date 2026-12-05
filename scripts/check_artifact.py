@@ -245,7 +245,7 @@ assert news_locs=={item['url'] for item in collect_news_entries(editorial)}
 locs={node.text for node in ET.fromstring((d/'sitemap.xml').read_text()).iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
 assert all(article_url(a['slug']) in locs for a in editorial['articles'])
 assert all(news_url(w['id']) in locs for w in editorial.get('wire',[]))
-from raw_price_page import display_price, format_source_date, load_snapshot, without_ebay_buttons
+from raw_price_page import display_price, format_source_date, load_snapshot, without_ebay_buttons, without_psa10_reference
 from price_release import assert_price_as_of, release_date, visible_as_of_dates
 from check_cross_surface_prices import assert_same_release
 NAV_HREFS=(
@@ -279,8 +279,8 @@ def assert_price_guide(slug, lead):
  shown=visible_as_of_dates(text)
  expected=format_source_date(release_date(p))
  assert shown=={expected}, slug+' as-of dates '+str(sorted(shown))+' != '+expected
- checked=without_ebay_buttons(html)
- assert 'PSA' not in checked, slug+' price page must not mention PSA outside the eBay button'
+ checked=without_psa10_reference(without_ebay_buttons(html))
+ assert 'PSA' not in checked, slug+' price page must not mention PSA outside the eBay button and the PSA 10 reference-price column'
  assert not re.search(r'\b(buy|sell|accumulate|invest)\b', BeautifulSoup(checked,'html.parser').get_text(' '), re.I)
  by_id={str(card['tcgplayer_product_id']): card for card in snapshot['cards']}
  assert {row['data-id'] for row in rows}==set(by_id)
