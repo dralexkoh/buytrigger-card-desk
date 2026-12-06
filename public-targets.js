@@ -138,12 +138,26 @@ function expectedValueMinor(pristineMinor,psa10Minor,rawMinor){
 function expectedMarginMinor(pristineMinor,psa10Minor,rawMinor,feeMinor){
  return expectedValueMinor(pristineMinor,psa10Minor,rawMinor)-(rawMinor+feeMinor);
 }
-function isFreshEnglishRaw(c,now=Date.now()){
- if(!c||c.language!=='en'||c.kind==='watch')return true;
+function rawObservedOn(c){
+ if(!c)return null;
  const rawGuide=c.reference?.rawGuide;
- const rawDay=rawGuide?.observedOn||c.reference?.checkedAt||c.checkedAt;
- if(!rawGuide||!rawDay)return false;
+ if(rawGuide)return rawGuide.observedOn||c.reference?.checkedAt||c.checkedAt||null;
+ const marketRaw=c.market&&(c.market.rawAsk||c.market.rawGuide);
+ if(marketRaw?.observedOn)return marketRaw.observedOn;
+ return c.checkedAt||null;
+}
+function isFreshRaw(c,now=Date.now()){
+ if(!c)return false;
+ const rawGuide=c.reference?.rawGuide;
+ if(c.language==='en'&&c.kind!=='watch'&&!rawGuide)return false;
+ const rawDay=rawObservedOn(c);
+ if(!rawDay)return false;
  return daysOld(rawDay,now)<=RAW_MAX_AGE_DAYS;
+}
+function isFreshEnglishRaw(c,now=Date.now()){return isFreshRaw(c,now);}
+function isFreshShoppingTrip(trip,now=Date.now()){
+ if(!trip||!calendarDay(trip.checkedAt))return false;
+ return daysOld(trip.checkedAt,now)<=RAW_MAX_AGE_DAYS;
 }
 function scenarioFor(c,fx,now=Date.now()){
  if(!c||c.kind==='watch')return null;
@@ -524,7 +538,7 @@ function mount(language){
  }
  function earlierExamples(current=[]){
   const ids=new Set(current.map(c=>c.id)),printings=new Set(current.map(printingKey));
-  return config?.review?.psaUpside?.filter(c=>c.language===language&&!ids.has(c.id)&&!printings.has(printingKey(c))&&(c.kind==='watch'||c.language!=='en'||isFreshEnglishRaw(c)))??[];
+  return config?.review?.psaUpside?.filter(c=>c.language===language&&!ids.has(c.id)&&!printings.has(printingKey(c))&&isFreshRaw(c))??[];
  }
  function targetBuy(c){
   const api=globalThis.BTCommerce;
@@ -578,7 +592,7 @@ function mount(language){
    if(!active)return;
    if(language==='shop'){
     const trip=config.japanShoppingTrip;
-    items=trip?.cards||[];
+    items=isFreshShoppingTrip(trip)?(trip?.cards||[]):[];
     status.textContent=items.length?`${items.length} Japanese printings`:'No current list';
     host.innerHTML=items.length?items.map(card=>japanCard(card,config.fx)).join(''):'<div class="opportunity-empty"><h3>No current list</h3><p>The next reviewed printings will appear here.</p></div>';
     pictureErrors();
@@ -615,5 +629,5 @@ function mount(language){
  cleanup=()=>{active=false;controller?.abort();clearTimeout(timer);clearTimeout(expiryTimer);host.removeEventListener('click',click);document.removeEventListener('visibilitychange',visible);dialog.remove();document.documentElement.classList.remove('target-art-open');};
  refresh();
 }
- return {validateConfig,validateFeed,upsideCard,watchCard,referenceBlock,japanSection,japanScenario,scenarioFor,isFreshEnglishRaw,expectedMarginMinor,psaGradingMinor,convertMinor,PSA_VALUE_MAX_USD,JAPAN_SHOPPING_TRIP_HEADING,mount,unmount};
+ return {validateConfig,validateFeed,upsideCard,watchCard,referenceBlock,japanSection,japanScenario,scenarioFor,isFreshRaw,isFreshEnglishRaw,isFreshShoppingTrip,expectedMarginMinor,psaGradingMinor,convertMinor,PSA_VALUE_MAX_USD,JAPAN_SHOPPING_TRIP_HEADING,mount,unmount};
 });
