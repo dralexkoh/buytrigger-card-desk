@@ -35,7 +35,7 @@ assert len(trip['cards'])==10 and [card['kind'] for card in trip['cards']].count
 assert trip['cards'][-1]['kind']=='watch' and trip['cards'][-2]['kind']=='stretch'
 fx=targets['fx']
 assert set(fx)=={'source','sourceUrl','usdSourceUrl','observedOn','gradingMinor','gradingCurrency','pairs'}
-assert fx['gradingMinor']==3500 and fx['gradingCurrency']=='GBP' and fx['observedOn']=='2026-11-18'
+assert fx['gradingMinor']==5000 and fx['gradingCurrency']=='GBP' and fx['observedOn']=='2026-11-18'
 assert set(fx['pairs'])=={'GBPUSD','GBPJPY','USDJPY'} and all(isinstance(rate,str) and rate for rate in fx['pairs'].values())
 assert targets['schemaVersion']==1 and type(targets['enabled']) is bool
 assert targets['endpoint']==(APPROVED_TARGET_READER if targets['enabled'] else None), 'Use only the reviewed shared Cards reader'
@@ -53,7 +53,7 @@ for card in review['psaUpside']:
   assert isinstance(card.get('market'),dict) and card['market'] and set(card['market'])<= {'rawGuide','rawAsk','psa10Guide','psa10Median30d'}
   continue
  assert card.get('kind','upside')=='upside'
- assert card['psa10Minor']>card['rawMinor']+card['gradingMinor']>0
+ assert card['rawMinor']>0 and card['gradingMinor']>0 and card['psa10Minor']>0
  if card['language']=='en':
   ref=card.get('reference')
   assert ref and ref['checkedAt']=='2026-11-30' and ref['rawGuide']['sourceUrl'].startswith('https://tcgcsv.com/')

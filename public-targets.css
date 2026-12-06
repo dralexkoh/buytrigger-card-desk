@@ -15,3 +15,7 @@
 .target-review-history{padding:0 24px 14px;font-size:15px}
 .target-review-history summary{cursor:pointer;min-height:44px;align-content:center;font-weight:600}
 .target-review-history li+li{margin-top:8px}
+
+.target-review-banner{max-width:720px;margin:12px 0 16px;padding:12px 14px;border:1px solid #deded9;background:#f4f4f1;font-size:16px;line-height:1.45}
+.target-upside-figures>div.target-expected{font-weight:700;color:#171719}
+.target-upside-figures>div:last-child.target-expected{color:#171719}
