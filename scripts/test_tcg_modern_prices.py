@@ -35,7 +35,7 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual(sorted(card['product_id'] for card in mews), ['717607', '717608', '717609'])
         self.assertTrue(all((ROOT / card['image']).is_file() for card in mews))
         images = sorted(card['image'] for card in self.cards if card['image'])
-        self.assertEqual(len(images), 19)
+        self.assertEqual(len(images), 20)
         self.assertEqual(
             images,
             [
@@ -44,6 +44,7 @@ class SnapshotTests(unittest.TestCase):
                 'assets/tcg-modern/534919.jpg',
                 'assets/tcg-modern/590027.jpg',
                 'assets/tcg-modern/633031.jpg',
+                'assets/tcg-modern/662184.jpg',
                 'assets/tcg-modern/676038.jpg',
                 'assets/tcg-modern/676081.jpg',
                 'assets/tcg-modern/676088.jpg',
@@ -136,7 +137,7 @@ class PageTests(unittest.TestCase):
 
     def test_rows_use_repo_images_and_plain_tcgplayer_links(self):
         images = self.page.select('#price-table .price-card img')
-        self.assertEqual(len(images), 19)
+        self.assertEqual(len(images), 20)
         self.assertEqual(
             sorted(img['src'] for img in images),
             [
@@ -145,6 +146,7 @@ class PageTests(unittest.TestCase):
                 'assets/tcg-modern/534919.jpg',
                 'assets/tcg-modern/590027.jpg',
                 'assets/tcg-modern/633031.jpg',
+                'assets/tcg-modern/662184.jpg',
                 'assets/tcg-modern/676038.jpg',
                 'assets/tcg-modern/676081.jpg',
                 'assets/tcg-modern/676088.jpg',
