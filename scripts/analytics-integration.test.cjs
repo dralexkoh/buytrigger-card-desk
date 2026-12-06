@@ -50,7 +50,7 @@ test('undervalued route is separate from the working calculator',()=>{
   const context={document:{body:{dataset:{}},title:''},location:{hash:'#targets'},window:{scrollTo(){},BTGradingCalculator:{mount(){calculations++;}}},$:s=>nodes[s],$$:()=>[],setupWire(){},imageErrors(){},article:()=>null,read:()=>'',home:()=>''};
   for(const name of ['drops','desk','journal','targets','calculator','japan','japanShopping','top50','method','funding','advertise','privacy'])context[name]=()=>name;
   vm.runInNewContext(code+';render();',context);
-  assert.equal(nodes['#main'].innerHTML,'targets');assert.equal(calculations,0);assert.match(context.document.title,/Undervalued Cards/);
+  assert.equal(nodes['#main'].innerHTML,'targets');assert.equal(calculations,0);assert.match(context.document.title,/Grading scenarios/);
   context.location.hash='#calculator';vm.runInNewContext('render();',context);
   assert.equal(nodes['#main'].innerHTML,'calculator');assert.equal(calculations,1);assert.match(context.document.title,/Grading Calculator/);
 });

@@ -25,7 +25,7 @@ from ascended_heroes_prices import publish_price_page as publish_ascended_heroes
 from pitch_black_prices import publish_price_page as publish_pitch_black_prices, PRICE_PAGE_URL as PITCH_BLACK_PRICE_URL, source_date as pitch_black_prices_source_date
 from mega_evolution_prices import publish_price_page as publish_mega_evolution_prices, PRICE_PAGE_URL as MEGA_EVOLUTION_PRICE_URL, source_date as mega_evolution_prices_source_date
 from raw_price_page import absolutize_document_nav, root_absolute_href
-from fx_convert import to_minor
+from undervalued_raw import overlay_english_raw
 
 def absolutize_story_links(page):
  """Root-absolute internal links, so a nested story does not depend on its directory or <base>."""
@@ -147,65 +147,55 @@ for route, filename, title, description in [('calculator','grading-calculator.ht
  soup.select_one('meta[property="og:description"]')['content']=description
  soup.select_one('main').clear();soup.select_one('main').append(BeautifulSoup('<section class="page-intro"><h1>'+title+'</h1><p>'+description+'</p></section>','html.parser'))
  (D/filename).write_text(str(soup))
-targets=json.loads((P/'public-targets-config.json').read_text())
+targets=overlay_english_raw(json.loads((P/'public-targets-config.json').read_text()),P)
+(D/'public-targets-config.json').write_text(json.dumps(targets,indent=2,ensure_ascii=False)+'\n')
 reference_render=json.loads(subprocess.check_output(['node','-e',"""
 const api=require('./public-targets.js');
-const cfg=JSON.parse(require('fs').readFileSync('public-targets-config.json','utf8'));
+const fs=require('node:fs');
+const cfg=JSON.parse(fs.readFileSync(process.argv[1],'utf8'));
 const blocks={};
 for(const card of cfg.review.psaUpside||[]) if(card.reference) blocks[card.id]=api.referenceBlock(card);
 const trip=cfg.japanShoppingTrip||null;
-process.stdout.write(JSON.stringify({heading:api.JAPAN_SHOPPING_TRIP_HEADING,blocks,japan:trip?api.japanSection(trip):'',checked:trip&&trip.checkedAt}));
-"""],cwd=P))
+const overviews={en:'',ja:''};
+for(const code of ['en','ja']){
+  const cards=(cfg.review.psaUpside||[]).filter(card=>card.language===code&&card.kind!=='watch'&&(code!=='en'||api.isFreshEnglishRaw(card)));
+  overviews[code]=cards.map(card=>api.upsideCard(card,card.checkedAt||cfg.review.checkedAt,cfg.fx)).join('');
+}
+process.stdout.write(JSON.stringify({heading:api.JAPAN_SHOPPING_TRIP_HEADING,blocks,japan:trip?api.japanSection(trip,cfg.fx):'',checked:trip&&trip.checkedAt,overviews}));
+""",str(D/'public-targets-config.json')],cwd=P))
 if reference_render['heading']!='Japan Shopping Trip List': raise SystemExit('Japan heading drifted from its one-line constant')
+BANNER='<p class="target-review-banner" role="note">None of these cards passed the earlier downside review. The figures below are grading scenarios.</p>'
+ASSUMPTION=('Best case assumes a PSA 10. Expected margin uses a 45% Pristine / 40% Gem Mint / 15% raw mix, '
+            'where Gem Mint is 40% of the PSA 10 price and a 9 is treated as raw. Where no CGC Pristine 10 price is available, '
+            'Expected margin uses the PSA 10 figure as the 10 outcome. That mix is an assumption. Neither figure includes postage or selling fees.')
 for route,filename,language,code in [('targets','undervalued.html','English','en'),('japan','undervalued-japanese.html','Japanese','ja')]:
  soup=BeautifulSoup((P/'index.html').read_text(),'html.parser');soup.body['data-route']=route
- title=f'Undervalued {language} cards';description=f'Reviewed {language} Pokémon card opportunities, with exact-printing checks, delivered prices and UK sales evidence.'
+ title=f'Grading scenarios · {language}';description=f'Grading scenarios for {language} Pokémon cards, with best-case and expected margins, exact-printing checks and UK sales evidence.'
  soup.title.string=title+' · BuyTrigger.Cards'
  for tag,key,value in [('link[rel=canonical]','href',BASE+filename),('meta[property="og:url"]','content',BASE+filename),('meta[property="og:title"]','content',title+' · BuyTrigger.Cards'),('meta[property="og:description"]','content',description),('meta[name=description]','content',description)]:
   soup.select_one(tag)[key]=value
  r=targets['review'];n=r['listingsChecked'][code];day=r['checkedAt']
- examples=[card for card in r.get('psaUpside',[]) if card['language']==code and card.get('kind','upside')!='watch']
- def gbp(value):return f'£{value/100:,.2f}'
- fx=targets.get('fx') or {}
- pairs=fx.get('pairs') or {}
- if code=='ja' and pairs.get('GBPJPY') and pairs.get('GBPUSD'):
-  def yen(value):return f"¥{to_minor(value, pairs['GBPJPY'], True):,}"
-  def usd(value):
-   cents=to_minor(value, pairs['GBPUSD'], False)
-   return f"US${cents/100:,.2f}" if cents%100 else f"US${cents//100:,}"
-  overview=''.join(
-   f"<p>{html.escape(card['name'])} {html.escape(card['number'])} · PSA 10 scenario, shown in yen. "
-   f"Raw {yen(card['rawMinor'])} delivered + PSA grading {yen(card['gradingMinor'])}. "
-   f"PSA 10 sale {yen(card['psa10Minor'])} on {html.escape(card['soldOn'])}, leaving {yen(card['psa10Minor']-card['rawMinor']-card['gradingMinor'])} "
-   f"({usd(card['psa10Minor']-card['rawMinor']-card['gradingMinor'])}). "
-   f"Converted at £1 = ¥{html.escape(pairs['GBPJPY'])} and £1 = US${html.escape(pairs['GBPUSD'])} (ECB, {html.escape(fx['observedOn'])}). "
-   f"Raw and grading checked {html.escape(card.get('checkedAt',day))}.</p>"
-   for card in examples)
- else:
-  checked=reference_render['checked']
-  checked_label=datetime.strptime(checked,'%Y-%m-%d').strftime('%-d %b %Y') if checked else ''
-  checked_note=(f'<p data-reference-checked="{html.escape(checked)}">UK asks and PSA 10 sales checked 5–6 Nov. Reference prices checked {html.escape(checked_label)}.</p>' if checked else '')
-  overview=checked_note+''.join(
-   f"<p>{html.escape(card['name'])} {html.escape(card['number'])} · PSA 10 scenario. "
-   f"Raw {gbp(card['rawMinor'])} delivered + PSA grading {gbp(card['gradingMinor'])}. "
-   f"PSA 10 sale {gbp(card['psa10Minor'])} on {html.escape(card['soldOn'])}, leaving {gbp(card['psa10Minor']-card['rawMinor']-card['gradingMinor'])} before grading postage and selling costs. "
-   f"Raw and grading checked {html.escape(card.get('checkedAt',day))}.</p>"
-   +(reference_render['blocks'].get(card['id']) or '')
-   for card in examples)
  findings=r.get('findings',{}).get(code,[])
  findings_html=('<ul class="target-review-findings" aria-label="What held the picks back">'+
                 ''.join(f'<li>{html.escape(line)}</li>' for line in findings)+'</ul>') if findings else ''
- section_nav='<nav class="opportunity-languages" aria-label="Undervalued sections"><a href="undervalued.html"'+(' aria-current="page"' if code=='en' else '')+'>English</a><a href="undervalued-japanese.html"'+(' aria-current="page"' if code=='ja' else '')+'>Japanese</a><a href="undervalued-japan-shopping.html">Japan Shopping List</a></nav>'
- soup.select_one('main').clear();soup.select_one('main').append(BeautifulSoup(f'<section class="page-intro"><h1>{title}</h1>{section_nav}<h2>Dated PSA 10 scenarios</h2>{overview}<details><summary>Earlier downside review</summary><p>{n} listings checked on <time datetime="{day}">{day}</time>. No card passed that review.</p>{findings_html}</details></section>','html.parser'))
+ section_nav='<nav class="opportunity-languages" aria-label="Grading scenario sections"><a href="undervalued.html"'+(' aria-current="page"' if code=='en' else '')+'>English</a><a href="undervalued-japanese.html"'+(' aria-current="page"' if code=='ja' else '')+'>Japanese</a><a href="undervalued-japan-shopping.html">Japan Shopping List</a></nav>'
+ overview=reference_render['overviews'][code]
+ dates=[reference_render.get('checked') or day]
+ for card in r.get('psaUpside',[]):
+  raw=((card.get('reference') or {}).get('rawGuide') or {})
+  if raw.get('observedOn'):dates.append(raw['observedOn'])
+  if (card.get('reference') or {}).get('checkedAt'):dates.append(card['reference']['checkedAt'])
+ newest=max(d for d in dates if d)
+ soup.select_one('main').clear();soup.select_one('main').append(BeautifulSoup(f'<section class="page-intro"><span class="kicker">GRADING SCENARIOS</span><h1>{html.escape(title)}</h1>{BANNER}<p data-reference-checked="{html.escape(newest)}">{html.escape(ASSUMPTION)}</p>{section_nav}<h2>Grading scenarios</h2><div class="public-target-list">{overview}</div><details><summary>Earlier downside review</summary><p>{n} listings checked on <time datetime="{day}">{day}</time>. No card passed that review.</p>{findings_html}</details></section>','html.parser'))
  (D/filename).write_text(str(soup))
 shop=BeautifulSoup((P/'index.html').read_text(),'html.parser');shop.body['data-route']='japan-shopping'
 shop_title='Japan Shopping List'
 shop.title.string=shop_title+' · BuyTrigger.Cards'
-shop_description='Research watch for ten Japanese printings. Prices are guides, not offers. Reference sales via Courtyard, checked 30 Nov 2026.'
+shop_description='Research watch for ten Japanese printings. Prices are guides, not offers. Best-case and expected margins exclude postage and selling fees. Reference sales via Courtyard, checked 30 Nov 2026.'
 for tag,key,value in [('link[rel=canonical]','href',BASE+'undervalued-japan-shopping.html'),('meta[property="og:url"]','content',BASE+'undervalued-japan-shopping.html'),('meta[property="og:title"]','content',shop_title+' · BuyTrigger.Cards'),('meta[property="og:description"]','content',shop_description),('meta[name=description]','content',shop_description)]:
  shop.select_one(tag)[key]=value
-shop_nav='<nav class="opportunity-languages" aria-label="Undervalued sections"><a href="undervalued.html">English</a><a href="undervalued-japanese.html">Japanese</a><a href="undervalued-japan-shopping.html" aria-current="page">Japan Shopping List</a></nav>'
-shop.select_one('main').clear();shop.select_one('main').append(BeautifulSoup(f'<section class="page-intro"><span class="kicker">UNDERVALUED CARDS</span><h1>{shop_title}</h1>{shop_nav}{reference_render["japan"]}</section>','html.parser'))
+shop_nav='<nav class="opportunity-languages" aria-label="Grading scenario sections"><a href="undervalued.html">English</a><a href="undervalued-japanese.html">Japanese</a><a href="undervalued-japan-shopping.html" aria-current="page">Japan Shopping List</a></nav>'
+shop.select_one('main').clear();shop.select_one('main').append(BeautifulSoup(f'<section class="page-intro"><span class="kicker">JAPAN SHOPPING LIST</span><h1>{shop_title}</h1>{shop_nav}{reference_render["japan"]}</section>','html.parser'))
 (D/'undervalued-japan-shopping.html').write_text(str(shop))
 
 # Indexable Card Desk / Newsroom pages. Hash URLs (#desk/<id>) keep working.

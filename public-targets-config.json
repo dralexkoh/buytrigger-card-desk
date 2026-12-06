@@ -7,7 +7,7 @@
     "sourceUrl": "https://api.frankfurter.dev/v1/2026-11-18?from=GBP&to=USD,JPY",
     "usdSourceUrl": "https://api.frankfurter.dev/v1/2026-11-18?from=USD&to=JPY",
     "observedOn": "2026-11-18",
-    "gradingMinor": 3500,
+    "gradingMinor": 5000,
     "gradingCurrency": "GBP",
     "pairs": {
       "GBPUSD": "1.3168",
@@ -46,7 +46,7 @@
         "saleUrl": "https://www.ebay.co.uk/itm/297721154258",
         "imageSourceUrl": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/SV03/SV03_EN_215.png",
         "image": "assets/public-targets/charizard-ex-sv03-215-en.webp",
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "gradingTier": "Value",
         "returnPostageFromMinor": 900,
         "checkedAt": "2026-11-06",
@@ -89,7 +89,7 @@
         "saleUrl": "https://www.ebay.co.uk/itm/178052002768",
         "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV2a/171/high.webp",
         "image": "assets/public-targets/wartortle-sv2a-171-ja.webp",
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "gradingTier": "Value",
         "returnPostageFromMinor": 900,
         "checkedAt": "2026-11-06",
@@ -109,7 +109,7 @@
         "saleUrl": "https://www.ebay.co.uk/itm/297931748325",
         "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV2a/169/high.webp",
         "image": "assets/public-targets/charmeleon-sv2a-169-ja.webp",
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "gradingTier": "Value",
         "returnPostageFromMinor": 900,
         "checkedAt": "2026-11-06",
@@ -124,7 +124,7 @@
         "language": "en",
         "image": "assets/public-targets/charizard-ex-sv03-223-en.webp",
         "rawMinor": 9014,
-        "gradingMinor": 5000,
+        "gradingMinor": 6500,
         "gradingTier": "Standard",
         "psa10Minor": 50520,
         "returnPostageFromMinor": 900,
@@ -166,7 +166,7 @@
         "language": "en",
         "image": "assets/public-targets/gardevoir-ex-sv045-233-en.webp",
         "rawMinor": 9995,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "gradingTier": "Value",
         "psa10Minor": 28740,
         "returnPostageFromMinor": 900,
@@ -208,7 +208,7 @@
         "language": "en",
         "image": "assets/public-targets/mew-ex-svp-053-en.webp",
         "rawMinor": 8995,
-        "gradingMinor": 5000,
+        "gradingMinor": 6500,
         "gradingTier": "Standard",
         "psa10Minor": 55716,
         "returnPostageFromMinor": 900,
@@ -250,7 +250,7 @@
         "language": "en",
         "image": "assets/public-targets/milotic-ex-sv08-237-en.webp",
         "rawMinor": 8597,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "gradingTier": "Value",
         "psa10Minor": 19163,
         "returnPostageFromMinor": 900,
@@ -292,7 +292,7 @@
         "language": "en",
         "image": "assets/public-targets/pikachu-ex-sv085-179-en.webp",
         "rawMinor": 4500,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "gradingTier": "Value",
         "psa10Minor": 28780,
         "returnPostageFromMinor": 900,
@@ -334,7 +334,7 @@
         "language": "en",
         "image": "assets/public-targets/zoroark-sv105w-143-en.webp",
         "rawMinor": 6995,
-        "gradingMinor": 5000,
+        "gradingMinor": 6500,
         "gradingTier": "Standard",
         "psa10Minor": 40520,
         "returnPostageFromMinor": 900,
@@ -376,7 +376,7 @@
         "language": "ja",
         "image": "assets/public-targets/ninetales-sv3-110-ja.webp",
         "rawMinor": 919,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "gradingTier": "Value",
         "psa10Minor": 4700,
         "returnPostageFromMinor": 900,
@@ -395,7 +395,7 @@
         "language": "ja",
         "image": "assets/public-targets/marshadow-machamp-gx-sm12a-067-ja.webp",
         "rawMinor": 700,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "gradingTier": "Value",
         "psa10Minor": 5295,
         "returnPostageFromMinor": 900,
@@ -414,7 +414,7 @@
         "language": "en",
         "image": "assets/public-targets/mistys-psyduck-sv10-193-en.webp",
         "rawMinor": 4089,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "psa10Minor": 26000,
         "returnPostageFromMinor": 900,
         "soldOn": "2026-11-04",
@@ -444,7 +444,8 @@
             "sourceUrl": "https://tcgcsv.com/tcgplayer/3/24269/prices"
           },
           "note": null
-        }
+        },
+        "gradingTier": "Value"
       },
       {
         "id": "cleffa-sv03-202-en",
@@ -455,7 +456,7 @@
         "language": "en",
         "image": "assets/public-targets/cleffa-sv03-202-en.webp",
         "rawMinor": 2682,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "psa10Minor": 30000,
         "returnPostageFromMinor": 900,
         "soldOn": "2026-10-14",
@@ -485,7 +486,8 @@
             "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23228/prices"
           },
           "note": null
-        }
+        },
+        "gradingTier": "Value"
       },
       {
         "id": "snorlax-sv045-202-en",
@@ -496,7 +498,7 @@
         "language": "en",
         "image": "assets/public-targets/snorlax-sv045-202-en.webp",
         "rawMinor": 3649,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "psa10Minor": 24000,
         "returnPostageFromMinor": 900,
         "soldOn": "2026-11-02",
@@ -526,7 +528,8 @@
             "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23353/prices"
           },
           "note": null
-        }
+        },
+        "gradingTier": "Value"
       },
       {
         "id": "suicune-v-swsh12pt5gg-gg38-en",
@@ -537,7 +540,7 @@
         "language": "en",
         "image": "assets/public-targets/suicune-v-swsh12pt5gg-gg38-en.webp",
         "rawMinor": 4995,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "psa10Minor": 15000,
         "returnPostageFromMinor": 900,
         "soldOn": "2026-11-04",
@@ -567,7 +570,8 @@
             "sourceUrl": "https://tcgcsv.com/tcgplayer/3/17689/prices"
           },
           "note": "The old raw listing is out of stock."
-        }
+        },
+        "gradingTier": "Value"
       },
       {
         "id": "cleffa-sv3-113-ja",
@@ -578,14 +582,15 @@
         "language": "ja",
         "image": "assets/public-targets/cleffa-sv3-113-ja.webp",
         "rawMinor": 1243,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "psa10Minor": 7168,
         "returnPostageFromMinor": 900,
         "soldOn": "2026-10-04",
         "rawUrl": "https://www.ebay.co.uk/itm/377562723445",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/287513792793?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV3/113/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV3/113/high.webp",
+        "gradingTier": "Value"
       },
       {
         "id": "drowzee-sv1v-086-ja",
@@ -596,14 +601,15 @@
         "language": "ja",
         "image": "assets/public-targets/drowzee-sv1v-086-ja.webp",
         "rawMinor": 1874,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "psa10Minor": 5452,
         "returnPostageFromMinor": 900,
         "soldOn": "2026-10-31",
         "rawUrl": "https://www.nmdcollectables.co.uk/products/drowzee-086-078-art-rare",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/336866973953?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV1V/086/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV1V/086/high.webp",
+        "gradingTier": "Value"
       },
       {
         "id": "wailord-sv09-162-en",
@@ -613,7 +619,7 @@
         "language": "en",
         "image": "assets/public-targets/wailord-sv09-162-en.webp",
         "rawMinor": 1448,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "psa10Minor": 12000,
         "soldOn": "2026-09-05",
         "rawUrl": "https://elite-tcg.co.uk/products/wailord-journey-together-162-159",
@@ -644,7 +650,8 @@
             "sourceUrl": "https://tcgcsv.com/tcgplayer/3/24073/prices"
           },
           "note": "The old raw listing link is gone (404)."
-        }
+        },
+        "gradingTier": "Value"
       },
       {
         "id": "meowth-ex-me03-121-en",
@@ -655,7 +662,7 @@
         "language": "en",
         "image": "assets/public-targets/meowth-ex-me03-121-en.webp",
         "rawMinor": 8999,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "psa10Minor": 19163,
         "returnPostageFromMinor": 900,
         "soldOn": "2026-11-04",
@@ -685,7 +692,8 @@
             "sourceUrl": "https://tcgcsv.com/tcgplayer/3/24587/prices"
           },
           "note": null
-        }
+        },
+        "gradingTier": "Value"
       },
       {
         "id": "pikachu-sv2a-173-ja",
@@ -696,14 +704,15 @@
         "language": "ja",
         "image": "assets/public-targets/pikachu-sv2a-173-ja.webp",
         "rawMinor": 2269,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "psa10Minor": 6178,
         "returnPostageFromMinor": 900,
         "soldOn": "2026-10-29",
         "rawUrl": "https://www.ebay.co.uk/itm/800752259497",
         "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/800835960800?nordt=true",
-        "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV2a/173/high.webp"
+        "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV2a/173/high.webp",
+        "gradingTier": "Value"
       },
       {
         "id": "drowzee-sv01-210-en",
@@ -714,7 +723,7 @@
         "language": "en",
         "image": "assets/public-targets/drowzee-sv01-210-en.webp",
         "rawMinor": 3980,
-        "gradingMinor": 5000,
+        "gradingMinor": 6500,
         "gradingTier": "Standard",
         "psa10Minor": 66010,
         "returnPostageFromMinor": 900,
@@ -757,12 +766,12 @@
         "image": "assets/public-targets/groudon-sv04-199-en.webp",
         "rawMinor": 7620,
         "gradingMinor": 5000,
-        "gradingTier": "Standard",
+        "gradingTier": "Value",
         "psa10Minor": 37000,
         "returnPostageFromMinor": 900,
         "soldOn": "2026-11-04",
         "rawUrl": "https://www.ebay.co.uk/itm/840082733031",
-        "gradingUrl": "https://thesubcenter.co.uk/product/psa-standard/",
+        "gradingUrl": "https://thesubcenter.co.uk/product/psa-value/",
         "saleUrl": "https://www.ebay.co.uk/itm/800876315413?nordt=true",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv04/199/high.webp",
         "reference": {
@@ -798,7 +807,7 @@
         "language": "ja",
         "image": "assets/public-targets/charmander-sv2a-168-ja.webp",
         "rawMinor": 1887,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "gradingTier": "Value",
         "psa10Minor": 6490,
         "returnPostageFromMinor": 900,
@@ -817,7 +826,7 @@
         "language": "ja",
         "image": "assets/public-targets/psyduck-sv2a-175-ja.webp",
         "rawMinor": 1713,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "gradingTier": "Value",
         "psa10Minor": 6500,
         "returnPostageFromMinor": 900,
@@ -836,7 +845,7 @@
         "language": "ja",
         "image": "assets/public-targets/mewtwo-sv2a-183-ja.webp",
         "rawMinor": 1885,
-        "gradingMinor": 3500,
+        "gradingMinor": 5000,
         "gradingTier": "Value",
         "psa10Minor": 6584,
         "returnPostageFromMinor": 900,
