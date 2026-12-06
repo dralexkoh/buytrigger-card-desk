@@ -25,6 +25,7 @@ from ascended_heroes_prices import publish_price_page as publish_ascended_heroes
 from pitch_black_prices import publish_price_page as publish_pitch_black_prices, PRICE_PAGE_URL as PITCH_BLACK_PRICE_URL, source_date as pitch_black_prices_source_date
 from mega_evolution_prices import publish_price_page as publish_mega_evolution_prices, PRICE_PAGE_URL as MEGA_EVOLUTION_PRICE_URL, source_date as mega_evolution_prices_source_date
 from raw_price_page import absolutize_document_nav, root_absolute_href
+from fx_convert import to_minor
 
 def absolutize_story_links(page):
  """Root-absolute internal links, so a nested story does not depend on its directory or <base>."""
@@ -167,11 +168,6 @@ for route,filename,language,code in [('targets','undervalued.html','English','en
  def gbp(value):return f'£{value/100:,.2f}'
  fx=targets.get('fx') or {}
  pairs=fx.get('pairs') or {}
- def to_minor(pence, rate, to_yen):
-  whole, frac=str(rate).split('.')
-  numer=int(whole+frac); scale=10**len(frac); denom=(1 if to_yen else 100)*scale
-  value=pence*numer*(1 if to_yen else 100)
-  return (value+denom//2)//denom
  if code=='ja' and pairs.get('GBPJPY') and pairs.get('GBPUSD'):
   def yen(value):return f"¥{to_minor(value, pairs['GBPJPY'], True):,}"
   def usd(value):
