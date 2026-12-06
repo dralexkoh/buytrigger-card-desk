@@ -5,7 +5,7 @@ const APPROVED_ENDPOINT='https://ukblxmvsqihnnyysvxes.supabase.co/functions/v1/p
 const REFRESH_SECONDS=300;
 const MAX_EVIDENCE_AGE=7*86400_000;
 const SOURCE_URLS={
- rawUrl:/^https:\/\/(?:www\.ebay\.co\.uk\/itm\/[0-9]{12}|(?:elite-tcg\.co\.uk|lockett-labs\.com|magicmadhouse\.co\.uk|totalcards\.net|tradezardz\.co\.uk|www\.nmdcollectables\.co\.uk)\/[a-zA-Z0-9/_.-]+(?:\?sku=[A-Za-z0-9-]{1,48})?)$/,
+ rawUrl:/^https:\/\/(?:www\.ebay\.co\.uk\/itm\/[0-9]{12}|(?:elite-tcg\.co\.uk|lockett-labs\.com|magicmadhouse\.co\.uk|totalcards\.net|tradezardz\.co\.uk|www\.nmdcollectables\.co\.uk)\/[a-zA-Z0-9/_.-]+(?:\?sku=[A-Za-z0-9-]{1,48})?|yuyu-tei\.jp\/sell\/poc\/card\/[a-z0-9-]+\/[0-9]{4,8})$/,
  gradingUrl:/^https:\/\/thesubcenter\.co\.uk\/product\/psa-(value|standard)\/$/,
  saleUrl:/^https:\/\/www\.ebay\.co\.uk\/itm\/[0-9]{12}(?:\?nordt=true)?$/,
  imageSourceUrl:/^https:\/\/(?:assets\.pokemon\.com|assets\.tcgdex\.net|www\.pokemon-card\.com)\/[a-zA-Z0-9/_.-]+\.(?:jpg|png|webp)$/
