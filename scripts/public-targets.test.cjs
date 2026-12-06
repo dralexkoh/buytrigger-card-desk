@@ -101,7 +101,7 @@ function withoutReference(html){
  return html.replace(/<div class="target-reference">[\s\S]*?<\/div>/,'');
 }
 test('widened config keeps the 25 legacy cards and renders 15 watch cards from saved figures',()=>{
- withClock(Date.parse('2026-11-30T12:00:00Z'),()=>{
+ withClock(Date.parse('2026-12-06T12:00:00Z'),()=>{
   assert.equal(validateConfig(datedConfig).review.psaUpside.length,40);
  });
  const watch=datedConfig.review.psaUpside.filter(entry=>entry.kind==='watch');
@@ -115,14 +115,14 @@ test('widened config keeps the 25 legacy cards and renders 15 watch cards from s
   assert.match(html,/Best case/,entry.id);
   assert.match(html,/Expected margin/,entry.id);
  }
- const wartortle=upsideCard(legacy.find(entry=>entry.id==='wartortle-sv2a-171-ja'),'2026-11-06',fx);
- assert.match(wartortle,/Raw delivered<\/dt><dd>¥3,934<\/dd>/);
+ const wartortle=upsideCard(legacy.find(entry=>entry.id==='wartortle-sv2a-171-ja'),'2026-12-06',fx);
+ assert.match(wartortle,/Raw delivered<\/dt><dd>¥1,980<\/dd>/);
  assert.match(wartortle,/PSA Value grading<\/dt><dd>¥10,497<\/dd>/);
- assert.match(wartortle,/Card \+ grading<\/dt><dd>¥14,431<\/dd>/);
+ assert.match(wartortle,/Card \+ grading<\/dt><dd>¥12,476<\/dd>/);
  assert.match(wartortle,/UK PSA 10 sale<\/dt><dd>¥15,696<\/dd>/);
- assert.match(wartortle,/Best case<\/dt><dd>¥1,266<\/dd>/);
- assert.match(wartortle,/Expected margin<\/dt><dd>-¥4,266<\/dd>/);
- assert.match(wartortle,/Best case \(US\$\)<\/dt><dd>US\$7\.94<\/dd>/);
+ assert.match(wartortle,/Best case<\/dt><dd>¥3,220<\/dd>/);
+ assert.match(wartortle,/Expected margin<\/dt><dd>-¥2,603<\/dd>/);
+ assert.match(wartortle,/Best case \(US\$\)<\/dt><dd>US\$20\.20<\/dd>/);
  const [gbpQuote,usdQuote]=ecb.quotes;
  assert.equal(fx.pairs.GBPUSD,String(gbpQuote.rates.USD));
  assert.equal(fx.pairs.GBPJPY,String(gbpQuote.rates.JPY));
@@ -250,7 +250,7 @@ test('English cards keep the UK line and add the 30 Nov reference block',()=>{
  assert.match(referenceBlock(english.find(card=>card.id==='wailord-sv09-162-en')),/The old raw listing link is gone \(404\)\./);
  assert.match(referenceBlock(english.find(card=>card.id==='suicune-v-swsh12pt5gg-gg38-en')),/The old raw listing is out of stock\./);
  const broken={...english[0],reference:{...english[0].reference,rawGuide:{...english[0].reference.rawGuide,sourceUrl:'https://www.ebay.co.uk/itm/123456789012'}}};
- withClock(Date.parse('2026-11-30T12:00:00Z'),()=>{
+ withClock(Date.parse('2026-12-06T12:00:00Z'),()=>{
   assert.throws(()=>validateConfig({...datedConfig,review:{...datedConfig.review,psaUpside:datedConfig.review.psaUpside.map(card=>card.id===broken.id?broken:card)}}));
  });
 });
@@ -340,15 +340,15 @@ test('raw prices older than 14 days are hidden on English, Japanese and Japan Sh
  const at=Date.parse('2026-12-06T12:00:00Z');
  const ja=datedConfig.review.psaUpside.filter(card=>card.language==='ja'&&card.kind!=='watch');
  assert.equal(ja.length,10);
- for(const card of ja) assert.equal(isFreshRaw(card,at),false,card.id);
+ for(const card of ja){
+  assert.equal(card.checkedAt,'2026-12-06',card.id);
+  assert.equal(isFreshRaw(card,at),true,card.id);
+  assert.match(card.rawUrl,/^https:\/\/yuyu-tei\.jp\/sell\/poc\/card\//,card.id);
+ }
  const wartortle=ja.find(card=>card.id==='wartortle-sv2a-171-ja');
- assert.equal(wartortle.checkedAt,'2026-11-06');
- assert.equal(isFreshRaw(wartortle,Date.parse('2026-11-20T12:00:00Z')),true);
- assert.equal(isFreshRaw(wartortle,Date.parse('2026-11-21T12:00:00Z')),false);
- const ninetales=ja.find(card=>card.id==='ninetales-sv3-110-ja');
- assert.equal(ninetales.checkedAt,undefined);
- assert.equal(isFreshRaw(ninetales,at),false);
- assert.equal(isFreshRaw({...ninetales,checkedAt:'2026-11-30'},at),true);
+ assert.equal(isFreshRaw({...wartortle,checkedAt:'2026-11-06'},Date.parse('2026-11-20T12:00:00Z')),true);
+ assert.equal(isFreshRaw({...wartortle,checkedAt:'2026-11-06'},Date.parse('2026-11-21T12:00:00Z')),false);
+ assert.equal(isFreshRaw({...wartortle,checkedAt:'2026-11-06'},at),false);
  const en=datedConfig.review.psaUpside.filter(card=>card.language==='en'&&card.kind!=='watch');
  assert.equal(en.length,15);
  for(const card of en) assert.equal(isFreshRaw(card,at),true,card.id);
