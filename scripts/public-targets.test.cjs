@@ -1,6 +1,6 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
-const {validateConfig,validateFeed,upsideCard,watchCard,referenceBlock,japanSection,japanScenario,scenarioFor,isFreshEnglishRaw,expectedMarginMinor,psaGradingMinor,convertMinor,PSA_VALUE_MAX_USD,JAPAN_SHOPPING_TRIP_HEADING}=require('../public-targets.js');
+const {validateConfig,validateFeed,upsideCard,watchCard,referenceBlock,japanSection,japanScenario,scenarioFor,isFreshRaw,isFreshEnglishRaw,isFreshShoppingTrip,expectedMarginMinor,psaGradingMinor,convertMinor,PSA_VALUE_MAX_USD,JAPAN_SHOPPING_TRIP_HEADING}=require('../public-targets.js');
 const datedConfig=require('../public-targets-config.json');
 const legacyConfig=require('./fixtures/public-targets/config-main-2026-11-18.json');
 const legacyHtml=require('./fixtures/public-targets/legacy-upside-html.json');
@@ -334,4 +334,31 @@ test('Japan Shopping expected margins match the published mix to the nearest pou
  }
  assert.ok(Math.abs(expected/100-200)<2,'total expected');
  assert.ok(Math.abs(spent/100-720)<5,'total spent');
+});
+
+test('raw prices older than 14 days are hidden on English, Japanese and Japan Shopping List pages',()=>{
+ const at=Date.parse('2026-12-06T12:00:00Z');
+ const ja=datedConfig.review.psaUpside.filter(card=>card.language==='ja'&&card.kind!=='watch');
+ assert.equal(ja.length,10);
+ for(const card of ja) assert.equal(isFreshRaw(card,at),false,card.id);
+ const wartortle=ja.find(card=>card.id==='wartortle-sv2a-171-ja');
+ assert.equal(wartortle.checkedAt,'2026-11-06');
+ assert.equal(isFreshRaw(wartortle,Date.parse('2026-11-20T12:00:00Z')),true);
+ assert.equal(isFreshRaw(wartortle,Date.parse('2026-11-21T12:00:00Z')),false);
+ const ninetales=ja.find(card=>card.id==='ninetales-sv3-110-ja');
+ assert.equal(ninetales.checkedAt,undefined);
+ assert.equal(isFreshRaw(ninetales,at),false);
+ assert.equal(isFreshRaw({...ninetales,checkedAt:'2026-11-30'},at),true);
+ const en=datedConfig.review.psaUpside.filter(card=>card.language==='en'&&card.kind!=='watch');
+ assert.equal(en.length,15);
+ for(const card of en) assert.equal(isFreshRaw(card,at),true,card.id);
+ assert.equal(isFreshEnglishRaw(en[0],at),true);
+ const watches=datedConfig.review.psaUpside.filter(card=>card.kind==='watch');
+ assert.ok(watches.length>0);
+ for(const card of watches) assert.equal(isFreshRaw(card,at),false,card.id);
+ assert.equal(isFreshShoppingTrip(datedConfig.japanShoppingTrip,at),true);
+ assert.equal(isFreshShoppingTrip(datedConfig.japanShoppingTrip,Date.parse('2026-12-14T12:00:00Z')),true);
+ assert.equal(isFreshShoppingTrip(datedConfig.japanShoppingTrip,Date.parse('2026-12-15T12:00:00Z')),false);
+ assert.equal(isFreshShoppingTrip({checkedAt:'2026-11-01'},at),false);
+ assert.equal(isFreshShoppingTrip(null,at),false);
 });

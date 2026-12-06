@@ -161,10 +161,10 @@ for(const card of cfg.review.psaUpside||[]) if(card.reference) blocks[card.id]=a
 const trip=cfg.japanShoppingTrip||null;
 const overviews={en:'',ja:''};
 for(const code of ['en','ja']){
-  const cards=(cfg.review.psaUpside||[]).filter(card=>card.language===code&&card.kind!=='watch'&&(code!=='en'||api.isFreshEnglishRaw(card)));
+  const cards=(cfg.review.psaUpside||[]).filter(card=>card.language===code&&card.kind!=='watch'&&api.isFreshRaw(card));
   overviews[code]=cards.map(card=>api.upsideCard(card,card.checkedAt||cfg.review.checkedAt,cfg.fx)).join('');
 }
-process.stdout.write(JSON.stringify({heading:api.JAPAN_SHOPPING_TRIP_HEADING,blocks,japan:trip?api.japanSection(trip,cfg.fx):'',checked:trip&&trip.checkedAt,overviews}));
+process.stdout.write(JSON.stringify({heading:api.JAPAN_SHOPPING_TRIP_HEADING,blocks,japan:trip&&api.isFreshShoppingTrip(trip)?api.japanSection(trip,cfg.fx):'',checked:trip&&trip.checkedAt,overviews}));
 """,str(D/'public-targets-config.json')],cwd=P))
 if reference_render['heading']!='Japan Shopping Trip List': raise SystemExit('Japan heading drifted from its one-line constant')
 BANNER='<p class="target-review-banner" role="note">None of these cards passed the earlier downside review. The figures below are grading scenarios.</p>'
