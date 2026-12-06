@@ -67,8 +67,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'thirtieth-prices',
     'data_page': 'thirtieth-prices',
-    'footer_href': 'prices/thirtieth-anniversary/',
-    'footer_label': '30th Anniversary prices',
     'title': 'Pokémon 30th Anniversary raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': '30th Anniversary raw prices',

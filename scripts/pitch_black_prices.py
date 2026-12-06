@@ -52,8 +52,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'pitch-black-prices',
     'data_page': 'pitch-black-prices',
-    'footer_href': 'prices/pitch-black/',
-    'footer_label': 'Pitch Black prices',
     'title': 'Pokémon Pitch Black raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Pitch Black raw prices',

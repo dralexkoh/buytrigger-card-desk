@@ -79,8 +79,8 @@ class PageTests(unittest.TestCase):
         self.assertEqual(self.page.title.get_text(), 'Pokémon Ascended Heroes raw prices · BuyTrigger.Cards')
         self.assertIn('all 295 English', self.page.select_one('meta[name=description]')['content'])
         self.assertEqual(self.page.select_one('link[rel=canonical]')['href'], prices.PRICE_PAGE_URL)
-        self.assertEqual(self.page.select_one('footer a[href="/prices/ascended-heroes/"]').get('aria-current'), 'page')
-        self.assertEqual(self.page.select_one('footer a[href="/prices/ascended-heroes/"]').get_text(), 'Ascended Heroes prices')
+        self.assertEqual(raw_price_page.footer_nav(self.page), raw_price_page.expected_footer(True))
+        self.assertIsNone(self.page.select_one('footer a[href*="prices/"]'))
 
     def test_rows_use_local_images_and_plain_tcgplayer_links(self):
         images = self.page.select('#price-table .price-card img')

@@ -53,8 +53,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'prismatic-evolutions-prices',
     'data_page': 'prismatic-evolutions-prices',
-    'footer_href': 'prices/prismatic-evolutions/',
-    'footer_label': 'Prismatic Evolutions prices',
     'title': 'Pokémon Prismatic Evolutions raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Prismatic Evolutions raw prices',

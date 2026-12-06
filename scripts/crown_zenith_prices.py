@@ -51,8 +51,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'crown-zenith-prices',
     'data_page': 'crown-zenith-prices',
-    'footer_href': 'prices/crown-zenith/',
-    'footer_label': 'Crown Zenith prices',
     'title': 'Pokémon Crown Zenith raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Crown Zenith raw prices',

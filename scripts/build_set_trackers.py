@@ -117,7 +117,6 @@ SPECS = [
         'intro': 'All 245 English cards from Paldean Fates, one of each base printing: 91 main-set cards, the Shiny Vault (092–226) and 19 secret rares (227–245). Open any card for its dated Raw market guides. Prices follow the daily Raw market-guide release. The source date is shown with the index. The index start date is 26 January 2024, the set’s English launch day; the index stays at — until a complete launch-day set of guides is available. Reverse holofoils and sealed products are left out.',
         'price_intro': 'All {count} English cards from Paldean Fates, including the Shiny Vault and {secrets} secret rares.',
         'secret_over': 226,
-        'footer': 'Paldean Fates prices',
         'page_title': 'Pokémon Paldean Fates raw prices · BuyTrigger.Cards',
         'heading': 'Paldean Fates raw prices',
         'kicker_set': 'Paldean Fates',
@@ -145,7 +144,6 @@ SPECS = [
         'intro': 'All 230 English cards from Crown Zenith, one of each base printing: 160 from the main set, including Pikachu 160/159, and all 70 Galarian Gallery cards (GG01–GG70). Open any card for its dated Raw market guides. Prices follow the daily Raw market-guide release. The source date is shown with the index. The index start date is 20 January 2023, the set’s English launch day; the index stays at — until a complete launch-day set of guides is available. Reverse holofoils and sealed products are left out. This is the first tracker that reads two TCGCSV groups.',
         'price_intro': 'All {count} English cards from Crown Zenith: 160 from the main set and all 70 Galarian Gallery cards.',
         'secret_over': None,
-        'footer': 'Crown Zenith prices',
         'page_title': 'Pokémon Crown Zenith raw prices · BuyTrigger.Cards',
         'heading': 'Crown Zenith raw prices',
     },
@@ -169,7 +167,6 @@ SPECS = [
         'intro': 'All 284 English cards from Fusion Strike, one of each base printing, including 20 secret rares and Gengar VMAX 271/264. Open any card for its dated Raw market guides. Prices follow the daily Raw market-guide release. The source date is shown with the index. The index start date is 12 November 2021, the set’s English launch day; the index stays at — until a complete launch-day set of guides is available. Reverse holofoils and sealed products are left out.',
         'price_intro': 'All {count} English cards from Fusion Strike, including {secrets} secret rares.',
         'secret_over': 264,
-        'footer': 'Fusion Strike prices',
         'page_title': 'Pokémon Fusion Strike raw prices · BuyTrigger.Cards',
         'heading': 'Fusion Strike raw prices',
     },
@@ -550,8 +547,6 @@ SPEC = {{
     'campaign': CAMPAIGN,
     'form_id': '{index}-prices',
     'data_page': '{index}-prices',
-    'footer_href': 'prices/{index}/',
-    'footer_label': '{spec['footer']}',
     'title': '{spec['page_title']}',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': '{spec['heading']}',
@@ -713,8 +708,8 @@ class PageTests(unittest.TestCase):
         self.assertEqual(self.page.title.get_text(), '{spec['page_title']}')
         self.assertIn('all {spec['count']} English', self.page.select_one('meta[name=description]')['content'])
         self.assertEqual(self.page.select_one('link[rel=canonical]')['href'], prices.PRICE_PAGE_URL)
-        self.assertEqual(self.page.select_one('footer a[href="/prices/{index}/"]').get('aria-current'), 'page')
-        self.assertEqual(self.page.select_one('footer a[href="/prices/{index}/"]').get_text(), '{spec['footer']}')
+        self.assertEqual(raw_price_page.footer_nav(self.page), raw_price_page.expected_footer(True))
+        self.assertIsNone(self.page.select_one('footer a[href*="prices/"]'))
 
     def test_rows_use_local_images_and_plain_tcgplayer_links(self):
         images = self.page.select('#price-table .price-card img')

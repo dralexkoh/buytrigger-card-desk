@@ -52,8 +52,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'chaos-rising-prices',
     'data_page': 'chaos-rising-prices',
-    'footer_href': 'prices/chaos-rising/',
-    'footer_label': 'Chaos Rising prices',
     'title': 'Pokémon Chaos Rising raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Chaos Rising raw prices',

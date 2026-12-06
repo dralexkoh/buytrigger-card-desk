@@ -245,14 +245,19 @@ assert news_locs=={item['url'] for item in collect_news_entries(editorial)}
 locs={node.text for node in ET.fromstring((d/'sitemap.xml').read_text()).iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
 assert all(article_url(a['slug']) in locs for a in editorial['articles'])
 assert all(news_url(w['id']) in locs for w in editorial.get('wire',[]))
-from raw_price_page import display_price, format_source_date, load_snapshot, without_ebay_buttons, without_psa10_reference
+from raw_price_page import display_price, expected_footer, format_source_date, footer_nav, load_snapshot, without_ebay_buttons, without_psa10_reference
 from price_release import assert_price_as_of, release_date, visible_as_of_dates
 from check_cross_surface_prices import assert_same_release
 NAV_HREFS=(
  '/index.html#home','/market.html','/index.html#desk','/index.html#journal','/index.html#targets','/drops.html',
- '/index.html#about','/prices/thirtieth-anniversary/','/prices/tcg-modern/','/prices/delta-reign/','/prices/sv-151/','/prices/prismatic-evolutions/','/prices/paldean-fates/','/prices/crown-zenith/','/prices/fusion-strike/','/prices/surging-sparks/','/prices/destined-rivals/','/prices/ascended-heroes/','/prices/pitch-black/','/prices/mega-evolution/','/prices/chaos-rising/','/prices/phantasmal-flames/','/prices/perfect-order/','/advertise/',
+ '/index.html#about','/advertise/',
  '/index.html#method','/index.html#privacy','/rss.xml',
 )
+def assert_short_footer(page, label, absolute):
+ found=footer_nav(page)
+ assert found==expected_footer(absolute), label+' footer '+repr(found)
+ assert not page.select('footer a[href*="prices/"]'), label+' still lists a set price page'
+ assert page.select_one('footer a.advertise-link').get_text(strip=True)=='Advertise here ↗'
 def assert_root_nav(page, label):
  found={a.get('href') for a in page.select('header a[href], footer a[href]')}
  for href in NAV_HREFS:
@@ -326,6 +331,7 @@ def assert_price_guide(slug, lead):
  note=page.select_one('.ebay-footnote')
  assert note and 'Check price' in note.get_text() and 'eBay Partner Network' in note.get_text(), slug+' eBay note'
  assert_root_nav(page, slug)
+ assert_short_footer(page, slug, True)
 assert_price_guide('thirtieth-anniversary', 'Raw (ungraded) prices, source: TCGCSV market price')
 assert_price_guide('tcg-modern', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
 assert_price_guide('delta-reign', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
@@ -349,22 +355,7 @@ modern_text=BeautifulSoup((d/'prices'/'tcg-modern'/'index.html').read_text(),'ht
 assert 'US-market references in USD, not sales or offers.' in modern_text
 assert not re.search(r'sale', re.sub(r'not sales or offers', '', modern_text, flags=re.I), re.I)
 home=BeautifulSoup((d/'index.html').read_text(),'html.parser')
-assert home.select_one('footer a[href="prices/thirtieth-anniversary/"]')
-assert home.select_one('footer a[href="prices/tcg-modern/"]')
-assert home.select_one('footer a[href="prices/delta-reign/"]')
-assert home.select_one('footer a[href="prices/sv-151/"]')
-assert home.select_one('footer a[href="prices/prismatic-evolutions/"]')
-assert home.select_one('footer a[href="prices/paldean-fates/"]')
-assert home.select_one('footer a[href="prices/crown-zenith/"]')
-assert home.select_one('footer a[href="prices/fusion-strike/"]')
-assert home.select_one('footer a[href="prices/surging-sparks/"]')
-assert home.select_one('footer a[href="prices/destined-rivals/"]')
-assert home.select_one('footer a[href="prices/ascended-heroes/"]')
-assert home.select_one('footer a[href="prices/pitch-black/"]')
-assert home.select_one('footer a[href="prices/mega-evolution/"]')
-assert home.select_one('footer a[href="prices/chaos-rising/"]')
-assert home.select_one('footer a[href="prices/phantasmal-flames/"]')
-assert home.select_one('footer a[href="prices/perfect-order/"]')
+assert_short_footer(home, 'home', False)
 assert home.select_one('#site-nav a[href="#journal"]')
 assert home.select_one('#site-nav a[href="drops.html"]')
 for link in home.select('header a[href], footer a[href]'):
@@ -391,6 +382,13 @@ for option in ['Sponsored Feature placement','BuyTrigger.Cards Weekly','Newslett
 assert not re.search(r'\d[\d,]*\s+(readers|subscribers|visits|page\s*views|pageviews|followers)', ad.get_text(' ',strip=True), re.I)
 assert ad.select_one('a.advertise-link')['href']=='/advertise/'
 assert_root_nav(ad, 'advertise')
+assert_short_footer(ad, 'advertise', True)
+for name in ('top-50.html','tcg-modern-index.html','bluechip-raw-archive.html','market.html','30th-anniversary-index.html','delta-reign-index.html','perfect-order-index.html'):
+ assert_short_footer(BeautifulSoup((d/name).read_text(),'html.parser'), name, False)
+for story in (d/'stories').glob('*/index.html'):
+ assert_short_footer(BeautifulSoup(story.read_text(),'html.parser'), 'stories/'+story.parent.name, False)
+for brief_page in (d/'news').glob('*/index.html'):
+ assert_short_footer(BeautifulSoup(brief_page.read_text(),'html.parser'), 'news/'+brief_page.parent.name, True)
 assert all('advertise' not in (a.get('href') or '') for a in ad.select('#site-nav a'))
 bluechip=json.loads((d/'bluechip-data.js').read_text().split('=',1)[1].strip().rstrip(';'))
 assert bluechip['rankingGrade']=='PSA 10' and bluechip['constituentCount']==50

@@ -52,8 +52,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'phantasmal-flames-prices',
     'data_page': 'phantasmal-flames-prices',
-    'footer_href': 'prices/phantasmal-flames/',
-    'footer_label': 'Phantasmal Flames prices',
     'title': 'Pokémon Phantasmal Flames raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Phantasmal Flames raw prices',

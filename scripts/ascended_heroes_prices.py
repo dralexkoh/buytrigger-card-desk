@@ -52,8 +52,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'ascended-heroes-prices',
     'data_page': 'ascended-heroes-prices',
-    'footer_href': 'prices/ascended-heroes/',
-    'footer_label': 'Ascended Heroes prices',
     'title': 'Pokémon Ascended Heroes raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Ascended Heroes raw prices',

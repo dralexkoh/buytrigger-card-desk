@@ -52,8 +52,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'surging-sparks-prices',
     'data_page': 'surging-sparks-prices',
-    'footer_href': 'prices/surging-sparks/',
-    'footer_label': 'Surging Sparks prices',
     'title': 'Pokémon Surging Sparks raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Surging Sparks raw prices',

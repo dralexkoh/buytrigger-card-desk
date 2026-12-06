@@ -53,8 +53,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'delta-reign-prices',
     'data_page': 'delta-reign-prices',
-    'footer_href': 'prices/delta-reign/',
-    'footer_label': 'Delta Reign prices',
     'title': 'Pokémon Delta Reign raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Delta Reign raw prices',

@@ -52,8 +52,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'perfect-order-prices',
     'data_page': 'perfect-order-prices',
-    'footer_href': 'prices/perfect-order/',
-    'footer_label': 'Perfect Order prices',
     'title': 'Pokémon Perfect Order raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Perfect Order raw prices',

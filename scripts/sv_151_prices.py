@@ -53,8 +53,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'sv-151-prices',
     'data_page': 'sv-151-prices',
-    'footer_href': 'prices/sv-151/',
-    'footer_label': 'SV 151 prices',
     'title': 'Pokémon SV 151 raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'SV 151 raw prices',

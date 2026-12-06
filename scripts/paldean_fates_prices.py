@@ -52,8 +52,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'paldean-fates-prices',
     'data_page': 'paldean-fates-prices',
-    'footer_href': 'prices/paldean-fates/',
-    'footer_label': 'Paldean Fates prices',
     'title': 'Pokémon Paldean Fates raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Paldean Fates raw prices',

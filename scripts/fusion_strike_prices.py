@@ -52,8 +52,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'fusion-strike-prices',
     'data_page': 'fusion-strike-prices',
-    'footer_href': 'prices/fusion-strike/',
-    'footer_label': 'Fusion Strike prices',
     'title': 'Pokémon Fusion Strike raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Fusion Strike raw prices',

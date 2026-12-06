@@ -52,8 +52,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'destined-rivals-prices',
     'data_page': 'destined-rivals-prices',
-    'footer_href': 'prices/destined-rivals/',
-    'footer_label': 'Destined Rivals prices',
     'title': 'Pokémon Destined Rivals raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Destined Rivals raw prices',

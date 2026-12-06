@@ -346,6 +346,39 @@ def _table_head(spec):
     )
 
 
+# One sitewide footer. Set price pages stay on Market; they are not listed here.
+FOOTER_LINKS = (
+    ('About', 'index.html#about'),
+    ('Card prices', 'market.html'),
+    ('Advertise here ↗', 'advertise/'),
+    ('Sources & corrections', 'index.html#method'),
+    ('Privacy', 'index.html#privacy'),
+    ('RSS', 'rss.xml'),
+)
+
+
+def footer_nav(page):
+    nav = page.select_one('footer.compact-footer nav')
+    if nav is None:
+        return []
+    return [(a.get_text(strip=True), a.get('href') or '') for a in nav.find_all('a')]
+
+
+def expected_footer(absolute=False):
+    return [
+        (label, root_absolute_href(href) if absolute else href)
+        for label, href in FOOTER_LINKS
+    ]
+
+
+def require_short_footer(page):
+    found = footer_nav(page)
+    if found != list(expected_footer(False)):
+        raise ValueError('Footer navigation is ' + repr(found))
+    if page.select('footer a[href*="prices/"]'):
+        raise ValueError('Footer still lists a per-set price page')
+
+
 def root_absolute_href(href: str) -> str:
     """Site links that must not depend on a document's directory or <base>."""
     if not isinstance(href, str) or href.startswith(('http://', 'https://', '//', 'mailto:', 'tel:')):
@@ -495,10 +528,7 @@ def render_page(root: Path, spec: dict, snapshot: dict | None = None) -> str:
     main_node = page.select_one('main')
     main_node.clear()
     main_node.append(BeautifulSoup(main, 'html.parser'))
-    footer_link = page.select_one(f'footer a[href="{spec["footer_href"]}"]')
-    if footer_link is None or footer_link.get_text() != spec['footer_label']:
-        raise ValueError('Footer is missing the ' + spec['footer_label'] + ' link')
-    footer_link['aria-current'] = 'page'
+    require_short_footer(page)
     absolutize_document_nav(page)
     for src in SCRIPTS:
         script = page.new_tag('script', src=src)

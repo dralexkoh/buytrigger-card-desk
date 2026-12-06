@@ -52,8 +52,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'mega-evolution-prices',
     'data_page': 'mega-evolution-prices',
-    'footer_href': 'prices/mega-evolution/',
-    'footer_label': 'Mega Evolution prices',
     'title': 'Pokémon Mega Evolution raw prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW PRICE REFERENCE',
     'heading': 'Mega Evolution raw prices',

@@ -62,8 +62,6 @@ SPEC = {
     'campaign': CAMPAIGN,
     'form_id': 'tcg-modern-prices',
     'data_page': 'tcg-modern-prices',
-    'footer_href': 'prices/tcg-modern/',
-    'footer_label': 'TCG Modern prices',
     'title': 'TCG Modern raw market guide prices · BuyTrigger.Cards',
     'kicker': 'ENGLISH / RAW MARKET GUIDE',
     'heading': 'TCG Modern raw market guide prices',
