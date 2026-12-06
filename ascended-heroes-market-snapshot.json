@@ -1,0 +1,2977 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "ascended-heroes",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-ascended-heroes-675813-normal",
+      "name": "Erika's Oddish",
+      "set": "ME: Ascended Heroes",
+      "number": "001/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675813.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675814-normal",
+      "name": "Erika's Gloom",
+      "set": "ME: Ascended Heroes",
+      "number": "002/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675814.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675815-holofoil",
+      "name": "Erika's Vileplume ex",
+      "set": "ME: Ascended Heroes",
+      "number": "003/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675815.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675816-normal",
+      "name": "Erika's Bellsprout",
+      "set": "ME: Ascended Heroes",
+      "number": "004/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675816.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675817-normal",
+      "name": "Erika's Weepinbell",
+      "set": "ME: Ascended Heroes",
+      "number": "005/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675817.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675818-holofoil",
+      "name": "Erika's Victreebel",
+      "set": "ME: Ascended Heroes",
+      "number": "006/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675818.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675819-normal",
+      "name": "Erika's Tangela - 007/217",
+      "set": "ME: Ascended Heroes",
+      "number": "007/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675819.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675820-normal",
+      "name": "Chikorita",
+      "set": "ME: Ascended Heroes",
+      "number": "008/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675820.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675821-normal",
+      "name": "Bayleef",
+      "set": "ME: Ascended Heroes",
+      "number": "009/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675821.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675822-holofoil",
+      "name": "Mega Meganium ex - 010/217",
+      "set": "ME: Ascended Heroes",
+      "number": "010/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675822.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675823-normal",
+      "name": "Wurmple",
+      "set": "ME: Ascended Heroes",
+      "number": "011/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675823.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675824-normal",
+      "name": "Silcoon",
+      "set": "ME: Ascended Heroes",
+      "number": "012/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675824.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675825-normal",
+      "name": "Beautifly - 013/217",
+      "set": "ME: Ascended Heroes",
+      "number": "013/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675825.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675826-normal",
+      "name": "Cascoon",
+      "set": "ME: Ascended Heroes",
+      "number": "014/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675826.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675827-normal",
+      "name": "Dustox - 015/217",
+      "set": "ME: Ascended Heroes",
+      "number": "015/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675827.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675828-normal",
+      "name": "Budew - 016/217",
+      "set": "ME: Ascended Heroes",
+      "number": "016/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675828.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675829-normal",
+      "name": "Grubbin",
+      "set": "ME: Ascended Heroes",
+      "number": "017/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675829.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675830-normal",
+      "name": "Team Rocket's Tarountula",
+      "set": "ME: Ascended Heroes",
+      "number": "018/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675830.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675831-holofoil",
+      "name": "Team Rocket's Spidops",
+      "set": "ME: Ascended Heroes",
+      "number": "019/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675831.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675832-normal",
+      "name": "Charmander",
+      "set": "ME: Ascended Heroes",
+      "number": "020/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675832.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675833-normal",
+      "name": "Charmeleon",
+      "set": "ME: Ascended Heroes",
+      "number": "021/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675833.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675834-holofoil",
+      "name": "Mega Charizard Y ex - 022/217",
+      "set": "ME: Ascended Heroes",
+      "number": "022/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675834.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675835-normal",
+      "name": "Ethan's Slugma",
+      "set": "ME: Ascended Heroes",
+      "number": "023/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675835.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675836-holofoil",
+      "name": "Ethan's Magcargo - 024/217",
+      "set": "ME: Ascended Heroes",
+      "number": "024/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675836.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675837-holofoil",
+      "name": "Entei",
+      "set": "ME: Ascended Heroes",
+      "number": "025/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675837.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675838-holofoil",
+      "name": "Ethan's Ho-Oh ex",
+      "set": "ME: Ascended Heroes",
+      "number": "026/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675838.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675839-normal",
+      "name": "Numel - 027/217",
+      "set": "ME: Ascended Heroes",
+      "number": "027/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675839.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675840-normal",
+      "name": "Camerupt",
+      "set": "ME: Ascended Heroes",
+      "number": "028/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675840.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675841-normal",
+      "name": "Tepig",
+      "set": "ME: Ascended Heroes",
+      "number": "029/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675841.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675842-normal",
+      "name": "Pignite",
+      "set": "ME: Ascended Heroes",
+      "number": "030/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675842.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675843-holofoil",
+      "name": "Mega Emboar ex - 031/217",
+      "set": "ME: Ascended Heroes",
+      "number": "031/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675843.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675844-normal",
+      "name": "N's Darumaka",
+      "set": "ME: Ascended Heroes",
+      "number": "032/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675844.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675845-normal",
+      "name": "N's Darmanitan",
+      "set": "ME: Ascended Heroes",
+      "number": "033/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675845.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675846-normal",
+      "name": "Salandit",
+      "set": "ME: Ascended Heroes",
+      "number": "034/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675846.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675847-normal",
+      "name": "Salazzle - 035/217",
+      "set": "ME: Ascended Heroes",
+      "number": "035/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675847.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675848-normal",
+      "name": "Scorbunny - 036/217",
+      "set": "ME: Ascended Heroes",
+      "number": "036/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675848.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675849-normal",
+      "name": "Raboot",
+      "set": "ME: Ascended Heroes",
+      "number": "037/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675849.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675850-holofoil",
+      "name": "Cinderace ex",
+      "set": "ME: Ascended Heroes",
+      "number": "038/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675850.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675851-normal",
+      "name": "Psyduck - 039/217",
+      "set": "ME: Ascended Heroes",
+      "number": "039/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675851.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675852-normal",
+      "name": "Golduck",
+      "set": "ME: Ascended Heroes",
+      "number": "040/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675852.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675853-normal",
+      "name": "Totodile",
+      "set": "ME: Ascended Heroes",
+      "number": "041/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675853.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675854-normal",
+      "name": "Croconaw",
+      "set": "ME: Ascended Heroes",
+      "number": "042/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675854.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675855-holofoil",
+      "name": "Mega Feraligatr ex - 043/217",
+      "set": "ME: Ascended Heroes",
+      "number": "043/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675855.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675856-normal",
+      "name": "Sneasel",
+      "set": "ME: Ascended Heroes",
+      "number": "044/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675856.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675857-normal",
+      "name": "Weavile - 045/217",
+      "set": "ME: Ascended Heroes",
+      "number": "045/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675857.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675858-normal",
+      "name": "Snorunt - 046/217",
+      "set": "ME: Ascended Heroes",
+      "number": "046/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675858.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675859-holofoil",
+      "name": "Mega Froslass ex - 047/217",
+      "set": "ME: Ascended Heroes",
+      "number": "047/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675859.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675860-holofoil",
+      "name": "Regice ex",
+      "set": "ME: Ascended Heroes",
+      "number": "048/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675860.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675861-normal",
+      "name": "N's Vanillite",
+      "set": "ME: Ascended Heroes",
+      "number": "049/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675861.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675862-normal",
+      "name": "N's Vanillish",
+      "set": "ME: Ascended Heroes",
+      "number": "050/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675862.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675863-normal",
+      "name": "N's Vanilluxe",
+      "set": "ME: Ascended Heroes",
+      "number": "051/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675863.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675864-normal",
+      "name": "Snom",
+      "set": "ME: Ascended Heroes",
+      "number": "052/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675864.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675865-normal",
+      "name": "Frosmoth",
+      "set": "ME: Ascended Heroes",
+      "number": "053/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675865.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675866-normal",
+      "name": "Glastrier",
+      "set": "ME: Ascended Heroes",
+      "number": "054/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675866.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675867-normal",
+      "name": "Pikachu",
+      "set": "ME: Ascended Heroes",
+      "number": "055/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675867.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675868-normal",
+      "name": "Raichu",
+      "set": "ME: Ascended Heroes",
+      "number": "056/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675868.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675869-holofoil",
+      "name": "Pikachu ex - 057/217",
+      "set": "ME: Ascended Heroes",
+      "number": "057/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675869.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675870-holofoil",
+      "name": "Voltorb ex",
+      "set": "ME: Ascended Heroes",
+      "number": "058/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675870.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675871-normal",
+      "name": "Tynamo",
+      "set": "ME: Ascended Heroes",
+      "number": "059/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675871.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675872-normal",
+      "name": "Eelektrik",
+      "set": "ME: Ascended Heroes",
+      "number": "060/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675872.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675873-holofoil",
+      "name": "Mega Eelektross ex - 061/217",
+      "set": "ME: Ascended Heroes",
+      "number": "061/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675873.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675874-normal",
+      "name": "Stunfisk",
+      "set": "ME: Ascended Heroes",
+      "number": "062/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675874.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675875-normal",
+      "name": "Helioptile",
+      "set": "ME: Ascended Heroes",
+      "number": "063/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675875.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675876-normal",
+      "name": "Heliolisk - 064/217",
+      "set": "ME: Ascended Heroes",
+      "number": "064/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675876.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675877-normal",
+      "name": "Charjabug",
+      "set": "ME: Ascended Heroes",
+      "number": "065/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675877.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675878-normal",
+      "name": "Vikavolt - 066/217",
+      "set": "ME: Ascended Heroes",
+      "number": "066/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675878.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675879-holofoil",
+      "name": "Tapu Koko",
+      "set": "ME: Ascended Heroes",
+      "number": "067/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675879.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675880-holofoil",
+      "name": "Hop's Pincurchin ex",
+      "set": "ME: Ascended Heroes",
+      "number": "068/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675880.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675881-normal",
+      "name": "Iono's Tadbulb",
+      "set": "ME: Ascended Heroes",
+      "number": "069/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675881.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675882-holofoil",
+      "name": "Iono's Bellibolt ex - 070/217",
+      "set": "ME: Ascended Heroes",
+      "number": "070/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675882.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675883-normal",
+      "name": "Iono's Wattrel - 071/217",
+      "set": "ME: Ascended Heroes",
+      "number": "071/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675883.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675884-holofoil",
+      "name": "Iono's Kilowattrel",
+      "set": "ME: Ascended Heroes",
+      "number": "072/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675884.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675885-holofoil",
+      "name": "Miraidon ex",
+      "set": "ME: Ascended Heroes",
+      "number": "073/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675885.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675886-normal",
+      "name": "Clefairy",
+      "set": "ME: Ascended Heroes",
+      "number": "074/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675886.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675887-normal",
+      "name": "Clefable",
+      "set": "ME: Ascended Heroes",
+      "number": "075/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675887.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675888-holofoil",
+      "name": "Lillie's Clefairy ex - 076/217",
+      "set": "ME: Ascended Heroes",
+      "number": "076/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675888.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675889-normal",
+      "name": "Team Rocket's Exeggcute",
+      "set": "ME: Ascended Heroes",
+      "number": "077/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675889.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675890-holofoil",
+      "name": "Team Rocket's Exeggutor",
+      "set": "ME: Ascended Heroes",
+      "number": "078/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675890.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675891-holofoil",
+      "name": "Team Rocket's Mewtwo ex - 079/217",
+      "set": "ME: Ascended Heroes",
+      "number": "079/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675891.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675892-normal",
+      "name": "Togepi",
+      "set": "ME: Ascended Heroes",
+      "number": "080/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675892.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675893-normal",
+      "name": "Togetic",
+      "set": "ME: Ascended Heroes",
+      "number": "081/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675893.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675894-holofoil",
+      "name": "Togekiss - 082/217",
+      "set": "ME: Ascended Heroes",
+      "number": "082/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675894.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675895-normal",
+      "name": "Marill - 083/217",
+      "set": "ME: Ascended Heroes",
+      "number": "083/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675895.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675896-holofoil",
+      "name": "Azumarill ex",
+      "set": "ME: Ascended Heroes",
+      "number": "084/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675896.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675897-normal",
+      "name": "Misdreavus - 085/217",
+      "set": "ME: Ascended Heroes",
+      "number": "085/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675897.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675898-holofoil",
+      "name": "Mismagius",
+      "set": "ME: Ascended Heroes",
+      "number": "086/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675898.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675899-normal",
+      "name": "Ralts",
+      "set": "ME: Ascended Heroes",
+      "number": "087/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675899.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675900-normal",
+      "name": "Kirlia",
+      "set": "ME: Ascended Heroes",
+      "number": "088/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675900.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675901-holofoil",
+      "name": "Mega Gardevoir ex",
+      "set": "ME: Ascended Heroes",
+      "number": "089/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675901.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675902-normal",
+      "name": "Shuppet",
+      "set": "ME: Ascended Heroes",
+      "number": "090/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675902.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675903-normal",
+      "name": "Banette - 091/217",
+      "set": "ME: Ascended Heroes",
+      "number": "091/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675903.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675904-normal",
+      "name": "Rotom",
+      "set": "ME: Ascended Heroes",
+      "number": "092/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675904.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675905-normal",
+      "name": "Swirlix",
+      "set": "ME: Ascended Heroes",
+      "number": "093/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675905.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675906-normal",
+      "name": "Slurpuff - 094/217",
+      "set": "ME: Ascended Heroes",
+      "number": "094/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675906.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675907-normal",
+      "name": "Hop's Phantump",
+      "set": "ME: Ascended Heroes",
+      "number": "095/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675907.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675908-holofoil",
+      "name": "Hop's Trevenant - 096/217",
+      "set": "ME: Ascended Heroes",
+      "number": "096/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675908.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675909-normal",
+      "name": "Team Rocket's Mimikyu - 097/217",
+      "set": "ME: Ascended Heroes",
+      "number": "097/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675909.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675910-holofoil",
+      "name": "Spectrier",
+      "set": "ME: Ascended Heroes",
+      "number": "098/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675910.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675911-holofoil",
+      "name": "Munkidori",
+      "set": "ME: Ascended Heroes",
+      "number": "099/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675911.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675912-normal",
+      "name": "Team Rocket's Diglett",
+      "set": "ME: Ascended Heroes",
+      "number": "100/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675912.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675913-normal",
+      "name": "Team Rocket's Dugtrio - 101/217",
+      "set": "ME: Ascended Heroes",
+      "number": "101/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675913.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675914-normal",
+      "name": "Hitmontop - 102/217",
+      "set": "ME: Ascended Heroes",
+      "number": "102/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675914.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675915-normal",
+      "name": "Meditite",
+      "set": "ME: Ascended Heroes",
+      "number": "103/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675915.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675916-normal",
+      "name": "Medicham - 104/217",
+      "set": "ME: Ascended Heroes",
+      "number": "104/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675916.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675917-holofoil",
+      "name": "Lunatone",
+      "set": "ME: Ascended Heroes",
+      "number": "105/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675917.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675918-normal",
+      "name": "Solrock",
+      "set": "ME: Ascended Heroes",
+      "number": "106/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675918.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675919-holofoil",
+      "name": "Regirock ex",
+      "set": "ME: Ascended Heroes",
+      "number": "107/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675919.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675920-holofoil",
+      "name": "Groudon",
+      "set": "ME: Ascended Heroes",
+      "number": "108/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675920.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675921-normal",
+      "name": "Cynthia's Gible",
+      "set": "ME: Ascended Heroes",
+      "number": "109/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675921.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675922-normal",
+      "name": "Cynthia's Gabite",
+      "set": "ME: Ascended Heroes",
+      "number": "110/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675922.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675923-holofoil",
+      "name": "Cynthia's Garchomp ex",
+      "set": "ME: Ascended Heroes",
+      "number": "111/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675923.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675924-normal",
+      "name": "Riolu",
+      "set": "ME: Ascended Heroes",
+      "number": "112/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675924.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675925-holofoil",
+      "name": "Mega Lucario ex",
+      "set": "ME: Ascended Heroes",
+      "number": "113/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675925.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675926-holofoil",
+      "name": "Stunfisk ex - 114/217",
+      "set": "ME: Ascended Heroes",
+      "number": "114/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675926.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675927-normal",
+      "name": "Pancham",
+      "set": "ME: Ascended Heroes",
+      "number": "115/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675927.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675928-holofoil",
+      "name": "Mega Hawlucha ex - 116/217",
+      "set": "ME: Ascended Heroes",
+      "number": "116/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675928.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675929-normal",
+      "name": "Carbink - 117/217",
+      "set": "ME: Ascended Heroes",
+      "number": "117/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675929.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675930-normal",
+      "name": "Rolycoly",
+      "set": "ME: Ascended Heroes",
+      "number": "118/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675930.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675931-normal",
+      "name": "Carkol",
+      "set": "ME: Ascended Heroes",
+      "number": "119/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675931.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675932-holofoil",
+      "name": "Coalossal",
+      "set": "ME: Ascended Heroes",
+      "number": "120/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675932.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675933-holofoil",
+      "name": "Koraidon ex",
+      "set": "ME: Ascended Heroes",
+      "number": "121/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675933.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675934-holofoil",
+      "name": "Okidogi",
+      "set": "ME: Ascended Heroes",
+      "number": "122/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675934.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675935-normal",
+      "name": "Gastly",
+      "set": "ME: Ascended Heroes",
+      "number": "123/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675935.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675936-normal",
+      "name": "Haunter",
+      "set": "ME: Ascended Heroes",
+      "number": "124/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675936.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675937-holofoil",
+      "name": "Mega Gengar ex - 125/217",
+      "set": "ME: Ascended Heroes",
+      "number": "125/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675937.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675938-normal",
+      "name": "Team Rocket's Murkrow",
+      "set": "ME: Ascended Heroes",
+      "number": "126/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675938.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675939-holofoil",
+      "name": "Team Rocket's Honchkrow",
+      "set": "ME: Ascended Heroes",
+      "number": "127/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675939.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675940-normal",
+      "name": "Poochyena",
+      "set": "ME: Ascended Heroes",
+      "number": "128/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675940.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675941-normal",
+      "name": "Mightyena - 129/217",
+      "set": "ME: Ascended Heroes",
+      "number": "129/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675941.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675942-normal",
+      "name": "Galarian Zigzagoon",
+      "set": "ME: Ascended Heroes",
+      "number": "130/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675942.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675943-normal",
+      "name": "Galarian Linoone",
+      "set": "ME: Ascended Heroes",
+      "number": "131/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675943.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675944-normal",
+      "name": "Galarian Obstagoon - 132/217",
+      "set": "ME: Ascended Heroes",
+      "number": "132/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675944.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675945-normal",
+      "name": "Cynthia's Spiritomb - 133/217",
+      "set": "ME: Ascended Heroes",
+      "number": "133/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675945.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675946-normal",
+      "name": "Scraggy",
+      "set": "ME: Ascended Heroes",
+      "number": "134/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675946.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675947-holofoil",
+      "name": "Mega Scrafty ex - 135/217",
+      "set": "ME: Ascended Heroes",
+      "number": "135/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675947.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675948-normal",
+      "name": "N's Zorua",
+      "set": "ME: Ascended Heroes",
+      "number": "136/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675948.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675949-holofoil",
+      "name": "N's Zoroark ex - 137/217",
+      "set": "ME: Ascended Heroes",
+      "number": "137/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675949.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675950-normal",
+      "name": "Vullaby",
+      "set": "ME: Ascended Heroes",
+      "number": "138/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675950.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675951-holofoil",
+      "name": "Mandibuzz ex",
+      "set": "ME: Ascended Heroes",
+      "number": "139/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675951.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675952-normal",
+      "name": "Pangoro",
+      "set": "ME: Ascended Heroes",
+      "number": "140/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675952.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675953-holofoil",
+      "name": "Hoopa",
+      "set": "ME: Ascended Heroes",
+      "number": "141/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675953.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675954-holofoil",
+      "name": "Fezandipiti ex - 142/217",
+      "set": "ME: Ascended Heroes",
+      "number": "142/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675954.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675955-holofoil",
+      "name": "Pecharunt",
+      "set": "ME: Ascended Heroes",
+      "number": "143/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675955.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675956-normal",
+      "name": "Mawile - 144/217",
+      "set": "ME: Ascended Heroes",
+      "number": "144/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675956.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675957-holofoil",
+      "name": "Registeel ex",
+      "set": "ME: Ascended Heroes",
+      "number": "145/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675957.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675958-normal",
+      "name": "Pawniard",
+      "set": "ME: Ascended Heroes",
+      "number": "146/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675958.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675959-normal",
+      "name": "Bisharp",
+      "set": "ME: Ascended Heroes",
+      "number": "147/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675959.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675960-holofoil",
+      "name": "Kingambit",
+      "set": "ME: Ascended Heroes",
+      "number": "148/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675960.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675961-holofoil",
+      "name": "Togedemaru ex",
+      "set": "ME: Ascended Heroes",
+      "number": "149/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675961.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675962-normal",
+      "name": "Dratini",
+      "set": "ME: Ascended Heroes",
+      "number": "150/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675962.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675963-normal",
+      "name": "Dragonair",
+      "set": "ME: Ascended Heroes",
+      "number": "151/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675963.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675964-holofoil",
+      "name": "Mega Dragonite ex - 152/217",
+      "set": "ME: Ascended Heroes",
+      "number": "152/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675964.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675965-holofoil",
+      "name": "Rayquaza",
+      "set": "ME: Ascended Heroes",
+      "number": "153/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675965.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675966-holofoil",
+      "name": "N's Reshiram",
+      "set": "ME: Ascended Heroes",
+      "number": "154/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675966.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675967-holofoil",
+      "name": "N's Zekrom",
+      "set": "ME: Ascended Heroes",
+      "number": "155/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675967.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675968-normal",
+      "name": "Noibat",
+      "set": "ME: Ascended Heroes",
+      "number": "156/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675968.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675969-normal",
+      "name": "Noivern",
+      "set": "ME: Ascended Heroes",
+      "number": "157/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675969.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675970-normal",
+      "name": "Dreepy - 158/217",
+      "set": "ME: Ascended Heroes",
+      "number": "158/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675970.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675971-normal",
+      "name": "Drakloak - 159/217",
+      "set": "ME: Ascended Heroes",
+      "number": "159/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675971.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675972-holofoil",
+      "name": "Dragapult ex",
+      "set": "ME: Ascended Heroes",
+      "number": "160/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675972.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675973-normal",
+      "name": "Team Rocket's Meowth",
+      "set": "ME: Ascended Heroes",
+      "number": "161/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675973.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675974-holofoil",
+      "name": "Team Rocket's Kangaskhan ex",
+      "set": "ME: Ascended Heroes",
+      "number": "162/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675974.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675975-normal",
+      "name": "Larry's Dunsparce",
+      "set": "ME: Ascended Heroes",
+      "number": "163/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675975.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675976-holofoil",
+      "name": "Larry's Dudunsparce ex",
+      "set": "ME: Ascended Heroes",
+      "number": "164/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675976.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675977-normal",
+      "name": "Skitty",
+      "set": "ME: Ascended Heroes",
+      "number": "165/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675977.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675978-normal",
+      "name": "Delcatty",
+      "set": "ME: Ascended Heroes",
+      "number": "166/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675978.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675979-holofoil",
+      "name": "Zangoose ex",
+      "set": "ME: Ascended Heroes",
+      "number": "167/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675979.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675980-normal",
+      "name": "Larry's Starly",
+      "set": "ME: Ascended Heroes",
+      "number": "168/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675980.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675981-normal",
+      "name": "Larry's Staravia",
+      "set": "ME: Ascended Heroes",
+      "number": "169/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675981.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675982-holofoil",
+      "name": "Larry's Staraptor - 170/217",
+      "set": "ME: Ascended Heroes",
+      "number": "170/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675982.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675983-normal",
+      "name": "Fan Rotom - 171/217",
+      "set": "ME: Ascended Heroes",
+      "number": "171/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675983.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675984-holofoil",
+      "name": "Mega Audino ex - 172/217",
+      "set": "ME: Ascended Heroes",
+      "number": "172/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675984.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675985-normal",
+      "name": "Larry's Rufflet",
+      "set": "ME: Ascended Heroes",
+      "number": "173/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675985.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675986-normal",
+      "name": "Larry's Braviary",
+      "set": "ME: Ascended Heroes",
+      "number": "174/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675986.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675987-normal",
+      "name": "Larry's Komala",
+      "set": "ME: Ascended Heroes",
+      "number": "175/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675987.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675988-normal",
+      "name": "Drampa",
+      "set": "ME: Ascended Heroes",
+      "number": "176/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675988.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675989-normal",
+      "name": "Hop's Cramorant",
+      "set": "ME: Ascended Heroes",
+      "number": "177/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675989.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675990-holofoil",
+      "name": "Terapagos",
+      "set": "ME: Ascended Heroes",
+      "number": "178/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675990.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675991-holofoil",
+      "name": "Terapagos ex",
+      "set": "ME: Ascended Heroes",
+      "number": "179/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675991.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-ascended-heroes-675992-normal",
+      "name": "Acerola's Mischief",
+      "set": "ME: Ascended Heroes",
+      "number": "180/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675992.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675993-normal",
+      "name": "Air Balloon",
+      "set": "ME: Ascended Heroes",
+      "number": "181/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675993.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675994-normal",
+      "name": "Anthea & Concordia - 182/217",
+      "set": "ME: Ascended Heroes",
+      "number": "182/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675994.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675995-normal",
+      "name": "Boss's Orders [Corbeau] - 183/217",
+      "set": "ME: Ascended Heroes",
+      "number": "183/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675995.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675996-normal",
+      "name": "Buddy-Buddy Poffin",
+      "set": "ME: Ascended Heroes",
+      "number": "184/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675996.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675997-normal",
+      "name": "Canari - 185/217",
+      "set": "ME: Ascended Heroes",
+      "number": "185/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675997.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-675998-normal",
+      "name": "Counter Gain - 186/217",
+      "set": "ME: Ascended Heroes",
+      "number": "186/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675998.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-675999-normal",
+      "name": "Fighting Gong",
+      "set": "ME: Ascended Heroes",
+      "number": "187/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675999.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676000-normal",
+      "name": "Forest of Vitality",
+      "set": "ME: Ascended Heroes",
+      "number": "188/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676000.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676001-normal",
+      "name": "Glass Trumpet - 189/217",
+      "set": "ME: Ascended Heroes",
+      "number": "189/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676001.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-676002-normal",
+      "name": "Iris's Fighting Spirit - 190/217",
+      "set": "ME: Ascended Heroes",
+      "number": "190/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676002.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676003-normal",
+      "name": "Light Ball",
+      "set": "ME: Ascended Heroes",
+      "number": "191/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676003.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676004-normal",
+      "name": "Lillie's Determination",
+      "set": "ME: Ascended Heroes",
+      "number": "192/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676004.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676005-normal",
+      "name": "Mega Signal",
+      "set": "ME: Ascended Heroes",
+      "number": "193/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676005.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-676006-normal",
+      "name": "Mystery Garden",
+      "set": "ME: Ascended Heroes",
+      "number": "194/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676006.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676007-normal",
+      "name": "N's PP Up - 195/217",
+      "set": "ME: Ascended Heroes",
+      "number": "195/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676007.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676008-normal",
+      "name": "Night Stretcher",
+      "set": "ME: Ascended Heroes",
+      "number": "196/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676008.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-676009-normal",
+      "name": "Nighttime Mine",
+      "set": "ME: Ascended Heroes",
+      "number": "197/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676009.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676010-normal",
+      "name": "Poke Pad",
+      "set": "ME: Ascended Heroes",
+      "number": "198/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676010.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-676011-normal",
+      "name": "Premium Power Pro",
+      "set": "ME: Ascended Heroes",
+      "number": "199/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676011.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676012-normal",
+      "name": "Surfer - 200/217",
+      "set": "ME: Ascended Heroes",
+      "number": "200/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676012.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-676013-normal",
+      "name": "Team Rocket's Archer",
+      "set": "ME: Ascended Heroes",
+      "number": "201/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676013.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676014-normal",
+      "name": "Team Rocket's Ariana",
+      "set": "ME: Ascended Heroes",
+      "number": "202/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676014.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676015-normal",
+      "name": "Team Rocket's Factory",
+      "set": "ME: Ascended Heroes",
+      "number": "203/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676015.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676016-normal",
+      "name": "Team Rocket's Giovanni",
+      "set": "ME: Ascended Heroes",
+      "number": "204/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676016.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676017-normal",
+      "name": "Team Rocket's Great Ball",
+      "set": "ME: Ascended Heroes",
+      "number": "205/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676017.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676018-normal",
+      "name": "Team Rocket's Hypnotizer",
+      "set": "ME: Ascended Heroes",
+      "number": "206/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676018.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676019-normal",
+      "name": "Team Rocket's Petrel",
+      "set": "ME: Ascended Heroes",
+      "number": "207/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676019.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676020-normal",
+      "name": "Team Rocket's Proton",
+      "set": "ME: Ascended Heroes",
+      "number": "208/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676020.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676021-normal",
+      "name": "Team Rocket's Transceiver - 209/217",
+      "set": "ME: Ascended Heroes",
+      "number": "209/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676021.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676022-normal",
+      "name": "Team Rocket's Watchtower",
+      "set": "ME: Ascended Heroes",
+      "number": "210/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676022.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676023-normal",
+      "name": "Thick Scale",
+      "set": "ME: Ascended Heroes",
+      "number": "211/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676023.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676024-normal",
+      "name": "Tool Scrapper",
+      "set": "ME: Ascended Heroes",
+      "number": "212/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676024.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-676025-normal",
+      "name": "Ultra Ball - 213/217",
+      "set": "ME: Ascended Heroes",
+      "number": "213/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676025.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-676026-normal",
+      "name": "Urbain",
+      "set": "ME: Ascended Heroes",
+      "number": "214/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676026.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676027-normal",
+      "name": "Waitress",
+      "set": "ME: Ascended Heroes",
+      "number": "215/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676027.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-ascended-heroes-676028-normal",
+      "name": "Prism Energy",
+      "set": "ME: Ascended Heroes",
+      "number": "216/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676028.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676029-normal",
+      "name": "Team Rocket's Energy",
+      "set": "ME: Ascended Heroes",
+      "number": "217/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676029.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-ascended-heroes-676030-holofoil",
+      "name": "Erika's Tangela - 218/217",
+      "set": "ME: Ascended Heroes",
+      "number": "218/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676030.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676031-holofoil",
+      "name": "Beautifly - 219/217",
+      "set": "ME: Ascended Heroes",
+      "number": "219/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676031.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676032-holofoil",
+      "name": "Dustox - 220/217",
+      "set": "ME: Ascended Heroes",
+      "number": "220/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676032.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676033-holofoil",
+      "name": "Budew - 221/217",
+      "set": "ME: Ascended Heroes",
+      "number": "221/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676033.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676034-holofoil",
+      "name": "Ethan's Magcargo - 222/217",
+      "set": "ME: Ascended Heroes",
+      "number": "222/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676034.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676035-holofoil",
+      "name": "Numel - 223/217",
+      "set": "ME: Ascended Heroes",
+      "number": "223/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676035.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676036-holofoil",
+      "name": "Salazzle - 224/217",
+      "set": "ME: Ascended Heroes",
+      "number": "224/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676036.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676037-holofoil",
+      "name": "Scorbunny - 225/217",
+      "set": "ME: Ascended Heroes",
+      "number": "225/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676037.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676038-holofoil",
+      "name": "Psyduck - 226/217",
+      "set": "ME: Ascended Heroes",
+      "number": "226/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676038.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676039-holofoil",
+      "name": "Snorunt - 227/217",
+      "set": "ME: Ascended Heroes",
+      "number": "227/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676039.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676040-holofoil",
+      "name": "Weavile - 228/217",
+      "set": "ME: Ascended Heroes",
+      "number": "228/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676040.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676041-holofoil",
+      "name": "Heliolisk - 229/217",
+      "set": "ME: Ascended Heroes",
+      "number": "229/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676041.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676042-holofoil",
+      "name": "Vikavolt - 230/217",
+      "set": "ME: Ascended Heroes",
+      "number": "230/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676042.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676043-holofoil",
+      "name": "Iono's Wattrel - 231/217",
+      "set": "ME: Ascended Heroes",
+      "number": "231/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676043.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676044-holofoil",
+      "name": "Marill - 232/217",
+      "set": "ME: Ascended Heroes",
+      "number": "232/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676044.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676045-holofoil",
+      "name": "Misdreavus - 233/217",
+      "set": "ME: Ascended Heroes",
+      "number": "233/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676045.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676046-holofoil",
+      "name": "Banette - 234/217",
+      "set": "ME: Ascended Heroes",
+      "number": "234/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676046.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676047-holofoil",
+      "name": "Togekiss - 235/217",
+      "set": "ME: Ascended Heroes",
+      "number": "235/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676047.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676048-holofoil",
+      "name": "Slurpuff - 236/217",
+      "set": "ME: Ascended Heroes",
+      "number": "236/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676048.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676049-holofoil",
+      "name": "Hop's Trevenant - 237/217",
+      "set": "ME: Ascended Heroes",
+      "number": "237/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676049.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676050-holofoil",
+      "name": "Team Rocket's Mimikyu - 238/217",
+      "set": "ME: Ascended Heroes",
+      "number": "238/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676050.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676051-holofoil",
+      "name": "Team Rocket's Dugtrio - 239/217",
+      "set": "ME: Ascended Heroes",
+      "number": "239/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676051.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676052-holofoil",
+      "name": "Hitmontop - 240/217",
+      "set": "ME: Ascended Heroes",
+      "number": "240/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676052.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676053-holofoil",
+      "name": "Medicham - 241/217",
+      "set": "ME: Ascended Heroes",
+      "number": "241/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676053.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676054-holofoil",
+      "name": "Carbink - 242/217",
+      "set": "ME: Ascended Heroes",
+      "number": "242/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676054.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676055-holofoil",
+      "name": "Mightyena - 243/217",
+      "set": "ME: Ascended Heroes",
+      "number": "243/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676055.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676056-holofoil",
+      "name": "Cynthia's Spiritomb - 244/217",
+      "set": "ME: Ascended Heroes",
+      "number": "244/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676056.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676057-holofoil",
+      "name": "Galarian Obstagoon - 245/217",
+      "set": "ME: Ascended Heroes",
+      "number": "245/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676057.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676058-holofoil",
+      "name": "Mawile - 246/217",
+      "set": "ME: Ascended Heroes",
+      "number": "246/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676058.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676059-holofoil",
+      "name": "Dreepy - 247/217",
+      "set": "ME: Ascended Heroes",
+      "number": "247/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676059.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676060-holofoil",
+      "name": "Drakloak - 248/217",
+      "set": "ME: Ascended Heroes",
+      "number": "248/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676060.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676061-holofoil",
+      "name": "Larry's Staraptor - 249/217",
+      "set": "ME: Ascended Heroes",
+      "number": "249/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676061.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676062-holofoil",
+      "name": "Fan Rotom - 250/217",
+      "set": "ME: Ascended Heroes",
+      "number": "250/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676062.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676063-holofoil",
+      "name": "Sprigatito ex",
+      "set": "ME: Ascended Heroes",
+      "number": "251/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676063.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676064-holofoil",
+      "name": "Stunfisk ex - 252/217",
+      "set": "ME: Ascended Heroes",
+      "number": "252/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676064.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676065-holofoil",
+      "name": "Mega Audino ex - 253/217",
+      "set": "ME: Ascended Heroes",
+      "number": "253/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676065.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676066-holofoil",
+      "name": "Anthea & Concordia - 254/217",
+      "set": "ME: Ascended Heroes",
+      "number": "254/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676066.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676067-holofoil",
+      "name": "Black Belt's Training",
+      "set": "ME: Ascended Heroes",
+      "number": "255/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676067.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676068-holofoil",
+      "name": "Boss's Orders [Corbeau] - 256/217",
+      "set": "ME: Ascended Heroes",
+      "number": "256/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676068.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676069-holofoil",
+      "name": "Canari - 257/217",
+      "set": "ME: Ascended Heroes",
+      "number": "257/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676069.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676070-holofoil",
+      "name": "Cheren",
+      "set": "ME: Ascended Heroes",
+      "number": "258/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676070.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676071-holofoil",
+      "name": "Counter Gain - 259/217",
+      "set": "ME: Ascended Heroes",
+      "number": "259/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676071.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676072-holofoil",
+      "name": "Glass Trumpet - 260/217",
+      "set": "ME: Ascended Heroes",
+      "number": "260/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676072.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676073-holofoil",
+      "name": "Jamming Tower",
+      "set": "ME: Ascended Heroes",
+      "number": "261/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676073.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676074-holofoil",
+      "name": "N's PP Up - 262/217",
+      "set": "ME: Ascended Heroes",
+      "number": "262/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676074.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676075-holofoil",
+      "name": "Team Rocket's Transceiver - 263/217",
+      "set": "ME: Ascended Heroes",
+      "number": "263/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676075.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676076-holofoil",
+      "name": "Ultra Ball - 264/217",
+      "set": "ME: Ascended Heroes",
+      "number": "264/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676076.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676077-holofoil",
+      "name": "Mega Froslass ex - 265/217",
+      "set": "ME: Ascended Heroes",
+      "number": "265/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676077.jpg",
+      "rarity": "Mega Attack Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676078-holofoil",
+      "name": "Mega Eelektross ex - 266/217",
+      "set": "ME: Ascended Heroes",
+      "number": "266/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676078.jpg",
+      "rarity": "Mega Attack Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676079-holofoil",
+      "name": "Mega Diancie ex - 267/217",
+      "set": "ME: Ascended Heroes",
+      "number": "267/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676079.jpg",
+      "rarity": "Mega Attack Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676080-holofoil",
+      "name": "Mega Hawlucha ex - 268/217",
+      "set": "ME: Ascended Heroes",
+      "number": "268/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676080.jpg",
+      "rarity": "Mega Attack Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676081-holofoil",
+      "name": "Mega Gengar ex - 269/217",
+      "set": "ME: Ascended Heroes",
+      "number": "269/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676081.jpg",
+      "rarity": "Mega Attack Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676082-holofoil",
+      "name": "Mega Scrafty ex - 270/217",
+      "set": "ME: Ascended Heroes",
+      "number": "270/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676082.jpg",
+      "rarity": "Mega Attack Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676083-holofoil",
+      "name": "Mega Dragonite ex - 271/217",
+      "set": "ME: Ascended Heroes",
+      "number": "271/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676083.jpg",
+      "rarity": "Mega Attack Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676084-holofoil",
+      "name": "Mega Meganium ex - 272/217",
+      "set": "ME: Ascended Heroes",
+      "number": "272/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676084.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676085-holofoil",
+      "name": "Mega Emboar ex - 273/217",
+      "set": "ME: Ascended Heroes",
+      "number": "273/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676085.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676086-holofoil",
+      "name": "Mega Feraligatr ex - 274/217",
+      "set": "ME: Ascended Heroes",
+      "number": "274/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676086.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676087-holofoil",
+      "name": "Mega Froslass ex - 275/217",
+      "set": "ME: Ascended Heroes",
+      "number": "275/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676087.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676088-holofoil",
+      "name": "Pikachu ex - 276/217",
+      "set": "ME: Ascended Heroes",
+      "number": "276/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676088.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676089-holofoil",
+      "name": "Pikachu ex - 277/217",
+      "set": "ME: Ascended Heroes",
+      "number": "277/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676089.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676090-holofoil",
+      "name": "Mega Eelektross ex - 278/217",
+      "set": "ME: Ascended Heroes",
+      "number": "278/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676090.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676091-holofoil",
+      "name": "Iono's Bellibolt ex - 279/217",
+      "set": "ME: Ascended Heroes",
+      "number": "279/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676091.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676092-holofoil",
+      "name": "Lillie's Clefairy ex - 280/217",
+      "set": "ME: Ascended Heroes",
+      "number": "280/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676092.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676093-holofoil",
+      "name": "Team Rocket's Mewtwo ex - 281/217",
+      "set": "ME: Ascended Heroes",
+      "number": "281/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676093.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676094-holofoil",
+      "name": "Mega Diancie ex - 282/217",
+      "set": "ME: Ascended Heroes",
+      "number": "282/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676094.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676095-holofoil",
+      "name": "Mega Hawlucha ex - 283/217",
+      "set": "ME: Ascended Heroes",
+      "number": "283/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676095.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676096-holofoil",
+      "name": "Mega Gengar ex - 284/217",
+      "set": "ME: Ascended Heroes",
+      "number": "284/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676096.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676097-holofoil",
+      "name": "Mega Scrafty ex - 285/217",
+      "set": "ME: Ascended Heroes",
+      "number": "285/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676097.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676098-holofoil",
+      "name": "N's Zoroark ex - 286/217",
+      "set": "ME: Ascended Heroes",
+      "number": "286/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676098.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676099-holofoil",
+      "name": "Marnie's Grimmsnarl ex",
+      "set": "ME: Ascended Heroes",
+      "number": "287/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676099.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676100-holofoil",
+      "name": "Fezandipiti ex - 288/217",
+      "set": "ME: Ascended Heroes",
+      "number": "288/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676100.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676101-holofoil",
+      "name": "Steven's Metagross ex",
+      "set": "ME: Ascended Heroes",
+      "number": "289/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676101.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676102-holofoil",
+      "name": "Mega Dragonite ex - 290/217",
+      "set": "ME: Ascended Heroes",
+      "number": "290/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676102.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676103-holofoil",
+      "name": "Canari - 291/217",
+      "set": "ME: Ascended Heroes",
+      "number": "291/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676103.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676104-holofoil",
+      "name": "Iris's Fighting Spirit - 292/217",
+      "set": "ME: Ascended Heroes",
+      "number": "292/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676104.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676105-holofoil",
+      "name": "Surfer - 293/217",
+      "set": "ME: Ascended Heroes",
+      "number": "293/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676105.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676106-holofoil",
+      "name": "Mega Charizard Y ex - 294/217",
+      "set": "ME: Ascended Heroes",
+      "number": "294/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676106.jpg",
+      "rarity": "Mega Hyper Rare"
+    },
+    {
+      "key": "en-ascended-heroes-676107-holofoil",
+      "name": "Mega Dragonite ex - 295/217",
+      "set": "ME: Ascended Heroes",
+      "number": "295/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676107.jpg",
+      "rarity": "Mega Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-05",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-05",
+      "url": "https://tcgcsv.com/tcgplayer/3/24541/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2026-01-30",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-05. The index start date is 30 January 2026. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "75fa0129c8453da4ae45818024fcca70aeb3048b4496f4cef9760daaec2ae077"
+}

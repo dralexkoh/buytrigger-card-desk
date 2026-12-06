@@ -1,0 +1,1907 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "mega-evolution",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-mega-evolution-654340-normal",
+      "name": "Bulbasaur - 001/132",
+      "set": "ME01: Mega Evolution",
+      "number": "001/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654340.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654341-normal",
+      "name": "Ivysaur - 002/132",
+      "set": "ME01: Mega Evolution",
+      "number": "002/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654341.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654342-holofoil",
+      "name": "Mega Venusaur ex - 003/132",
+      "set": "ME01: Mega Evolution",
+      "number": "003/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654342.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-mega-evolution-654343-normal",
+      "name": "Exeggcute",
+      "set": "ME01: Mega Evolution",
+      "number": "004/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654343.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654344-normal",
+      "name": "Exeggutor - 005/132",
+      "set": "ME01: Mega Evolution",
+      "number": "005/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654344.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654345-normal",
+      "name": "Tangela",
+      "set": "ME01: Mega Evolution",
+      "number": "006/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654345.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654346-normal",
+      "name": "Tangrowth",
+      "set": "ME01: Mega Evolution",
+      "number": "007/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654346.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654347-normal",
+      "name": "Chikorita",
+      "set": "ME01: Mega Evolution",
+      "number": "008/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654347.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654348-normal",
+      "name": "Bayleef",
+      "set": "ME01: Mega Evolution",
+      "number": "009/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654348.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654349-holofoil",
+      "name": "Meganium",
+      "set": "ME01: Mega Evolution",
+      "number": "010/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654349.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654350-normal",
+      "name": "Shuckle - 011/132",
+      "set": "ME01: Mega Evolution",
+      "number": "011/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654350.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654351-normal",
+      "name": "Celebi",
+      "set": "ME01: Mega Evolution",
+      "number": "012/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654351.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654352-normal",
+      "name": "Seedot",
+      "set": "ME01: Mega Evolution",
+      "number": "013/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654352.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654353-normal",
+      "name": "Nuzleaf",
+      "set": "ME01: Mega Evolution",
+      "number": "014/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654353.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654354-normal",
+      "name": "Shiftry",
+      "set": "ME01: Mega Evolution",
+      "number": "015/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654354.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654355-normal",
+      "name": "Nincada",
+      "set": "ME01: Mega Evolution",
+      "number": "016/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654355.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654356-normal",
+      "name": "Ninjask - 017/132",
+      "set": "ME01: Mega Evolution",
+      "number": "017/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654356.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654357-normal",
+      "name": "Dhelmise",
+      "set": "ME01: Mega Evolution",
+      "number": "018/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654357.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654358-normal",
+      "name": "Vulpix - 019/132",
+      "set": "ME01: Mega Evolution",
+      "number": "019/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654358.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654359-normal",
+      "name": "Ninetales",
+      "set": "ME01: Mega Evolution",
+      "number": "020/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654359.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654360-normal",
+      "name": "Numel",
+      "set": "ME01: Mega Evolution",
+      "number": "021/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654360.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654361-holofoil",
+      "name": "Mega Camerupt ex - 022/132",
+      "set": "ME01: Mega Evolution",
+      "number": "022/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654361.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-mega-evolution-654362-normal",
+      "name": "Litleo - 023/132",
+      "set": "ME01: Mega Evolution",
+      "number": "023/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654362.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654363-normal",
+      "name": "Pyroar",
+      "set": "ME01: Mega Evolution",
+      "number": "024/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654363.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654364-normal",
+      "name": "Volcanion",
+      "set": "ME01: Mega Evolution",
+      "number": "025/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654364.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654365-normal",
+      "name": "Scorbunny",
+      "set": "ME01: Mega Evolution",
+      "number": "026/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654365.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654366-normal",
+      "name": "Raboot",
+      "set": "ME01: Mega Evolution",
+      "number": "027/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654366.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654367-holofoil",
+      "name": "Cinderace",
+      "set": "ME01: Mega Evolution",
+      "number": "028/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654367.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654368-normal",
+      "name": "Sizzlipede",
+      "set": "ME01: Mega Evolution",
+      "number": "029/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654368.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654369-normal",
+      "name": "Centiskorch",
+      "set": "ME01: Mega Evolution",
+      "number": "030/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654369.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654370-normal",
+      "name": "Chi-Yu",
+      "set": "ME01: Mega Evolution",
+      "number": "031/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654370.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654371-normal",
+      "name": "Mantine",
+      "set": "ME01: Mega Evolution",
+      "number": "032/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654371.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654372-normal",
+      "name": "Corphish",
+      "set": "ME01: Mega Evolution",
+      "number": "033/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654372.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654373-holofoil",
+      "name": "Kyogre",
+      "set": "ME01: Mega Evolution",
+      "number": "034/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654373.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654374-normal",
+      "name": "Snover - 035/132",
+      "set": "ME01: Mega Evolution",
+      "number": "035/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654374.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654375-holofoil",
+      "name": "Mega Abomasnow ex - 036/132",
+      "set": "ME01: Mega Evolution",
+      "number": "036/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654375.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-mega-evolution-654376-normal",
+      "name": "Clauncher",
+      "set": "ME01: Mega Evolution",
+      "number": "037/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654376.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654377-holofoil",
+      "name": "Clawitzer - 038/132",
+      "set": "ME01: Mega Evolution",
+      "number": "038/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654377.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654378-normal",
+      "name": "Sobble",
+      "set": "ME01: Mega Evolution",
+      "number": "039/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654378.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654379-normal",
+      "name": "Drizzile",
+      "set": "ME01: Mega Evolution",
+      "number": "040/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654379.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654380-normal",
+      "name": "Inteleon - 041/132",
+      "set": "ME01: Mega Evolution",
+      "number": "041/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654380.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654381-normal",
+      "name": "Snom",
+      "set": "ME01: Mega Evolution",
+      "number": "042/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654381.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654382-normal",
+      "name": "Frosmoth",
+      "set": "ME01: Mega Evolution",
+      "number": "043/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654382.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654383-normal",
+      "name": "Eiscue",
+      "set": "ME01: Mega Evolution",
+      "number": "044/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654383.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654384-normal",
+      "name": "Magnemite",
+      "set": "ME01: Mega Evolution",
+      "number": "045/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654384.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654385-normal",
+      "name": "Magneton",
+      "set": "ME01: Mega Evolution",
+      "number": "046/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654385.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654386-normal",
+      "name": "Magnezone",
+      "set": "ME01: Mega Evolution",
+      "number": "047/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654386.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654387-holofoil",
+      "name": "Raikou",
+      "set": "ME01: Mega Evolution",
+      "number": "048/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654387.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654388-normal",
+      "name": "Electrike",
+      "set": "ME01: Mega Evolution",
+      "number": "049/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654388.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654389-holofoil",
+      "name": "Mega Manectric ex - 050/132",
+      "set": "ME01: Mega Evolution",
+      "number": "050/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654389.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-mega-evolution-654390-normal",
+      "name": "Pachirisu",
+      "set": "ME01: Mega Evolution",
+      "number": "051/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654390.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654391-normal",
+      "name": "Helioptile - 052/132",
+      "set": "ME01: Mega Evolution",
+      "number": "052/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654391.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654392-normal",
+      "name": "Heliolisk",
+      "set": "ME01: Mega Evolution",
+      "number": "053/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654392.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654393-normal",
+      "name": "Abra",
+      "set": "ME01: Mega Evolution",
+      "number": "054/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654393.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654394-normal",
+      "name": "Kadabra",
+      "set": "ME01: Mega Evolution",
+      "number": "055/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654394.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654395-holofoil",
+      "name": "Alakazam",
+      "set": "ME01: Mega Evolution",
+      "number": "056/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654395.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654396-normal",
+      "name": "Jynx",
+      "set": "ME01: Mega Evolution",
+      "number": "057/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654396.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654397-normal",
+      "name": "Ralts",
+      "set": "ME01: Mega Evolution",
+      "number": "058/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654397.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654398-normal",
+      "name": "Kirlia",
+      "set": "ME01: Mega Evolution",
+      "number": "059/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654398.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654399-holofoil",
+      "name": "Mega Gardevoir ex - 060/132",
+      "set": "ME01: Mega Evolution",
+      "number": "060/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654399.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-mega-evolution-654400-normal",
+      "name": "Shedinja - 061/132",
+      "set": "ME01: Mega Evolution",
+      "number": "061/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654400.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654401-normal",
+      "name": "Spoink",
+      "set": "ME01: Mega Evolution",
+      "number": "062/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654401.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654402-normal",
+      "name": "Grumpig",
+      "set": "ME01: Mega Evolution",
+      "number": "063/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654402.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654403-holofoil",
+      "name": "Xerneas",
+      "set": "ME01: Mega Evolution",
+      "number": "064/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654403.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654404-normal",
+      "name": "Greavard",
+      "set": "ME01: Mega Evolution",
+      "number": "065/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654404.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654405-normal",
+      "name": "Houndstone - 066/132",
+      "set": "ME01: Mega Evolution",
+      "number": "066/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654405.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654406-normal",
+      "name": "Gimmighoul",
+      "set": "ME01: Mega Evolution",
+      "number": "067/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654406.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654407-normal",
+      "name": "Sandshrew",
+      "set": "ME01: Mega Evolution",
+      "number": "068/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654407.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654408-normal",
+      "name": "Sandslash",
+      "set": "ME01: Mega Evolution",
+      "number": "069/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654408.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654409-normal",
+      "name": "Onix",
+      "set": "ME01: Mega Evolution",
+      "number": "070/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654409.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654410-normal",
+      "name": "Tyrogue",
+      "set": "ME01: Mega Evolution",
+      "number": "071/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654410.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654411-normal",
+      "name": "Makuhita",
+      "set": "ME01: Mega Evolution",
+      "number": "072/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654411.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654412-holofoil",
+      "name": "Hariyama",
+      "set": "ME01: Mega Evolution",
+      "number": "073/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654412.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654413-holofoil",
+      "name": "Lunatone",
+      "set": "ME01: Mega Evolution",
+      "number": "074/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654413.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654414-normal",
+      "name": "Solrock",
+      "set": "ME01: Mega Evolution",
+      "number": "075/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654414.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654415-normal",
+      "name": "Riolu",
+      "set": "ME01: Mega Evolution",
+      "number": "076/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654415.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654416-holofoil",
+      "name": "Mega Lucario ex - 077/132",
+      "set": "ME01: Mega Evolution",
+      "number": "077/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654416.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-mega-evolution-654417-normal",
+      "name": "Croagunk",
+      "set": "ME01: Mega Evolution",
+      "number": "078/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654417.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654418-normal",
+      "name": "Toxicroak",
+      "set": "ME01: Mega Evolution",
+      "number": "079/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654418.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654419-normal",
+      "name": "Marshadow - 080/132",
+      "set": "ME01: Mega Evolution",
+      "number": "080/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654419.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654420-normal",
+      "name": "Stonjourner",
+      "set": "ME01: Mega Evolution",
+      "number": "081/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654420.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654421-normal",
+      "name": "Nacli",
+      "set": "ME01: Mega Evolution",
+      "number": "082/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654421.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654422-normal",
+      "name": "Naclstack",
+      "set": "ME01: Mega Evolution",
+      "number": "083/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654422.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654423-normal",
+      "name": "Garganacl - 084/132",
+      "set": "ME01: Mega Evolution",
+      "number": "084/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654423.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654424-normal",
+      "name": "Crawdaunt",
+      "set": "ME01: Mega Evolution",
+      "number": "085/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654424.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654425-holofoil",
+      "name": "Mega Absol ex - 086/132",
+      "set": "ME01: Mega Evolution",
+      "number": "086/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654425.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-mega-evolution-654426-normal",
+      "name": "Spiritomb - 087/132",
+      "set": "ME01: Mega Evolution",
+      "number": "087/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654426.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654427-holofoil",
+      "name": "Yveltal",
+      "set": "ME01: Mega Evolution",
+      "number": "088/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654427.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654428-normal",
+      "name": "Nickit",
+      "set": "ME01: Mega Evolution",
+      "number": "089/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654428.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654429-normal",
+      "name": "Thievul",
+      "set": "ME01: Mega Evolution",
+      "number": "090/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654429.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654430-normal",
+      "name": "Shroodle - 091/132",
+      "set": "ME01: Mega Evolution",
+      "number": "091/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654430.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654431-normal",
+      "name": "Grafaiai",
+      "set": "ME01: Mega Evolution",
+      "number": "092/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654431.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654432-holofoil",
+      "name": "Steelix - 093/132",
+      "set": "ME01: Mega Evolution",
+      "number": "093/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654432.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654433-holofoil",
+      "name": "Mega Mawile ex - 094/132",
+      "set": "ME01: Mega Evolution",
+      "number": "094/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654433.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-mega-evolution-654434-holofoil",
+      "name": "Dialga",
+      "set": "ME01: Mega Evolution",
+      "number": "095/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654434.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-mega-evolution-654435-normal",
+      "name": "Tinkatink",
+      "set": "ME01: Mega Evolution",
+      "number": "096/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654435.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654436-normal",
+      "name": "Tinkatuff",
+      "set": "ME01: Mega Evolution",
+      "number": "097/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654436.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654437-normal",
+      "name": "Tinkaton",
+      "set": "ME01: Mega Evolution",
+      "number": "098/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654437.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654438-normal",
+      "name": "Gholdengo",
+      "set": "ME01: Mega Evolution",
+      "number": "099/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654438.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654439-holofoil",
+      "name": "Mega Latias ex - 100/132",
+      "set": "ME01: Mega Evolution",
+      "number": "100/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654439.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-mega-evolution-654440-normal",
+      "name": "Latios",
+      "set": "ME01: Mega Evolution",
+      "number": "101/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654440.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654441-normal",
+      "name": "Spearow - 102/132",
+      "set": "ME01: Mega Evolution",
+      "number": "102/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654441.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654442-normal",
+      "name": "Fearow",
+      "set": "ME01: Mega Evolution",
+      "number": "103/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654442.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654443-holofoil",
+      "name": "Mega Kangaskhan ex - 104/132",
+      "set": "ME01: Mega Evolution",
+      "number": "104/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654443.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-mega-evolution-654444-normal",
+      "name": "Delibird - 105/132",
+      "set": "ME01: Mega Evolution",
+      "number": "105/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654444.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654445-normal",
+      "name": "Miltank",
+      "set": "ME01: Mega Evolution",
+      "number": "106/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654445.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654446-normal",
+      "name": "Buneary",
+      "set": "ME01: Mega Evolution",
+      "number": "107/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654446.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654447-normal",
+      "name": "Lopunny",
+      "set": "ME01: Mega Evolution",
+      "number": "108/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654447.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654448-normal",
+      "name": "Yungoos",
+      "set": "ME01: Mega Evolution",
+      "number": "109/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654448.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654449-normal",
+      "name": "Gumshoos - 110/132",
+      "set": "ME01: Mega Evolution",
+      "number": "110/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654449.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654450-normal",
+      "name": "Stufful - 111/132",
+      "set": "ME01: Mega Evolution",
+      "number": "111/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654450.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654451-normal",
+      "name": "Bewear",
+      "set": "ME01: Mega Evolution",
+      "number": "112/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654451.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654452-normal",
+      "name": "Acerola's Mischief - 113/132",
+      "set": "ME01: Mega Evolution",
+      "number": "113/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654452.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654453-normal",
+      "name": "Boss's Orders [Ghetsis]",
+      "set": "ME01: Mega Evolution",
+      "number": "114/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654453.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654454-normal",
+      "name": "Energy Switch",
+      "set": "ME01: Mega Evolution",
+      "number": "115/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654454.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654455-normal",
+      "name": "Fighting Gong - 116/132",
+      "set": "ME01: Mega Evolution",
+      "number": "116/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654455.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654456-normal",
+      "name": "Forest of Vitality",
+      "set": "ME01: Mega Evolution",
+      "number": "117/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654456.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654457-normal",
+      "name": "Iron Defender",
+      "set": "ME01: Mega Evolution",
+      "number": "118/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654457.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654458-normal",
+      "name": "Lillie's Determination - 119/132",
+      "set": "ME01: Mega Evolution",
+      "number": "119/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654458.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654459-normal",
+      "name": "Lt. Surge's Bargain - 120/132",
+      "set": "ME01: Mega Evolution",
+      "number": "120/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654459.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654460-normal",
+      "name": "Mega Signal - 121/132",
+      "set": "ME01: Mega Evolution",
+      "number": "121/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654460.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654461-normal",
+      "name": "Mystery Garden - 122/132",
+      "set": "ME01: Mega Evolution",
+      "number": "122/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654461.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654462-normal",
+      "name": "Pokemon Center Lady",
+      "set": "ME01: Mega Evolution",
+      "number": "123/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654462.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654463-normal",
+      "name": "Premium Power Pro - 124/132",
+      "set": "ME01: Mega Evolution",
+      "number": "124/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654463.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654464-normal",
+      "name": "Rare Candy - 125/132",
+      "set": "ME01: Mega Evolution",
+      "number": "125/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654464.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654465-normal",
+      "name": "Repel",
+      "set": "ME01: Mega Evolution",
+      "number": "126/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654465.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654466-normal",
+      "name": "Risky Ruins",
+      "set": "ME01: Mega Evolution",
+      "number": "127/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654466.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654467-normal",
+      "name": "Strange Timepiece",
+      "set": "ME01: Mega Evolution",
+      "number": "128/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654467.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654468-normal",
+      "name": "Surfing Beach",
+      "set": "ME01: Mega Evolution",
+      "number": "129/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654468.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654469-normal",
+      "name": "Switch",
+      "set": "ME01: Mega Evolution",
+      "number": "130/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654469.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654470-normal",
+      "name": "Ultra Ball",
+      "set": "ME01: Mega Evolution",
+      "number": "131/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654470.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-mega-evolution-654471-normal",
+      "name": "Wally's Compassion - 132/132",
+      "set": "ME01: Mega Evolution",
+      "number": "132/132",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/mega-evolution/654471.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-mega-evolution-654472-holofoil",
+      "name": "Bulbasaur - 133/132",
+      "set": "ME01: Mega Evolution",
+      "number": "133/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654472.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654473-holofoil",
+      "name": "Ivysaur - 134/132",
+      "set": "ME01: Mega Evolution",
+      "number": "134/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654473.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654474-holofoil",
+      "name": "Exeggutor - 135/132",
+      "set": "ME01: Mega Evolution",
+      "number": "135/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654474.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654475-holofoil",
+      "name": "Shuckle - 136/132",
+      "set": "ME01: Mega Evolution",
+      "number": "136/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654475.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654476-holofoil",
+      "name": "Ninjask - 137/132",
+      "set": "ME01: Mega Evolution",
+      "number": "137/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654476.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654477-holofoil",
+      "name": "Vulpix - 138/132",
+      "set": "ME01: Mega Evolution",
+      "number": "138/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654477.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654478-holofoil",
+      "name": "Litleo - 139/132",
+      "set": "ME01: Mega Evolution",
+      "number": "139/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654478.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654479-holofoil",
+      "name": "Snover - 140/132",
+      "set": "ME01: Mega Evolution",
+      "number": "140/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654479.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654480-holofoil",
+      "name": "Clawitzer - 141/132",
+      "set": "ME01: Mega Evolution",
+      "number": "141/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654480.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654481-holofoil",
+      "name": "Inteleon - 142/132",
+      "set": "ME01: Mega Evolution",
+      "number": "142/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654481.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654482-holofoil",
+      "name": "Helioptile - 143/132",
+      "set": "ME01: Mega Evolution",
+      "number": "143/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654482.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654483-holofoil",
+      "name": "Shedinja - 144/132",
+      "set": "ME01: Mega Evolution",
+      "number": "144/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654483.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654484-holofoil",
+      "name": "Houndstone - 145/132",
+      "set": "ME01: Mega Evolution",
+      "number": "145/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654484.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654485-holofoil",
+      "name": "Marshadow - 146/132",
+      "set": "ME01: Mega Evolution",
+      "number": "146/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654485.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654486-holofoil",
+      "name": "Garganacl - 147/132",
+      "set": "ME01: Mega Evolution",
+      "number": "147/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654486.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654487-holofoil",
+      "name": "Spiritomb - 148/132",
+      "set": "ME01: Mega Evolution",
+      "number": "148/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654487.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654488-holofoil",
+      "name": "Shroodle - 149/132",
+      "set": "ME01: Mega Evolution",
+      "number": "149/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654488.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654489-holofoil",
+      "name": "Steelix - 150/132",
+      "set": "ME01: Mega Evolution",
+      "number": "150/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654489.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654490-holofoil",
+      "name": "Spearow - 151/132",
+      "set": "ME01: Mega Evolution",
+      "number": "151/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654490.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654491-holofoil",
+      "name": "Delibird - 152/132",
+      "set": "ME01: Mega Evolution",
+      "number": "152/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654491.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654492-holofoil",
+      "name": "Gumshoos - 153/132",
+      "set": "ME01: Mega Evolution",
+      "number": "153/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654492.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654493-holofoil",
+      "name": "Stufful - 154/132",
+      "set": "ME01: Mega Evolution",
+      "number": "154/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654493.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654494-holofoil",
+      "name": "Mega Venusaur ex - 155/132",
+      "set": "ME01: Mega Evolution",
+      "number": "155/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654494.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654495-holofoil",
+      "name": "Mega Camerupt ex - 156/132",
+      "set": "ME01: Mega Evolution",
+      "number": "156/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654495.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654496-holofoil",
+      "name": "Mega Abomasnow ex - 157/132",
+      "set": "ME01: Mega Evolution",
+      "number": "157/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654496.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654497-holofoil",
+      "name": "Mega Manectric ex - 158/132",
+      "set": "ME01: Mega Evolution",
+      "number": "158/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654497.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654498-holofoil",
+      "name": "Mega Gardevoir ex - 159/132",
+      "set": "ME01: Mega Evolution",
+      "number": "159/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654498.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654499-holofoil",
+      "name": "Mega Lucario ex - 160/132",
+      "set": "ME01: Mega Evolution",
+      "number": "160/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654499.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654500-holofoil",
+      "name": "Mega Absol ex - 161/132",
+      "set": "ME01: Mega Evolution",
+      "number": "161/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654500.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654501-holofoil",
+      "name": "Mega Mawile ex - 162/132",
+      "set": "ME01: Mega Evolution",
+      "number": "162/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654501.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654502-holofoil",
+      "name": "Mega Latias ex - 163/132",
+      "set": "ME01: Mega Evolution",
+      "number": "163/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654502.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654503-holofoil",
+      "name": "Mega Kangaskhan ex - 164/132",
+      "set": "ME01: Mega Evolution",
+      "number": "164/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654503.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654504-holofoil",
+      "name": "Acerola's Mischief - 165/132",
+      "set": "ME01: Mega Evolution",
+      "number": "165/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654504.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654505-holofoil",
+      "name": "Air Balloon",
+      "set": "ME01: Mega Evolution",
+      "number": "166/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654505.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654506-holofoil",
+      "name": "Buddy-Buddy Poffin",
+      "set": "ME01: Mega Evolution",
+      "number": "167/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654506.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654507-holofoil",
+      "name": "Fighting Gong - 168/132",
+      "set": "ME01: Mega Evolution",
+      "number": "168/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654507.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654508-holofoil",
+      "name": "Lillie's Determination - 169/132",
+      "set": "ME01: Mega Evolution",
+      "number": "169/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654508.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654509-holofoil",
+      "name": "Lt. Surge's Bargain - 170/132",
+      "set": "ME01: Mega Evolution",
+      "number": "170/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654509.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654510-holofoil",
+      "name": "Mega Signal - 171/132",
+      "set": "ME01: Mega Evolution",
+      "number": "171/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654510.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654511-holofoil",
+      "name": "Mystery Garden - 172/132",
+      "set": "ME01: Mega Evolution",
+      "number": "172/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654511.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654512-holofoil",
+      "name": "Night Stretcher",
+      "set": "ME01: Mega Evolution",
+      "number": "173/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654512.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654513-holofoil",
+      "name": "Premium Power Pro - 174/132",
+      "set": "ME01: Mega Evolution",
+      "number": "174/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654513.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654514-holofoil",
+      "name": "Rare Candy - 175/132",
+      "set": "ME01: Mega Evolution",
+      "number": "175/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654514.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654515-holofoil",
+      "name": "Wally's Compassion - 176/132",
+      "set": "ME01: Mega Evolution",
+      "number": "176/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654515.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-mega-evolution-654516-holofoil",
+      "name": "Mega Venusaur ex - 177/132",
+      "set": "ME01: Mega Evolution",
+      "number": "177/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654516.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654517-holofoil",
+      "name": "Mega Gardevoir ex - 178/132",
+      "set": "ME01: Mega Evolution",
+      "number": "178/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654517.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654518-holofoil",
+      "name": "Mega Lucario ex - 179/132",
+      "set": "ME01: Mega Evolution",
+      "number": "179/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654518.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654519-holofoil",
+      "name": "Mega Absol ex - 180/132",
+      "set": "ME01: Mega Evolution",
+      "number": "180/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654519.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654520-holofoil",
+      "name": "Mega Latias ex - 181/132",
+      "set": "ME01: Mega Evolution",
+      "number": "181/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654520.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654521-holofoil",
+      "name": "Mega Kangaskhan ex - 182/132",
+      "set": "ME01: Mega Evolution",
+      "number": "182/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654521.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654522-holofoil",
+      "name": "Acerola's Mischief - 183/132",
+      "set": "ME01: Mega Evolution",
+      "number": "183/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654522.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654523-holofoil",
+      "name": "Lillie's Determination - 184/132",
+      "set": "ME01: Mega Evolution",
+      "number": "184/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654523.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654524-holofoil",
+      "name": "Lt. Surge's Bargain - 185/132",
+      "set": "ME01: Mega Evolution",
+      "number": "185/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654524.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654525-holofoil",
+      "name": "Wally's Compassion - 186/132",
+      "set": "ME01: Mega Evolution",
+      "number": "186/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654525.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-mega-evolution-654526-holofoil",
+      "name": "Mega Gardevoir ex - 187/132",
+      "set": "ME01: Mega Evolution",
+      "number": "187/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654526.jpg",
+      "rarity": "Mega Hyper Rare"
+    },
+    {
+      "key": "en-mega-evolution-654527-holofoil",
+      "name": "Mega Lucario ex - 188/132",
+      "set": "ME01: Mega Evolution",
+      "number": "188/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/mega-evolution/654527.jpg",
+      "rarity": "Mega Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-05",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-05",
+      "url": "https://tcgcsv.com/tcgplayer/3/24380/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2025-09-26",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-05. The index start date is 26 September 2025. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "9a24c0c17e756382f14c628877c391045e3c8db386c9685aff7eb29dc19a4b05"
+}

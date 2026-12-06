@@ -250,7 +250,7 @@ from price_release import assert_price_as_of, release_date, visible_as_of_dates
 from check_cross_surface_prices import assert_same_release
 NAV_HREFS=(
  '/index.html#home','/market.html','/index.html#desk','/index.html#journal','/index.html#targets','/drops.html',
- '/index.html#about','/prices/thirtieth-anniversary/','/prices/tcg-modern/','/prices/delta-reign/','/prices/sv-151/','/prices/prismatic-evolutions/','/prices/paldean-fates/','/prices/crown-zenith/','/prices/fusion-strike/','/prices/surging-sparks/','/prices/destined-rivals/','/advertise/',
+ '/index.html#about','/prices/thirtieth-anniversary/','/prices/tcg-modern/','/prices/delta-reign/','/prices/sv-151/','/prices/prismatic-evolutions/','/prices/paldean-fates/','/prices/crown-zenith/','/prices/fusion-strike/','/prices/surging-sparks/','/prices/destined-rivals/','/prices/ascended-heroes/','/prices/pitch-black/','/prices/mega-evolution/','/advertise/',
  '/index.html#method','/index.html#privacy','/rss.xml',
 )
 def assert_root_nav(page, label):
@@ -336,6 +336,9 @@ assert_price_guide('crown-zenith', 'Raw (ungraded) market guide prices, source: 
 assert_price_guide('fusion-strike', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
 assert_price_guide('surging-sparks', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
 assert_price_guide('destined-rivals', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('ascended-heroes', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('pitch-black', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('mega-evolution', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
 assert_same_release(p)
 market_config=json.loads((d/'market-config.json').read_text())
 assert market_config=={'schemaVersion':1,'enabled':True,'endpoint':APPROVED_MARKET}
@@ -353,6 +356,9 @@ assert home.select_one('footer a[href="prices/crown-zenith/"]')
 assert home.select_one('footer a[href="prices/fusion-strike/"]')
 assert home.select_one('footer a[href="prices/surging-sparks/"]')
 assert home.select_one('footer a[href="prices/destined-rivals/"]')
+assert home.select_one('footer a[href="prices/ascended-heroes/"]')
+assert home.select_one('footer a[href="prices/pitch-black/"]')
+assert home.select_one('footer a[href="prices/mega-evolution/"]')
 assert home.select_one('#site-nav a[href="#journal"]')
 assert home.select_one('#site-nav a[href="drops.html"]')
 for link in home.select('header a[href], footer a[href]'):

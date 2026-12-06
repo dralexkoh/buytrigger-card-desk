@@ -1,0 +1,2293 @@
+{
+  "schemaVersion": 1,
+  "index": "pitch-black",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-05",
+  "sourceBuildAt": "2026-12-05T20:02:42+00:00",
+  "expiresAt": "2026-12-07T20:02:42+00:00",
+  "cards": [
+    {
+      "productId": "704758",
+      "groupId": "24688",
+      "name": "Tropius",
+      "set": "ME05: Pitch Black",
+      "number": "001/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704758.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704759",
+      "groupId": "24688",
+      "name": "Grubbin",
+      "set": "ME05: Pitch Black",
+      "number": "002/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704759.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704760",
+      "groupId": "24688",
+      "name": "Fomantis - 003/084",
+      "set": "ME05: Pitch Black",
+      "number": "003/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704760.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704761",
+      "groupId": "24688",
+      "name": "Lurantis ex - 004/084",
+      "set": "ME05: Pitch Black",
+      "number": "004/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704761.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.56,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704762",
+      "groupId": "24688",
+      "name": "Poltchageist",
+      "set": "ME05: Pitch Black",
+      "number": "005/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704762.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704763",
+      "groupId": "24688",
+      "name": "Sinistcha",
+      "set": "ME05: Pitch Black",
+      "number": "006/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704763.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704764",
+      "groupId": "24688",
+      "name": "Heatran",
+      "set": "ME05: Pitch Black",
+      "number": "007/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704764.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704765",
+      "groupId": "24688",
+      "name": "Mega Delphox ex",
+      "set": "ME05: Pitch Black",
+      "number": "008/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704765.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704766",
+      "groupId": "24688",
+      "name": "Sizzlipede",
+      "set": "ME05: Pitch Black",
+      "number": "009/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704766.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704767",
+      "groupId": "24688",
+      "name": "Centiskorch",
+      "set": "ME05: Pitch Black",
+      "number": "010/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704767.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704768",
+      "groupId": "24688",
+      "name": "Charcadet",
+      "set": "ME05: Pitch Black",
+      "number": "011/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704768.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704769",
+      "groupId": "24688",
+      "name": "Armarouge - 012/084",
+      "set": "ME05: Pitch Black",
+      "number": "012/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704769.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704770",
+      "groupId": "24688",
+      "name": "Goldeen - 013/084",
+      "set": "ME05: Pitch Black",
+      "number": "013/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704770.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704771",
+      "groupId": "24688",
+      "name": "Seaking",
+      "set": "ME05: Pitch Black",
+      "number": "014/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704771.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704772",
+      "groupId": "24688",
+      "name": "Wailmer",
+      "set": "ME05: Pitch Black",
+      "number": "015/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704772.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704773",
+      "groupId": "24688",
+      "name": "Wailord ex - 016/084",
+      "set": "ME05: Pitch Black",
+      "number": "016/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704773.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704774",
+      "groupId": "24688",
+      "name": "Relicanth",
+      "set": "ME05: Pitch Black",
+      "number": "017/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704774.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704775",
+      "groupId": "24688",
+      "name": "Popplio",
+      "set": "ME05: Pitch Black",
+      "number": "018/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704775.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704776",
+      "groupId": "24688",
+      "name": "Brionne",
+      "set": "ME05: Pitch Black",
+      "number": "019/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704776.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704777",
+      "groupId": "24688",
+      "name": "Primarina - 020/084",
+      "set": "ME05: Pitch Black",
+      "number": "020/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704777.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704778",
+      "groupId": "24688",
+      "name": "Finizen",
+      "set": "ME05: Pitch Black",
+      "number": "021/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704778.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704779",
+      "groupId": "24688",
+      "name": "Palafin",
+      "set": "ME05: Pitch Black",
+      "number": "022/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704779.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704780",
+      "groupId": "24688",
+      "name": "Electrike",
+      "set": "ME05: Pitch Black",
+      "number": "023/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704780.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704781",
+      "groupId": "24688",
+      "name": "Manectric - 024/084",
+      "set": "ME05: Pitch Black",
+      "number": "024/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704781.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704782",
+      "groupId": "24688",
+      "name": "Charjabug",
+      "set": "ME05: Pitch Black",
+      "number": "025/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704782.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704783",
+      "groupId": "24688",
+      "name": "Vikavolt",
+      "set": "ME05: Pitch Black",
+      "number": "026/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704783.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704784",
+      "groupId": "24688",
+      "name": "Mega Zeraora ex - 027/084",
+      "set": "ME05: Pitch Black",
+      "number": "027/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704784.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704785",
+      "groupId": "24688",
+      "name": "Miraidon",
+      "set": "ME05: Pitch Black",
+      "number": "028/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704785.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704786",
+      "groupId": "24688",
+      "name": "Slowpoke",
+      "set": "ME05: Pitch Black",
+      "number": "029/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704786.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704787",
+      "groupId": "24688",
+      "name": "Slowbro - 030/084",
+      "set": "ME05: Pitch Black",
+      "number": "030/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704787.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704788",
+      "groupId": "24688",
+      "name": "Mega Slowbro ex",
+      "set": "ME05: Pitch Black",
+      "number": "031/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704788.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704789",
+      "groupId": "24688",
+      "name": "Jynx",
+      "set": "ME05: Pitch Black",
+      "number": "032/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704789.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704790",
+      "groupId": "24688",
+      "name": "Shuppet",
+      "set": "ME05: Pitch Black",
+      "number": "033/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704790.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704791",
+      "groupId": "24688",
+      "name": "Banette",
+      "set": "ME05: Pitch Black",
+      "number": "034/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704791.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704792",
+      "groupId": "24688",
+      "name": "Spiritomb",
+      "set": "ME05: Pitch Black",
+      "number": "035/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704792.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704793",
+      "groupId": "24688",
+      "name": "Litwick",
+      "set": "ME05: Pitch Black",
+      "number": "036/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704793.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704794",
+      "groupId": "24688",
+      "name": "Lampent",
+      "set": "ME05: Pitch Black",
+      "number": "037/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704794.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704795",
+      "groupId": "24688",
+      "name": "Mega Chandelure ex - 038/084",
+      "set": "ME05: Pitch Black",
+      "number": "038/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704795.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704796",
+      "groupId": "24688",
+      "name": "Dhelmise - 039/084",
+      "set": "ME05: Pitch Black",
+      "number": "039/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704796.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704797",
+      "groupId": "24688",
+      "name": "Marshadow",
+      "set": "ME05: Pitch Black",
+      "number": "040/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704797.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704798",
+      "groupId": "24688",
+      "name": "Annihilape",
+      "set": "ME05: Pitch Black",
+      "number": "041/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704798.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704799",
+      "groupId": "24688",
+      "name": "Mankey",
+      "set": "ME05: Pitch Black",
+      "number": "042/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704799.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704800",
+      "groupId": "24688",
+      "name": "Primeape",
+      "set": "ME05: Pitch Black",
+      "number": "043/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704800.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704801",
+      "groupId": "24688",
+      "name": "Cranidos",
+      "set": "ME05: Pitch Black",
+      "number": "044/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704801.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704802",
+      "groupId": "24688",
+      "name": "Rampardos ex - 045/084",
+      "set": "ME05: Pitch Black",
+      "number": "045/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704802.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.52,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704803",
+      "groupId": "24688",
+      "name": "Drilbur",
+      "set": "ME05: Pitch Black",
+      "number": "046/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704803.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704804",
+      "groupId": "24688",
+      "name": "Koraidon",
+      "set": "ME05: Pitch Black",
+      "number": "047/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704804.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704805",
+      "groupId": "24688",
+      "name": "Mega Darkrai ex - 048/084",
+      "set": "ME05: Pitch Black",
+      "number": "048/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704805.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.59,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704806",
+      "groupId": "24688",
+      "name": "Vullaby",
+      "set": "ME05: Pitch Black",
+      "number": "049/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704806.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704807",
+      "groupId": "24688",
+      "name": "Mandibuzz",
+      "set": "ME05: Pitch Black",
+      "number": "050/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704807.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704808",
+      "groupId": "24688",
+      "name": "Inkay",
+      "set": "ME05: Pitch Black",
+      "number": "051/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704808.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704809",
+      "groupId": "24688",
+      "name": "Malamar",
+      "set": "ME05: Pitch Black",
+      "number": "052/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704809.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704810",
+      "groupId": "24688",
+      "name": "Nickit",
+      "set": "ME05: Pitch Black",
+      "number": "053/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704810.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704811",
+      "groupId": "24688",
+      "name": "Thievul - 054/084",
+      "set": "ME05: Pitch Black",
+      "number": "054/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704811.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704812",
+      "groupId": "24688",
+      "name": "Morpeko ex - 055/084",
+      "set": "ME05: Pitch Black",
+      "number": "055/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704812.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704813",
+      "groupId": "24688",
+      "name": "Zarude",
+      "set": "ME05: Pitch Black",
+      "number": "056/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704813.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704814",
+      "groupId": "24688",
+      "name": "Maschiff",
+      "set": "ME05: Pitch Black",
+      "number": "057/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704814.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704815",
+      "groupId": "24688",
+      "name": "Mabosstiff",
+      "set": "ME05: Pitch Black",
+      "number": "058/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704815.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704816",
+      "groupId": "24688",
+      "name": "Chi-Yu",
+      "set": "ME05: Pitch Black",
+      "number": "059/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704816.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704817",
+      "groupId": "24688",
+      "name": "Skarmory",
+      "set": "ME05: Pitch Black",
+      "number": "060/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704817.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704818",
+      "groupId": "24688",
+      "name": "Shieldon",
+      "set": "ME05: Pitch Black",
+      "number": "061/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704818.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704819",
+      "groupId": "24688",
+      "name": "Bastiodon - 062/084",
+      "set": "ME05: Pitch Black",
+      "number": "062/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704819.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704820",
+      "groupId": "24688",
+      "name": "Bronzor",
+      "set": "ME05: Pitch Black",
+      "number": "063/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704820.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704821",
+      "groupId": "24688",
+      "name": "Bronzong",
+      "set": "ME05: Pitch Black",
+      "number": "064/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704821.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704822",
+      "groupId": "24688",
+      "name": "Mega Excadrill ex - 065/084",
+      "set": "ME05: Pitch Black",
+      "number": "065/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704822.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704823",
+      "groupId": "24688",
+      "name": "Pikipek",
+      "set": "ME05: Pitch Black",
+      "number": "066/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704823.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704824",
+      "groupId": "24688",
+      "name": "Trumbeak",
+      "set": "ME05: Pitch Black",
+      "number": "067/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704824.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704825",
+      "groupId": "24688",
+      "name": "Toucannon - 068/084",
+      "set": "ME05: Pitch Black",
+      "number": "068/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704825.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704826",
+      "groupId": "24688",
+      "name": "Type: Null",
+      "set": "ME05: Pitch Black",
+      "number": "069/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704826.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704827",
+      "groupId": "24688",
+      "name": "Silvally - 070/084",
+      "set": "ME05: Pitch Black",
+      "number": "070/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704827.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704828",
+      "groupId": "24688",
+      "name": "Bombirdier",
+      "set": "ME05: Pitch Black",
+      "number": "071/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704828.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704829",
+      "groupId": "24688",
+      "name": "Antique Armor Fossil",
+      "set": "ME05: Pitch Black",
+      "number": "072/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704829.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704830",
+      "groupId": "24688",
+      "name": "Antique Skull Fossil",
+      "set": "ME05: Pitch Black",
+      "number": "073/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704830.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704831",
+      "groupId": "24688",
+      "name": "Backtrack Badge",
+      "set": "ME05: Pitch Black",
+      "number": "074/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704831.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704832",
+      "groupId": "24688",
+      "name": "Dark Bell - 075/084",
+      "set": "ME05: Pitch Black",
+      "number": "075/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704832.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704833",
+      "groupId": "24688",
+      "name": "Fossil Quarry",
+      "set": "ME05: Pitch Black",
+      "number": "076/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704833.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704834",
+      "groupId": "24688",
+      "name": "Gladion's Final Battle - 077/084",
+      "set": "ME05: Pitch Black",
+      "number": "077/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704834.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704835",
+      "groupId": "24688",
+      "name": "Gwynn - 078/084",
+      "set": "ME05: Pitch Black",
+      "number": "078/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704835.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704836",
+      "groupId": "24688",
+      "name": "Jett",
+      "set": "ME05: Pitch Black",
+      "number": "079/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704836.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704837",
+      "groupId": "24688",
+      "name": "Misty's Vitality - 080/084",
+      "set": "ME05: Pitch Black",
+      "number": "080/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704837.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704838",
+      "groupId": "24688",
+      "name": "Rust Syndicate Grunt - 081/084",
+      "set": "ME05: Pitch Black",
+      "number": "081/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704838.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704839",
+      "groupId": "24688",
+      "name": "Tremendous Bomb - 082/084",
+      "set": "ME05: Pitch Black",
+      "number": "082/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704839.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704840",
+      "groupId": "24688",
+      "name": "Shadowy Darkness Energy",
+      "set": "ME05: Pitch Black",
+      "number": "083/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704840.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704841",
+      "groupId": "24688",
+      "name": "Voltaic Lightning Energy",
+      "set": "ME05: Pitch Black",
+      "number": "084/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704841.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704842",
+      "groupId": "24688",
+      "name": "Fomantis - 085/084",
+      "set": "ME05: Pitch Black",
+      "number": "085/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704842.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.83,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704843",
+      "groupId": "24688",
+      "name": "Armarouge - 086/084",
+      "set": "ME05: Pitch Black",
+      "number": "086/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704843.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704844",
+      "groupId": "24688",
+      "name": "Goldeen - 087/084",
+      "set": "ME05: Pitch Black",
+      "number": "087/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704844.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704845",
+      "groupId": "24688",
+      "name": "Primarina - 088/084",
+      "set": "ME05: Pitch Black",
+      "number": "088/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704845.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704846",
+      "groupId": "24688",
+      "name": "Manectric - 089/084",
+      "set": "ME05: Pitch Black",
+      "number": "089/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704846.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.54,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704847",
+      "groupId": "24688",
+      "name": "Slowbro - 090/084",
+      "set": "ME05: Pitch Black",
+      "number": "090/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704847.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 4.74,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704848",
+      "groupId": "24688",
+      "name": "Dhelmise - 091/084",
+      "set": "ME05: Pitch Black",
+      "number": "091/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704848.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.8,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704849",
+      "groupId": "24688",
+      "name": "Thievul - 092/084",
+      "set": "ME05: Pitch Black",
+      "number": "092/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704849.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704850",
+      "groupId": "24688",
+      "name": "Bastiodon - 093/084",
+      "set": "ME05: Pitch Black",
+      "number": "093/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704850.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704851",
+      "groupId": "24688",
+      "name": "Toucannon - 094/084",
+      "set": "ME05: Pitch Black",
+      "number": "094/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704851.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704852",
+      "groupId": "24688",
+      "name": "Silvally - 095/084",
+      "set": "ME05: Pitch Black",
+      "number": "095/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704852.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.52,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704853",
+      "groupId": "24688",
+      "name": "Lurantis ex - 096/084",
+      "set": "ME05: Pitch Black",
+      "number": "096/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704853.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.02,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704854",
+      "groupId": "24688",
+      "name": "Wailord ex - 097/084",
+      "set": "ME05: Pitch Black",
+      "number": "097/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704854.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704855",
+      "groupId": "24688",
+      "name": "Mega Zeraora ex - 098/084",
+      "set": "ME05: Pitch Black",
+      "number": "098/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704855.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 4.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704856",
+      "groupId": "24688",
+      "name": "Mega Chandelure ex - 099/084",
+      "set": "ME05: Pitch Black",
+      "number": "099/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704856.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 5.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704857",
+      "groupId": "24688",
+      "name": "Rampardos ex - 100/084",
+      "set": "ME05: Pitch Black",
+      "number": "100/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704857.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704858",
+      "groupId": "24688",
+      "name": "Mega Darkrai ex - 101/084",
+      "set": "ME05: Pitch Black",
+      "number": "101/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704858.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 6.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704859",
+      "groupId": "24688",
+      "name": "Morpeko ex - 102/084",
+      "set": "ME05: Pitch Black",
+      "number": "102/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704859.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 4.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704860",
+      "groupId": "24688",
+      "name": "Mega Excadrill ex - 103/084",
+      "set": "ME05: Pitch Black",
+      "number": "103/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704860.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704861",
+      "groupId": "24688",
+      "name": "Brave Bangle",
+      "set": "ME05: Pitch Black",
+      "number": "104/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704861.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704862",
+      "groupId": "24688",
+      "name": "Crushing Hammer",
+      "set": "ME05: Pitch Black",
+      "number": "105/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704862.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704863",
+      "groupId": "24688",
+      "name": "Dark Bell - 106/084",
+      "set": "ME05: Pitch Black",
+      "number": "106/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704863.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704864",
+      "groupId": "24688",
+      "name": "Energy Switch",
+      "set": "ME05: Pitch Black",
+      "number": "107/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704864.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704865",
+      "groupId": "24688",
+      "name": "Gladion's Final Battle - 108/084",
+      "set": "ME05: Pitch Black",
+      "number": "108/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704865.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704866",
+      "groupId": "24688",
+      "name": "Gwynn - 109/084",
+      "set": "ME05: Pitch Black",
+      "number": "109/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704866.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 5.57,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704867",
+      "groupId": "24688",
+      "name": "Iron Defender",
+      "set": "ME05: Pitch Black",
+      "number": "110/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704867.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704868",
+      "groupId": "24688",
+      "name": "Misty's Vitality - 111/084",
+      "set": "ME05: Pitch Black",
+      "number": "111/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704868.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 7.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704869",
+      "groupId": "24688",
+      "name": "Rust Syndicate Grunt - 112/084",
+      "set": "ME05: Pitch Black",
+      "number": "112/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704869.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.59,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704870",
+      "groupId": "24688",
+      "name": "Tremendous Bomb - 113/084",
+      "set": "ME05: Pitch Black",
+      "number": "113/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704870.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.96,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704871",
+      "groupId": "24688",
+      "name": "Mega Zeraora ex - 114/084",
+      "set": "ME05: Pitch Black",
+      "number": "114/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704871.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 32.87,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704872",
+      "groupId": "24688",
+      "name": "Mega Chandelure ex - 115/084",
+      "set": "ME05: Pitch Black",
+      "number": "115/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704872.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 28.03,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704873",
+      "groupId": "24688",
+      "name": "Mega Darkrai ex - 116/084",
+      "set": "ME05: Pitch Black",
+      "number": "116/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704873.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 138.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704874",
+      "groupId": "24688",
+      "name": "Morpeko ex - 117/084",
+      "set": "ME05: Pitch Black",
+      "number": "117/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704874.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 62.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704875",
+      "groupId": "24688",
+      "name": "Gladion's Final Battle - 118/084",
+      "set": "ME05: Pitch Black",
+      "number": "118/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704875.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 16.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704876",
+      "groupId": "24688",
+      "name": "Gwynn - 119/084",
+      "set": "ME05: Pitch Black",
+      "number": "119/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704876.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 23.46,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    },
+    {
+      "productId": "704877",
+      "groupId": "24688",
+      "name": "Mega Darkrai ex - 120/084",
+      "set": "ME05: Pitch Black",
+      "number": "120/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704877.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 125.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24688/prices",
+          "sourceSha256": "a385f1498f47a3a7717fa790c5e40814dd96268d5c5083c0397093a93eceaed7"
+        }
+      ]
+    }
+  ]
+}
