@@ -1,0 +1,1318 @@
+{
+  "schemaVersion": 1,
+  "index": "phantasmal-flames",
+  "chase_source": "5 Dec 2026 Raw market guide, highest first.",
+  "sourceList": "TCGCSV 24448 ME02: Phantasmal Flames. English base printing only (Holofoil, or Normal where that card has no Holofoil). Reverse Holofoil and 29 sealed products with no collector number are left out. Guides are the 5 Dec 2026 TCGCSV prices file (live group file, Last-Modified 2026-12-05T20:02:39Z). No launch-day archive was backfilled.",
+  "cards": [
+    {
+      "productId": "662205",
+      "groupId": "24448",
+      "name": "Oddish",
+      "set": "ME02: Phantasmal Flames",
+      "number": "001/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662205.jpg"
+    },
+    {
+      "productId": "662164",
+      "groupId": "24448",
+      "name": "Gloom",
+      "set": "ME02: Phantasmal Flames",
+      "number": "002/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662164.jpg"
+    },
+    {
+      "productId": "662238",
+      "groupId": "24448",
+      "name": "Vileplume",
+      "set": "ME02: Phantasmal Flames",
+      "number": "003/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662238.jpg"
+    },
+    {
+      "productId": "662186",
+      "groupId": "24448",
+      "name": "Mega Heracross ex - 004/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "004/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662186.jpg"
+    },
+    {
+      "productId": "662178",
+      "groupId": "24448",
+      "name": "Lotad",
+      "set": "ME02: Phantasmal Flames",
+      "number": "005/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662178.jpg"
+    },
+    {
+      "productId": "662177",
+      "groupId": "24448",
+      "name": "Lombre",
+      "set": "ME02: Phantasmal Flames",
+      "number": "006/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662177.jpg"
+    },
+    {
+      "productId": "662179",
+      "groupId": "24448",
+      "name": "Ludicolo - 007/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "007/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662179.jpg"
+    },
+    {
+      "productId": "662161",
+      "groupId": "24448",
+      "name": "Genesect",
+      "set": "ME02: Phantasmal Flames",
+      "number": "008/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662161.jpg"
+    },
+    {
+      "productId": "662203",
+      "groupId": "24448",
+      "name": "Nymble - 009/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "009/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662203.jpg"
+    },
+    {
+      "productId": "662176",
+      "groupId": "24448",
+      "name": "Lokix",
+      "set": "ME02: Phantasmal Flames",
+      "number": "010/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662176.jpg"
+    },
+    {
+      "productId": "662143",
+      "groupId": "24448",
+      "name": "Charmander",
+      "set": "ME02: Phantasmal Flames",
+      "number": "011/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662143.jpg"
+    },
+    {
+      "productId": "662144",
+      "groupId": "24448",
+      "name": "Charmeleon",
+      "set": "ME02: Phantasmal Flames",
+      "number": "012/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662144.jpg"
+    },
+    {
+      "productId": "662182",
+      "groupId": "24448",
+      "name": "Mega Charizard X ex - 013/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "013/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662182.jpg",
+      "chase_rank": 10
+    },
+    {
+      "productId": "662201",
+      "groupId": "24448",
+      "name": "Moltres",
+      "set": "ME02: Phantasmal Flames",
+      "number": "014/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662201.jpg"
+    },
+    {
+      "productId": "662147",
+      "groupId": "24448",
+      "name": "Darumaka",
+      "set": "ME02: Phantasmal Flames",
+      "number": "015/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662147.jpg"
+    },
+    {
+      "productId": "662146",
+      "groupId": "24448",
+      "name": "Darmanitan",
+      "set": "ME02: Phantasmal Flames",
+      "number": "016/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662146.jpg"
+    },
+    {
+      "productId": "662219",
+      "groupId": "24448",
+      "name": "Reshiram",
+      "set": "ME02: Phantasmal Flames",
+      "number": "017/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662219.jpg"
+    },
+    {
+      "productId": "662206",
+      "groupId": "24448",
+      "name": "Oricorio ex - 018/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "018/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662206.jpg"
+    },
+    {
+      "productId": "662142",
+      "groupId": "24448",
+      "name": "Charcadet",
+      "set": "ME02: Phantasmal Flames",
+      "number": "019/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662142.jpg"
+    },
+    {
+      "productId": "662141",
+      "groupId": "24448",
+      "name": "Ceruledge",
+      "set": "ME02: Phantasmal Flames",
+      "number": "020/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662141.jpg"
+    },
+    {
+      "productId": "662226",
+      "groupId": "24448",
+      "name": "Seel",
+      "set": "ME02: Phantasmal Flames",
+      "number": "021/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662226.jpg"
+    },
+    {
+      "productId": "662151",
+      "groupId": "24448",
+      "name": "Dewgong - 022/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "022/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662151.jpg"
+    },
+    {
+      "productId": "662230",
+      "groupId": "24448",
+      "name": "Swinub",
+      "set": "ME02: Phantasmal Flames",
+      "number": "023/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662230.jpg"
+    },
+    {
+      "productId": "662213",
+      "groupId": "24448",
+      "name": "Piloswine",
+      "set": "ME02: Phantasmal Flames",
+      "number": "024/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662213.jpg"
+    },
+    {
+      "productId": "662181",
+      "groupId": "24448",
+      "name": "Mamoswine",
+      "set": "ME02: Phantasmal Flames",
+      "number": "025/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662181.jpg"
+    },
+    {
+      "productId": "662229",
+      "groupId": "24448",
+      "name": "Suicune",
+      "set": "ME02: Phantasmal Flames",
+      "number": "026/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662229.jpg"
+    },
+    {
+      "productId": "662214",
+      "groupId": "24448",
+      "name": "Piplup - 027/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "027/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662214.jpg"
+    },
+    {
+      "productId": "662216",
+      "groupId": "24448",
+      "name": "Prinplup",
+      "set": "ME02: Phantasmal Flames",
+      "number": "028/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662216.jpg"
+    },
+    {
+      "productId": "662220",
+      "groupId": "24448",
+      "name": "Rotom ex - 029/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "029/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662220.jpg"
+    },
+    {
+      "productId": "662242",
+      "groupId": "24448",
+      "name": "Yamper - 030/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "030/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662242.jpg"
+    },
+    {
+      "productId": "662134",
+      "groupId": "24448",
+      "name": "Boltund",
+      "set": "ME02: Phantasmal Flames",
+      "number": "031/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662134.jpg"
+    },
+    {
+      "productId": "662210",
+      "groupId": "24448",
+      "name": "Pawmi",
+      "set": "ME02: Phantasmal Flames",
+      "number": "032/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662210.jpg"
+    },
+    {
+      "productId": "662211",
+      "groupId": "24448",
+      "name": "Pawmo",
+      "set": "ME02: Phantasmal Flames",
+      "number": "033/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662211.jpg"
+    },
+    {
+      "productId": "662212",
+      "groupId": "24448",
+      "name": "Pawmot",
+      "set": "ME02: Phantasmal Flames",
+      "number": "034/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662212.jpg"
+    },
+    {
+      "productId": "662198",
+      "groupId": "24448",
+      "name": "Misdreavus",
+      "set": "ME02: Phantasmal Flames",
+      "number": "035/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662198.jpg"
+    },
+    {
+      "productId": "662199",
+      "groupId": "24448",
+      "name": "Mismagius ex - 036/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "036/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662199.jpg"
+    },
+    {
+      "productId": "662228",
+      "groupId": "24448",
+      "name": "Snubbull",
+      "set": "ME02: Phantasmal Flames",
+      "number": "037/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662228.jpg"
+    },
+    {
+      "productId": "662165",
+      "groupId": "24448",
+      "name": "Granbull",
+      "set": "ME02: Phantasmal Flames",
+      "number": "038/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662165.jpg"
+    },
+    {
+      "productId": "662145",
+      "groupId": "24448",
+      "name": "Cresselia",
+      "set": "ME02: Phantasmal Flames",
+      "number": "039/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662145.jpg"
+    },
+    {
+      "productId": "662194",
+      "groupId": "24448",
+      "name": "Meloetta",
+      "set": "ME02: Phantasmal Flames",
+      "number": "040/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662194.jpg"
+    },
+    {
+      "productId": "660379",
+      "groupId": "24448",
+      "name": "Mega Diancie ex",
+      "set": "ME02: Phantasmal Flames",
+      "number": "041/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/660379.jpg"
+    },
+    {
+      "productId": "662197",
+      "groupId": "24448",
+      "name": "Mimikyu",
+      "set": "ME02: Phantasmal Flames",
+      "number": "042/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662197.jpg"
+    },
+    {
+      "productId": "662196",
+      "groupId": "24448",
+      "name": "Milcery",
+      "set": "ME02: Phantasmal Flames",
+      "number": "043/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662196.jpg"
+    },
+    {
+      "productId": "660384",
+      "groupId": "24448",
+      "name": "Alcremie",
+      "set": "ME02: Phantasmal Flames",
+      "number": "044/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660384.jpg"
+    },
+    {
+      "productId": "662244",
+      "groupId": "24448",
+      "name": "Zacian - 045/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "045/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662244.jpg"
+    },
+    {
+      "productId": "662136",
+      "groupId": "24448",
+      "name": "Bramblin",
+      "set": "ME02: Phantasmal Flames",
+      "number": "046/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662136.jpg"
+    },
+    {
+      "productId": "662135",
+      "groupId": "24448",
+      "name": "Brambleghast",
+      "set": "ME02: Phantasmal Flames",
+      "number": "047/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662135.jpg"
+    },
+    {
+      "productId": "662208",
+      "groupId": "24448",
+      "name": "Paldean Tauros",
+      "set": "ME02: Phantasmal Flames",
+      "number": "048/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662208.jpg"
+    },
+    {
+      "productId": "662162",
+      "groupId": "24448",
+      "name": "Gligar",
+      "set": "ME02: Phantasmal Flames",
+      "number": "049/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662162.jpg"
+    },
+    {
+      "productId": "662163",
+      "groupId": "24448",
+      "name": "Gliscor",
+      "set": "ME02: Phantasmal Flames",
+      "number": "050/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662163.jpg"
+    },
+    {
+      "productId": "662236",
+      "groupId": "24448",
+      "name": "Trapinch",
+      "set": "ME02: Phantasmal Flames",
+      "number": "051/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662236.jpg"
+    },
+    {
+      "productId": "662237",
+      "groupId": "24448",
+      "name": "Vibrava",
+      "set": "ME02: Phantasmal Flames",
+      "number": "052/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662237.jpg"
+    },
+    {
+      "productId": "662159",
+      "groupId": "24448",
+      "name": "Flygon - 053/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "053/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662159.jpg"
+    },
+    {
+      "productId": "660495",
+      "groupId": "24448",
+      "name": "Gastly",
+      "set": "ME02: Phantasmal Flames",
+      "number": "054/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660495.jpg"
+    },
+    {
+      "productId": "660408",
+      "groupId": "24448",
+      "name": "Haunter - 055/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "055/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660408.jpg"
+    },
+    {
+      "productId": "660380",
+      "groupId": "24448",
+      "name": "Mega Gengar ex",
+      "set": "ME02: Phantasmal Flames",
+      "number": "056/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/660380.jpg"
+    },
+    {
+      "productId": "662202",
+      "groupId": "24448",
+      "name": "Murkrow",
+      "set": "ME02: Phantasmal Flames",
+      "number": "057/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662202.jpg"
+    },
+    {
+      "productId": "662169",
+      "groupId": "24448",
+      "name": "Honchkrow",
+      "set": "ME02: Phantasmal Flames",
+      "number": "058/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662169.jpg"
+    },
+    {
+      "productId": "660412",
+      "groupId": "24448",
+      "name": "Sableye",
+      "set": "ME02: Phantasmal Flames",
+      "number": "059/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660412.jpg"
+    },
+    {
+      "productId": "662140",
+      "groupId": "24448",
+      "name": "Carvanha",
+      "set": "ME02: Phantasmal Flames",
+      "number": "060/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662140.jpg"
+    },
+    {
+      "productId": "662191",
+      "groupId": "24448",
+      "name": "Mega Sharpedo ex - 061/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "061/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662191.jpg"
+    },
+    {
+      "productId": "660413",
+      "groupId": "24448",
+      "name": "Seviper",
+      "set": "ME02: Phantasmal Flames",
+      "number": "062/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660413.jpg"
+    },
+    {
+      "productId": "662125",
+      "groupId": "24448",
+      "name": "Absol",
+      "set": "ME02: Phantasmal Flames",
+      "number": "063/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662125.jpg"
+    },
+    {
+      "productId": "662225",
+      "groupId": "24448",
+      "name": "Sandile",
+      "set": "ME02: Phantasmal Flames",
+      "number": "064/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662225.jpg"
+    },
+    {
+      "productId": "662173",
+      "groupId": "24448",
+      "name": "Krokorok",
+      "set": "ME02: Phantasmal Flames",
+      "number": "065/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662173.jpg"
+    },
+    {
+      "productId": "662174",
+      "groupId": "24448",
+      "name": "Krookodile",
+      "set": "ME02: Phantasmal Flames",
+      "number": "066/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662174.jpg"
+    },
+    {
+      "productId": "660411",
+      "groupId": "24448",
+      "name": "Toxel",
+      "set": "ME02: Phantasmal Flames",
+      "number": "067/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660411.jpg"
+    },
+    {
+      "productId": "660409",
+      "groupId": "24448",
+      "name": "Toxtricity",
+      "set": "ME02: Phantasmal Flames",
+      "number": "068/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/660409.jpg"
+    },
+    {
+      "productId": "660406",
+      "groupId": "24448",
+      "name": "Eternatus",
+      "set": "ME02: Phantasmal Flames",
+      "number": "069/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660406.jpg"
+    },
+    {
+      "productId": "662155",
+      "groupId": "24448",
+      "name": "Empoleon ex - 070/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "070/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662155.jpg"
+    },
+    {
+      "productId": "662138",
+      "groupId": "24448",
+      "name": "Bronzor",
+      "set": "ME02: Phantasmal Flames",
+      "number": "071/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662138.jpg"
+    },
+    {
+      "productId": "662137",
+      "groupId": "24448",
+      "name": "Bronzong",
+      "set": "ME02: Phantasmal Flames",
+      "number": "072/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662137.jpg"
+    },
+    {
+      "productId": "662232",
+      "groupId": "24448",
+      "name": "Togedemaru - 073/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "073/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662232.jpg"
+    },
+    {
+      "productId": "662154",
+      "groupId": "24448",
+      "name": "Duraludon",
+      "set": "ME02: Phantasmal Flames",
+      "number": "074/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662154.jpg"
+    },
+    {
+      "productId": "662129",
+      "groupId": "24448",
+      "name": "Archaludon",
+      "set": "ME02: Phantasmal Flames",
+      "number": "075/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662129.jpg"
+    },
+    {
+      "productId": "662171",
+      "groupId": "24448",
+      "name": "Jigglypuff",
+      "set": "ME02: Phantasmal Flames",
+      "number": "076/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662171.jpg"
+    },
+    {
+      "productId": "662239",
+      "groupId": "24448",
+      "name": "Wigglytuff - 077/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "077/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662239.jpg"
+    },
+    {
+      "productId": "662126",
+      "groupId": "24448",
+      "name": "Aipom",
+      "set": "ME02: Phantasmal Flames",
+      "number": "078/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662126.jpg"
+    },
+    {
+      "productId": "662127",
+      "groupId": "24448",
+      "name": "Ambipom - 079/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "079/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662127.jpg"
+    },
+    {
+      "productId": "662227",
+      "groupId": "24448",
+      "name": "Smeargle",
+      "set": "ME02: Phantasmal Flames",
+      "number": "080/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662227.jpg"
+    },
+    {
+      "productId": "662246",
+      "groupId": "24448",
+      "name": "Zigzagoon",
+      "set": "ME02: Phantasmal Flames",
+      "number": "081/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662246.jpg"
+    },
+    {
+      "productId": "662175",
+      "groupId": "24448",
+      "name": "Linoone",
+      "set": "ME02: Phantasmal Flames",
+      "number": "082/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662175.jpg"
+    },
+    {
+      "productId": "662139",
+      "groupId": "24448",
+      "name": "Buneary",
+      "set": "ME02: Phantasmal Flames",
+      "number": "083/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662139.jpg"
+    },
+    {
+      "productId": "662188",
+      "groupId": "24448",
+      "name": "Mega Lopunny ex - 084/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "084/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662188.jpg"
+    },
+    {
+      "productId": "662130",
+      "groupId": "24448",
+      "name": "Battle Cage - 085/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "085/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662130.jpg"
+    },
+    {
+      "productId": "662132",
+      "groupId": "24448",
+      "name": "Blowtorch - 086/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "086/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662132.jpg"
+    },
+    {
+      "productId": "660414",
+      "groupId": "24448",
+      "name": "Dawn",
+      "set": "ME02: Phantasmal Flames",
+      "number": "087/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660414.jpg"
+    },
+    {
+      "productId": "662153",
+      "groupId": "24448",
+      "name": "Dizzying Valley",
+      "set": "ME02: Phantasmal Flames",
+      "number": "088/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662153.jpg"
+    },
+    {
+      "productId": "662157",
+      "groupId": "24448",
+      "name": "Firebreather - 089/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "089/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662157.jpg"
+    },
+    {
+      "productId": "660418",
+      "groupId": "24448",
+      "name": "Grimsley's Move",
+      "set": "ME02: Phantasmal Flames",
+      "number": "090/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660418.jpg"
+    },
+    {
+      "productId": "662172",
+      "groupId": "24448",
+      "name": "Jumbo Ice Cream",
+      "set": "ME02: Phantasmal Flames",
+      "number": "091/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662172.jpg"
+    },
+    {
+      "productId": "660419",
+      "groupId": "24448",
+      "name": "Punk Helmet",
+      "set": "ME02: Phantasmal Flames",
+      "number": "092/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660419.jpg"
+    },
+    {
+      "productId": "662223",
+      "groupId": "24448",
+      "name": "Sacred Charm - 093/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "093/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662223.jpg"
+    },
+    {
+      "productId": "662241",
+      "groupId": "24448",
+      "name": "Wondrous Patch",
+      "set": "ME02: Phantasmal Flames",
+      "number": "094/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662241.jpg"
+    },
+    {
+      "productId": "662180",
+      "groupId": "24448",
+      "name": "Ludicolo - 095/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "095/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662180.jpg"
+    },
+    {
+      "productId": "662204",
+      "groupId": "24448",
+      "name": "Nymble - 096/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "096/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662204.jpg"
+    },
+    {
+      "productId": "662152",
+      "groupId": "24448",
+      "name": "Dewgong - 097/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "097/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662152.jpg"
+    },
+    {
+      "productId": "662215",
+      "groupId": "24448",
+      "name": "Piplup - 098/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "098/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662215.jpg",
+      "chase_rank": 7
+    },
+    {
+      "productId": "662243",
+      "groupId": "24448",
+      "name": "Yamper - 099/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "099/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662243.jpg"
+    },
+    {
+      "productId": "662245",
+      "groupId": "24448",
+      "name": "Zacian - 100/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "100/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662245.jpg"
+    },
+    {
+      "productId": "662160",
+      "groupId": "24448",
+      "name": "Flygon - 101/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "101/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662160.jpg"
+    },
+    {
+      "productId": "662209",
+      "groupId": "24448",
+      "name": "Paldean Wooper",
+      "set": "ME02: Phantasmal Flames",
+      "number": "102/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662209.jpg"
+    },
+    {
+      "productId": "662235",
+      "groupId": "24448",
+      "name": "Toxtricity - 103/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "103/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662235.jpg"
+    },
+    {
+      "productId": "662233",
+      "groupId": "24448",
+      "name": "Togedemaru - 104/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "104/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662233.jpg"
+    },
+    {
+      "productId": "662240",
+      "groupId": "24448",
+      "name": "Wigglytuff - 105/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "105/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662240.jpg"
+    },
+    {
+      "productId": "662195",
+      "groupId": "24448",
+      "name": "Meowth",
+      "set": "ME02: Phantasmal Flames",
+      "number": "106/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662195.jpg",
+      "chase_rank": 6
+    },
+    {
+      "productId": "662128",
+      "groupId": "24448",
+      "name": "Ambipom - 107/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "107/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662128.jpg"
+    },
+    {
+      "productId": "662187",
+      "groupId": "24448",
+      "name": "Mega Heracross ex - 108/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "108/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662187.jpg"
+    },
+    {
+      "productId": "662183",
+      "groupId": "24448",
+      "name": "Mega Charizard X ex - 109/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "109/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662183.jpg",
+      "chase_rank": 3
+    },
+    {
+      "productId": "662207",
+      "groupId": "24448",
+      "name": "Oricorio ex - 110/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "110/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662207.jpg"
+    },
+    {
+      "productId": "662221",
+      "groupId": "24448",
+      "name": "Rotom ex - 111/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "111/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662221.jpg"
+    },
+    {
+      "productId": "662200",
+      "groupId": "24448",
+      "name": "Mismagius ex - 112/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "112/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662200.jpg"
+    },
+    {
+      "productId": "662192",
+      "groupId": "24448",
+      "name": "Mega Sharpedo ex - 113/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "113/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662192.jpg"
+    },
+    {
+      "productId": "662156",
+      "groupId": "24448",
+      "name": "Empoleon ex - 114/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "114/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662156.jpg"
+    },
+    {
+      "productId": "662189",
+      "groupId": "24448",
+      "name": "Mega Lopunny ex - 115/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "115/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662189.jpg"
+    },
+    {
+      "productId": "662131",
+      "groupId": "24448",
+      "name": "Battle Cage - 116/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "116/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662131.jpg"
+    },
+    {
+      "productId": "662133",
+      "groupId": "24448",
+      "name": "Blowtorch - 117/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "117/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662133.jpg"
+    },
+    {
+      "productId": "662149",
+      "groupId": "24448",
+      "name": "Dawn - 118/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "118/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662149.jpg"
+    },
+    {
+      "productId": "662158",
+      "groupId": "24448",
+      "name": "Firebreather - 119/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "119/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662158.jpg"
+    },
+    {
+      "productId": "662167",
+      "groupId": "24448",
+      "name": "Grimsley's Move - 120/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "120/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662167.jpg"
+    },
+    {
+      "productId": "662218",
+      "groupId": "24448",
+      "name": "Punk Helmet - 121/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "121/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662218.jpg"
+    },
+    {
+      "productId": "662224",
+      "groupId": "24448",
+      "name": "Sacred Charm - 122/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "122/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662224.jpg"
+    },
+    {
+      "productId": "662231",
+      "groupId": "24448",
+      "name": "Switch",
+      "set": "ME02: Phantasmal Flames",
+      "number": "123/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662231.jpg"
+    },
+    {
+      "productId": "662170",
+      "groupId": "24448",
+      "name": "Ignition Energy",
+      "set": "ME02: Phantasmal Flames",
+      "number": "124/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662170.jpg"
+    },
+    {
+      "productId": "662184",
+      "groupId": "24448",
+      "name": "Mega Charizard X ex - 125/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "125/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/662184.jpg",
+      "chase_rank": 1
+    },
+    {
+      "productId": "662222",
+      "groupId": "24448",
+      "name": "Rotom ex - 126/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "126/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662222.jpg",
+      "chase_rank": 9
+    },
+    {
+      "productId": "662193",
+      "groupId": "24448",
+      "name": "Mega Sharpedo ex - 127/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "127/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662193.jpg",
+      "chase_rank": 4
+    },
+    {
+      "productId": "662190",
+      "groupId": "24448",
+      "name": "Mega Lopunny ex - 128/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "128/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662190.jpg",
+      "chase_rank": 8
+    },
+    {
+      "productId": "662150",
+      "groupId": "24448",
+      "name": "Dawn - 129/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "129/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662150.jpg",
+      "chase_rank": 5
+    },
+    {
+      "productId": "662185",
+      "groupId": "24448",
+      "name": "Mega Charizard X ex - 130/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "130/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662185.jpg",
+      "chase_rank": 2
+    }
+  ]
+}

@@ -35,6 +35,9 @@ INDEX_FOLDER = {
     'ascended-heroes': 'ascended-heroes',
     'pitch-black': 'pitch-black',
     'mega-evolution': 'mega-evolution',
+    'chaos-rising': 'chaos-rising',
+    'phantasmal-flames': 'phantasmal-flames',
+    'perfect-order': 'perfect-order',
     'thirtieth-anniversary': 'thirtieth',
 }
 SET_JPG = re.compile(r'^assets/[a-z0-9-]+/\d+\.jpg$')

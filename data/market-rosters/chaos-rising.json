@@ -1,0 +1,1238 @@
+{
+  "schemaVersion": 1,
+  "index": "chaos-rising",
+  "chase_source": "5 Dec 2026 Raw market guide, highest first. Ranked by price; after the six Special Illustration Rares and the Mega Hyper Rare, the next three cards complete a 10-card band.",
+  "sourceList": "TCGCSV 24655 ME04: Chaos Rising. English base printing only (Holofoil, or Normal where that card has no Holofoil). Reverse Holofoil and 28 sealed products with no collector number are left out. Guides are the 5 Dec 2026 TCGCSV prices file (live group file, Last-Modified 2026-12-05T20:02:39Z). No launch-day archive was backfilled.",
+  "cards": [
+    {
+      "productId": "693561",
+      "groupId": "24655",
+      "name": "Weedle",
+      "set": "ME04: Chaos Rising",
+      "number": "001/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693561.jpg"
+    },
+    {
+      "productId": "693502",
+      "groupId": "24655",
+      "name": "Kakuna",
+      "set": "ME04: Chaos Rising",
+      "number": "002/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693502.jpg"
+    },
+    {
+      "productId": "693453",
+      "groupId": "24655",
+      "name": "Beedrill ex - 003/086",
+      "set": "ME04: Chaos Rising",
+      "number": "003/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693453.jpg"
+    },
+    {
+      "productId": "693459",
+      "groupId": "24655",
+      "name": "Carnivine",
+      "set": "ME04: Chaos Rising",
+      "number": "004/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693459.jpg"
+    },
+    {
+      "productId": "693461",
+      "groupId": "24655",
+      "name": "Chespin - 005/086",
+      "set": "ME04: Chaos Rising",
+      "number": "005/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693461.jpg"
+    },
+    {
+      "productId": "693537",
+      "groupId": "24655",
+      "name": "Quilladin",
+      "set": "ME04: Chaos Rising",
+      "number": "006/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693537.jpg"
+    },
+    {
+      "productId": "693460",
+      "groupId": "24655",
+      "name": "Chesnaught",
+      "set": "ME04: Chaos Rising",
+      "number": "007/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693460.jpg"
+    },
+    {
+      "productId": "693558",
+      "groupId": "24655",
+      "name": "Vulpix",
+      "set": "ME04: Chaos Rising",
+      "number": "008/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693558.jpg"
+    },
+    {
+      "productId": "693526",
+      "groupId": "24655",
+      "name": "Ninetales",
+      "set": "ME04: Chaos Rising",
+      "number": "009/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693526.jpg"
+    },
+    {
+      "productId": "693500",
+      "groupId": "24655",
+      "name": "Ho-Oh",
+      "set": "ME04: Chaos Rising",
+      "number": "010/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693500.jpg"
+    },
+    {
+      "productId": "693484",
+      "groupId": "24655",
+      "name": "Fennekin",
+      "set": "ME04: Chaos Rising",
+      "number": "011/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693484.jpg"
+    },
+    {
+      "productId": "693457",
+      "groupId": "24655",
+      "name": "Braixen",
+      "set": "ME04: Chaos Rising",
+      "number": "012/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693457.jpg"
+    },
+    {
+      "productId": "693473",
+      "groupId": "24655",
+      "name": "Delphox",
+      "set": "ME04: Chaos Rising",
+      "number": "013/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693473.jpg"
+    },
+    {
+      "productId": "693505",
+      "groupId": "24655",
+      "name": "Litleo",
+      "set": "ME04: Chaos Rising",
+      "number": "014/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693505.jpg"
+    },
+    {
+      "productId": "693519",
+      "groupId": "24655",
+      "name": "Mega Pyroar ex - 015/086",
+      "set": "ME04: Chaos Rising",
+      "number": "015/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693519.jpg"
+    },
+    {
+      "productId": "693539",
+      "groupId": "24655",
+      "name": "Remoraid",
+      "set": "ME04: Chaos Rising",
+      "number": "016/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693539.jpg"
+    },
+    {
+      "productId": "693528",
+      "groupId": "24655",
+      "name": "Octillery",
+      "set": "ME04: Chaos Rising",
+      "number": "017/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693528.jpg"
+    },
+    {
+      "productId": "693472",
+      "groupId": "24655",
+      "name": "Delibird",
+      "set": "ME04: Chaos Rising",
+      "number": "018/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693472.jpg"
+    },
+    {
+      "productId": "693503",
+      "groupId": "24655",
+      "name": "Keldeo",
+      "set": "ME04: Chaos Rising",
+      "number": "019/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693503.jpg"
+    },
+    {
+      "productId": "693488",
+      "groupId": "24655",
+      "name": "Froakie - 020/086",
+      "set": "ME04: Chaos Rising",
+      "number": "020/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693488.jpg"
+    },
+    {
+      "productId": "693490",
+      "groupId": "24655",
+      "name": "Frogadier - 021/086",
+      "set": "ME04: Chaos Rising",
+      "number": "021/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693490.jpg"
+    },
+    {
+      "productId": "693515",
+      "groupId": "24655",
+      "name": "Mega Greninja ex - 022/086",
+      "set": "ME04: Chaos Rising",
+      "number": "022/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693515.jpg"
+    },
+    {
+      "productId": "693456",
+      "groupId": "24655",
+      "name": "Bergmite",
+      "set": "ME04: Chaos Rising",
+      "number": "023/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693456.jpg"
+    },
+    {
+      "productId": "693448",
+      "groupId": "24655",
+      "name": "Avalugg",
+      "set": "ME04: Chaos Rising",
+      "number": "024/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693448.jpg"
+    },
+    {
+      "productId": "693562",
+      "groupId": "24655",
+      "name": "Wimpod",
+      "set": "ME04: Chaos Rising",
+      "number": "025/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693562.jpg"
+    },
+    {
+      "productId": "693494",
+      "groupId": "24655",
+      "name": "Golisopod",
+      "set": "ME04: Chaos Rising",
+      "number": "026/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693494.jpg"
+    },
+    {
+      "productId": "693507",
+      "groupId": "24655",
+      "name": "Mareep",
+      "set": "ME04: Chaos Rising",
+      "number": "027/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693507.jpg"
+    },
+    {
+      "productId": "693487",
+      "groupId": "24655",
+      "name": "Flaaffy",
+      "set": "ME04: Chaos Rising",
+      "number": "028/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693487.jpg"
+    },
+    {
+      "productId": "693445",
+      "groupId": "24655",
+      "name": "Ampharos - 029/086",
+      "set": "ME04: Chaos Rising",
+      "number": "029/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693445.jpg"
+    },
+    {
+      "productId": "693481",
+      "groupId": "24655",
+      "name": "Emolga",
+      "set": "ME04: Chaos Rising",
+      "number": "030/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693481.jpg"
+    },
+    {
+      "productId": "693474",
+      "groupId": "24655",
+      "name": "Deoxys - 031/086",
+      "set": "ME04: Chaos Rising",
+      "number": "031/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693474.jpg"
+    },
+    {
+      "productId": "693475",
+      "groupId": "24655",
+      "name": "Deoxys - 032/086",
+      "set": "ME04: Chaos Rising",
+      "number": "032/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693475.jpg"
+    },
+    {
+      "productId": "693476",
+      "groupId": "24655",
+      "name": "Deoxys - 033/086",
+      "set": "ME04: Chaos Rising",
+      "number": "033/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693476.jpg"
+    },
+    {
+      "productId": "693477",
+      "groupId": "24655",
+      "name": "Deoxys - 034/086",
+      "set": "ME04: Chaos Rising",
+      "number": "034/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693477.jpg"
+    },
+    {
+      "productId": "693511",
+      "groupId": "24655",
+      "name": "Mega Floette ex - 035/086",
+      "set": "ME04: Chaos Rising",
+      "number": "035/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693511.jpg"
+    },
+    {
+      "productId": "693483",
+      "groupId": "24655",
+      "name": "Espurr",
+      "set": "ME04: Chaos Rising",
+      "number": "036/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693483.jpg"
+    },
+    {
+      "productId": "693521",
+      "groupId": "24655",
+      "name": "Meowstic",
+      "set": "ME04: Chaos Rising",
+      "number": "037/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693521.jpg"
+    },
+    {
+      "productId": "693531",
+      "groupId": "24655",
+      "name": "Phantump",
+      "set": "ME04: Chaos Rising",
+      "number": "038/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693531.jpg"
+    },
+    {
+      "productId": "693556",
+      "groupId": "24655",
+      "name": "Trevenant",
+      "set": "ME04: Chaos Rising",
+      "number": "039/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693556.jpg"
+    },
+    {
+      "productId": "693536",
+      "groupId": "24655",
+      "name": "Pumpkaboo",
+      "set": "ME04: Chaos Rising",
+      "number": "040/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693536.jpg"
+    },
+    {
+      "productId": "693497",
+      "groupId": "24655",
+      "name": "Gourgeist ex - 041/086",
+      "set": "ME04: Chaos Rising",
+      "number": "041/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693497.jpg"
+    },
+    {
+      "productId": "693563",
+      "groupId": "24655",
+      "name": "Xerneas - 042/086",
+      "set": "ME04: Chaos Rising",
+      "number": "042/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693563.jpg"
+    },
+    {
+      "productId": "693550",
+      "groupId": "24655",
+      "name": "Sudowoodo",
+      "set": "ME04: Chaos Rising",
+      "number": "043/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693550.jpg"
+    },
+    {
+      "productId": "693530",
+      "groupId": "24655",
+      "name": "Phanpy",
+      "set": "ME04: Chaos Rising",
+      "number": "044/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693530.jpg"
+    },
+    {
+      "productId": "693478",
+      "groupId": "24655",
+      "name": "Donphan",
+      "set": "ME04: Chaos Rising",
+      "number": "045/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693478.jpg"
+    },
+    {
+      "productId": "693452",
+      "groupId": "24655",
+      "name": "Baltoy",
+      "set": "ME04: Chaos Rising",
+      "number": "046/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693452.jpg"
+    },
+    {
+      "productId": "693466",
+      "groupId": "24655",
+      "name": "Claydol - 047/086",
+      "set": "ME04: Chaos Rising",
+      "number": "047/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693466.jpg"
+    },
+    {
+      "productId": "693514",
+      "groupId": "24655",
+      "name": "Mega Gallade ex",
+      "set": "ME04: Chaos Rising",
+      "number": "048/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693514.jpg"
+    },
+    {
+      "productId": "693565",
+      "groupId": "24655",
+      "name": "Zubat",
+      "set": "ME04: Chaos Rising",
+      "number": "049/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693565.jpg"
+    },
+    {
+      "productId": "693493",
+      "groupId": "24655",
+      "name": "Golbat",
+      "set": "ME04: Chaos Rising",
+      "number": "050/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693493.jpg"
+    },
+    {
+      "productId": "693470",
+      "groupId": "24655",
+      "name": "Crobat - 051/086",
+      "set": "ME04: Chaos Rising",
+      "number": "051/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693470.jpg"
+    },
+    {
+      "productId": "693538",
+      "groupId": "24655",
+      "name": "Qwilfish",
+      "set": "ME04: Chaos Rising",
+      "number": "052/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693538.jpg"
+    },
+    {
+      "productId": "693549",
+      "groupId": "24655",
+      "name": "Stunky",
+      "set": "ME04: Chaos Rising",
+      "number": "053/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693549.jpg"
+    },
+    {
+      "productId": "693544",
+      "groupId": "24655",
+      "name": "Skuntank",
+      "set": "ME04: Chaos Rising",
+      "number": "054/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693544.jpg"
+    },
+    {
+      "productId": "693504",
+      "groupId": "24655",
+      "name": "Krookodile ex",
+      "set": "ME04: Chaos Rising",
+      "number": "055/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693504.jpg"
+    },
+    {
+      "productId": "693557",
+      "groupId": "24655",
+      "name": "Trubbish",
+      "set": "ME04: Chaos Rising",
+      "number": "056/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693557.jpg"
+    },
+    {
+      "productId": "693492",
+      "groupId": "24655",
+      "name": "Garbodor",
+      "set": "ME04: Chaos Rising",
+      "number": "057/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693492.jpg"
+    },
+    {
+      "productId": "693543",
+      "groupId": "24655",
+      "name": "Skrelp",
+      "set": "ME04: Chaos Rising",
+      "number": "058/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693543.jpg"
+    },
+    {
+      "productId": "693455",
+      "groupId": "24655",
+      "name": "Beldum",
+      "set": "ME04: Chaos Rising",
+      "number": "059/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693455.jpg"
+    },
+    {
+      "productId": "693523",
+      "groupId": "24655",
+      "name": "Metang - 060/086",
+      "set": "ME04: Chaos Rising",
+      "number": "060/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693523.jpg"
+    },
+    {
+      "productId": "693522",
+      "groupId": "24655",
+      "name": "Metagross",
+      "set": "ME04: Chaos Rising",
+      "number": "061/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693522.jpg"
+    },
+    {
+      "productId": "693485",
+      "groupId": "24655",
+      "name": "Ferroseed",
+      "set": "ME04: Chaos Rising",
+      "number": "062/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693485.jpg"
+    },
+    {
+      "productId": "693486",
+      "groupId": "24655",
+      "name": "Ferrothorn",
+      "set": "ME04: Chaos Rising",
+      "number": "063/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693486.jpg"
+    },
+    {
+      "productId": "693468",
+      "groupId": "24655",
+      "name": "Cobalion ex - 064/086",
+      "set": "ME04: Chaos Rising",
+      "number": "064/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693468.jpg"
+    },
+    {
+      "productId": "693508",
+      "groupId": "24655",
+      "name": "Mega Dragalge ex - 065/086",
+      "set": "ME04: Chaos Rising",
+      "number": "065/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693508.jpg"
+    },
+    {
+      "productId": "693496",
+      "groupId": "24655",
+      "name": "Goomy",
+      "set": "ME04: Chaos Rising",
+      "number": "066/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693496.jpg"
+    },
+    {
+      "productId": "693545",
+      "groupId": "24655",
+      "name": "Sliggoo - 067/086",
+      "set": "ME04: Chaos Rising",
+      "number": "067/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693545.jpg"
+    },
+    {
+      "productId": "693495",
+      "groupId": "24655",
+      "name": "Goodra",
+      "set": "ME04: Chaos Rising",
+      "number": "068/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693495.jpg"
+    },
+    {
+      "productId": "693552",
+      "groupId": "24655",
+      "name": "Tauros - 069/086",
+      "set": "ME04: Chaos Rising",
+      "number": "069/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693552.jpg"
+    },
+    {
+      "productId": "693529",
+      "groupId": "24655",
+      "name": "Patrat",
+      "set": "ME04: Chaos Rising",
+      "number": "070/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693529.jpg"
+    },
+    {
+      "productId": "693559",
+      "groupId": "24655",
+      "name": "Watchog - 071/086",
+      "set": "ME04: Chaos Rising",
+      "number": "071/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693559.jpg"
+    },
+    {
+      "productId": "693525",
+      "groupId": "24655",
+      "name": "Minccino",
+      "set": "ME04: Chaos Rising",
+      "number": "072/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693525.jpg"
+    },
+    {
+      "productId": "693463",
+      "groupId": "24655",
+      "name": "Cinccino ex - 073/086",
+      "set": "ME04: Chaos Rising",
+      "number": "073/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693463.jpg"
+    },
+    {
+      "productId": "693444",
+      "groupId": "24655",
+      "name": "Adversity Policy",
+      "set": "ME04: Chaos Rising",
+      "number": "074/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693444.jpg"
+    },
+    {
+      "productId": "693447",
+      "groupId": "24655",
+      "name": "Ange Floette",
+      "set": "ME04: Chaos Rising",
+      "number": "075/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693447.jpg"
+    },
+    {
+      "productId": "693449",
+      "groupId": "24655",
+      "name": "AZ's Tranquility - 076/086",
+      "set": "ME04: Chaos Rising",
+      "number": "076/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693449.jpg"
+    },
+    {
+      "productId": "693479",
+      "groupId": "24655",
+      "name": "Emma - 077/086",
+      "set": "ME04: Chaos Rising",
+      "number": "077/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693479.jpg"
+    },
+    {
+      "productId": "693499",
+      "groupId": "24655",
+      "name": "Great Haul Net",
+      "set": "ME04: Chaos Rising",
+      "number": "078/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693499.jpg"
+    },
+    {
+      "productId": "693532",
+      "groupId": "24655",
+      "name": "Philippe - 079/086",
+      "set": "ME04: Chaos Rising",
+      "number": "079/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693532.jpg"
+    },
+    {
+      "productId": "693534",
+      "groupId": "24655",
+      "name": "Prism Tower - 080/086",
+      "set": "ME04: Chaos Rising",
+      "number": "080/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693534.jpg"
+    },
+    {
+      "productId": "693540",
+      "groupId": "24655",
+      "name": "Roxie's Performance - 081/086",
+      "set": "ME04: Chaos Rising",
+      "number": "081/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693540.jpg"
+    },
+    {
+      "productId": "693547",
+      "groupId": "24655",
+      "name": "Special Red Card - 082/086",
+      "set": "ME04: Chaos Rising",
+      "number": "082/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693547.jpg"
+    },
+    {
+      "productId": "693555",
+      "groupId": "24655",
+      "name": "Transformation Tome",
+      "set": "ME04: Chaos Rising",
+      "number": "083/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693555.jpg"
+    },
+    {
+      "productId": "693458",
+      "groupId": "24655",
+      "name": "Bubbly W Energy",
+      "set": "ME04: Chaos Rising",
+      "number": "084/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693458.jpg"
+    },
+    {
+      "productId": "693506",
+      "groupId": "24655",
+      "name": "Magnetic Metal Energy",
+      "set": "ME04: Chaos Rising",
+      "number": "085/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693506.jpg"
+    },
+    {
+      "productId": "693527",
+      "groupId": "24655",
+      "name": "Nitro R Energy",
+      "set": "ME04: Chaos Rising",
+      "number": "086/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693527.jpg"
+    },
+    {
+      "productId": "693462",
+      "groupId": "24655",
+      "name": "Chespin - 087/086",
+      "set": "ME04: Chaos Rising",
+      "number": "087/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693462.jpg"
+    },
+    {
+      "productId": "693489",
+      "groupId": "24655",
+      "name": "Froakie - 088/086",
+      "set": "ME04: Chaos Rising",
+      "number": "088/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693489.jpg",
+      "chase_rank": 10
+    },
+    {
+      "productId": "693491",
+      "groupId": "24655",
+      "name": "Frogadier - 089/086",
+      "set": "ME04: Chaos Rising",
+      "number": "089/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693491.jpg"
+    },
+    {
+      "productId": "693446",
+      "groupId": "24655",
+      "name": "Ampharos - 090/086",
+      "set": "ME04: Chaos Rising",
+      "number": "090/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693446.jpg"
+    },
+    {
+      "productId": "693564",
+      "groupId": "24655",
+      "name": "Xerneas - 091/086",
+      "set": "ME04: Chaos Rising",
+      "number": "091/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693564.jpg",
+      "chase_rank": 9
+    },
+    {
+      "productId": "693467",
+      "groupId": "24655",
+      "name": "Claydol - 092/086",
+      "set": "ME04: Chaos Rising",
+      "number": "092/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693467.jpg"
+    },
+    {
+      "productId": "693471",
+      "groupId": "24655",
+      "name": "Crobat - 093/086",
+      "set": "ME04: Chaos Rising",
+      "number": "093/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693471.jpg"
+    },
+    {
+      "productId": "693524",
+      "groupId": "24655",
+      "name": "Metang - 094/086",
+      "set": "ME04: Chaos Rising",
+      "number": "094/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693524.jpg"
+    },
+    {
+      "productId": "693546",
+      "groupId": "24655",
+      "name": "Sliggoo - 095/086",
+      "set": "ME04: Chaos Rising",
+      "number": "095/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693546.jpg"
+    },
+    {
+      "productId": "693553",
+      "groupId": "24655",
+      "name": "Tauros - 096/086",
+      "set": "ME04: Chaos Rising",
+      "number": "096/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693553.jpg"
+    },
+    {
+      "productId": "693560",
+      "groupId": "24655",
+      "name": "Watchog - 097/086",
+      "set": "ME04: Chaos Rising",
+      "number": "097/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693560.jpg"
+    },
+    {
+      "productId": "693454",
+      "groupId": "24655",
+      "name": "Beedrill ex - 098/086",
+      "set": "ME04: Chaos Rising",
+      "number": "098/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693454.jpg"
+    },
+    {
+      "productId": "693520",
+      "groupId": "24655",
+      "name": "Mega Pyroar ex - 099/086",
+      "set": "ME04: Chaos Rising",
+      "number": "099/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693520.jpg"
+    },
+    {
+      "productId": "693516",
+      "groupId": "24655",
+      "name": "Mega Greninja ex - 100/086",
+      "set": "ME04: Chaos Rising",
+      "number": "100/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693516.jpg",
+      "chase_rank": 8
+    },
+    {
+      "productId": "693512",
+      "groupId": "24655",
+      "name": "Mega Floette ex - 101/086",
+      "set": "ME04: Chaos Rising",
+      "number": "101/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693512.jpg"
+    },
+    {
+      "productId": "693498",
+      "groupId": "24655",
+      "name": "Gourgeist ex - 102/086",
+      "set": "ME04: Chaos Rising",
+      "number": "102/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693498.jpg"
+    },
+    {
+      "productId": "693469",
+      "groupId": "24655",
+      "name": "Cobalion ex - 103/086",
+      "set": "ME04: Chaos Rising",
+      "number": "103/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693469.jpg"
+    },
+    {
+      "productId": "693509",
+      "groupId": "24655",
+      "name": "Mega Dragalge ex - 104/086",
+      "set": "ME04: Chaos Rising",
+      "number": "104/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693509.jpg"
+    },
+    {
+      "productId": "693464",
+      "groupId": "24655",
+      "name": "Cinccino ex - 105/086",
+      "set": "ME04: Chaos Rising",
+      "number": "105/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693464.jpg"
+    },
+    {
+      "productId": "693450",
+      "groupId": "24655",
+      "name": "AZ's Tranquility - 106/086",
+      "set": "ME04: Chaos Rising",
+      "number": "106/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693450.jpg"
+    },
+    {
+      "productId": "693480",
+      "groupId": "24655",
+      "name": "Emma - 107/086",
+      "set": "ME04: Chaos Rising",
+      "number": "107/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693480.jpg"
+    },
+    {
+      "productId": "693482",
+      "groupId": "24655",
+      "name": "Energy Retrieval",
+      "set": "ME04: Chaos Rising",
+      "number": "108/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693482.jpg"
+    },
+    {
+      "productId": "693501",
+      "groupId": "24655",
+      "name": "Jumbo Ice Cream",
+      "set": "ME04: Chaos Rising",
+      "number": "109/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693501.jpg"
+    },
+    {
+      "productId": "693533",
+      "groupId": "24655",
+      "name": "Philippe - 110/086",
+      "set": "ME04: Chaos Rising",
+      "number": "110/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693533.jpg"
+    },
+    {
+      "productId": "693535",
+      "groupId": "24655",
+      "name": "Prism Tower - 111/086",
+      "set": "ME04: Chaos Rising",
+      "number": "111/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693535.jpg"
+    },
+    {
+      "productId": "693541",
+      "groupId": "24655",
+      "name": "Roxie's Performance - 112/086",
+      "set": "ME04: Chaos Rising",
+      "number": "112/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693541.jpg"
+    },
+    {
+      "productId": "693548",
+      "groupId": "24655",
+      "name": "Special Red Card - 113/086",
+      "set": "ME04: Chaos Rising",
+      "number": "113/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693548.jpg"
+    },
+    {
+      "productId": "693551",
+      "groupId": "24655",
+      "name": "Surfing Beach",
+      "set": "ME04: Chaos Rising",
+      "number": "114/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693551.jpg"
+    },
+    {
+      "productId": "693554",
+      "groupId": "24655",
+      "name": "Tool Scrapper",
+      "set": "ME04: Chaos Rising",
+      "number": "115/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693554.jpg"
+    },
+    {
+      "productId": "693517",
+      "groupId": "24655",
+      "name": "Mega Greninja ex - 116/086",
+      "set": "ME04: Chaos Rising",
+      "number": "116/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693517.jpg",
+      "chase_rank": 1
+    },
+    {
+      "productId": "693513",
+      "groupId": "24655",
+      "name": "Mega Floette ex - 117/086",
+      "set": "ME04: Chaos Rising",
+      "number": "117/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693513.jpg",
+      "chase_rank": 5
+    },
+    {
+      "productId": "693510",
+      "groupId": "24655",
+      "name": "Mega Dragalge ex - 118/086",
+      "set": "ME04: Chaos Rising",
+      "number": "118/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693510.jpg",
+      "chase_rank": 4
+    },
+    {
+      "productId": "693465",
+      "groupId": "24655",
+      "name": "Cinccino ex - 119/086",
+      "set": "ME04: Chaos Rising",
+      "number": "119/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693465.jpg",
+      "chase_rank": 3
+    },
+    {
+      "productId": "693451",
+      "groupId": "24655",
+      "name": "AZ's Tranquility - 120/086",
+      "set": "ME04: Chaos Rising",
+      "number": "120/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693451.jpg",
+      "chase_rank": 6
+    },
+    {
+      "productId": "693542",
+      "groupId": "24655",
+      "name": "Roxie's Performance - 121/086",
+      "set": "ME04: Chaos Rising",
+      "number": "121/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693542.jpg",
+      "chase_rank": 7
+    },
+    {
+      "productId": "693518",
+      "groupId": "24655",
+      "name": "Mega Greninja ex - 122/086",
+      "set": "ME04: Chaos Rising",
+      "number": "122/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693518.jpg",
+      "chase_rank": 2
+    }
+  ]
+}
