@@ -22,6 +22,9 @@ import crown_zenith_prices
 import fusion_strike_prices
 import surging_sparks_prices
 import destined_rivals_prices
+import ascended_heroes_prices
+import pitch_black_prices
+import mega_evolution_prices
 from chase_cards import render_chase_cards, validate_chase_cards
 from editorial_visuals import validate_editorial_visuals
 
@@ -35,6 +38,9 @@ KEEPER = {
     'fusion-strike': ['253266', '253265', '253177', '253147', '253176', '253138', '253146', '253371', '253155', '253171'],
     'surging-sparks': ['590027', '589985', '590006', '593169', '589967', '589930', '589987', '590026', '589860', '589973'],
     'destined-rivals': ['633031', '633032', '633030', '633033', '633029', '633040', '632993', '633034', '633036', '633041'],
+    'ascended-heroes': ['676096', '676088', '676102', '676106', '676089', '676093', '676107', '676098', '676092', '676086'],
+    'pitch-black': ['704873', '704877', '704874', '704871', '704872', '704876', '704875', '704868', '704858', '704866'],
+    'mega-evolution': ['654527', '654518', '654517', '654526', '654516', '654521', '654520', '654523', '654519', '654522'],
 }
 MODULES = {
     'delta-reign': delta_reign_prices,
@@ -45,6 +51,9 @@ MODULES = {
     'fusion-strike': fusion_strike_prices,
     'surging-sparks': surging_sparks_prices,
     'destined-rivals': destined_rivals_prices,
+    'ascended-heroes': ascended_heroes_prices,
+    'pitch-black': pitch_black_prices,
+    'mega-evolution': mega_evolution_prices,
 }
 
 

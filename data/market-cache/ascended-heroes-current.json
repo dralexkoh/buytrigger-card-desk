@@ -1,0 +1,5618 @@
+{
+  "schemaVersion": 1,
+  "index": "ascended-heroes",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-05",
+  "sourceBuildAt": "2026-12-05T20:02:42+00:00",
+  "expiresAt": "2026-12-07T20:02:42+00:00",
+  "cards": [
+    {
+      "productId": "675813",
+      "groupId": "24541",
+      "name": "Erika's Oddish",
+      "set": "ME: Ascended Heroes",
+      "number": "001/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675813.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675814",
+      "groupId": "24541",
+      "name": "Erika's Gloom",
+      "set": "ME: Ascended Heroes",
+      "number": "002/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675814.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675815",
+      "groupId": "24541",
+      "name": "Erika's Vileplume ex",
+      "set": "ME: Ascended Heroes",
+      "number": "003/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675815.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675816",
+      "groupId": "24541",
+      "name": "Erika's Bellsprout",
+      "set": "ME: Ascended Heroes",
+      "number": "004/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675816.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675817",
+      "groupId": "24541",
+      "name": "Erika's Weepinbell",
+      "set": "ME: Ascended Heroes",
+      "number": "005/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675817.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675818",
+      "groupId": "24541",
+      "name": "Erika's Victreebel",
+      "set": "ME: Ascended Heroes",
+      "number": "006/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675818.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675819",
+      "groupId": "24541",
+      "name": "Erika's Tangela - 007/217",
+      "set": "ME: Ascended Heroes",
+      "number": "007/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675819.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675820",
+      "groupId": "24541",
+      "name": "Chikorita",
+      "set": "ME: Ascended Heroes",
+      "number": "008/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675820.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675821",
+      "groupId": "24541",
+      "name": "Bayleef",
+      "set": "ME: Ascended Heroes",
+      "number": "009/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675821.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675822",
+      "groupId": "24541",
+      "name": "Mega Meganium ex - 010/217",
+      "set": "ME: Ascended Heroes",
+      "number": "010/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675822.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675823",
+      "groupId": "24541",
+      "name": "Wurmple",
+      "set": "ME: Ascended Heroes",
+      "number": "011/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675823.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675824",
+      "groupId": "24541",
+      "name": "Silcoon",
+      "set": "ME: Ascended Heroes",
+      "number": "012/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675824.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675825",
+      "groupId": "24541",
+      "name": "Beautifly - 013/217",
+      "set": "ME: Ascended Heroes",
+      "number": "013/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675825.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675826",
+      "groupId": "24541",
+      "name": "Cascoon",
+      "set": "ME: Ascended Heroes",
+      "number": "014/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675826.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675827",
+      "groupId": "24541",
+      "name": "Dustox - 015/217",
+      "set": "ME: Ascended Heroes",
+      "number": "015/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675827.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675828",
+      "groupId": "24541",
+      "name": "Budew - 016/217",
+      "set": "ME: Ascended Heroes",
+      "number": "016/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675828.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675829",
+      "groupId": "24541",
+      "name": "Grubbin",
+      "set": "ME: Ascended Heroes",
+      "number": "017/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675829.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675830",
+      "groupId": "24541",
+      "name": "Team Rocket's Tarountula",
+      "set": "ME: Ascended Heroes",
+      "number": "018/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675830.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675831",
+      "groupId": "24541",
+      "name": "Team Rocket's Spidops",
+      "set": "ME: Ascended Heroes",
+      "number": "019/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675831.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675832",
+      "groupId": "24541",
+      "name": "Charmander",
+      "set": "ME: Ascended Heroes",
+      "number": "020/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675832.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675833",
+      "groupId": "24541",
+      "name": "Charmeleon",
+      "set": "ME: Ascended Heroes",
+      "number": "021/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675833.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675834",
+      "groupId": "24541",
+      "name": "Mega Charizard Y ex - 022/217",
+      "set": "ME: Ascended Heroes",
+      "number": "022/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675834.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 5.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675835",
+      "groupId": "24541",
+      "name": "Ethan's Slugma",
+      "set": "ME: Ascended Heroes",
+      "number": "023/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675835.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675836",
+      "groupId": "24541",
+      "name": "Ethan's Magcargo - 024/217",
+      "set": "ME: Ascended Heroes",
+      "number": "024/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675836.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675837",
+      "groupId": "24541",
+      "name": "Entei",
+      "set": "ME: Ascended Heroes",
+      "number": "025/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675837.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675838",
+      "groupId": "24541",
+      "name": "Ethan's Ho-Oh ex",
+      "set": "ME: Ascended Heroes",
+      "number": "026/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675838.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.94,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675839",
+      "groupId": "24541",
+      "name": "Numel - 027/217",
+      "set": "ME: Ascended Heroes",
+      "number": "027/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675839.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675840",
+      "groupId": "24541",
+      "name": "Camerupt",
+      "set": "ME: Ascended Heroes",
+      "number": "028/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675840.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675841",
+      "groupId": "24541",
+      "name": "Tepig",
+      "set": "ME: Ascended Heroes",
+      "number": "029/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675841.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675842",
+      "groupId": "24541",
+      "name": "Pignite",
+      "set": "ME: Ascended Heroes",
+      "number": "030/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675842.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675843",
+      "groupId": "24541",
+      "name": "Mega Emboar ex - 031/217",
+      "set": "ME: Ascended Heroes",
+      "number": "031/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675843.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675844",
+      "groupId": "24541",
+      "name": "N's Darumaka",
+      "set": "ME: Ascended Heroes",
+      "number": "032/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675844.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675845",
+      "groupId": "24541",
+      "name": "N's Darmanitan",
+      "set": "ME: Ascended Heroes",
+      "number": "033/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675845.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675846",
+      "groupId": "24541",
+      "name": "Salandit",
+      "set": "ME: Ascended Heroes",
+      "number": "034/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675846.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675847",
+      "groupId": "24541",
+      "name": "Salazzle - 035/217",
+      "set": "ME: Ascended Heroes",
+      "number": "035/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675847.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675848",
+      "groupId": "24541",
+      "name": "Scorbunny - 036/217",
+      "set": "ME: Ascended Heroes",
+      "number": "036/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675848.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675849",
+      "groupId": "24541",
+      "name": "Raboot",
+      "set": "ME: Ascended Heroes",
+      "number": "037/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675849.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675850",
+      "groupId": "24541",
+      "name": "Cinderace ex",
+      "set": "ME: Ascended Heroes",
+      "number": "038/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675850.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.58,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675851",
+      "groupId": "24541",
+      "name": "Psyduck - 039/217",
+      "set": "ME: Ascended Heroes",
+      "number": "039/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675851.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675852",
+      "groupId": "24541",
+      "name": "Golduck",
+      "set": "ME: Ascended Heroes",
+      "number": "040/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675852.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675853",
+      "groupId": "24541",
+      "name": "Totodile",
+      "set": "ME: Ascended Heroes",
+      "number": "041/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675853.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675854",
+      "groupId": "24541",
+      "name": "Croconaw",
+      "set": "ME: Ascended Heroes",
+      "number": "042/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675854.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675855",
+      "groupId": "24541",
+      "name": "Mega Feraligatr ex - 043/217",
+      "set": "ME: Ascended Heroes",
+      "number": "043/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675855.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675856",
+      "groupId": "24541",
+      "name": "Sneasel",
+      "set": "ME: Ascended Heroes",
+      "number": "044/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675856.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675857",
+      "groupId": "24541",
+      "name": "Weavile - 045/217",
+      "set": "ME: Ascended Heroes",
+      "number": "045/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675857.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675858",
+      "groupId": "24541",
+      "name": "Snorunt - 046/217",
+      "set": "ME: Ascended Heroes",
+      "number": "046/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675858.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675859",
+      "groupId": "24541",
+      "name": "Mega Froslass ex - 047/217",
+      "set": "ME: Ascended Heroes",
+      "number": "047/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675859.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.59,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675860",
+      "groupId": "24541",
+      "name": "Regice ex",
+      "set": "ME: Ascended Heroes",
+      "number": "048/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675860.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675861",
+      "groupId": "24541",
+      "name": "N's Vanillite",
+      "set": "ME: Ascended Heroes",
+      "number": "049/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675861.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675862",
+      "groupId": "24541",
+      "name": "N's Vanillish",
+      "set": "ME: Ascended Heroes",
+      "number": "050/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675862.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675863",
+      "groupId": "24541",
+      "name": "N's Vanilluxe",
+      "set": "ME: Ascended Heroes",
+      "number": "051/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675863.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675864",
+      "groupId": "24541",
+      "name": "Snom",
+      "set": "ME: Ascended Heroes",
+      "number": "052/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675864.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675865",
+      "groupId": "24541",
+      "name": "Frosmoth",
+      "set": "ME: Ascended Heroes",
+      "number": "053/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675865.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675866",
+      "groupId": "24541",
+      "name": "Glastrier",
+      "set": "ME: Ascended Heroes",
+      "number": "054/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675866.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675867",
+      "groupId": "24541",
+      "name": "Pikachu",
+      "set": "ME: Ascended Heroes",
+      "number": "055/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675867.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675868",
+      "groupId": "24541",
+      "name": "Raichu",
+      "set": "ME: Ascended Heroes",
+      "number": "056/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675868.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675869",
+      "groupId": "24541",
+      "name": "Pikachu ex - 057/217",
+      "set": "ME: Ascended Heroes",
+      "number": "057/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675869.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675870",
+      "groupId": "24541",
+      "name": "Voltorb ex",
+      "set": "ME: Ascended Heroes",
+      "number": "058/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675870.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675871",
+      "groupId": "24541",
+      "name": "Tynamo",
+      "set": "ME: Ascended Heroes",
+      "number": "059/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675871.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675872",
+      "groupId": "24541",
+      "name": "Eelektrik",
+      "set": "ME: Ascended Heroes",
+      "number": "060/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675872.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675873",
+      "groupId": "24541",
+      "name": "Mega Eelektross ex - 061/217",
+      "set": "ME: Ascended Heroes",
+      "number": "061/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675873.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675874",
+      "groupId": "24541",
+      "name": "Stunfisk",
+      "set": "ME: Ascended Heroes",
+      "number": "062/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675874.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675875",
+      "groupId": "24541",
+      "name": "Helioptile",
+      "set": "ME: Ascended Heroes",
+      "number": "063/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675875.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675876",
+      "groupId": "24541",
+      "name": "Heliolisk - 064/217",
+      "set": "ME: Ascended Heroes",
+      "number": "064/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675876.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675877",
+      "groupId": "24541",
+      "name": "Charjabug",
+      "set": "ME: Ascended Heroes",
+      "number": "065/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675877.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675878",
+      "groupId": "24541",
+      "name": "Vikavolt - 066/217",
+      "set": "ME: Ascended Heroes",
+      "number": "066/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675878.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675879",
+      "groupId": "24541",
+      "name": "Tapu Koko",
+      "set": "ME: Ascended Heroes",
+      "number": "067/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675879.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675880",
+      "groupId": "24541",
+      "name": "Hop's Pincurchin ex",
+      "set": "ME: Ascended Heroes",
+      "number": "068/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675880.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675881",
+      "groupId": "24541",
+      "name": "Iono's Tadbulb",
+      "set": "ME: Ascended Heroes",
+      "number": "069/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675881.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675882",
+      "groupId": "24541",
+      "name": "Iono's Bellibolt ex - 070/217",
+      "set": "ME: Ascended Heroes",
+      "number": "070/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675882.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675883",
+      "groupId": "24541",
+      "name": "Iono's Wattrel - 071/217",
+      "set": "ME: Ascended Heroes",
+      "number": "071/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675883.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675884",
+      "groupId": "24541",
+      "name": "Iono's Kilowattrel",
+      "set": "ME: Ascended Heroes",
+      "number": "072/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675884.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675885",
+      "groupId": "24541",
+      "name": "Miraidon ex",
+      "set": "ME: Ascended Heroes",
+      "number": "073/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675885.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675886",
+      "groupId": "24541",
+      "name": "Clefairy",
+      "set": "ME: Ascended Heroes",
+      "number": "074/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675886.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675887",
+      "groupId": "24541",
+      "name": "Clefable",
+      "set": "ME: Ascended Heroes",
+      "number": "075/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675887.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675888",
+      "groupId": "24541",
+      "name": "Lillie's Clefairy ex - 076/217",
+      "set": "ME: Ascended Heroes",
+      "number": "076/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675888.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675889",
+      "groupId": "24541",
+      "name": "Team Rocket's Exeggcute",
+      "set": "ME: Ascended Heroes",
+      "number": "077/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675889.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675890",
+      "groupId": "24541",
+      "name": "Team Rocket's Exeggutor",
+      "set": "ME: Ascended Heroes",
+      "number": "078/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675890.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675891",
+      "groupId": "24541",
+      "name": "Team Rocket's Mewtwo ex - 079/217",
+      "set": "ME: Ascended Heroes",
+      "number": "079/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675891.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.96,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675892",
+      "groupId": "24541",
+      "name": "Togepi",
+      "set": "ME: Ascended Heroes",
+      "number": "080/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675892.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675893",
+      "groupId": "24541",
+      "name": "Togetic",
+      "set": "ME: Ascended Heroes",
+      "number": "081/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675893.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675894",
+      "groupId": "24541",
+      "name": "Togekiss - 082/217",
+      "set": "ME: Ascended Heroes",
+      "number": "082/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675894.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675895",
+      "groupId": "24541",
+      "name": "Marill - 083/217",
+      "set": "ME: Ascended Heroes",
+      "number": "083/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675895.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675896",
+      "groupId": "24541",
+      "name": "Azumarill ex",
+      "set": "ME: Ascended Heroes",
+      "number": "084/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675896.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675897",
+      "groupId": "24541",
+      "name": "Misdreavus - 085/217",
+      "set": "ME: Ascended Heroes",
+      "number": "085/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675897.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675898",
+      "groupId": "24541",
+      "name": "Mismagius",
+      "set": "ME: Ascended Heroes",
+      "number": "086/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675898.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675899",
+      "groupId": "24541",
+      "name": "Ralts",
+      "set": "ME: Ascended Heroes",
+      "number": "087/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675899.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675900",
+      "groupId": "24541",
+      "name": "Kirlia",
+      "set": "ME: Ascended Heroes",
+      "number": "088/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675900.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675901",
+      "groupId": "24541",
+      "name": "Mega Gardevoir ex",
+      "set": "ME: Ascended Heroes",
+      "number": "089/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675901.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675902",
+      "groupId": "24541",
+      "name": "Shuppet",
+      "set": "ME: Ascended Heroes",
+      "number": "090/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675902.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675903",
+      "groupId": "24541",
+      "name": "Banette - 091/217",
+      "set": "ME: Ascended Heroes",
+      "number": "091/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675903.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675904",
+      "groupId": "24541",
+      "name": "Rotom",
+      "set": "ME: Ascended Heroes",
+      "number": "092/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675904.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675905",
+      "groupId": "24541",
+      "name": "Swirlix",
+      "set": "ME: Ascended Heroes",
+      "number": "093/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675905.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675906",
+      "groupId": "24541",
+      "name": "Slurpuff - 094/217",
+      "set": "ME: Ascended Heroes",
+      "number": "094/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675906.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675907",
+      "groupId": "24541",
+      "name": "Hop's Phantump",
+      "set": "ME: Ascended Heroes",
+      "number": "095/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675907.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675908",
+      "groupId": "24541",
+      "name": "Hop's Trevenant - 096/217",
+      "set": "ME: Ascended Heroes",
+      "number": "096/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675908.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675909",
+      "groupId": "24541",
+      "name": "Team Rocket's Mimikyu - 097/217",
+      "set": "ME: Ascended Heroes",
+      "number": "097/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675909.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675910",
+      "groupId": "24541",
+      "name": "Spectrier",
+      "set": "ME: Ascended Heroes",
+      "number": "098/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675910.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675911",
+      "groupId": "24541",
+      "name": "Munkidori",
+      "set": "ME: Ascended Heroes",
+      "number": "099/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675911.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675912",
+      "groupId": "24541",
+      "name": "Team Rocket's Diglett",
+      "set": "ME: Ascended Heroes",
+      "number": "100/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675912.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675913",
+      "groupId": "24541",
+      "name": "Team Rocket's Dugtrio - 101/217",
+      "set": "ME: Ascended Heroes",
+      "number": "101/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675913.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675914",
+      "groupId": "24541",
+      "name": "Hitmontop - 102/217",
+      "set": "ME: Ascended Heroes",
+      "number": "102/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675914.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675915",
+      "groupId": "24541",
+      "name": "Meditite",
+      "set": "ME: Ascended Heroes",
+      "number": "103/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675915.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675916",
+      "groupId": "24541",
+      "name": "Medicham - 104/217",
+      "set": "ME: Ascended Heroes",
+      "number": "104/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675916.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675917",
+      "groupId": "24541",
+      "name": "Lunatone",
+      "set": "ME: Ascended Heroes",
+      "number": "105/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675917.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675918",
+      "groupId": "24541",
+      "name": "Solrock",
+      "set": "ME: Ascended Heroes",
+      "number": "106/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675918.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675919",
+      "groupId": "24541",
+      "name": "Regirock ex",
+      "set": "ME: Ascended Heroes",
+      "number": "107/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675919.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675920",
+      "groupId": "24541",
+      "name": "Groudon",
+      "set": "ME: Ascended Heroes",
+      "number": "108/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675920.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675921",
+      "groupId": "24541",
+      "name": "Cynthia's Gible",
+      "set": "ME: Ascended Heroes",
+      "number": "109/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675921.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675922",
+      "groupId": "24541",
+      "name": "Cynthia's Gabite",
+      "set": "ME: Ascended Heroes",
+      "number": "110/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675922.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675923",
+      "groupId": "24541",
+      "name": "Cynthia's Garchomp ex",
+      "set": "ME: Ascended Heroes",
+      "number": "111/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675923.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675924",
+      "groupId": "24541",
+      "name": "Riolu",
+      "set": "ME: Ascended Heroes",
+      "number": "112/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675924.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675925",
+      "groupId": "24541",
+      "name": "Mega Lucario ex",
+      "set": "ME: Ascended Heroes",
+      "number": "113/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675925.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.75,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675926",
+      "groupId": "24541",
+      "name": "Stunfisk ex - 114/217",
+      "set": "ME: Ascended Heroes",
+      "number": "114/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675926.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675927",
+      "groupId": "24541",
+      "name": "Pancham",
+      "set": "ME: Ascended Heroes",
+      "number": "115/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675927.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675928",
+      "groupId": "24541",
+      "name": "Mega Hawlucha ex - 116/217",
+      "set": "ME: Ascended Heroes",
+      "number": "116/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675928.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675929",
+      "groupId": "24541",
+      "name": "Carbink - 117/217",
+      "set": "ME: Ascended Heroes",
+      "number": "117/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675929.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675930",
+      "groupId": "24541",
+      "name": "Rolycoly",
+      "set": "ME: Ascended Heroes",
+      "number": "118/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675930.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675931",
+      "groupId": "24541",
+      "name": "Carkol",
+      "set": "ME: Ascended Heroes",
+      "number": "119/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675931.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675932",
+      "groupId": "24541",
+      "name": "Coalossal",
+      "set": "ME: Ascended Heroes",
+      "number": "120/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675932.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675933",
+      "groupId": "24541",
+      "name": "Koraidon ex",
+      "set": "ME: Ascended Heroes",
+      "number": "121/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675933.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.69,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675934",
+      "groupId": "24541",
+      "name": "Okidogi",
+      "set": "ME: Ascended Heroes",
+      "number": "122/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675934.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675935",
+      "groupId": "24541",
+      "name": "Gastly",
+      "set": "ME: Ascended Heroes",
+      "number": "123/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675935.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675936",
+      "groupId": "24541",
+      "name": "Haunter",
+      "set": "ME: Ascended Heroes",
+      "number": "124/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675936.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675937",
+      "groupId": "24541",
+      "name": "Mega Gengar ex - 125/217",
+      "set": "ME: Ascended Heroes",
+      "number": "125/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675937.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675938",
+      "groupId": "24541",
+      "name": "Team Rocket's Murkrow",
+      "set": "ME: Ascended Heroes",
+      "number": "126/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675938.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675939",
+      "groupId": "24541",
+      "name": "Team Rocket's Honchkrow",
+      "set": "ME: Ascended Heroes",
+      "number": "127/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675939.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675940",
+      "groupId": "24541",
+      "name": "Poochyena",
+      "set": "ME: Ascended Heroes",
+      "number": "128/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675940.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675941",
+      "groupId": "24541",
+      "name": "Mightyena - 129/217",
+      "set": "ME: Ascended Heroes",
+      "number": "129/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675941.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675942",
+      "groupId": "24541",
+      "name": "Galarian Zigzagoon",
+      "set": "ME: Ascended Heroes",
+      "number": "130/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675942.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675943",
+      "groupId": "24541",
+      "name": "Galarian Linoone",
+      "set": "ME: Ascended Heroes",
+      "number": "131/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675943.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675944",
+      "groupId": "24541",
+      "name": "Galarian Obstagoon - 132/217",
+      "set": "ME: Ascended Heroes",
+      "number": "132/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675944.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675945",
+      "groupId": "24541",
+      "name": "Cynthia's Spiritomb - 133/217",
+      "set": "ME: Ascended Heroes",
+      "number": "133/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675945.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675946",
+      "groupId": "24541",
+      "name": "Scraggy",
+      "set": "ME: Ascended Heroes",
+      "number": "134/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675946.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675947",
+      "groupId": "24541",
+      "name": "Mega Scrafty ex - 135/217",
+      "set": "ME: Ascended Heroes",
+      "number": "135/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675947.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675948",
+      "groupId": "24541",
+      "name": "N's Zorua",
+      "set": "ME: Ascended Heroes",
+      "number": "136/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675948.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675949",
+      "groupId": "24541",
+      "name": "N's Zoroark ex - 137/217",
+      "set": "ME: Ascended Heroes",
+      "number": "137/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675949.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.73,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675950",
+      "groupId": "24541",
+      "name": "Vullaby",
+      "set": "ME: Ascended Heroes",
+      "number": "138/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675950.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675951",
+      "groupId": "24541",
+      "name": "Mandibuzz ex",
+      "set": "ME: Ascended Heroes",
+      "number": "139/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675951.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.54,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675952",
+      "groupId": "24541",
+      "name": "Pangoro",
+      "set": "ME: Ascended Heroes",
+      "number": "140/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675952.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675953",
+      "groupId": "24541",
+      "name": "Hoopa",
+      "set": "ME: Ascended Heroes",
+      "number": "141/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675953.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675954",
+      "groupId": "24541",
+      "name": "Fezandipiti ex - 142/217",
+      "set": "ME: Ascended Heroes",
+      "number": "142/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675954.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675955",
+      "groupId": "24541",
+      "name": "Pecharunt",
+      "set": "ME: Ascended Heroes",
+      "number": "143/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675955.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675956",
+      "groupId": "24541",
+      "name": "Mawile - 144/217",
+      "set": "ME: Ascended Heroes",
+      "number": "144/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675956.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675957",
+      "groupId": "24541",
+      "name": "Registeel ex",
+      "set": "ME: Ascended Heroes",
+      "number": "145/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675957.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675958",
+      "groupId": "24541",
+      "name": "Pawniard",
+      "set": "ME: Ascended Heroes",
+      "number": "146/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675958.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675959",
+      "groupId": "24541",
+      "name": "Bisharp",
+      "set": "ME: Ascended Heroes",
+      "number": "147/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675959.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675960",
+      "groupId": "24541",
+      "name": "Kingambit",
+      "set": "ME: Ascended Heroes",
+      "number": "148/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675960.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675961",
+      "groupId": "24541",
+      "name": "Togedemaru ex",
+      "set": "ME: Ascended Heroes",
+      "number": "149/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675961.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675962",
+      "groupId": "24541",
+      "name": "Dratini",
+      "set": "ME: Ascended Heroes",
+      "number": "150/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675962.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675963",
+      "groupId": "24541",
+      "name": "Dragonair",
+      "set": "ME: Ascended Heroes",
+      "number": "151/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675963.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675964",
+      "groupId": "24541",
+      "name": "Mega Dragonite ex - 152/217",
+      "set": "ME: Ascended Heroes",
+      "number": "152/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675964.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 4.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675965",
+      "groupId": "24541",
+      "name": "Rayquaza",
+      "set": "ME: Ascended Heroes",
+      "number": "153/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675965.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675966",
+      "groupId": "24541",
+      "name": "N's Reshiram",
+      "set": "ME: Ascended Heroes",
+      "number": "154/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675966.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675967",
+      "groupId": "24541",
+      "name": "N's Zekrom",
+      "set": "ME: Ascended Heroes",
+      "number": "155/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675967.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675968",
+      "groupId": "24541",
+      "name": "Noibat",
+      "set": "ME: Ascended Heroes",
+      "number": "156/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675968.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675969",
+      "groupId": "24541",
+      "name": "Noivern",
+      "set": "ME: Ascended Heroes",
+      "number": "157/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675969.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675970",
+      "groupId": "24541",
+      "name": "Dreepy - 158/217",
+      "set": "ME: Ascended Heroes",
+      "number": "158/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675970.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675971",
+      "groupId": "24541",
+      "name": "Drakloak - 159/217",
+      "set": "ME: Ascended Heroes",
+      "number": "159/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675971.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675972",
+      "groupId": "24541",
+      "name": "Dragapult ex",
+      "set": "ME: Ascended Heroes",
+      "number": "160/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675972.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.0,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675973",
+      "groupId": "24541",
+      "name": "Team Rocket's Meowth",
+      "set": "ME: Ascended Heroes",
+      "number": "161/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675973.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675974",
+      "groupId": "24541",
+      "name": "Team Rocket's Kangaskhan ex",
+      "set": "ME: Ascended Heroes",
+      "number": "162/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675974.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.75,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675975",
+      "groupId": "24541",
+      "name": "Larry's Dunsparce",
+      "set": "ME: Ascended Heroes",
+      "number": "163/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675975.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675976",
+      "groupId": "24541",
+      "name": "Larry's Dudunsparce ex",
+      "set": "ME: Ascended Heroes",
+      "number": "164/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675976.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.57,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675977",
+      "groupId": "24541",
+      "name": "Skitty",
+      "set": "ME: Ascended Heroes",
+      "number": "165/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675977.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675978",
+      "groupId": "24541",
+      "name": "Delcatty",
+      "set": "ME: Ascended Heroes",
+      "number": "166/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675978.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675979",
+      "groupId": "24541",
+      "name": "Zangoose ex",
+      "set": "ME: Ascended Heroes",
+      "number": "167/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675979.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675980",
+      "groupId": "24541",
+      "name": "Larry's Starly",
+      "set": "ME: Ascended Heroes",
+      "number": "168/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675980.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675981",
+      "groupId": "24541",
+      "name": "Larry's Staravia",
+      "set": "ME: Ascended Heroes",
+      "number": "169/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675981.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675982",
+      "groupId": "24541",
+      "name": "Larry's Staraptor - 170/217",
+      "set": "ME: Ascended Heroes",
+      "number": "170/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675982.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675983",
+      "groupId": "24541",
+      "name": "Fan Rotom - 171/217",
+      "set": "ME: Ascended Heroes",
+      "number": "171/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675983.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675984",
+      "groupId": "24541",
+      "name": "Mega Audino ex - 172/217",
+      "set": "ME: Ascended Heroes",
+      "number": "172/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675984.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675985",
+      "groupId": "24541",
+      "name": "Larry's Rufflet",
+      "set": "ME: Ascended Heroes",
+      "number": "173/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675985.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675986",
+      "groupId": "24541",
+      "name": "Larry's Braviary",
+      "set": "ME: Ascended Heroes",
+      "number": "174/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675986.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675987",
+      "groupId": "24541",
+      "name": "Larry's Komala",
+      "set": "ME: Ascended Heroes",
+      "number": "175/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675987.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675988",
+      "groupId": "24541",
+      "name": "Drampa",
+      "set": "ME: Ascended Heroes",
+      "number": "176/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675988.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675989",
+      "groupId": "24541",
+      "name": "Hop's Cramorant",
+      "set": "ME: Ascended Heroes",
+      "number": "177/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675989.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675990",
+      "groupId": "24541",
+      "name": "Terapagos",
+      "set": "ME: Ascended Heroes",
+      "number": "178/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675990.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675991",
+      "groupId": "24541",
+      "name": "Terapagos ex",
+      "set": "ME: Ascended Heroes",
+      "number": "179/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/675991.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675992",
+      "groupId": "24541",
+      "name": "Acerola's Mischief",
+      "set": "ME: Ascended Heroes",
+      "number": "180/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675992.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675993",
+      "groupId": "24541",
+      "name": "Air Balloon",
+      "set": "ME: Ascended Heroes",
+      "number": "181/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675993.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675994",
+      "groupId": "24541",
+      "name": "Anthea & Concordia - 182/217",
+      "set": "ME: Ascended Heroes",
+      "number": "182/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675994.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675995",
+      "groupId": "24541",
+      "name": "Boss's Orders [Corbeau] - 183/217",
+      "set": "ME: Ascended Heroes",
+      "number": "183/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675995.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675996",
+      "groupId": "24541",
+      "name": "Buddy-Buddy Poffin",
+      "set": "ME: Ascended Heroes",
+      "number": "184/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675996.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675997",
+      "groupId": "24541",
+      "name": "Canari - 185/217",
+      "set": "ME: Ascended Heroes",
+      "number": "185/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675997.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675998",
+      "groupId": "24541",
+      "name": "Counter Gain - 186/217",
+      "set": "ME: Ascended Heroes",
+      "number": "186/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675998.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "675999",
+      "groupId": "24541",
+      "name": "Fighting Gong",
+      "set": "ME: Ascended Heroes",
+      "number": "187/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/675999.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676000",
+      "groupId": "24541",
+      "name": "Forest of Vitality",
+      "set": "ME: Ascended Heroes",
+      "number": "188/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676000.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676001",
+      "groupId": "24541",
+      "name": "Glass Trumpet - 189/217",
+      "set": "ME: Ascended Heroes",
+      "number": "189/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676001.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676002",
+      "groupId": "24541",
+      "name": "Iris's Fighting Spirit - 190/217",
+      "set": "ME: Ascended Heroes",
+      "number": "190/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676002.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676003",
+      "groupId": "24541",
+      "name": "Light Ball",
+      "set": "ME: Ascended Heroes",
+      "number": "191/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676003.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676004",
+      "groupId": "24541",
+      "name": "Lillie's Determination",
+      "set": "ME: Ascended Heroes",
+      "number": "192/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676004.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676005",
+      "groupId": "24541",
+      "name": "Mega Signal",
+      "set": "ME: Ascended Heroes",
+      "number": "193/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676005.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676006",
+      "groupId": "24541",
+      "name": "Mystery Garden",
+      "set": "ME: Ascended Heroes",
+      "number": "194/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676006.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676007",
+      "groupId": "24541",
+      "name": "N's PP Up - 195/217",
+      "set": "ME: Ascended Heroes",
+      "number": "195/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676007.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676008",
+      "groupId": "24541",
+      "name": "Night Stretcher",
+      "set": "ME: Ascended Heroes",
+      "number": "196/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676008.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676009",
+      "groupId": "24541",
+      "name": "Nighttime Mine",
+      "set": "ME: Ascended Heroes",
+      "number": "197/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676009.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676010",
+      "groupId": "24541",
+      "name": "Poke Pad",
+      "set": "ME: Ascended Heroes",
+      "number": "198/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676010.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676011",
+      "groupId": "24541",
+      "name": "Premium Power Pro",
+      "set": "ME: Ascended Heroes",
+      "number": "199/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676011.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676012",
+      "groupId": "24541",
+      "name": "Surfer - 200/217",
+      "set": "ME: Ascended Heroes",
+      "number": "200/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676012.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676013",
+      "groupId": "24541",
+      "name": "Team Rocket's Archer",
+      "set": "ME: Ascended Heroes",
+      "number": "201/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676013.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676014",
+      "groupId": "24541",
+      "name": "Team Rocket's Ariana",
+      "set": "ME: Ascended Heroes",
+      "number": "202/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676014.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676015",
+      "groupId": "24541",
+      "name": "Team Rocket's Factory",
+      "set": "ME: Ascended Heroes",
+      "number": "203/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676015.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676016",
+      "groupId": "24541",
+      "name": "Team Rocket's Giovanni",
+      "set": "ME: Ascended Heroes",
+      "number": "204/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676016.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676017",
+      "groupId": "24541",
+      "name": "Team Rocket's Great Ball",
+      "set": "ME: Ascended Heroes",
+      "number": "205/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676017.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676018",
+      "groupId": "24541",
+      "name": "Team Rocket's Hypnotizer",
+      "set": "ME: Ascended Heroes",
+      "number": "206/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676018.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676019",
+      "groupId": "24541",
+      "name": "Team Rocket's Petrel",
+      "set": "ME: Ascended Heroes",
+      "number": "207/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676019.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676020",
+      "groupId": "24541",
+      "name": "Team Rocket's Proton",
+      "set": "ME: Ascended Heroes",
+      "number": "208/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676020.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676021",
+      "groupId": "24541",
+      "name": "Team Rocket's Transceiver - 209/217",
+      "set": "ME: Ascended Heroes",
+      "number": "209/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676021.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676022",
+      "groupId": "24541",
+      "name": "Team Rocket's Watchtower",
+      "set": "ME: Ascended Heroes",
+      "number": "210/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676022.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676023",
+      "groupId": "24541",
+      "name": "Thick Scale",
+      "set": "ME: Ascended Heroes",
+      "number": "211/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676023.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676024",
+      "groupId": "24541",
+      "name": "Tool Scrapper",
+      "set": "ME: Ascended Heroes",
+      "number": "212/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676024.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676025",
+      "groupId": "24541",
+      "name": "Ultra Ball - 213/217",
+      "set": "ME: Ascended Heroes",
+      "number": "213/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676025.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676026",
+      "groupId": "24541",
+      "name": "Urbain",
+      "set": "ME: Ascended Heroes",
+      "number": "214/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676026.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676027",
+      "groupId": "24541",
+      "name": "Waitress",
+      "set": "ME: Ascended Heroes",
+      "number": "215/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676027.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676028",
+      "groupId": "24541",
+      "name": "Prism Energy",
+      "set": "ME: Ascended Heroes",
+      "number": "216/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676028.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676029",
+      "groupId": "24541",
+      "name": "Team Rocket's Energy",
+      "set": "ME: Ascended Heroes",
+      "number": "217/217",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/ascended-heroes/676029.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676030",
+      "groupId": "24541",
+      "name": "Erika's Tangela - 218/217",
+      "set": "ME: Ascended Heroes",
+      "number": "218/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676030.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 10.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676031",
+      "groupId": "24541",
+      "name": "Beautifly - 219/217",
+      "set": "ME: Ascended Heroes",
+      "number": "219/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676031.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676032",
+      "groupId": "24541",
+      "name": "Dustox - 220/217",
+      "set": "ME: Ascended Heroes",
+      "number": "220/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676032.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.38,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676033",
+      "groupId": "24541",
+      "name": "Budew - 221/217",
+      "set": "ME: Ascended Heroes",
+      "number": "221/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676033.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 5.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676034",
+      "groupId": "24541",
+      "name": "Ethan's Magcargo - 222/217",
+      "set": "ME: Ascended Heroes",
+      "number": "222/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676034.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.83,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676035",
+      "groupId": "24541",
+      "name": "Numel - 223/217",
+      "set": "ME: Ascended Heroes",
+      "number": "223/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676035.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676036",
+      "groupId": "24541",
+      "name": "Salazzle - 224/217",
+      "set": "ME: Ascended Heroes",
+      "number": "224/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676036.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676037",
+      "groupId": "24541",
+      "name": "Scorbunny - 225/217",
+      "set": "ME: Ascended Heroes",
+      "number": "225/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676037.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 5.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676038",
+      "groupId": "24541",
+      "name": "Psyduck - 226/217",
+      "set": "ME: Ascended Heroes",
+      "number": "226/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/676038.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 42.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676039",
+      "groupId": "24541",
+      "name": "Snorunt - 227/217",
+      "set": "ME: Ascended Heroes",
+      "number": "227/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676039.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676040",
+      "groupId": "24541",
+      "name": "Weavile - 228/217",
+      "set": "ME: Ascended Heroes",
+      "number": "228/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676040.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.38,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676041",
+      "groupId": "24541",
+      "name": "Heliolisk - 229/217",
+      "set": "ME: Ascended Heroes",
+      "number": "229/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676041.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676042",
+      "groupId": "24541",
+      "name": "Vikavolt - 230/217",
+      "set": "ME: Ascended Heroes",
+      "number": "230/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676042.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676043",
+      "groupId": "24541",
+      "name": "Iono's Wattrel - 231/217",
+      "set": "ME: Ascended Heroes",
+      "number": "231/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676043.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 5.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676044",
+      "groupId": "24541",
+      "name": "Marill - 232/217",
+      "set": "ME: Ascended Heroes",
+      "number": "232/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676044.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 8.45,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676045",
+      "groupId": "24541",
+      "name": "Misdreavus - 233/217",
+      "set": "ME: Ascended Heroes",
+      "number": "233/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676045.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.53,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676046",
+      "groupId": "24541",
+      "name": "Banette - 234/217",
+      "set": "ME: Ascended Heroes",
+      "number": "234/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676046.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 5.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676047",
+      "groupId": "24541",
+      "name": "Togekiss - 235/217",
+      "set": "ME: Ascended Heroes",
+      "number": "235/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676047.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676048",
+      "groupId": "24541",
+      "name": "Slurpuff - 236/217",
+      "set": "ME: Ascended Heroes",
+      "number": "236/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676048.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 6.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676049",
+      "groupId": "24541",
+      "name": "Hop's Trevenant - 237/217",
+      "set": "ME: Ascended Heroes",
+      "number": "237/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676049.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.73,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676050",
+      "groupId": "24541",
+      "name": "Team Rocket's Mimikyu - 238/217",
+      "set": "ME: Ascended Heroes",
+      "number": "238/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676050.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 14.45,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676051",
+      "groupId": "24541",
+      "name": "Team Rocket's Dugtrio - 239/217",
+      "set": "ME: Ascended Heroes",
+      "number": "239/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676051.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 4.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676052",
+      "groupId": "24541",
+      "name": "Hitmontop - 240/217",
+      "set": "ME: Ascended Heroes",
+      "number": "240/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676052.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 4.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676053",
+      "groupId": "24541",
+      "name": "Medicham - 241/217",
+      "set": "ME: Ascended Heroes",
+      "number": "241/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676053.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.81,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676054",
+      "groupId": "24541",
+      "name": "Carbink - 242/217",
+      "set": "ME: Ascended Heroes",
+      "number": "242/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676054.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676055",
+      "groupId": "24541",
+      "name": "Mightyena - 243/217",
+      "set": "ME: Ascended Heroes",
+      "number": "243/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676055.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 4.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676056",
+      "groupId": "24541",
+      "name": "Cynthia's Spiritomb - 244/217",
+      "set": "ME: Ascended Heroes",
+      "number": "244/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676056.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 5.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676057",
+      "groupId": "24541",
+      "name": "Galarian Obstagoon - 245/217",
+      "set": "ME: Ascended Heroes",
+      "number": "245/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676057.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676058",
+      "groupId": "24541",
+      "name": "Mawile - 246/217",
+      "set": "ME: Ascended Heroes",
+      "number": "246/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676058.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676059",
+      "groupId": "24541",
+      "name": "Dreepy - 247/217",
+      "set": "ME: Ascended Heroes",
+      "number": "247/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676059.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 4.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676060",
+      "groupId": "24541",
+      "name": "Drakloak - 248/217",
+      "set": "ME: Ascended Heroes",
+      "number": "248/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676060.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.48,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676061",
+      "groupId": "24541",
+      "name": "Larry's Staraptor - 249/217",
+      "set": "ME: Ascended Heroes",
+      "number": "249/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676061.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676062",
+      "groupId": "24541",
+      "name": "Fan Rotom - 250/217",
+      "set": "ME: Ascended Heroes",
+      "number": "250/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676062.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676063",
+      "groupId": "24541",
+      "name": "Sprigatito ex",
+      "set": "ME: Ascended Heroes",
+      "number": "251/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676063.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.6,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676064",
+      "groupId": "24541",
+      "name": "Stunfisk ex - 252/217",
+      "set": "ME: Ascended Heroes",
+      "number": "252/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676064.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676065",
+      "groupId": "24541",
+      "name": "Mega Audino ex - 253/217",
+      "set": "ME: Ascended Heroes",
+      "number": "253/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676065.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676066",
+      "groupId": "24541",
+      "name": "Anthea & Concordia - 254/217",
+      "set": "ME: Ascended Heroes",
+      "number": "254/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676066.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676067",
+      "groupId": "24541",
+      "name": "Black Belt's Training",
+      "set": "ME: Ascended Heroes",
+      "number": "255/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676067.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676068",
+      "groupId": "24541",
+      "name": "Boss's Orders [Corbeau] - 256/217",
+      "set": "ME: Ascended Heroes",
+      "number": "256/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676068.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 5.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676069",
+      "groupId": "24541",
+      "name": "Canari - 257/217",
+      "set": "ME: Ascended Heroes",
+      "number": "257/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676069.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676070",
+      "groupId": "24541",
+      "name": "Cheren",
+      "set": "ME: Ascended Heroes",
+      "number": "258/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676070.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676071",
+      "groupId": "24541",
+      "name": "Counter Gain - 259/217",
+      "set": "ME: Ascended Heroes",
+      "number": "259/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676071.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676072",
+      "groupId": "24541",
+      "name": "Glass Trumpet - 260/217",
+      "set": "ME: Ascended Heroes",
+      "number": "260/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676072.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.58,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676073",
+      "groupId": "24541",
+      "name": "Jamming Tower",
+      "set": "ME: Ascended Heroes",
+      "number": "261/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676073.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676074",
+      "groupId": "24541",
+      "name": "N's PP Up - 262/217",
+      "set": "ME: Ascended Heroes",
+      "number": "262/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676074.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 1.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676075",
+      "groupId": "24541",
+      "name": "Team Rocket's Transceiver - 263/217",
+      "set": "ME: Ascended Heroes",
+      "number": "263/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676075.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 0.89,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676076",
+      "groupId": "24541",
+      "name": "Ultra Ball - 264/217",
+      "set": "ME: Ascended Heroes",
+      "number": "264/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676076.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 5.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676077",
+      "groupId": "24541",
+      "name": "Mega Froslass ex - 265/217",
+      "set": "ME: Ascended Heroes",
+      "number": "265/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676077.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 5.53,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676078",
+      "groupId": "24541",
+      "name": "Mega Eelektross ex - 266/217",
+      "set": "ME: Ascended Heroes",
+      "number": "266/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676078.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676079",
+      "groupId": "24541",
+      "name": "Mega Diancie ex - 267/217",
+      "set": "ME: Ascended Heroes",
+      "number": "267/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676079.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 4.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676080",
+      "groupId": "24541",
+      "name": "Mega Hawlucha ex - 268/217",
+      "set": "ME: Ascended Heroes",
+      "number": "268/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676080.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 3.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676081",
+      "groupId": "24541",
+      "name": "Mega Gengar ex - 269/217",
+      "set": "ME: Ascended Heroes",
+      "number": "269/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/676081.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 28.56,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676082",
+      "groupId": "24541",
+      "name": "Mega Scrafty ex - 270/217",
+      "set": "ME: Ascended Heroes",
+      "number": "270/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676082.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 2.48,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676083",
+      "groupId": "24541",
+      "name": "Mega Dragonite ex - 271/217",
+      "set": "ME: Ascended Heroes",
+      "number": "271/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676083.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 21.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676084",
+      "groupId": "24541",
+      "name": "Mega Meganium ex - 272/217",
+      "set": "ME: Ascended Heroes",
+      "number": "272/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676084.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 42.81,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676085",
+      "groupId": "24541",
+      "name": "Mega Emboar ex - 273/217",
+      "set": "ME: Ascended Heroes",
+      "number": "273/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676085.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 25.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676086",
+      "groupId": "24541",
+      "name": "Mega Feraligatr ex - 274/217",
+      "set": "ME: Ascended Heroes",
+      "number": "274/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676086.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 61.95,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676087",
+      "groupId": "24541",
+      "name": "Mega Froslass ex - 275/217",
+      "set": "ME: Ascended Heroes",
+      "number": "275/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676087.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 40.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676088",
+      "groupId": "24541",
+      "name": "Pikachu ex - 276/217",
+      "set": "ME: Ascended Heroes",
+      "number": "276/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/676088.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 535.81,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676089",
+      "groupId": "24541",
+      "name": "Pikachu ex - 277/217",
+      "set": "ME: Ascended Heroes",
+      "number": "277/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/676089.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 193.92,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676090",
+      "groupId": "24541",
+      "name": "Mega Eelektross ex - 278/217",
+      "set": "ME: Ascended Heroes",
+      "number": "278/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676090.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 16.44,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676091",
+      "groupId": "24541",
+      "name": "Iono's Bellibolt ex - 279/217",
+      "set": "ME: Ascended Heroes",
+      "number": "279/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676091.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 32.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676092",
+      "groupId": "24541",
+      "name": "Lillie's Clefairy ex - 280/217",
+      "set": "ME: Ascended Heroes",
+      "number": "280/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/676092.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 90.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676093",
+      "groupId": "24541",
+      "name": "Team Rocket's Mewtwo ex - 281/217",
+      "set": "ME: Ascended Heroes",
+      "number": "281/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/676093.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 178.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676094",
+      "groupId": "24541",
+      "name": "Mega Diancie ex - 282/217",
+      "set": "ME: Ascended Heroes",
+      "number": "282/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676094.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 28.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676095",
+      "groupId": "24541",
+      "name": "Mega Hawlucha ex - 283/217",
+      "set": "ME: Ascended Heroes",
+      "number": "283/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676095.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 35.6,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676096",
+      "groupId": "24541",
+      "name": "Mega Gengar ex - 284/217",
+      "set": "ME: Ascended Heroes",
+      "number": "284/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/676096.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 548.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676097",
+      "groupId": "24541",
+      "name": "Mega Scrafty ex - 285/217",
+      "set": "ME: Ascended Heroes",
+      "number": "285/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676097.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 35.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676098",
+      "groupId": "24541",
+      "name": "N's Zoroark ex - 286/217",
+      "set": "ME: Ascended Heroes",
+      "number": "286/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676098.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 93.0,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676099",
+      "groupId": "24541",
+      "name": "Marnie's Grimmsnarl ex",
+      "set": "ME: Ascended Heroes",
+      "number": "287/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676099.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 31.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676100",
+      "groupId": "24541",
+      "name": "Fezandipiti ex - 288/217",
+      "set": "ME: Ascended Heroes",
+      "number": "288/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676100.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 38.87,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676101",
+      "groupId": "24541",
+      "name": "Steven's Metagross ex",
+      "set": "ME: Ascended Heroes",
+      "number": "289/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676101.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 58.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676102",
+      "groupId": "24541",
+      "name": "Mega Dragonite ex - 290/217",
+      "set": "ME: Ascended Heroes",
+      "number": "290/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/676102.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 360.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676103",
+      "groupId": "24541",
+      "name": "Canari - 291/217",
+      "set": "ME: Ascended Heroes",
+      "number": "291/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676103.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 17.52,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676104",
+      "groupId": "24541",
+      "name": "Iris's Fighting Spirit - 292/217",
+      "set": "ME: Ascended Heroes",
+      "number": "292/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676104.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 17.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676105",
+      "groupId": "24541",
+      "name": "Surfer - 293/217",
+      "set": "ME: Ascended Heroes",
+      "number": "293/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/ascended-heroes/676105.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 15.03,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676106",
+      "groupId": "24541",
+      "name": "Mega Charizard Y ex - 294/217",
+      "set": "ME: Ascended Heroes",
+      "number": "294/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/676106.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 203.87,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    },
+    {
+      "productId": "676107",
+      "groupId": "24541",
+      "name": "Mega Dragonite ex - 295/217",
+      "set": "ME: Ascended Heroes",
+      "number": "295/217",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/676107.jpg",
+      "points": [
+        {
+          "day": "2026-12-05",
+          "usd": 121.45,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24541/prices",
+          "sourceSha256": "c32cc0c6aa9864e08c0465a5628894d9a91919926f23df26b463f4120ff4893e"
+        }
+      ]
+    }
+  ]
+}

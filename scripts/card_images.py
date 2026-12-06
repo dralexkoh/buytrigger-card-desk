@@ -32,6 +32,9 @@ INDEX_FOLDER = {
     'fusion-strike': 'fusion-strike',
     'surging-sparks': 'surging-sparks',
     'destined-rivals': 'destined-rivals',
+    'ascended-heroes': 'ascended-heroes',
+    'pitch-black': 'pitch-black',
+    'mega-evolution': 'mega-evolution',
     'thirtieth-anniversary': 'thirtieth',
 }
 SET_JPG = re.compile(r'^assets/[a-z0-9-]+/\d+\.jpg$')

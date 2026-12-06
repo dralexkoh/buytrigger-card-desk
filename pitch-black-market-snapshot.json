@@ -1,0 +1,1227 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "pitch-black",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-pitch-black-704758-normal",
+      "name": "Tropius",
+      "set": "ME05: Pitch Black",
+      "number": "001/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704758.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704759-normal",
+      "name": "Grubbin",
+      "set": "ME05: Pitch Black",
+      "number": "002/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704759.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704760-normal",
+      "name": "Fomantis - 003/084",
+      "set": "ME05: Pitch Black",
+      "number": "003/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704760.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704761-holofoil",
+      "name": "Lurantis ex - 004/084",
+      "set": "ME05: Pitch Black",
+      "number": "004/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704761.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-pitch-black-704762-normal",
+      "name": "Poltchageist",
+      "set": "ME05: Pitch Black",
+      "number": "005/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704762.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704763-normal",
+      "name": "Sinistcha",
+      "set": "ME05: Pitch Black",
+      "number": "006/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704763.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704764-normal",
+      "name": "Heatran",
+      "set": "ME05: Pitch Black",
+      "number": "007/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704764.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704765-holofoil",
+      "name": "Mega Delphox ex",
+      "set": "ME05: Pitch Black",
+      "number": "008/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704765.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-pitch-black-704766-normal",
+      "name": "Sizzlipede",
+      "set": "ME05: Pitch Black",
+      "number": "009/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704766.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704767-normal",
+      "name": "Centiskorch",
+      "set": "ME05: Pitch Black",
+      "number": "010/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704767.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704768-normal",
+      "name": "Charcadet",
+      "set": "ME05: Pitch Black",
+      "number": "011/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704768.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704769-holofoil",
+      "name": "Armarouge - 012/084",
+      "set": "ME05: Pitch Black",
+      "number": "012/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704769.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-pitch-black-704770-normal",
+      "name": "Goldeen - 013/084",
+      "set": "ME05: Pitch Black",
+      "number": "013/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704770.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704771-normal",
+      "name": "Seaking",
+      "set": "ME05: Pitch Black",
+      "number": "014/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704771.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704772-normal",
+      "name": "Wailmer",
+      "set": "ME05: Pitch Black",
+      "number": "015/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704772.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704773-holofoil",
+      "name": "Wailord ex - 016/084",
+      "set": "ME05: Pitch Black",
+      "number": "016/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704773.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-pitch-black-704774-normal",
+      "name": "Relicanth",
+      "set": "ME05: Pitch Black",
+      "number": "017/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704774.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704775-normal",
+      "name": "Popplio",
+      "set": "ME05: Pitch Black",
+      "number": "018/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704775.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704776-normal",
+      "name": "Brionne",
+      "set": "ME05: Pitch Black",
+      "number": "019/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704776.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704777-holofoil",
+      "name": "Primarina - 020/084",
+      "set": "ME05: Pitch Black",
+      "number": "020/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704777.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-pitch-black-704778-normal",
+      "name": "Finizen",
+      "set": "ME05: Pitch Black",
+      "number": "021/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704778.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704779-normal",
+      "name": "Palafin",
+      "set": "ME05: Pitch Black",
+      "number": "022/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704779.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704780-normal",
+      "name": "Electrike",
+      "set": "ME05: Pitch Black",
+      "number": "023/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704780.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704781-normal",
+      "name": "Manectric - 024/084",
+      "set": "ME05: Pitch Black",
+      "number": "024/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704781.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704782-normal",
+      "name": "Charjabug",
+      "set": "ME05: Pitch Black",
+      "number": "025/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704782.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704783-normal",
+      "name": "Vikavolt",
+      "set": "ME05: Pitch Black",
+      "number": "026/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704783.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704784-holofoil",
+      "name": "Mega Zeraora ex - 027/084",
+      "set": "ME05: Pitch Black",
+      "number": "027/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704784.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-pitch-black-704785-holofoil",
+      "name": "Miraidon",
+      "set": "ME05: Pitch Black",
+      "number": "028/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704785.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-pitch-black-704786-normal",
+      "name": "Slowpoke",
+      "set": "ME05: Pitch Black",
+      "number": "029/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704786.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704787-normal",
+      "name": "Slowbro - 030/084",
+      "set": "ME05: Pitch Black",
+      "number": "030/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704787.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704788-holofoil",
+      "name": "Mega Slowbro ex",
+      "set": "ME05: Pitch Black",
+      "number": "031/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704788.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-pitch-black-704789-normal",
+      "name": "Jynx",
+      "set": "ME05: Pitch Black",
+      "number": "032/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704789.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704790-normal",
+      "name": "Shuppet",
+      "set": "ME05: Pitch Black",
+      "number": "033/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704790.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704791-normal",
+      "name": "Banette",
+      "set": "ME05: Pitch Black",
+      "number": "034/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704791.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704792-holofoil",
+      "name": "Spiritomb",
+      "set": "ME05: Pitch Black",
+      "number": "035/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704792.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-pitch-black-704793-normal",
+      "name": "Litwick",
+      "set": "ME05: Pitch Black",
+      "number": "036/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704793.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704794-normal",
+      "name": "Lampent",
+      "set": "ME05: Pitch Black",
+      "number": "037/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704794.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704795-holofoil",
+      "name": "Mega Chandelure ex - 038/084",
+      "set": "ME05: Pitch Black",
+      "number": "038/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704795.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-pitch-black-704796-normal",
+      "name": "Dhelmise - 039/084",
+      "set": "ME05: Pitch Black",
+      "number": "039/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704796.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704797-normal",
+      "name": "Marshadow",
+      "set": "ME05: Pitch Black",
+      "number": "040/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704797.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704798-normal",
+      "name": "Annihilape",
+      "set": "ME05: Pitch Black",
+      "number": "041/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704798.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704799-normal",
+      "name": "Mankey",
+      "set": "ME05: Pitch Black",
+      "number": "042/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704799.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704800-normal",
+      "name": "Primeape",
+      "set": "ME05: Pitch Black",
+      "number": "043/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704800.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704801-normal",
+      "name": "Cranidos",
+      "set": "ME05: Pitch Black",
+      "number": "044/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704801.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704802-holofoil",
+      "name": "Rampardos ex - 045/084",
+      "set": "ME05: Pitch Black",
+      "number": "045/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704802.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-pitch-black-704803-normal",
+      "name": "Drilbur",
+      "set": "ME05: Pitch Black",
+      "number": "046/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704803.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704804-holofoil",
+      "name": "Koraidon",
+      "set": "ME05: Pitch Black",
+      "number": "047/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704804.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-pitch-black-704805-holofoil",
+      "name": "Mega Darkrai ex - 048/084",
+      "set": "ME05: Pitch Black",
+      "number": "048/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704805.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-pitch-black-704806-normal",
+      "name": "Vullaby",
+      "set": "ME05: Pitch Black",
+      "number": "049/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704806.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704807-normal",
+      "name": "Mandibuzz",
+      "set": "ME05: Pitch Black",
+      "number": "050/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704807.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704808-normal",
+      "name": "Inkay",
+      "set": "ME05: Pitch Black",
+      "number": "051/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704808.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704809-normal",
+      "name": "Malamar",
+      "set": "ME05: Pitch Black",
+      "number": "052/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704809.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704810-normal",
+      "name": "Nickit",
+      "set": "ME05: Pitch Black",
+      "number": "053/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704810.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704811-normal",
+      "name": "Thievul - 054/084",
+      "set": "ME05: Pitch Black",
+      "number": "054/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704811.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704812-holofoil",
+      "name": "Morpeko ex - 055/084",
+      "set": "ME05: Pitch Black",
+      "number": "055/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704812.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-pitch-black-704813-holofoil",
+      "name": "Zarude",
+      "set": "ME05: Pitch Black",
+      "number": "056/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704813.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-pitch-black-704814-normal",
+      "name": "Maschiff",
+      "set": "ME05: Pitch Black",
+      "number": "057/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704814.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704815-normal",
+      "name": "Mabosstiff",
+      "set": "ME05: Pitch Black",
+      "number": "058/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704815.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704816-holofoil",
+      "name": "Chi-Yu",
+      "set": "ME05: Pitch Black",
+      "number": "059/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704816.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-pitch-black-704817-normal",
+      "name": "Skarmory",
+      "set": "ME05: Pitch Black",
+      "number": "060/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704817.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704818-normal",
+      "name": "Shieldon",
+      "set": "ME05: Pitch Black",
+      "number": "061/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704818.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704819-holofoil",
+      "name": "Bastiodon - 062/084",
+      "set": "ME05: Pitch Black",
+      "number": "062/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704819.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-pitch-black-704820-normal",
+      "name": "Bronzor",
+      "set": "ME05: Pitch Black",
+      "number": "063/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704820.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704821-normal",
+      "name": "Bronzong",
+      "set": "ME05: Pitch Black",
+      "number": "064/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704821.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704822-holofoil",
+      "name": "Mega Excadrill ex - 065/084",
+      "set": "ME05: Pitch Black",
+      "number": "065/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704822.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-pitch-black-704823-normal",
+      "name": "Pikipek",
+      "set": "ME05: Pitch Black",
+      "number": "066/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704823.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704824-normal",
+      "name": "Trumbeak",
+      "set": "ME05: Pitch Black",
+      "number": "067/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704824.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704825-normal",
+      "name": "Toucannon - 068/084",
+      "set": "ME05: Pitch Black",
+      "number": "068/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704825.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704826-normal",
+      "name": "Type: Null",
+      "set": "ME05: Pitch Black",
+      "number": "069/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704826.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704827-holofoil",
+      "name": "Silvally - 070/084",
+      "set": "ME05: Pitch Black",
+      "number": "070/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704827.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-pitch-black-704828-normal",
+      "name": "Bombirdier",
+      "set": "ME05: Pitch Black",
+      "number": "071/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704828.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704829-normal",
+      "name": "Antique Armor Fossil",
+      "set": "ME05: Pitch Black",
+      "number": "072/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704829.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704830-normal",
+      "name": "Antique Skull Fossil",
+      "set": "ME05: Pitch Black",
+      "number": "073/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704830.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-pitch-black-704831-normal",
+      "name": "Backtrack Badge",
+      "set": "ME05: Pitch Black",
+      "number": "074/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704831.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704832-normal",
+      "name": "Dark Bell - 075/084",
+      "set": "ME05: Pitch Black",
+      "number": "075/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704832.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704833-normal",
+      "name": "Fossil Quarry",
+      "set": "ME05: Pitch Black",
+      "number": "076/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704833.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704834-normal",
+      "name": "Gladion's Final Battle - 077/084",
+      "set": "ME05: Pitch Black",
+      "number": "077/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704834.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704835-normal",
+      "name": "Gwynn - 078/084",
+      "set": "ME05: Pitch Black",
+      "number": "078/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704835.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704836-normal",
+      "name": "Jett",
+      "set": "ME05: Pitch Black",
+      "number": "079/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704836.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704837-normal",
+      "name": "Misty's Vitality - 080/084",
+      "set": "ME05: Pitch Black",
+      "number": "080/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704837.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704838-normal",
+      "name": "Rust Syndicate Grunt - 081/084",
+      "set": "ME05: Pitch Black",
+      "number": "081/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704838.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704839-normal",
+      "name": "Tremendous Bomb - 082/084",
+      "set": "ME05: Pitch Black",
+      "number": "082/084",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/pitch-black/704839.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-pitch-black-704840-holofoil",
+      "name": "Shadowy Darkness Energy",
+      "set": "ME05: Pitch Black",
+      "number": "083/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704840.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-pitch-black-704841-holofoil",
+      "name": "Voltaic Lightning Energy",
+      "set": "ME05: Pitch Black",
+      "number": "084/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704841.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-pitch-black-704842-holofoil",
+      "name": "Fomantis - 085/084",
+      "set": "ME05: Pitch Black",
+      "number": "085/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704842.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704843-holofoil",
+      "name": "Armarouge - 086/084",
+      "set": "ME05: Pitch Black",
+      "number": "086/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704843.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704844-holofoil",
+      "name": "Goldeen - 087/084",
+      "set": "ME05: Pitch Black",
+      "number": "087/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704844.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704845-holofoil",
+      "name": "Primarina - 088/084",
+      "set": "ME05: Pitch Black",
+      "number": "088/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704845.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704846-holofoil",
+      "name": "Manectric - 089/084",
+      "set": "ME05: Pitch Black",
+      "number": "089/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704846.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704847-holofoil",
+      "name": "Slowbro - 090/084",
+      "set": "ME05: Pitch Black",
+      "number": "090/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704847.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704848-holofoil",
+      "name": "Dhelmise - 091/084",
+      "set": "ME05: Pitch Black",
+      "number": "091/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704848.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704849-holofoil",
+      "name": "Thievul - 092/084",
+      "set": "ME05: Pitch Black",
+      "number": "092/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704849.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704850-holofoil",
+      "name": "Bastiodon - 093/084",
+      "set": "ME05: Pitch Black",
+      "number": "093/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704850.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704851-holofoil",
+      "name": "Toucannon - 094/084",
+      "set": "ME05: Pitch Black",
+      "number": "094/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704851.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704852-holofoil",
+      "name": "Silvally - 095/084",
+      "set": "ME05: Pitch Black",
+      "number": "095/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704852.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704853-holofoil",
+      "name": "Lurantis ex - 096/084",
+      "set": "ME05: Pitch Black",
+      "number": "096/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704853.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704854-holofoil",
+      "name": "Wailord ex - 097/084",
+      "set": "ME05: Pitch Black",
+      "number": "097/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704854.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704855-holofoil",
+      "name": "Mega Zeraora ex - 098/084",
+      "set": "ME05: Pitch Black",
+      "number": "098/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704855.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704856-holofoil",
+      "name": "Mega Chandelure ex - 099/084",
+      "set": "ME05: Pitch Black",
+      "number": "099/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704856.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704857-holofoil",
+      "name": "Rampardos ex - 100/084",
+      "set": "ME05: Pitch Black",
+      "number": "100/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704857.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704858-holofoil",
+      "name": "Mega Darkrai ex - 101/084",
+      "set": "ME05: Pitch Black",
+      "number": "101/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704858.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704859-holofoil",
+      "name": "Morpeko ex - 102/084",
+      "set": "ME05: Pitch Black",
+      "number": "102/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704859.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704860-holofoil",
+      "name": "Mega Excadrill ex - 103/084",
+      "set": "ME05: Pitch Black",
+      "number": "103/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704860.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704861-holofoil",
+      "name": "Brave Bangle",
+      "set": "ME05: Pitch Black",
+      "number": "104/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704861.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704862-holofoil",
+      "name": "Crushing Hammer",
+      "set": "ME05: Pitch Black",
+      "number": "105/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704862.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704863-holofoil",
+      "name": "Dark Bell - 106/084",
+      "set": "ME05: Pitch Black",
+      "number": "106/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704863.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704864-holofoil",
+      "name": "Energy Switch",
+      "set": "ME05: Pitch Black",
+      "number": "107/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704864.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704865-holofoil",
+      "name": "Gladion's Final Battle - 108/084",
+      "set": "ME05: Pitch Black",
+      "number": "108/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704865.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704866-holofoil",
+      "name": "Gwynn - 109/084",
+      "set": "ME05: Pitch Black",
+      "number": "109/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704866.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704867-holofoil",
+      "name": "Iron Defender",
+      "set": "ME05: Pitch Black",
+      "number": "110/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704867.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704868-holofoil",
+      "name": "Misty's Vitality - 111/084",
+      "set": "ME05: Pitch Black",
+      "number": "111/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704868.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704869-holofoil",
+      "name": "Rust Syndicate Grunt - 112/084",
+      "set": "ME05: Pitch Black",
+      "number": "112/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704869.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704870-holofoil",
+      "name": "Tremendous Bomb - 113/084",
+      "set": "ME05: Pitch Black",
+      "number": "113/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704870.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-pitch-black-704871-holofoil",
+      "name": "Mega Zeraora ex - 114/084",
+      "set": "ME05: Pitch Black",
+      "number": "114/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704871.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704872-holofoil",
+      "name": "Mega Chandelure ex - 115/084",
+      "set": "ME05: Pitch Black",
+      "number": "115/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704872.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704873-holofoil",
+      "name": "Mega Darkrai ex - 116/084",
+      "set": "ME05: Pitch Black",
+      "number": "116/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704873.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704874-holofoil",
+      "name": "Morpeko ex - 117/084",
+      "set": "ME05: Pitch Black",
+      "number": "117/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704874.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704875-holofoil",
+      "name": "Gladion's Final Battle - 118/084",
+      "set": "ME05: Pitch Black",
+      "number": "118/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704875.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704876-holofoil",
+      "name": "Gwynn - 119/084",
+      "set": "ME05: Pitch Black",
+      "number": "119/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704876.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-pitch-black-704877-holofoil",
+      "name": "Mega Darkrai ex - 120/084",
+      "set": "ME05: Pitch Black",
+      "number": "120/084",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/pitch-black/704877.jpg",
+      "rarity": "Mega Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-05",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-05",
+      "url": "https://tcgcsv.com/tcgplayer/3/24688/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2026-07-17",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-05. The index start date is 17 July 2026. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "e350236e69ed4ef9cc131268c923da224dab5e967c0fc7f75908519d36319e99"
+}

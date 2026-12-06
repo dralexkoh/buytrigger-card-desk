@@ -34,7 +34,32 @@ class SnapshotTests(unittest.TestCase):
         mews = [card for card in self.cards if str(card['image']).startswith('assets/thirtieth/')]
         self.assertEqual(sorted(card['product_id'] for card in mews), ['717607', '717608', '717609'])
         self.assertTrue(all((ROOT / card['image']).is_file() for card in mews))
-        self.assertEqual(sum(1 for card in self.cards if card['image']), 9)
+        images = sorted(card['image'] for card in self.cards if card['image'])
+        self.assertEqual(len(images), 19)
+        self.assertEqual(
+            images,
+            [
+                'assets/tcg-modern/253265.jpg',
+                'assets/tcg-modern/253266.jpg',
+                'assets/tcg-modern/534919.jpg',
+                'assets/tcg-modern/590027.jpg',
+                'assets/tcg-modern/633031.jpg',
+                'assets/tcg-modern/676038.jpg',
+                'assets/tcg-modern/676081.jpg',
+                'assets/tcg-modern/676088.jpg',
+                'assets/tcg-modern/676089.jpg',
+                'assets/tcg-modern/676092.jpg',
+                'assets/tcg-modern/676093.jpg',
+                'assets/tcg-modern/676096.jpg',
+                'assets/tcg-modern/676102.jpg',
+                'assets/tcg-modern/676106.jpg',
+                'assets/tcg-modern/676107.jpg',
+                'assets/tcg-modern/728061.jpg',
+                'assets/thirtieth/717607.jpg',
+                'assets/thirtieth/717608.jpg',
+                'assets/thirtieth/717609.jpg',
+            ],
+        )
 
     def test_default_order_is_market_guide_high_to_low(self):
         ordered = [card['price'] for card in self.cards]
@@ -111,6 +136,7 @@ class PageTests(unittest.TestCase):
 
     def test_rows_use_repo_images_and_plain_tcgplayer_links(self):
         images = self.page.select('#price-table .price-card img')
+        self.assertEqual(len(images), 19)
         self.assertEqual(
             sorted(img['src'] for img in images),
             [
@@ -119,6 +145,16 @@ class PageTests(unittest.TestCase):
                 'assets/tcg-modern/534919.jpg',
                 'assets/tcg-modern/590027.jpg',
                 'assets/tcg-modern/633031.jpg',
+                'assets/tcg-modern/676038.jpg',
+                'assets/tcg-modern/676081.jpg',
+                'assets/tcg-modern/676088.jpg',
+                'assets/tcg-modern/676089.jpg',
+                'assets/tcg-modern/676092.jpg',
+                'assets/tcg-modern/676093.jpg',
+                'assets/tcg-modern/676096.jpg',
+                'assets/tcg-modern/676102.jpg',
+                'assets/tcg-modern/676106.jpg',
+                'assets/tcg-modern/676107.jpg',
                 'assets/tcg-modern/728061.jpg',
                 'assets/thirtieth/717607.jpg',
                 'assets/thirtieth/717608.jpg',
