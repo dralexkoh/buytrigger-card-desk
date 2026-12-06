@@ -18,6 +18,8 @@ MISSING = {
     'Charizard V|154/172|Brilliant Stars',
     'Mewtwo VSTAR|221/172|VSTAR Universe',
     'Pikachu with Grey Felt Hat|085|Scarlet & Violet Promos',
+    # CGC vs PSA, 5 Dec 2026: Mega Darkrai watch figure has its own official picture; Pitch Black has no set tracker.
+    'Mega Darkrai ex|116/084|Pitch Black',
 }
 
 
@@ -27,7 +29,7 @@ class CardImages(unittest.TestCase):
         self.images = card_images(ROOT)
 
     def test_blocks_match_shipped_files_and_leave_three_without_a_picture(self):
-        self.assertEqual(len(self.cards), 59)
+        self.assertEqual(len(self.cards), 60)
         self.assertEqual(len(self.images), 53)
         keys = {f"{card['name']}|{card['number']}|{card['set']}" for card in self.cards}
         self.assertEqual(set(self.images) | MISSING, keys)
