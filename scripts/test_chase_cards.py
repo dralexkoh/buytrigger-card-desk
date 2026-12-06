@@ -25,6 +25,9 @@ import destined_rivals_prices
 import ascended_heroes_prices
 import pitch_black_prices
 import mega_evolution_prices
+import chaos_rising_prices
+import phantasmal_flames_prices
+import perfect_order_prices
 from chase_cards import render_chase_cards, validate_chase_cards
 from editorial_visuals import validate_editorial_visuals
 
@@ -41,6 +44,9 @@ KEEPER = {
     'ascended-heroes': ['676096', '676088', '676102', '676106', '676089', '676093', '676107', '676098', '676092', '676086'],
     'pitch-black': ['704873', '704877', '704874', '704871', '704872', '704876', '704875', '704868', '704858', '704866'],
     'mega-evolution': ['654527', '654518', '654517', '654526', '654516', '654521', '654520', '654523', '654519', '654522'],
+    'chaos-rising': ['693517', '693518', '693465', '693510', '693513', '693451', '693542', '693516', '693564', '693489'],
+    'phantasmal-flames': ['662184', '662185', '662183', '662193', '662150', '662195', '662215', '662190', '662222', '662182'],
+    'perfect-order': ['684339', '684342', '684338', '684385', '684392', '684362', '684395', '684415', '684341', '684333'],
 }
 MODULES = {
     'delta-reign': delta_reign_prices,
@@ -54,6 +60,9 @@ MODULES = {
     'ascended-heroes': ascended_heroes_prices,
     'pitch-black': pitch_black_prices,
     'mega-evolution': mega_evolution_prices,
+    'chaos-rising': chaos_rising_prices,
+    'phantasmal-flames': phantasmal_flames_prices,
+    'perfect-order': perfect_order_prices,
 }
 
 

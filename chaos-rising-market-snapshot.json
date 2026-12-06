@@ -1,0 +1,1247 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "chaos-rising",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-chaos-rising-693561-normal",
+      "name": "Weedle",
+      "set": "ME04: Chaos Rising",
+      "number": "001/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693561.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693502-normal",
+      "name": "Kakuna",
+      "set": "ME04: Chaos Rising",
+      "number": "002/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693502.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693453-holofoil",
+      "name": "Beedrill ex - 003/086",
+      "set": "ME04: Chaos Rising",
+      "number": "003/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693453.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-chaos-rising-693459-normal",
+      "name": "Carnivine",
+      "set": "ME04: Chaos Rising",
+      "number": "004/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693459.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693461-normal",
+      "name": "Chespin - 005/086",
+      "set": "ME04: Chaos Rising",
+      "number": "005/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693461.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693537-normal",
+      "name": "Quilladin",
+      "set": "ME04: Chaos Rising",
+      "number": "006/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693537.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693460-holofoil",
+      "name": "Chesnaught",
+      "set": "ME04: Chaos Rising",
+      "number": "007/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693460.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693558-normal",
+      "name": "Vulpix",
+      "set": "ME04: Chaos Rising",
+      "number": "008/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693558.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693526-normal",
+      "name": "Ninetales",
+      "set": "ME04: Chaos Rising",
+      "number": "009/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693526.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693500-holofoil",
+      "name": "Ho-Oh",
+      "set": "ME04: Chaos Rising",
+      "number": "010/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693500.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693484-normal",
+      "name": "Fennekin",
+      "set": "ME04: Chaos Rising",
+      "number": "011/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693484.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693457-normal",
+      "name": "Braixen",
+      "set": "ME04: Chaos Rising",
+      "number": "012/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693457.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693473-holofoil",
+      "name": "Delphox",
+      "set": "ME04: Chaos Rising",
+      "number": "013/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693473.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693505-normal",
+      "name": "Litleo",
+      "set": "ME04: Chaos Rising",
+      "number": "014/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693505.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693519-holofoil",
+      "name": "Mega Pyroar ex - 015/086",
+      "set": "ME04: Chaos Rising",
+      "number": "015/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693519.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-chaos-rising-693539-normal",
+      "name": "Remoraid",
+      "set": "ME04: Chaos Rising",
+      "number": "016/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693539.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693528-normal",
+      "name": "Octillery",
+      "set": "ME04: Chaos Rising",
+      "number": "017/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693528.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693472-normal",
+      "name": "Delibird",
+      "set": "ME04: Chaos Rising",
+      "number": "018/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693472.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693503-holofoil",
+      "name": "Keldeo",
+      "set": "ME04: Chaos Rising",
+      "number": "019/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693503.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693488-normal",
+      "name": "Froakie - 020/086",
+      "set": "ME04: Chaos Rising",
+      "number": "020/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693488.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693490-normal",
+      "name": "Frogadier - 021/086",
+      "set": "ME04: Chaos Rising",
+      "number": "021/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693490.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693515-holofoil",
+      "name": "Mega Greninja ex - 022/086",
+      "set": "ME04: Chaos Rising",
+      "number": "022/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693515.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-chaos-rising-693456-normal",
+      "name": "Bergmite",
+      "set": "ME04: Chaos Rising",
+      "number": "023/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693456.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693448-normal",
+      "name": "Avalugg",
+      "set": "ME04: Chaos Rising",
+      "number": "024/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693448.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693562-normal",
+      "name": "Wimpod",
+      "set": "ME04: Chaos Rising",
+      "number": "025/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693562.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693494-normal",
+      "name": "Golisopod",
+      "set": "ME04: Chaos Rising",
+      "number": "026/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693494.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693507-normal",
+      "name": "Mareep",
+      "set": "ME04: Chaos Rising",
+      "number": "027/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693507.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693487-normal",
+      "name": "Flaaffy",
+      "set": "ME04: Chaos Rising",
+      "number": "028/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693487.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693445-holofoil",
+      "name": "Ampharos - 029/086",
+      "set": "ME04: Chaos Rising",
+      "number": "029/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693445.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693481-normal",
+      "name": "Emolga",
+      "set": "ME04: Chaos Rising",
+      "number": "030/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693481.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693474-normal",
+      "name": "Deoxys - 031/086",
+      "set": "ME04: Chaos Rising",
+      "number": "031/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693474.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693475-normal",
+      "name": "Deoxys - 032/086",
+      "set": "ME04: Chaos Rising",
+      "number": "032/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693475.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693476-normal",
+      "name": "Deoxys - 033/086",
+      "set": "ME04: Chaos Rising",
+      "number": "033/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693476.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693477-normal",
+      "name": "Deoxys - 034/086",
+      "set": "ME04: Chaos Rising",
+      "number": "034/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693477.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693511-holofoil",
+      "name": "Mega Floette ex - 035/086",
+      "set": "ME04: Chaos Rising",
+      "number": "035/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693511.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-chaos-rising-693483-normal",
+      "name": "Espurr",
+      "set": "ME04: Chaos Rising",
+      "number": "036/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693483.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693521-normal",
+      "name": "Meowstic",
+      "set": "ME04: Chaos Rising",
+      "number": "037/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693521.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693531-normal",
+      "name": "Phantump",
+      "set": "ME04: Chaos Rising",
+      "number": "038/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693531.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693556-holofoil",
+      "name": "Trevenant",
+      "set": "ME04: Chaos Rising",
+      "number": "039/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693556.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693536-normal",
+      "name": "Pumpkaboo",
+      "set": "ME04: Chaos Rising",
+      "number": "040/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693536.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693497-holofoil",
+      "name": "Gourgeist ex - 041/086",
+      "set": "ME04: Chaos Rising",
+      "number": "041/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693497.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-chaos-rising-693563-holofoil",
+      "name": "Xerneas - 042/086",
+      "set": "ME04: Chaos Rising",
+      "number": "042/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693563.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693550-normal",
+      "name": "Sudowoodo",
+      "set": "ME04: Chaos Rising",
+      "number": "043/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693550.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693530-normal",
+      "name": "Phanpy",
+      "set": "ME04: Chaos Rising",
+      "number": "044/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693530.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693478-normal",
+      "name": "Donphan",
+      "set": "ME04: Chaos Rising",
+      "number": "045/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693478.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693452-normal",
+      "name": "Baltoy",
+      "set": "ME04: Chaos Rising",
+      "number": "046/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693452.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693466-normal",
+      "name": "Claydol - 047/086",
+      "set": "ME04: Chaos Rising",
+      "number": "047/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693466.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693514-holofoil",
+      "name": "Mega Gallade ex",
+      "set": "ME04: Chaos Rising",
+      "number": "048/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693514.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-chaos-rising-693565-normal",
+      "name": "Zubat",
+      "set": "ME04: Chaos Rising",
+      "number": "049/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693565.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693493-normal",
+      "name": "Golbat",
+      "set": "ME04: Chaos Rising",
+      "number": "050/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693493.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693470-holofoil",
+      "name": "Crobat - 051/086",
+      "set": "ME04: Chaos Rising",
+      "number": "051/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693470.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693538-normal",
+      "name": "Qwilfish",
+      "set": "ME04: Chaos Rising",
+      "number": "052/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693538.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693549-normal",
+      "name": "Stunky",
+      "set": "ME04: Chaos Rising",
+      "number": "053/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693549.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693544-normal",
+      "name": "Skuntank",
+      "set": "ME04: Chaos Rising",
+      "number": "054/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693544.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693504-holofoil",
+      "name": "Krookodile ex",
+      "set": "ME04: Chaos Rising",
+      "number": "055/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693504.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-chaos-rising-693557-normal",
+      "name": "Trubbish",
+      "set": "ME04: Chaos Rising",
+      "number": "056/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693557.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693492-normal",
+      "name": "Garbodor",
+      "set": "ME04: Chaos Rising",
+      "number": "057/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693492.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693543-normal",
+      "name": "Skrelp",
+      "set": "ME04: Chaos Rising",
+      "number": "058/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693543.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693455-normal",
+      "name": "Beldum",
+      "set": "ME04: Chaos Rising",
+      "number": "059/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693455.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693523-normal",
+      "name": "Metang - 060/086",
+      "set": "ME04: Chaos Rising",
+      "number": "060/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693523.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693522-normal",
+      "name": "Metagross",
+      "set": "ME04: Chaos Rising",
+      "number": "061/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693522.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693485-normal",
+      "name": "Ferroseed",
+      "set": "ME04: Chaos Rising",
+      "number": "062/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693485.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693486-normal",
+      "name": "Ferrothorn",
+      "set": "ME04: Chaos Rising",
+      "number": "063/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693486.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693468-holofoil",
+      "name": "Cobalion ex - 064/086",
+      "set": "ME04: Chaos Rising",
+      "number": "064/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693468.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-chaos-rising-693508-holofoil",
+      "name": "Mega Dragalge ex - 065/086",
+      "set": "ME04: Chaos Rising",
+      "number": "065/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693508.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-chaos-rising-693496-normal",
+      "name": "Goomy",
+      "set": "ME04: Chaos Rising",
+      "number": "066/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693496.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693545-normal",
+      "name": "Sliggoo - 067/086",
+      "set": "ME04: Chaos Rising",
+      "number": "067/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693545.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693495-holofoil",
+      "name": "Goodra",
+      "set": "ME04: Chaos Rising",
+      "number": "068/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693495.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693552-normal",
+      "name": "Tauros - 069/086",
+      "set": "ME04: Chaos Rising",
+      "number": "069/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693552.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693529-normal",
+      "name": "Patrat",
+      "set": "ME04: Chaos Rising",
+      "number": "070/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693529.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693559-normal",
+      "name": "Watchog - 071/086",
+      "set": "ME04: Chaos Rising",
+      "number": "071/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693559.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693525-normal",
+      "name": "Minccino",
+      "set": "ME04: Chaos Rising",
+      "number": "072/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693525.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chaos-rising-693463-holofoil",
+      "name": "Cinccino ex - 073/086",
+      "set": "ME04: Chaos Rising",
+      "number": "073/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693463.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-chaos-rising-693444-normal",
+      "name": "Adversity Policy",
+      "set": "ME04: Chaos Rising",
+      "number": "074/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693444.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693447-normal",
+      "name": "Ange Floette",
+      "set": "ME04: Chaos Rising",
+      "number": "075/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693447.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693449-normal",
+      "name": "AZ's Tranquility - 076/086",
+      "set": "ME04: Chaos Rising",
+      "number": "076/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693449.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693479-normal",
+      "name": "Emma - 077/086",
+      "set": "ME04: Chaos Rising",
+      "number": "077/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693479.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693499-normal",
+      "name": "Great Haul Net",
+      "set": "ME04: Chaos Rising",
+      "number": "078/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693499.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693532-normal",
+      "name": "Philippe - 079/086",
+      "set": "ME04: Chaos Rising",
+      "number": "079/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693532.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693534-normal",
+      "name": "Prism Tower - 080/086",
+      "set": "ME04: Chaos Rising",
+      "number": "080/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693534.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693540-normal",
+      "name": "Roxie's Performance - 081/086",
+      "set": "ME04: Chaos Rising",
+      "number": "081/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693540.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693547-normal",
+      "name": "Special Red Card - 082/086",
+      "set": "ME04: Chaos Rising",
+      "number": "082/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693547.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693555-normal",
+      "name": "Transformation Tome",
+      "set": "ME04: Chaos Rising",
+      "number": "083/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chaos-rising/693555.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chaos-rising-693458-holofoil",
+      "name": "Bubbly W Energy",
+      "set": "ME04: Chaos Rising",
+      "number": "084/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693458.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693506-holofoil",
+      "name": "Magnetic Metal Energy",
+      "set": "ME04: Chaos Rising",
+      "number": "085/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693506.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693527-holofoil",
+      "name": "Nitro R Energy",
+      "set": "ME04: Chaos Rising",
+      "number": "086/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693527.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chaos-rising-693462-holofoil",
+      "name": "Chespin - 087/086",
+      "set": "ME04: Chaos Rising",
+      "number": "087/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693462.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693489-holofoil",
+      "name": "Froakie - 088/086",
+      "set": "ME04: Chaos Rising",
+      "number": "088/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693489.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693491-holofoil",
+      "name": "Frogadier - 089/086",
+      "set": "ME04: Chaos Rising",
+      "number": "089/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693491.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693446-holofoil",
+      "name": "Ampharos - 090/086",
+      "set": "ME04: Chaos Rising",
+      "number": "090/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693446.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693564-holofoil",
+      "name": "Xerneas - 091/086",
+      "set": "ME04: Chaos Rising",
+      "number": "091/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693564.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693467-holofoil",
+      "name": "Claydol - 092/086",
+      "set": "ME04: Chaos Rising",
+      "number": "092/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693467.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693471-holofoil",
+      "name": "Crobat - 093/086",
+      "set": "ME04: Chaos Rising",
+      "number": "093/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693471.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693524-holofoil",
+      "name": "Metang - 094/086",
+      "set": "ME04: Chaos Rising",
+      "number": "094/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693524.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693546-holofoil",
+      "name": "Sliggoo - 095/086",
+      "set": "ME04: Chaos Rising",
+      "number": "095/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693546.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693553-holofoil",
+      "name": "Tauros - 096/086",
+      "set": "ME04: Chaos Rising",
+      "number": "096/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693553.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693560-holofoil",
+      "name": "Watchog - 097/086",
+      "set": "ME04: Chaos Rising",
+      "number": "097/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693560.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693454-holofoil",
+      "name": "Beedrill ex - 098/086",
+      "set": "ME04: Chaos Rising",
+      "number": "098/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693454.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693520-holofoil",
+      "name": "Mega Pyroar ex - 099/086",
+      "set": "ME04: Chaos Rising",
+      "number": "099/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693520.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693516-holofoil",
+      "name": "Mega Greninja ex - 100/086",
+      "set": "ME04: Chaos Rising",
+      "number": "100/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693516.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693512-holofoil",
+      "name": "Mega Floette ex - 101/086",
+      "set": "ME04: Chaos Rising",
+      "number": "101/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693512.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693498-holofoil",
+      "name": "Gourgeist ex - 102/086",
+      "set": "ME04: Chaos Rising",
+      "number": "102/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693498.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693469-holofoil",
+      "name": "Cobalion ex - 103/086",
+      "set": "ME04: Chaos Rising",
+      "number": "103/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693469.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693509-holofoil",
+      "name": "Mega Dragalge ex - 104/086",
+      "set": "ME04: Chaos Rising",
+      "number": "104/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693509.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693464-holofoil",
+      "name": "Cinccino ex - 105/086",
+      "set": "ME04: Chaos Rising",
+      "number": "105/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693464.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693450-holofoil",
+      "name": "AZ's Tranquility - 106/086",
+      "set": "ME04: Chaos Rising",
+      "number": "106/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693450.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693480-holofoil",
+      "name": "Emma - 107/086",
+      "set": "ME04: Chaos Rising",
+      "number": "107/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693480.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693482-holofoil",
+      "name": "Energy Retrieval",
+      "set": "ME04: Chaos Rising",
+      "number": "108/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693482.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693501-holofoil",
+      "name": "Jumbo Ice Cream",
+      "set": "ME04: Chaos Rising",
+      "number": "109/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693501.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693533-holofoil",
+      "name": "Philippe - 110/086",
+      "set": "ME04: Chaos Rising",
+      "number": "110/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693533.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693535-holofoil",
+      "name": "Prism Tower - 111/086",
+      "set": "ME04: Chaos Rising",
+      "number": "111/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693535.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693541-holofoil",
+      "name": "Roxie's Performance - 112/086",
+      "set": "ME04: Chaos Rising",
+      "number": "112/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693541.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693548-holofoil",
+      "name": "Special Red Card - 113/086",
+      "set": "ME04: Chaos Rising",
+      "number": "113/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693548.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693551-holofoil",
+      "name": "Surfing Beach",
+      "set": "ME04: Chaos Rising",
+      "number": "114/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693551.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693554-holofoil",
+      "name": "Tool Scrapper",
+      "set": "ME04: Chaos Rising",
+      "number": "115/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693554.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chaos-rising-693517-holofoil",
+      "name": "Mega Greninja ex - 116/086",
+      "set": "ME04: Chaos Rising",
+      "number": "116/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693517.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693513-holofoil",
+      "name": "Mega Floette ex - 117/086",
+      "set": "ME04: Chaos Rising",
+      "number": "117/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693513.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693510-holofoil",
+      "name": "Mega Dragalge ex - 118/086",
+      "set": "ME04: Chaos Rising",
+      "number": "118/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693510.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693465-holofoil",
+      "name": "Cinccino ex - 119/086",
+      "set": "ME04: Chaos Rising",
+      "number": "119/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693465.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693451-holofoil",
+      "name": "AZ's Tranquility - 120/086",
+      "set": "ME04: Chaos Rising",
+      "number": "120/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693451.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693542-holofoil",
+      "name": "Roxie's Performance - 121/086",
+      "set": "ME04: Chaos Rising",
+      "number": "121/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693542.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-chaos-rising-693518-holofoil",
+      "name": "Mega Greninja ex - 122/086",
+      "set": "ME04: Chaos Rising",
+      "number": "122/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chaos-rising/693518.jpg",
+      "rarity": "Mega Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-05",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-05",
+      "url": "https://tcgcsv.com/tcgplayer/3/24655/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2026-05-22",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-05. The index start date is 22 May 2026. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "a689468a0f3e713ee222077c7d5f2875788a0bfd998c5dfd7beb0f1e71087312"
+}

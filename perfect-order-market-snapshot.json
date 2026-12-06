@@ -1,0 +1,1267 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "perfect-order",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-perfect-order-684397-normal",
+      "name": "Spinarak",
+      "set": "ME03: Perfect Order",
+      "number": "001/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684397.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684398-normal",
+      "name": "Ariados",
+      "set": "ME03: Perfect Order",
+      "number": "002/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684398.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684399-normal",
+      "name": "Shaymin",
+      "set": "ME03: Perfect Order",
+      "number": "003/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684399.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684400-normal",
+      "name": "Snivy",
+      "set": "ME03: Perfect Order",
+      "number": "004/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684400.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684401-normal",
+      "name": "Servine",
+      "set": "ME03: Perfect Order",
+      "number": "005/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684401.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684402-holofoil",
+      "name": "Serperior",
+      "set": "ME03: Perfect Order",
+      "number": "006/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684402.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-perfect-order-684363-normal",
+      "name": "Scatterbug",
+      "set": "ME03: Perfect Order",
+      "number": "007/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684363.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684364-normal",
+      "name": "Spewpa - 008/088",
+      "set": "ME03: Perfect Order",
+      "number": "008/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684364.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684366-normal",
+      "name": "Vivillon",
+      "set": "ME03: Perfect Order",
+      "number": "009/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684366.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684367-normal",
+      "name": "Rowlet - 010/088",
+      "set": "ME03: Perfect Order",
+      "number": "010/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684367.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684369-normal",
+      "name": "Dartrix",
+      "set": "ME03: Perfect Order",
+      "number": "011/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684369.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684370-holofoil",
+      "name": "Decidueye ex - 012/088",
+      "set": "ME03: Perfect Order",
+      "number": "012/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684370.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-perfect-order-684404-normal",
+      "name": "Fletchinder",
+      "set": "ME03: Perfect Order",
+      "number": "013/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684404.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684405-normal",
+      "name": "Talonflame - 014/088",
+      "set": "ME03: Perfect Order",
+      "number": "014/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684405.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684382-normal",
+      "name": "Salandit",
+      "set": "ME03: Perfect Order",
+      "number": "015/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684382.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684376-holofoil",
+      "name": "Salazzle ex - 016/088",
+      "set": "ME03: Perfect Order",
+      "number": "016/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684376.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-perfect-order-684407-normal",
+      "name": "Turtonator",
+      "set": "ME03: Perfect Order",
+      "number": "017/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684407.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684372-normal",
+      "name": "Seel",
+      "set": "ME03: Perfect Order",
+      "number": "018/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684372.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684373-holofoil",
+      "name": "Dewgong",
+      "set": "ME03: Perfect Order",
+      "number": "019/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684373.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-perfect-order-684374-normal",
+      "name": "Staryu",
+      "set": "ME03: Perfect Order",
+      "number": "020/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684374.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684360-holofoil",
+      "name": "Mega Starmie ex - 021/088",
+      "set": "ME03: Perfect Order",
+      "number": "021/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684360.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-perfect-order-684329-holofoil",
+      "name": "Lapras ex",
+      "set": "ME03: Perfect Order",
+      "number": "022/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684329.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-perfect-order-684355-normal",
+      "name": "Amaura",
+      "set": "ME03: Perfect Order",
+      "number": "023/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684355.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684356-holofoil",
+      "name": "Aurorus - 024/088",
+      "set": "ME03: Perfect Order",
+      "number": "024/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684356.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-perfect-order-684408-normal",
+      "name": "Volcanion",
+      "set": "ME03: Perfect Order",
+      "number": "025/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684408.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684409-normal",
+      "name": "Shinx",
+      "set": "ME03: Perfect Order",
+      "number": "026/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684409.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684410-normal",
+      "name": "Luxio",
+      "set": "ME03: Perfect Order",
+      "number": "027/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684410.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684411-holofoil",
+      "name": "Luxray",
+      "set": "ME03: Perfect Order",
+      "number": "028/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684411.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-perfect-order-684412-normal",
+      "name": "Dedenne - 029/088",
+      "set": "ME03: Perfect Order",
+      "number": "029/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684412.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684414-normal",
+      "name": "Clefairy - 030/088",
+      "set": "ME03: Perfect Order",
+      "number": "030/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684414.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684383-holofoil",
+      "name": "Mega Clefable ex - 031/088",
+      "set": "ME03: Perfect Order",
+      "number": "031/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684383.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-perfect-order-684416-normal",
+      "name": "Mawile",
+      "set": "ME03: Perfect Order",
+      "number": "032/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684416.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684417-normal",
+      "name": "Espurr - 033/088",
+      "set": "ME03: Perfect Order",
+      "number": "033/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684417.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684419-normal",
+      "name": "Meowstic",
+      "set": "ME03: Perfect Order",
+      "number": "034/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684419.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684420-normal",
+      "name": "Spritzee",
+      "set": "ME03: Perfect Order",
+      "number": "035/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684420.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684421-normal",
+      "name": "Aromatisse",
+      "set": "ME03: Perfect Order",
+      "number": "036/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684421.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684422-normal",
+      "name": "Nosepass",
+      "set": "ME03: Perfect Order",
+      "number": "037/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684422.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684423-normal",
+      "name": "Probopass - 038/088",
+      "set": "ME03: Perfect Order",
+      "number": "038/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684423.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684425-normal",
+      "name": "Hippopotas",
+      "set": "ME03: Perfect Order",
+      "number": "039/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684425.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684426-normal",
+      "name": "Hippowdon",
+      "set": "ME03: Perfect Order",
+      "number": "040/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684426.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684427-holofoil",
+      "name": "Landorus",
+      "set": "ME03: Perfect Order",
+      "number": "041/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684427.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-perfect-order-684334-normal",
+      "name": "Binacle",
+      "set": "ME03: Perfect Order",
+      "number": "042/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684334.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684335-normal",
+      "name": "Barbaracle",
+      "set": "ME03: Perfect Order",
+      "number": "043/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684335.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684358-normal",
+      "name": "Tyrunt",
+      "set": "ME03: Perfect Order",
+      "number": "044/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684358.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684359-holofoil",
+      "name": "Tyrantrum",
+      "set": "ME03: Perfect Order",
+      "number": "045/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684359.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-perfect-order-684428-normal",
+      "name": "Hawlucha",
+      "set": "ME03: Perfect Order",
+      "number": "046/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684428.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684336-holofoil",
+      "name": "Mega Zygarde ex - 047/088",
+      "set": "ME03: Perfect Order",
+      "number": "047/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684336.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-perfect-order-684429-normal",
+      "name": "Gastly",
+      "set": "ME03: Perfect Order",
+      "number": "048/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684429.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684430-normal",
+      "name": "Haunter",
+      "set": "ME03: Perfect Order",
+      "number": "049/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684430.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684431-holofoil",
+      "name": "Gengar",
+      "set": "ME03: Perfect Order",
+      "number": "050/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684431.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-perfect-order-684432-normal",
+      "name": "Skorupi",
+      "set": "ME03: Perfect Order",
+      "number": "051/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684432.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684433-normal",
+      "name": "Drapion - 052/088",
+      "set": "ME03: Perfect Order",
+      "number": "052/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684433.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684386-holofoil",
+      "name": "Yveltal ex - 053/088",
+      "set": "ME03: Perfect Order",
+      "number": "053/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684386.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-perfect-order-684435-holofoil",
+      "name": "Chien-Pao",
+      "set": "ME03: Perfect Order",
+      "number": "054/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684435.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-perfect-order-684351-holofoil",
+      "name": "Mega Skarmory ex - 055/088",
+      "set": "ME03: Perfect Order",
+      "number": "055/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684351.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-perfect-order-684378-normal",
+      "name": "Honedge",
+      "set": "ME03: Perfect Order",
+      "number": "056/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684378.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684379-normal",
+      "name": "Doublade - 057/088",
+      "set": "ME03: Perfect Order",
+      "number": "057/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684379.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684381-normal",
+      "name": "Aegislash",
+      "set": "ME03: Perfect Order",
+      "number": "058/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684381.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684436-normal",
+      "name": "Klefki",
+      "set": "ME03: Perfect Order",
+      "number": "059/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684436.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684437-normal",
+      "name": "Rattata",
+      "set": "ME03: Perfect Order",
+      "number": "060/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684437.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684438-normal",
+      "name": "Raticate - 061/088",
+      "set": "ME03: Perfect Order",
+      "number": "061/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684438.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684340-holofoil",
+      "name": "Meowth ex - 062/088",
+      "set": "ME03: Perfect Order",
+      "number": "062/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684340.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-perfect-order-684440-normal",
+      "name": "Snorlax",
+      "set": "ME03: Perfect Order",
+      "number": "063/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684440.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684441-normal",
+      "name": "Bunnelby",
+      "set": "ME03: Perfect Order",
+      "number": "064/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684441.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684442-normal",
+      "name": "Diggersby",
+      "set": "ME03: Perfect Order",
+      "number": "065/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684442.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684403-normal",
+      "name": "Fletchling",
+      "set": "ME03: Perfect Order",
+      "number": "066/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684403.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684443-normal",
+      "name": "Furfrou",
+      "set": "ME03: Perfect Order",
+      "number": "067/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684443.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684353-normal",
+      "name": "Antique Jaw Fossil",
+      "set": "ME03: Perfect Order",
+      "number": "068/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684353.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684354-normal",
+      "name": "Antique Sail Fossil",
+      "set": "ME03: Perfect Order",
+      "number": "069/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684354.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684343-normal",
+      "name": "Core Memory",
+      "set": "ME03: Perfect Order",
+      "number": "070/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684343.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684325-normal",
+      "name": "Crushing Hammer",
+      "set": "ME03: Perfect Order",
+      "number": "071/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684325.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684322-normal",
+      "name": "Energy Search",
+      "set": "ME03: Perfect Order",
+      "number": "072/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684322.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684388-normal",
+      "name": "Energy Swatter",
+      "set": "ME03: Perfect Order",
+      "number": "073/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684388.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684330-normal",
+      "name": "Hole-Digging Shovel",
+      "set": "ME03: Perfect Order",
+      "number": "074/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684330.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684393-normal",
+      "name": "Jacinthe - 075/088",
+      "set": "ME03: Perfect Order",
+      "number": "075/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684393.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684323-normal",
+      "name": "Judge",
+      "set": "ME03: Perfect Order",
+      "number": "076/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684323.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684348-normal",
+      "name": "Lumiose City - 077/088",
+      "set": "ME03: Perfect Order",
+      "number": "077/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684348.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684389-normal",
+      "name": "Lumiose Galette",
+      "set": "ME03: Perfect Order",
+      "number": "078/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684389.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684346-normal",
+      "name": "Naveen - 079/088",
+      "set": "ME03: Perfect Order",
+      "number": "079/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684346.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684321-normal",
+      "name": "Poke Ball",
+      "set": "ME03: Perfect Order",
+      "number": "080/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684321.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684332-normal",
+      "name": "Poke Pad - 081/088",
+      "set": "ME03: Perfect Order",
+      "number": "081/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684332.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684324-normal",
+      "name": "Pokemon Catcher",
+      "set": "ME03: Perfect Order",
+      "number": "082/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684324.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684320-normal",
+      "name": "Potion",
+      "set": "ME03: Perfect Order",
+      "number": "083/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684320.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-perfect-order-684390-normal",
+      "name": "Rosa's Encouragement - 084/088",
+      "set": "ME03: Perfect Order",
+      "number": "084/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684390.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684344-normal",
+      "name": "Tarragon - 085/088",
+      "set": "ME03: Perfect Order",
+      "number": "085/088",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/perfect-order/684344.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-perfect-order-684375-holofoil",
+      "name": "Growing Grass Energy",
+      "set": "ME03: Perfect Order",
+      "number": "086/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684375.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-perfect-order-684350-holofoil",
+      "name": "Rocky Fighting Energy",
+      "set": "ME03: Perfect Order",
+      "number": "087/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684350.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-perfect-order-684396-holofoil",
+      "name": "Telepathic Psychic Energy",
+      "set": "ME03: Perfect Order",
+      "number": "088/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684396.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-perfect-order-684365-holofoil",
+      "name": "Spewpa - 089/088",
+      "set": "ME03: Perfect Order",
+      "number": "089/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684365.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684368-holofoil",
+      "name": "Rowlet - 090/088",
+      "set": "ME03: Perfect Order",
+      "number": "090/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684368.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684406-holofoil",
+      "name": "Talonflame - 091/088",
+      "set": "ME03: Perfect Order",
+      "number": "091/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684406.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684357-holofoil",
+      "name": "Aurorus - 092/088",
+      "set": "ME03: Perfect Order",
+      "number": "092/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684357.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684413-holofoil",
+      "name": "Dedenne - 093/088",
+      "set": "ME03: Perfect Order",
+      "number": "093/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684413.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684415-holofoil",
+      "name": "Clefairy - 094/088",
+      "set": "ME03: Perfect Order",
+      "number": "094/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684415.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684418-holofoil",
+      "name": "Espurr - 095/088",
+      "set": "ME03: Perfect Order",
+      "number": "095/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684418.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684424-holofoil",
+      "name": "Probopass - 096/088",
+      "set": "ME03: Perfect Order",
+      "number": "096/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684424.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684434-holofoil",
+      "name": "Drapion - 097/088",
+      "set": "ME03: Perfect Order",
+      "number": "097/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684434.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684380-holofoil",
+      "name": "Doublade - 098/088",
+      "set": "ME03: Perfect Order",
+      "number": "098/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684380.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684439-holofoil",
+      "name": "Raticate - 099/088",
+      "set": "ME03: Perfect Order",
+      "number": "099/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684439.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684371-holofoil",
+      "name": "Decidueye ex - 100/088",
+      "set": "ME03: Perfect Order",
+      "number": "100/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684371.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684377-holofoil",
+      "name": "Salazzle ex - 101/088",
+      "set": "ME03: Perfect Order",
+      "number": "101/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684377.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684361-holofoil",
+      "name": "Mega Starmie ex - 102/088",
+      "set": "ME03: Perfect Order",
+      "number": "102/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684361.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684384-holofoil",
+      "name": "Mega Clefable ex - 103/088",
+      "set": "ME03: Perfect Order",
+      "number": "103/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684384.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684337-holofoil",
+      "name": "Mega Zygarde ex - 104/088",
+      "set": "ME03: Perfect Order",
+      "number": "104/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684337.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684387-holofoil",
+      "name": "Yveltal ex - 105/088",
+      "set": "ME03: Perfect Order",
+      "number": "105/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684387.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684352-holofoil",
+      "name": "Mega Skarmory ex - 106/088",
+      "set": "ME03: Perfect Order",
+      "number": "106/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684352.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684341-holofoil",
+      "name": "Meowth ex - 107/088",
+      "set": "ME03: Perfect Order",
+      "number": "107/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684341.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684327-holofoil",
+      "name": "Energy Recycler",
+      "set": "ME03: Perfect Order",
+      "number": "108/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684327.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684328-holofoil",
+      "name": "Forest of Vitality",
+      "set": "ME03: Perfect Order",
+      "number": "109/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684328.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684394-holofoil",
+      "name": "Jacinthe - 110/088",
+      "set": "ME03: Perfect Order",
+      "number": "110/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684394.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684349-holofoil",
+      "name": "Lumiose City - 111/088",
+      "set": "ME03: Perfect Order",
+      "number": "111/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684349.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684347-holofoil",
+      "name": "Naveen - 112/088",
+      "set": "ME03: Perfect Order",
+      "number": "112/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684347.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684333-holofoil",
+      "name": "Poke Pad - 113/088",
+      "set": "ME03: Perfect Order",
+      "number": "113/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684333.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684391-holofoil",
+      "name": "Rosa's Encouragement - 114/088",
+      "set": "ME03: Perfect Order",
+      "number": "114/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684391.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684326-holofoil",
+      "name": "Sacred Ash",
+      "set": "ME03: Perfect Order",
+      "number": "115/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684326.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684345-holofoil",
+      "name": "Tarragon - 116/088",
+      "set": "ME03: Perfect Order",
+      "number": "116/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684345.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684331-holofoil",
+      "name": "Wondrous Patch",
+      "set": "ME03: Perfect Order",
+      "number": "117/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684331.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-perfect-order-684362-holofoil",
+      "name": "Mega Starmie ex - 118/088",
+      "set": "ME03: Perfect Order",
+      "number": "118/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684362.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684385-holofoil",
+      "name": "Mega Clefable ex - 119/088",
+      "set": "ME03: Perfect Order",
+      "number": "119/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684385.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684338-holofoil",
+      "name": "Mega Zygarde ex - 120/088",
+      "set": "ME03: Perfect Order",
+      "number": "120/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684338.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684342-holofoil",
+      "name": "Meowth ex - 121/088",
+      "set": "ME03: Perfect Order",
+      "number": "121/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684342.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684395-holofoil",
+      "name": "Jacinthe - 122/088",
+      "set": "ME03: Perfect Order",
+      "number": "122/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684395.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684392-holofoil",
+      "name": "Rosa's Encouragement - 123/088",
+      "set": "ME03: Perfect Order",
+      "number": "123/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684392.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-perfect-order-684339-holofoil",
+      "name": "Mega Zygarde ex - 124/088",
+      "set": "ME03: Perfect Order",
+      "number": "124/088",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/perfect-order/684339.jpg",
+      "rarity": "Mega Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-05",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-05",
+      "url": "https://tcgcsv.com/tcgplayer/3/24587/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2026-03-27",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-05. The index start date is 27 March 2026. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "25e37c42ea16fc32cf9db22b129104ebee54b46009c8cb08121123715354bc2e"
+}

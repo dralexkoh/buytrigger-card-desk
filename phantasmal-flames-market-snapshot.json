@@ -1,0 +1,1327 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "phantasmal-flames",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-phantasmal-flames-662205-normal",
+      "name": "Oddish",
+      "set": "ME02: Phantasmal Flames",
+      "number": "001/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662205.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662164-normal",
+      "name": "Gloom",
+      "set": "ME02: Phantasmal Flames",
+      "number": "002/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662164.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662238-holofoil",
+      "name": "Vileplume",
+      "set": "ME02: Phantasmal Flames",
+      "number": "003/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662238.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662186-holofoil",
+      "name": "Mega Heracross ex - 004/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "004/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662186.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662178-normal",
+      "name": "Lotad",
+      "set": "ME02: Phantasmal Flames",
+      "number": "005/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662178.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662177-normal",
+      "name": "Lombre",
+      "set": "ME02: Phantasmal Flames",
+      "number": "006/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662177.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662179-normal",
+      "name": "Ludicolo - 007/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "007/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662179.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662161-holofoil",
+      "name": "Genesect",
+      "set": "ME02: Phantasmal Flames",
+      "number": "008/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662161.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662203-normal",
+      "name": "Nymble - 009/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "009/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662203.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662176-normal",
+      "name": "Lokix",
+      "set": "ME02: Phantasmal Flames",
+      "number": "010/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662176.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662143-normal",
+      "name": "Charmander",
+      "set": "ME02: Phantasmal Flames",
+      "number": "011/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662143.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662144-normal",
+      "name": "Charmeleon",
+      "set": "ME02: Phantasmal Flames",
+      "number": "012/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662144.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662182-holofoil",
+      "name": "Mega Charizard X ex - 013/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "013/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662182.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662201-holofoil",
+      "name": "Moltres",
+      "set": "ME02: Phantasmal Flames",
+      "number": "014/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662201.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662147-normal",
+      "name": "Darumaka",
+      "set": "ME02: Phantasmal Flames",
+      "number": "015/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662147.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662146-normal",
+      "name": "Darmanitan",
+      "set": "ME02: Phantasmal Flames",
+      "number": "016/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662146.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662219-holofoil",
+      "name": "Reshiram",
+      "set": "ME02: Phantasmal Flames",
+      "number": "017/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662219.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662206-holofoil",
+      "name": "Oricorio ex - 018/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "018/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662206.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662142-normal",
+      "name": "Charcadet",
+      "set": "ME02: Phantasmal Flames",
+      "number": "019/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662142.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662141-normal",
+      "name": "Ceruledge",
+      "set": "ME02: Phantasmal Flames",
+      "number": "020/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662141.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662226-normal",
+      "name": "Seel",
+      "set": "ME02: Phantasmal Flames",
+      "number": "021/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662226.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662151-normal",
+      "name": "Dewgong - 022/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "022/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662151.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662230-normal",
+      "name": "Swinub",
+      "set": "ME02: Phantasmal Flames",
+      "number": "023/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662230.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662213-normal",
+      "name": "Piloswine",
+      "set": "ME02: Phantasmal Flames",
+      "number": "024/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662213.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662181-normal",
+      "name": "Mamoswine",
+      "set": "ME02: Phantasmal Flames",
+      "number": "025/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662181.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662229-holofoil",
+      "name": "Suicune",
+      "set": "ME02: Phantasmal Flames",
+      "number": "026/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662229.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662214-normal",
+      "name": "Piplup - 027/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "027/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662214.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662216-normal",
+      "name": "Prinplup",
+      "set": "ME02: Phantasmal Flames",
+      "number": "028/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662216.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662220-holofoil",
+      "name": "Rotom ex - 029/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "029/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662220.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662242-normal",
+      "name": "Yamper - 030/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "030/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662242.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662134-normal",
+      "name": "Boltund",
+      "set": "ME02: Phantasmal Flames",
+      "number": "031/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662134.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662210-normal",
+      "name": "Pawmi",
+      "set": "ME02: Phantasmal Flames",
+      "number": "032/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662210.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662211-normal",
+      "name": "Pawmo",
+      "set": "ME02: Phantasmal Flames",
+      "number": "033/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662211.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662212-holofoil",
+      "name": "Pawmot",
+      "set": "ME02: Phantasmal Flames",
+      "number": "034/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662212.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662198-normal",
+      "name": "Misdreavus",
+      "set": "ME02: Phantasmal Flames",
+      "number": "035/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662198.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662199-holofoil",
+      "name": "Mismagius ex - 036/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "036/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662199.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662228-normal",
+      "name": "Snubbull",
+      "set": "ME02: Phantasmal Flames",
+      "number": "037/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662228.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662165-normal",
+      "name": "Granbull",
+      "set": "ME02: Phantasmal Flames",
+      "number": "038/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662165.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662145-normal",
+      "name": "Cresselia",
+      "set": "ME02: Phantasmal Flames",
+      "number": "039/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662145.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662194-normal",
+      "name": "Meloetta",
+      "set": "ME02: Phantasmal Flames",
+      "number": "040/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662194.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-660379-holofoil",
+      "name": "Mega Diancie ex",
+      "set": "ME02: Phantasmal Flames",
+      "number": "041/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/660379.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662197-normal",
+      "name": "Mimikyu",
+      "set": "ME02: Phantasmal Flames",
+      "number": "042/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662197.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662196-normal",
+      "name": "Milcery",
+      "set": "ME02: Phantasmal Flames",
+      "number": "043/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662196.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-660384-normal",
+      "name": "Alcremie",
+      "set": "ME02: Phantasmal Flames",
+      "number": "044/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660384.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662244-holofoil",
+      "name": "Zacian - 045/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "045/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662244.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662136-normal",
+      "name": "Bramblin",
+      "set": "ME02: Phantasmal Flames",
+      "number": "046/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662136.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662135-normal",
+      "name": "Brambleghast",
+      "set": "ME02: Phantasmal Flames",
+      "number": "047/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662135.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662208-normal",
+      "name": "Paldean Tauros",
+      "set": "ME02: Phantasmal Flames",
+      "number": "048/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662208.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662162-normal",
+      "name": "Gligar",
+      "set": "ME02: Phantasmal Flames",
+      "number": "049/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662162.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662163-normal",
+      "name": "Gliscor",
+      "set": "ME02: Phantasmal Flames",
+      "number": "050/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662163.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662236-normal",
+      "name": "Trapinch",
+      "set": "ME02: Phantasmal Flames",
+      "number": "051/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662236.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662237-normal",
+      "name": "Vibrava",
+      "set": "ME02: Phantasmal Flames",
+      "number": "052/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662237.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662159-holofoil",
+      "name": "Flygon - 053/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "053/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662159.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-660495-normal",
+      "name": "Gastly",
+      "set": "ME02: Phantasmal Flames",
+      "number": "054/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660495.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-660408-normal",
+      "name": "Haunter - 055/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "055/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660408.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-660380-holofoil",
+      "name": "Mega Gengar ex",
+      "set": "ME02: Phantasmal Flames",
+      "number": "056/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/660380.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662202-normal",
+      "name": "Murkrow",
+      "set": "ME02: Phantasmal Flames",
+      "number": "057/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662202.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662169-normal",
+      "name": "Honchkrow",
+      "set": "ME02: Phantasmal Flames",
+      "number": "058/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662169.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-660412-normal",
+      "name": "Sableye",
+      "set": "ME02: Phantasmal Flames",
+      "number": "059/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660412.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662140-normal",
+      "name": "Carvanha",
+      "set": "ME02: Phantasmal Flames",
+      "number": "060/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662140.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662191-holofoil",
+      "name": "Mega Sharpedo ex - 061/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "061/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662191.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-660413-normal",
+      "name": "Seviper",
+      "set": "ME02: Phantasmal Flames",
+      "number": "062/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660413.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662125-normal",
+      "name": "Absol",
+      "set": "ME02: Phantasmal Flames",
+      "number": "063/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662125.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662225-normal",
+      "name": "Sandile",
+      "set": "ME02: Phantasmal Flames",
+      "number": "064/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662225.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662173-normal",
+      "name": "Krokorok",
+      "set": "ME02: Phantasmal Flames",
+      "number": "065/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662173.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662174-normal",
+      "name": "Krookodile",
+      "set": "ME02: Phantasmal Flames",
+      "number": "066/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662174.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-660411-normal",
+      "name": "Toxel",
+      "set": "ME02: Phantasmal Flames",
+      "number": "067/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660411.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-660409-holofoil",
+      "name": "Toxtricity",
+      "set": "ME02: Phantasmal Flames",
+      "number": "068/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/660409.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-660406-normal",
+      "name": "Eternatus",
+      "set": "ME02: Phantasmal Flames",
+      "number": "069/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660406.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662155-holofoil",
+      "name": "Empoleon ex - 070/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "070/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662155.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662138-normal",
+      "name": "Bronzor",
+      "set": "ME02: Phantasmal Flames",
+      "number": "071/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662138.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662137-normal",
+      "name": "Bronzong",
+      "set": "ME02: Phantasmal Flames",
+      "number": "072/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662137.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662232-normal",
+      "name": "Togedemaru - 073/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "073/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662232.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662154-normal",
+      "name": "Duraludon",
+      "set": "ME02: Phantasmal Flames",
+      "number": "074/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662154.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662129-normal",
+      "name": "Archaludon",
+      "set": "ME02: Phantasmal Flames",
+      "number": "075/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662129.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662171-normal",
+      "name": "Jigglypuff",
+      "set": "ME02: Phantasmal Flames",
+      "number": "076/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662171.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662239-normal",
+      "name": "Wigglytuff - 077/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "077/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662239.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662126-normal",
+      "name": "Aipom",
+      "set": "ME02: Phantasmal Flames",
+      "number": "078/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662126.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662127-holofoil",
+      "name": "Ambipom - 079/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "079/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662127.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662227-normal",
+      "name": "Smeargle",
+      "set": "ME02: Phantasmal Flames",
+      "number": "080/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662227.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662246-normal",
+      "name": "Zigzagoon",
+      "set": "ME02: Phantasmal Flames",
+      "number": "081/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662246.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662175-normal",
+      "name": "Linoone",
+      "set": "ME02: Phantasmal Flames",
+      "number": "082/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662175.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662139-normal",
+      "name": "Buneary",
+      "set": "ME02: Phantasmal Flames",
+      "number": "083/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662139.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-phantasmal-flames-662188-holofoil",
+      "name": "Mega Lopunny ex - 084/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "084/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662188.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662130-normal",
+      "name": "Battle Cage - 085/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "085/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662130.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662132-normal",
+      "name": "Blowtorch - 086/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "086/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662132.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-660414-normal",
+      "name": "Dawn",
+      "set": "ME02: Phantasmal Flames",
+      "number": "087/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660414.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662153-normal",
+      "name": "Dizzying Valley",
+      "set": "ME02: Phantasmal Flames",
+      "number": "088/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662153.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662157-normal",
+      "name": "Firebreather - 089/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "089/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662157.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-660418-normal",
+      "name": "Grimsley's Move",
+      "set": "ME02: Phantasmal Flames",
+      "number": "090/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660418.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662172-normal",
+      "name": "Jumbo Ice Cream",
+      "set": "ME02: Phantasmal Flames",
+      "number": "091/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662172.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-660419-normal",
+      "name": "Punk Helmet",
+      "set": "ME02: Phantasmal Flames",
+      "number": "092/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/660419.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662223-normal",
+      "name": "Sacred Charm - 093/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "093/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662223.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662241-normal",
+      "name": "Wondrous Patch",
+      "set": "ME02: Phantasmal Flames",
+      "number": "094/094",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/phantasmal-flames/662241.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-phantasmal-flames-662180-holofoil",
+      "name": "Ludicolo - 095/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "095/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662180.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662204-holofoil",
+      "name": "Nymble - 096/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "096/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662204.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662152-holofoil",
+      "name": "Dewgong - 097/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "097/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662152.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662215-holofoil",
+      "name": "Piplup - 098/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "098/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662215.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662243-holofoil",
+      "name": "Yamper - 099/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "099/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662243.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662245-holofoil",
+      "name": "Zacian - 100/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "100/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662245.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662160-holofoil",
+      "name": "Flygon - 101/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "101/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662160.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662209-holofoil",
+      "name": "Paldean Wooper",
+      "set": "ME02: Phantasmal Flames",
+      "number": "102/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662209.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662235-holofoil",
+      "name": "Toxtricity - 103/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "103/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662235.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662233-holofoil",
+      "name": "Togedemaru - 104/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "104/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662233.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662240-holofoil",
+      "name": "Wigglytuff - 105/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "105/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662240.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662195-holofoil",
+      "name": "Meowth",
+      "set": "ME02: Phantasmal Flames",
+      "number": "106/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662195.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662128-holofoil",
+      "name": "Ambipom - 107/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "107/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662128.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662187-holofoil",
+      "name": "Mega Heracross ex - 108/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "108/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662187.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662183-holofoil",
+      "name": "Mega Charizard X ex - 109/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "109/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662183.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662207-holofoil",
+      "name": "Oricorio ex - 110/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "110/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662207.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662221-holofoil",
+      "name": "Rotom ex - 111/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "111/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662221.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662200-holofoil",
+      "name": "Mismagius ex - 112/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "112/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662200.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662192-holofoil",
+      "name": "Mega Sharpedo ex - 113/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "113/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662192.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662156-holofoil",
+      "name": "Empoleon ex - 114/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "114/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662156.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662189-holofoil",
+      "name": "Mega Lopunny ex - 115/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "115/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662189.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662131-holofoil",
+      "name": "Battle Cage - 116/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "116/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662131.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662133-holofoil",
+      "name": "Blowtorch - 117/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "117/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662133.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662149-holofoil",
+      "name": "Dawn - 118/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "118/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662149.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662158-holofoil",
+      "name": "Firebreather - 119/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "119/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662158.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662167-holofoil",
+      "name": "Grimsley's Move - 120/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "120/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662167.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662218-holofoil",
+      "name": "Punk Helmet - 121/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "121/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662218.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662224-holofoil",
+      "name": "Sacred Charm - 122/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "122/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662224.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662231-holofoil",
+      "name": "Switch",
+      "set": "ME02: Phantasmal Flames",
+      "number": "123/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662231.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662170-holofoil",
+      "name": "Ignition Energy",
+      "set": "ME02: Phantasmal Flames",
+      "number": "124/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662170.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662184-holofoil",
+      "name": "Mega Charizard X ex - 125/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "125/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662184.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662222-holofoil",
+      "name": "Rotom ex - 126/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "126/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662222.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662193-holofoil",
+      "name": "Mega Sharpedo ex - 127/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "127/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662193.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662190-holofoil",
+      "name": "Mega Lopunny ex - 128/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "128/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662190.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662150-holofoil",
+      "name": "Dawn - 129/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "129/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662150.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-phantasmal-flames-662185-holofoil",
+      "name": "Mega Charizard X ex - 130/094",
+      "set": "ME02: Phantasmal Flames",
+      "number": "130/094",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/phantasmal-flames/662185.jpg",
+      "rarity": "Mega Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-05",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-05",
+      "url": "https://tcgcsv.com/tcgplayer/3/24448/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2025-11-14",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-05. The index start date is 14 November 2025. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "c5bbbce0d9d2c46c9984ba37e13f3fd8bbe37619b659de6bbca97a8f777b1df8"
+}
