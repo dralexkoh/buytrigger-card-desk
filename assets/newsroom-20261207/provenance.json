@@ -1,0 +1,153 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-07",
+  "rights_basis": "Goldin's own auction lot photographs, as posted by Goldin (@GoldinCo) on X (1-7 Dec 2026), used editorially with credit, following the 30 Nov 2026 Goldin story precedent (assets/newsroom-20261130). Composed on the owner-locked BuyTrigger.Cards brand canvas. Lot photos used uncropped (slab photographs without Goldin price text). Prices from goldin.co lot pages, checked 7 Dec 2026. No generated or redrawn franchise characters. goldin.co CloudFront lot images returned 403 and were not retried or bypassed. Gold Star Espeon has no still lot photo on X (video with a presenter only), so no Espeon image is used.",
+  "credit_line": "Auction lot photographs: Goldin. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size 1600x900",
+    "390px phone width",
+    "72x64 rail thumbnail",
+    "48x40 rail thumbnail"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/nr20261207-work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261207/a-fan-drawn-pikachu-just-made-4-million-hero.webp",
+      "sha256": "483d4d890255d0209ceaf138e99d8986403162513366bab18df4d10501eb12c6",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261207-work/src/xime-bid.jpg",
+          "source_url": "https://pbs.twimg.com/media/HY6be3vWQAANmDu.jpg?name=orig",
+          "sha256": "de6f92856c6c854bd2329cd976cc7dd9f5eba3c8affd4ef67b6f00220fc972e5",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 322519,
+          "post_url": "https://x.com/GoldinCo/status/2129810631201096134"
+        },
+        {
+          "path": "/workspace/nr20261207-work/src/mew-final.jpg",
+          "source_url": "https://pbs.twimg.com/media/HY6YbABXEAArIa-.jpg?name=orig",
+          "sha256": "2d13c1665922c0822cf2f41b11b4aaf50dd7926bbc477665513141ec3a822a4f",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 329411,
+          "post_url": "https://x.com/GoldinCo/status/2129807266186400133"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "class": "brand-asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "bytes": 116277
+        },
+        {
+          "path": "assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "class": "brand-asset",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "bytes": 6311
+        }
+      ],
+      "credit_line": "Lot photos: Goldin · Prices: Goldin, 7 Dec 2026 · Graphic: BuyTrigger.Cards"
+    },
+    {
+      "path": "assets/newsroom-20261207/goldin-xime-pikachu-psa10-27287856.webp",
+      "sha256": "826d5cdb119d1fd4b74c3b6049e6dcda3940cfc53e53fe9033a4622fc0b5b902",
+      "class": "permitted-media (resized to 1000px tall, WEBP; no other edits)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261207-work/src/xime-bid.jpg",
+          "source_url": "https://pbs.twimg.com/media/HY6be3vWQAANmDu.jpg?name=orig",
+          "sha256": "de6f92856c6c854bd2329cd976cc7dd9f5eba3c8affd4ef67b6f00220fc972e5",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 322519,
+          "post_url": "https://x.com/GoldinCo/status/2129810631201096134"
+        }
+      ],
+      "credit_line": "Auction lot photograph: Goldin"
+    },
+    {
+      "path": "assets/newsroom-20261207/goldin-jp-gold-star-mew-psa10-88019693.webp",
+      "sha256": "a70deea70da830ad04011b36b0d2121239718c9c9af505ab2a8cde369fbe25a1",
+      "class": "permitted-media (resized to 1000px tall, WEBP; no other edits)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261207-work/src/mew-final.jpg",
+          "source_url": "https://pbs.twimg.com/media/HY6YbABXEAArIa-.jpg?name=orig",
+          "sha256": "2d13c1665922c0822cf2f41b11b4aaf50dd7926bbc477665513141ec3a822a4f",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 329411,
+          "post_url": "https://x.com/GoldinCo/status/2129807266186400133"
+        }
+      ],
+      "credit_line": "Auction lot photograph: Goldin"
+    },
+    {
+      "path": "assets/newsroom-20261207/goldin-eevee-reverse-psa10-27514921.webp",
+      "sha256": "c764340f6626136293fa0f312048a961789549fd800ce5b11b3d417487504528",
+      "class": "permitted-media (resized to 1000px tall, WEBP; no other edits)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261207-work/src/eevee.jpg",
+          "source_url": "https://pbs.twimg.com/media/HYeUg7SXAAAw_hT.jpg?name=orig",
+          "sha256": "31e0d4284e9b2f802aed2115dd8cc2a5a329c38dbb6044a33cb2d99babd1550e",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 427525,
+          "post_url": "https://x.com/GoldinCo/status/2127832645979582659"
+        }
+      ],
+      "credit_line": "Auction lot photograph: Goldin"
+    },
+    {
+      "path": "assets/newsroom-20261207/goldin-crystal-charizard-psa10-65701855.webp",
+      "sha256": "1354d15c5aa8ed13109724c2636c79ceee0af86b936fa323601550545d527cef",
+      "class": "permitted-media (resized to 1000px tall, WEBP; no other edits)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261207-work/src/charizard.jpg",
+          "source_url": "https://pbs.twimg.com/media/HYkOLFLWcAAYEdz.jpg?name=orig",
+          "sha256": "076adc66dee9f1d71e6eb6f552acc64c85b1fdfad7faa32a2fa8ee523c0ca349",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 334697,
+          "post_url": "https://x.com/GoldinCo/status/2128247885531656508"
+        }
+      ],
+      "credit_line": "Auction lot photograph: Goldin"
+    },
+    {
+      "path": "assets/newsroom-20261207/goldin-ginza-tanaka-gold-pikachu.webp",
+      "sha256": "5e3f1df7978ed17267da181c2dbb1266aa536d11b2d0d024aa764f30b48ebc16",
+      "class": "permitted-media (resized to 1000px tall, WEBP; no other edits)",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261207-work/src/ginza.jpg",
+          "source_url": "https://pbs.twimg.com/media/HYzq6_qWoAEWAHa.jpg?name=orig",
+          "sha256": "0dffb15b09b954479f715887dc1aa0abf8bb2d76277b835b1f37132c10aef0c3",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 154406,
+          "post_url": "https://x.com/GoldinCo/status/2129335025938104646"
+        }
+      ],
+      "credit_line": "Auction lot photograph: Goldin"
+    }
+  ],
+  "hook_image": {
+    "path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-07-01-xime-pikachu-psa10.png",
+    "sha256": "cbdf409f8692fc4597d2e10dcfbe19660c099922e370dc0dbe3c7cccb305f7f3",
+    "inputs": [
+      {
+        "path": "/workspace/nr20261207-work/src/xime-bid.jpg",
+        "source_url": "https://pbs.twimg.com/media/HY6be3vWQAANmDu.jpg?name=orig",
+        "sha256": "de6f92856c6c854bd2329cd976cc7dd9f5eba3c8affd4ef67b6f00220fc972e5",
+        "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+        "bytes": 322519,
+        "post_url": "https://x.com/GoldinCo/status/2129810631201096134"
+      }
+    ]
+  }
+}
