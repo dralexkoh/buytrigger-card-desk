@@ -34,13 +34,13 @@ test('missed-stories rail uses the newest published Features and skips the featu
 
 test('current edition rail is the three newest published Features after the homepage Feature',()=>{
   const editorial=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial.json'),'utf8'));
-  assert.equal(editorial.featuredArticle,'cgc-pristine-10-vs-psa-10');
+  assert.equal(editorial.featuredArticle,'the-pokemon-card-crash-is-a-crease');
   const cards=select(editorial);
   assert.equal(cards.length,3);
   assert.deepEqual(cards.map(a=>a.slug),[
+    'cgc-pristine-10-vs-psa-10',
     'why-pay-50-for-psa',
     'modern-card-prices-is-it-just-bad-copies',
-    'delta-reign-top-10-chase-raikou-beats-rayquaza',
   ]);
   assert.ok(cards.every(a=>a.slug!==editorial.featuredArticle&&a.status==='published'));
   const stamps=cards.map(a=>a.publishedAt);

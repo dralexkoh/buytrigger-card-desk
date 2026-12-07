@@ -102,13 +102,13 @@ test('archive weeks are Monday–Sunday publish-date buckets and grow when a new
 
 test('current edition more-features rail and week filters follow live editorial data',()=>{
   const editorial=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial.json'),'utf8'));
-  assert.equal(editorial.featuredArticle,'cgc-pristine-10-vs-psa-10');
+  assert.equal(editorial.featuredArticle,'the-pokemon-card-crash-is-a-crease');
   const api=select(editorial);
   assert.equal(api.desk,'psa-value-returns');
   assert.deepEqual(api.more.map(a=>a.slug),[
+    'cgc-pristine-10-vs-psa-10',
     'why-pay-50-for-psa',
     'modern-card-prices-is-it-just-bad-copies',
-    'delta-reign-top-10-chase-raikou-beats-rayquaza',
   ]);
   assert.ok(api.more.every(a=>a.slug!==editorial.featuredArticle&&a.slug!==api.desk&&a.status==='published'));
   assert.deepEqual(api.weeks,[
@@ -118,5 +118,6 @@ test('current edition more-features rail and week filters follow live editorial 
     ['2026-11-16','16–22 Nov'],
     ['2026-11-23','23–29 Nov'],
     ['2026-11-30','30 Nov–6 Dec'],
+    ['2026-12-07','7–13 Dec'],
   ]);
 });
