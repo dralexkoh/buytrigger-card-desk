@@ -2750,6 +2750,92 @@
   ],
   "wire": [
     {
+      "id": "umbreon-espeon-upc-promos-give-back-spike-2026-12-07",
+      "eventKey": "upc-day-night-promos-late-november-spike-reversed-2026-12-07",
+      "date": "2026-12-07",
+      "displayDate": "7 Dec · Price guide",
+      "category": "Price action",
+      "kind": "Market price guide",
+      "title": "Umbreon's UPC Promo Gave Back Its WHOLE Spike",
+      "summary": "The Umbreon ex promo from the Night Ultra-Premium Collection has given back its whole late-November jump, on the 7 Dec TCGplayer guide.\n\nIt's now about $54 for a raw copy, down 28% from its 29 Nov peak.\n\nThat's below the roughly $61 it showed on 21 Nov, before the jump began.\n\nEspeon ex, the promo in the Day box, fell even harder. It's back to about $30, down 30% from the same peak.\n\nThe two Pikachu ex promos, drawn by YOSHIROTTEN, cooled too. Both are back near $20.\n\nThese four promos come in the 30th Celebration Ultra-Premium Collections, which launched on 6 Nov. Each box pairs a Pikachu ex with Espeon or Umbreon.\n\nWhy it matters: the late-November jump didn't stick. All four promos are now below their 21 Nov guides, so that peak looks like a blip rather than a new level.\n\nUsual note: these are guide prices for raw, mixed-condition copies, not actual sales.\n\nThe numbers\n\nAs of 7 Dec 2026. TCGplayer market price via TCGCSV, raw (ungraded), US dollars, holofoil. English ME: Mega Evolution Promo cards from the Pokémon TCG: 30th Celebration Ultra-Premium Collections (Day & Night), launched 6 Nov 2026.\n\nUmbreon ex 110 (30th Celebration), Night collection: US$61.35 (21 Nov) → US$74.96 (27 Nov) → high US$75.93 (29 Nov) → US$54.35 (7 Dec). From the 29 Nov high: −28.4%. Versus 21 Nov: −11.4%.\n\nEspeon ex 108 (30th Celebration), Day collection: US$31.58 (21 Nov) → high US$43.38 (29 Nov) → US$30.48 (7 Dec). From the 29 Nov high: −29.7%. Versus 21 Nov: −3.5%.\n\nPikachu ex 107 (30th Celebration): US$21.92 (21 Nov) → high US$26.71 (27 Nov) → US$26.02 (29 Nov) → US$19.02 (7 Dec). From 29 Nov: −26.9%. Versus 21 Nov: −13.2%.\n\nPikachu ex 109 (30th Celebration): US$22.03 (21 Nov) → high US$26.06 (27 Nov) → US$24.71 (29 Nov) → US$20.84 (7 Dec). From 29 Nov: −15.7%. Versus 21 Nov: −5.4%.\n\nEarlier stored guide, 13 Nov 2026: Umbreon US$71.80, Espeon US$43.59, Pikachu 107 US$24.49, Pikachu 109 US$27.15.\n\nBox contents, per pokemon.com: each collection has one foil Pikachu ex promo illustrated by YOSHIROTTEN and one foil Espeon ex (Day) or Umbreon ex (Night) promo, plus 29 30th Celebration booster packs and one Classic Collection pack.\n\nMethod: 7 Dec figures from the live TCGCSV group 24451 prices file; earlier dated points from the daily snapshots committed to the site's price history (TCGCSV last updated 7 Dec 2026 20:06 UTC). The 29 Nov high is the highest stored daily guide between 21 Nov and 7 Dec for Umbreon and Espeon; for both Pikachu promos the high was 27 Nov. No guide is stored for 26 Nov. The public /prices/thirtieth-anniversary/ page shows the 6 Dec guides until its next daily refresh.\n\nWe don't know what drove the jump or the drop, so we don't give a cause. These are guide prices, not completed sales. No buy or sell advice.",
+      "sourceLabel": "TCGplayer market price via TCGCSV",
+      "url": "https://tcgcsv.com/tcgplayer/3/24451/prices",
+      "checkedAt": "2026-12-07T20:09:28Z",
+      "sourcePublishedAt": "2026-12-07",
+      "ctaUrl": "/prices/thirtieth-anniversary/#card-713259",
+      "ctaLabel": "Open the Umbreon ex promo price page →",
+      "visual": "source-media",
+      "image": "assets/newsroom-20261207/umbreon-espeon-upc-promos-give-back-spike-hero.webp",
+      "imageAlt": "Curated graphic of the official TCGplayer card images of the English 30th Celebration Ultra-Premium Collection promos Espeon ex 108 (Day) and Umbreon ex 110 (Night). As of 7 December 2026 the TCGplayer market guide via TCGCSV is about US$54 for Umbreon, down 28% from about US$76 on 29 November 2026 and below about US$61 on 21 November, and about US$30 for Espeon, down 30% from about US$43 on 29 November. Raw, ungraded.",
+      "imageCredit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards",
+      "imageSourceUrl": "https://tcgplayer-cdn.tcgplayer.com/product/713259_in_1000x1000.jpg",
+      "author": {
+        "id": "elliot-reed",
+        "name": "Elliot Reed",
+        "type": "named_ai_correspondent",
+        "label": "Correspondent",
+        "beat": "Markets & auctions"
+      },
+      "newsRevision": 1,
+      "chase_cards": [
+        {
+          "name": "Umbreon ex",
+          "image": "assets/newsroom-20261207/upc-promo-umbreon-ex-110.webp",
+          "alt": "Exact English Umbreon ex 110 (30th Celebration) promo from the Night Ultra-Premium Collection, TCGplayer catalogue image.",
+          "set": "30th Celebration promo",
+          "number": "110",
+          "link": "https://buytrigger.cards/prices/thirtieth-anniversary/#card-713259"
+        },
+        {
+          "name": "Espeon ex",
+          "image": "assets/newsroom-20261207/upc-promo-espeon-ex-108.webp",
+          "alt": "Exact English Espeon ex 108 (30th Celebration) promo from the Day Ultra-Premium Collection, TCGplayer catalogue image.",
+          "set": "30th Celebration promo",
+          "number": "108",
+          "link": "https://buytrigger.cards/prices/thirtieth-anniversary/#card-713258"
+        },
+        {
+          "name": "Pikachu ex",
+          "image": "assets/newsroom-20261207/upc-promo-pikachu-ex-107.webp",
+          "alt": "Exact English Pikachu ex 107 (30th Celebration) promo by YOSHIROTTEN, TCGplayer catalogue image.",
+          "set": "30th Celebration promo",
+          "number": "107",
+          "link": "https://buytrigger.cards/prices/thirtieth-anniversary/#card-713257"
+        },
+        {
+          "name": "Pikachu ex",
+          "image": "assets/newsroom-20261207/upc-promo-pikachu-ex-109.webp",
+          "alt": "Exact English Pikachu ex 109 (30th Celebration) promo by YOSHIROTTEN, TCGplayer catalogue image.",
+          "set": "30th Celebration promo",
+          "number": "109",
+          "link": "https://buytrigger.cards/prices/thirtieth-anniversary/#card-713256"
+        }
+      ],
+      "chase_cards_credit": "Card images: TCGplayer. Card artwork © Pokémon.",
+      "ebay_cards": [
+        {
+          "name": "Umbreon ex",
+          "number": "110",
+          "set": "30th Celebration"
+        },
+        {
+          "name": "Espeon ex",
+          "number": "108",
+          "set": "30th Celebration"
+        },
+        {
+          "name": "Pikachu ex",
+          "number": "107",
+          "set": "30th Celebration"
+        },
+        {
+          "name": "Pikachu ex",
+          "number": "109",
+          "set": "30th Celebration"
+        }
+      ]
+    },
+    {
       "id": "a-fan-drawn-pikachu-just-made-4-million-2026-12-07",
       "eventKey": "goldin-fall-goldin-100-auction-results-2026-12-07",
       "date": "2026-12-07",

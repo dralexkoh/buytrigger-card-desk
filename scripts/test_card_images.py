@@ -18,6 +18,11 @@ MISSING = {
     'Charizard V|154/172|Brilliant Stars',
     'Mewtwo VSTAR|221/172|VSTAR Universe',
     'Pikachu with Grey Felt Hat|085|Scarlet & Violet Promos',
+    # UPC promos brief, 7 Dec 2026: the 30th Celebration promos show their TCGplayer pictures in the story's card strip.
+    'Umbreon ex|110|30th Celebration',
+    'Espeon ex|108|30th Celebration',
+    'Pikachu ex|107|30th Celebration',
+    'Pikachu ex|109|30th Celebration',
 }
 
 
@@ -27,7 +32,7 @@ class CardImages(unittest.TestCase):
         self.images = card_images(ROOT)
 
     def test_blocks_match_shipped_files_and_leave_three_without_a_picture(self):
-        self.assertEqual(len(self.cards), 60)
+        self.assertEqual(len(self.cards), 64)
         self.assertEqual(len(self.images), 54)
         keys = {f"{card['name']}|{card['number']}|{card['set']}" for card in self.cards}
         self.assertEqual(set(self.images) | MISSING, keys)

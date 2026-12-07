@@ -134,6 +134,151 @@
         }
       ],
       "credit_line": "Auction lot photograph: Goldin"
+    },
+    {
+      "path": "assets/newsroom-20261207/umbreon-espeon-upc-promos-give-back-spike-hero.webp",
+      "sha256": "09c017c09bd2af087ab6ef96f806b43142b384e23801de8d1880d53308a77bc0",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "story": "umbreon-espeon-upc-promos-give-back-spike-2026-12-07",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261207b-work/src/713258.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/713258_in_1000x1000.jpg",
+          "sha256": "049adcd8086f37fc968e2ba181bda31ede12c86e916a501d62518b98660b978a",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 136419
+        },
+        {
+          "path": "/workspace/nr20261207b-work/src/713259.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/713259_in_1000x1000.jpg",
+          "sha256": "26d73a77d75e3bdc6f9702801aff210eafaab8214d9599b1a1263d7b885bc91c",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 143592
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "class": "brand-asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "bytes": 116277
+        },
+        {
+          "path": "assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "class": "brand-asset",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "bytes": 6311
+        }
+      ],
+      "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 713256-713259, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+      "credit_line": "Card images: TCGplayer · Card artwork © Pokémon · Prices: TCGplayer via TCGCSV, as of 2026-12-07 · Graphic: BuyTrigger.Cards",
+      "tool": "Pillow composition (/workspace/nr20261207b-work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
+      "generation_prompt": null,
+      "crops_checked": [
+        "full-size 1600x900",
+        "390px phone width",
+        "72x64 rail thumbnail",
+        "48x40 rail thumbnail"
+      ],
+      "qc_sheet": "/workspace/nr20261207b-work/qc/hero-contact-sheet.jpg",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-07"
+    },
+    {
+      "path": "assets/newsroom-20261207/upc-promo-umbreon-ex-110.webp",
+      "sha256": "ea7beac6e0c218015f882b5c0e270e9d28200ce5365a8aa3bbb18774ed2c352c",
+      "size_px": [
+        660,
+        920
+      ],
+      "class": "permitted-media (format conversion only)",
+      "story": "umbreon-espeon-upc-promos-give-back-spike-2026-12-07",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261207b-work/src/713259.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/713259_in_1000x1000.jpg",
+          "sha256": "26d73a77d75e3bdc6f9702801aff210eafaab8214d9599b1a1263d7b885bc91c",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 143592
+        }
+      ],
+      "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 713256-713259, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+      "credit_line": "Card images: TCGplayer. Card artwork © Pokémon.",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-07"
+    },
+    {
+      "path": "assets/newsroom-20261207/upc-promo-espeon-ex-108.webp",
+      "sha256": "20112f5c843caf6cf55eac0c8696661d374150c08dce483dcc1c9db1818de8eb",
+      "size_px": [
+        660,
+        920
+      ],
+      "class": "permitted-media (format conversion only)",
+      "story": "umbreon-espeon-upc-promos-give-back-spike-2026-12-07",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261207b-work/src/713258.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/713258_in_1000x1000.jpg",
+          "sha256": "049adcd8086f37fc968e2ba181bda31ede12c86e916a501d62518b98660b978a",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 136419
+        }
+      ],
+      "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 713256-713259, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+      "credit_line": "Card images: TCGplayer. Card artwork © Pokémon.",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-07"
+    },
+    {
+      "path": "assets/newsroom-20261207/upc-promo-pikachu-ex-107.webp",
+      "sha256": "e7b4ed00063e7969d522542e1b39b811fc50703bb893b5eb2c853f699a4fd7c9",
+      "size_px": [
+        660,
+        920
+      ],
+      "class": "permitted-media (format conversion only)",
+      "story": "umbreon-espeon-upc-promos-give-back-spike-2026-12-07",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261207b-work/src/713257.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/713257_in_1000x1000.jpg",
+          "sha256": "83204622d4901805f72614daa8a3574f367b0eafe0b16dfcdbbd951cf9308626",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 107191
+        }
+      ],
+      "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 713256-713259, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+      "credit_line": "Card images: TCGplayer. Card artwork © Pokémon.",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-07"
+    },
+    {
+      "path": "assets/newsroom-20261207/upc-promo-pikachu-ex-109.webp",
+      "sha256": "9418c1683e81729ed3c32558db47e5cd07e4d1f313facf403e4fdc84f3f14a41",
+      "size_px": [
+        660,
+        920
+      ],
+      "class": "permitted-media (format conversion only)",
+      "story": "umbreon-espeon-upc-promos-give-back-spike-2026-12-07",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261207b-work/src/713256.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/713256_in_1000x1000.jpg",
+          "sha256": "17cafaedfb6849f9de3011d8fdc5b734cce25b803fd7a6db240c8da2ac2bea57",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 117560
+        }
+      ],
+      "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 713256-713259, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+      "credit_line": "Card images: TCGplayer. Card artwork © Pokémon.",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-07"
     }
   ],
   "hook_image": {
