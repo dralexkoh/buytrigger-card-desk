@@ -1,0 +1,83 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-08",
+  "rights_basis": "Official film stills published on the Pokémon: Wild Card official site (https://www.pokemon.co.jp/ex/wildcard/, The Pokémon Company), story_image_03/01/09 from its story gallery, used editorially with the site's own credit (©Pokémon/Nintendo/Creatures/GAME FREAK ©Pokémon: Wild Card Project) to report the 8 Dec 2026 release-window announcement. Stills shown whole, resized only (rounded-corner mask and soft shadow); no film logo, no generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark PNG, Barlow Condensed / IBM Plex Sans; CJK kicker in Noto Sans CJK).",
+  "credit_line": "Film stills: official Pokémon: Wild Card site · ©Pokémon/Nintendo/Creatures/GAME FREAK · ©Pokémon: Wild Card Project · Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size 1600x900",
+    "390px phone width",
+    "72x64 rail thumbnail",
+    "48x40 rail thumbnail"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/nr20261208-work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261208/pokemon-wild-card-tcg-movie-summer-2027-hero.webp",
+      "sha256": "af77412890ea73ab21ca8d9cb0dac4324bbdd6bbef8f49e610ae0cdd0a338a21",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "story": "pokemon-wild-card-tcg-movie-summer-2027-2026-12-08",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261208-work/src/story_image_03.webp",
+          "source_url": "https://www.pokemon.co.jp/ex/wildcard/assets/img/story_image_03.webp",
+          "sha256": "c523b0ba444a404bb8fd3023875db5f769daf399af7e62fd39c78148c90ad340",
+          "class": "permitted-media (official film still, official site, credited)",
+          "bytes": 59890
+        },
+        {
+          "path": "/workspace/nr20261208-work/src/story_image_01.webp",
+          "source_url": "https://www.pokemon.co.jp/ex/wildcard/assets/img/story_image_01.webp",
+          "sha256": "884a0d7a8679c1959efa0f8238944099fe433ede33f36fcecf8b7817fd0e0479",
+          "class": "permitted-media (official film still, official site, credited)",
+          "bytes": 22958
+        },
+        {
+          "path": "/workspace/nr20261208-work/src/story_image_09.webp",
+          "source_url": "https://www.pokemon.co.jp/ex/wildcard/assets/img/story_image_09.webp",
+          "sha256": "cbd1a66f587c52a439bbfb3d12506086d35a1e964d27d60d4f981551a6e49437",
+          "class": "permitted-media (official film still, official site, credited)",
+          "bytes": 18208
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "class": "brand-asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "bytes": 116277
+        },
+        {
+          "path": "assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "class": "brand-asset",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "bytes": 6311
+        }
+      ],
+      "rights_basis": "Official film stills published on the Pokémon: Wild Card official site (https://www.pokemon.co.jp/ex/wildcard/, The Pokémon Company), story_image_03/01/09 from its story gallery, used editorially with the site's own credit (©Pokémon/Nintendo/Creatures/GAME FREAK ©Pokémon: Wild Card Project) to report the 8 Dec 2026 release-window announcement. Stills shown whole, resized only (rounded-corner mask and soft shadow); no film logo, no generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark PNG, Barlow Condensed / IBM Plex Sans; CJK kicker in Noto Sans CJK).",
+      "credit_line": "Film stills: official Pokémon: Wild Card site · ©Pokémon/Nintendo/Creatures/GAME FREAK · ©Pokémon: Wild Card Project · Graphic: BuyTrigger.Cards",
+      "qc_sheet": "/workspace/nr20261208-work/qc/hero-contact-sheet.jpg",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-08"
+    }
+  ],
+  "hook_image": {
+    "path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-08-01-pokemon-wild-card-mimikyu-still.png",
+    "sha256": "f2cdc507a3b7194e2e31bd52fd0c354acbcfe6669548126f4a60b2aa42573695",
+    "inputs": [
+      {
+        "path": "/workspace/nr20261208-work/src/story_image_03.webp",
+        "source_url": "https://www.pokemon.co.jp/ex/wildcard/assets/img/story_image_03.webp",
+        "sha256": "c523b0ba444a404bb8fd3023875db5f769daf399af7e62fd39c78148c90ad340",
+        "class": "permitted-media (official film still, official site, credited)",
+        "bytes": 59890
+      }
+    ],
+    "note": "format conversion only (WebP to PNG), uncropped"
+  }
+}
