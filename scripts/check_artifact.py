@@ -27,12 +27,14 @@ targets=json.loads((d/'public-targets-config.json').read_text())
 assert set(targets)=={'schemaVersion','enabled','endpoint','review','fx','japanShoppingTrip'}
 trip=targets['japanShoppingTrip']
 assert set(trip)=={'checkedAt','note','cards'} and trip['checkedAt']=='2026-11-30'
-assert trip['note']=='Research watch for Japanese printings. Prices are guides, not offers; a real copy\'s condition decides any deal. Reference sales via Courtyard, checked 30 Nov 2026.'
+assert trip['note']=='Research watch for Japanese and English printings. Prices are guides, not offers; a real copy\'s condition decides any deal. Reference sales via Courtyard, checked 30 Nov 2026. Cards added 10 Dec 2026 are not yet priced.'
 assert 'Japan Shopping Trip List' not in json.dumps(trip)
 banned=re.compile(r'ceiling|budget|\boscar\b|school|buy up to|holdings|receipt|usual raw', re.I)
 assert not banned.search(json.dumps(trip))
-assert len(trip['cards'])==10 and [card['kind'] for card in trip['cards']].count('watch')==1
-assert trip['cards'][-1]['kind']=='watch' and trip['cards'][-2]['kind']=='stretch'
+assert len(trip['cards'])>=10 and [card['kind'] for card in trip['cards'][:10]].count('watch')==1
+assert trip['cards'][9]['kind']=='watch' and trip['cards'][8]['kind']=='stretch'
+# Cards added after the original ten (10 Dec 2026) are unpriced 'pending' rows until a dated price is checked.
+assert all(card['kind']=='pending' for card in trip['cards'][10:])
 fx=targets['fx']
 assert set(fx)=={'source','sourceUrl','usdSourceUrl','observedOn','gradingMinor','gradingCurrency','pairs'}
 assert fx['gradingMinor']==5000 and fx['gradingCurrency']=='GBP' and fx['observedOn']=='2026-11-18'
