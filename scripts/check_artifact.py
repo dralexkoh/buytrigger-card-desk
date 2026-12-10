@@ -26,15 +26,21 @@ APPROVED_TARGET_READER='https://ukblxmvsqihnnyysvxes.supabase.co/functions/v1/pu
 targets=json.loads((d/'public-targets-config.json').read_text())
 assert set(targets)=={'schemaVersion','enabled','endpoint','review','fx','japanShoppingTrip'}
 trip=targets['japanShoppingTrip']
-assert set(trip)=={'checkedAt','note','cards'} and trip['checkedAt']=='2026-11-30'
-assert trip['note']=='Research watch for Japanese and English printings. Prices are guides, not offers; a real copy\'s condition decides any deal. Reference sales via Courtyard, checked 30 Nov 2026. Cards added 10 Dec 2026 are not yet priced.'
+assert set(trip)=={'checkedAt','note','fx','cards'} and re.fullmatch(r'\d{4}-\d{2}-\d{2}',trip['checkedAt'])
+assert trip['note'].startswith('Two picks lists for the Japan trip. Prices are guides, not offers;')
 assert 'Japan Shopping Trip List' not in json.dumps(trip)
 banned=re.compile(r'ceiling|budget|\boscar\b|school|buy up to|holdings|receipt|usual raw', re.I)
 assert not banned.search(json.dumps(trip))
-assert len(trip['cards'])>=10 and [card['kind'] for card in trip['cards'][:10]].count('watch')==1
-assert trip['cards'][9]['kind']=='watch' and trip['cards'][8]['kind']=='stretch'
-# Cards added after the original ten (10 Dec 2026) are unpriced 'pending' rows until a dated price is checked.
-assert all(card['kind']=='pending' for card in trip['cards'][10:])
+original=[card for card in trip['cards'] if card['picker']=='original']
+added=[card for card in trip['cards'] if card['picker']=='added']
+assert len(original)==10 and len(added)==26 and len(trip['cards'])==36
+assert [card['kind'] for card in original].count('watch')==1 and original[9]['kind']=='watch' and original[8]['kind']=='stretch'
+assert all(card['kind']=='shop' and card['rawGuideJpy'] is None for card in added)
+for card in trip['cards']:
+ raw=card['raw']
+ assert raw is None or (re.fullmatch(r'\d{4}-\d{2}-\d{2}',raw['observedOn']) and raw['observedOn']<=trip['checkedAt'])
+ for g in ('psa10','cgcPristine10'):
+  assert card[g] is None or (card[g]['sourceUrl'].startswith('https://courtyard.io/prices/') and card[g]['lastSale']<=trip['checkedAt'])
 fx=targets['fx']
 assert set(fx)=={'source','sourceUrl','usdSourceUrl','observedOn','gradingMinor','gradingCurrency','pairs'}
 assert fx['gradingMinor']==5000 and fx['gradingCurrency']=='GBP' and fx['observedOn']=='2026-11-18'

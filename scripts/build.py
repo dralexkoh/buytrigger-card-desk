@@ -164,7 +164,7 @@ for(const code of ['en','ja']){
   const cards=(cfg.review.psaUpside||[]).filter(card=>card.language===code&&card.kind!=='watch'&&api.isFreshRaw(card));
   overviews[code]=cards.map(card=>api.upsideCard(card,card.checkedAt||cfg.review.checkedAt,cfg.fx)).join('');
 }
-process.stdout.write(JSON.stringify({heading:api.JAPAN_SHOPPING_TRIP_HEADING,blocks,japan:trip&&api.isFreshShoppingTrip(trip)?api.japanSection(trip,cfg.fx):'',checked:trip&&trip.checkedAt,overviews}));
+process.stdout.write(JSON.stringify({heading:api.JAPAN_SHOPPING_TRIP_HEADING,blocks,japan:trip&&api.isFreshShoppingTrip(trip)?api.japanSection(trip):'',checked:trip&&trip.checkedAt,overviews}));
 """,str(D/'public-targets-config.json')],cwd=P))
 if reference_render['heading']!='Japan Shopping Trip List': raise SystemExit('Japan heading drifted from its one-line constant')
 BANNER='<p class="target-review-banner" role="note">None of these cards passed the earlier downside review. The figures below are grading scenarios.</p>'
@@ -194,7 +194,7 @@ for route,filename,language,code in [('targets','undervalued.html','English','en
 shop=BeautifulSoup((P/'index.html').read_text(),'html.parser');shop.body['data-route']='japan-shopping'
 shop_title='Japan Shopping List'
 shop.title.string=shop_title+' · BuyTrigger.Cards'
-shop_description='Research watch for Japanese and English printings on the Japan shopping list. Prices are guides, not offers. Best-case and expected margins exclude postage and selling fees. Reference sales via Courtyard, checked 30 Nov 2026.'
+shop_description="Alex's Picks vs Oscar's Picks: 36 Japanese and English printings for the Japan trip, repriced 10 Dec 2026. Prices are guides, not offers. Best-case and expected margins exclude postage and selling fees."
 for tag,key,value in [('link[rel=canonical]','href',BASE+'undervalued-japan-shopping.html'),('meta[property="og:url"]','content',BASE+'undervalued-japan-shopping.html'),('meta[property="og:title"]','content',shop_title+' · BuyTrigger.Cards'),('meta[property="og:description"]','content',shop_description),('meta[name=description]','content',shop_description)]:
  shop.select_one(tag)[key]=value
 shop_nav='<nav class="opportunity-languages" aria-label="Grading scenario sections"><a href="undervalued.html">English</a><a href="undervalued-japanese.html">Japanese</a><a href="undervalued-japan-shopping.html" aria-current="page">Japan Shopping List</a></nav>'

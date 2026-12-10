@@ -1892,8 +1892,19 @@
     ]
   },
   "japanShoppingTrip": {
-    "checkedAt": "2026-11-30",
-    "note": "Research watch for Japanese and English printings. Prices are guides, not offers; a real copy's condition decides any deal. Reference sales via Courtyard, checked 30 Nov 2026. Cards added 10 Dec 2026 are not yet priced.",
+    "checkedAt": "2026-12-10",
+    "note": "Two picks lists for the Japan trip. Prices are guides, not offers; a real copy's condition decides any deal. Raw from Yuyu-tei (10 Dec 2026) or TCGplayer market via TCGCSV (9 Dec 2026); graded sales via Courtyard, checked 10 Dec 2026.",
+    "fx": {
+      "source": "ECB reference rate via frankfurter",
+      "sourceUrl": "https://api.frankfurter.dev/v1/2026-12-09?from=GBP&to=USD,JPY",
+      "usdSourceUrl": "https://api.frankfurter.dev/v1/2026-12-09?from=USD&to=JPY",
+      "observedOn": "2026-12-09",
+      "pairs": {
+        "GBPUSD": "1.3047",
+        "GBPJPY": "210.31",
+        "USDJPY": "161.19"
+      }
+    },
     "cards": [
       {
         "id": "japan-trip-mewtwo-vstar-s12a-221",
@@ -1906,23 +1917,30 @@
         "image": "assets/public-targets/japan-trip-mewtwo-vstar-s12a-221.webp",
         "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12a/042871_P_MIXYUUTSUVSTAR.jpg",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/42871",
+        "picker": "original",
         "kind": "guide",
         "rawGuideJpy": "12000",
-        "rawGuideGbp": "57.32",
         "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "12800",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/s12a/10310",
+          "inStock": true
+        },
         "psa10": {
-          "medianUsd": "163",
-          "sales": 9,
-          "lastSale": "2026-11-27",
+          "medianUsd": "156.50",
+          "sales": 10,
+          "firstSale": "2026-12-01",
+          "lastSale": "2026-12-07",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-japanese-sword-shield-vstar-universe/2022-pokemon-japanese-sword-shield-vstar-universe-full-art-mewtwo-vstar-221"
         },
         "cgcPristine10": {
-          "status": "ok",
-          "medianUsd": "159.50",
-          "medianGbp": "121.55",
+          "medianUsd": "154.50",
           "sales": 10,
-          "lastSale": "2026-11-15",
-          "leavingGbp": "49.23",
+          "firstSale": "2026-10-29",
+          "lastSale": "2026-11-29",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-japanese-sword-shield-vstar-universe/2022-pokemon-japanese-sword-shield-vstar-universe-full-art-mewtwo-vstar-221"
         }
       },
@@ -1937,23 +1955,30 @@
         "image": "assets/public-targets/japan-trip-yu-nagaba-pikachu-sp-208.webp",
         "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/039914_P_PIKACHUU.jpg",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/39914",
+        "picker": "original",
         "kind": "guide",
         "rawGuideJpy": "16000",
-        "rawGuideGbp": "76.43",
         "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "19800",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/spromo-300/10008",
+          "inStock": true
+        },
         "psa10": {
-          "medianUsd": "242",
-          "sales": 9,
-          "lastSale": "2026-11-27",
+          "medianUsd": "226",
+          "sales": 10,
+          "firstSale": "2026-12-06",
+          "lastSale": "2026-12-07",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2021-pokemon-japanese-s-promo/pikachu-yu-nagaba-x-pokemon-card-game-campaign-208"
         },
         "cgcPristine10": {
-          "status": "ok",
-          "medianUsd": "257",
-          "medianGbp": "195.85",
+          "medianUsd": "238",
           "sales": 9,
-          "lastSale": "2026-11-16",
-          "leavingGbp": "104.42",
+          "firstSale": "2026-10-14",
+          "lastSale": "2026-11-28",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2021-pokemon-japanese-s-promo/pikachu-yu-nagaba-x-pokemon-card-game-campaign-208"
         }
       },
@@ -1968,23 +1993,30 @@
         "image": "assets/public-targets/japan-trip-hiroshima-pikachu-svp-261.webp",
         "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/049618_P_HIROSHIMANOPIKACHIXYUU.jpg",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/49618",
+        "picker": "original",
         "kind": "guide",
         "rawGuideJpy": "12000",
-        "rawGuideGbp": "57.32",
         "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "12800",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-300/10061",
+          "inStock": true
+        },
         "psa10": {
-          "medianUsd": "165",
-          "sales": 9,
-          "lastSale": "2026-11-27",
+          "medianUsd": "145.50",
+          "sales": 10,
+          "firstSale": "2026-12-06",
+          "lastSale": "2026-12-07",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-hiroshima-s-pikachu-special-box-pokemon-center"
         },
         "cgcPristine10": {
-          "status": "ok",
           "medianUsd": "200",
-          "medianGbp": "152.42",
           "sales": 9,
-          "lastSale": "2026-11-22",
-          "leavingGbp": "80.10",
+          "firstSale": "2026-10-18",
+          "lastSale": "2026-12-06",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-hiroshima-s-pikachu-special-box-pokemon-center"
         }
       },
@@ -1999,23 +2031,30 @@
         "image": "assets/public-targets/japan-trip-yu-nagaba-umbreon-svp-067.webp",
         "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/043696_P_BURAKKI.jpg",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/43696",
+        "picker": "original",
         "kind": "guide",
         "rawGuideJpy": "19000",
-        "rawGuideGbp": "90.76",
         "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "19800",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-100/10067",
+          "inStock": false
+        },
         "psa10": {
-          "medianUsd": "243",
-          "sales": 9,
-          "lastSale": "2026-11-27",
+          "medianUsd": "238.50",
+          "sales": 10,
+          "firstSale": "2026-12-01",
+          "lastSale": "2026-12-07",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-umbreon-yu-nagaba-x-pokemon-card-game-campaign"
         },
         "cgcPristine10": {
-          "status": "ok",
-          "medianUsd": "252",
-          "medianGbp": "192.04",
+          "medianUsd": "250",
           "sales": 9,
-          "lastSale": "2026-11-25",
-          "leavingGbp": "86.28",
+          "firstSale": "2026-10-10",
+          "lastSale": "2026-12-05",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-umbreon-yu-nagaba-x-pokemon-card-game-campaign"
         }
       },
@@ -2030,23 +2069,30 @@
         "image": "assets/public-targets/japan-trip-tohoku-pikachu-svp-260.webp",
         "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/049617_P_TOUHOKUNOPIKACHIXYUU.jpg",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/49617",
+        "picker": "original",
         "kind": "guide",
         "rawGuideJpy": "10000",
-        "rawGuideGbp": "47.77",
         "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "12800",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-300/10060",
+          "inStock": false
+        },
         "psa10": {
-          "medianUsd": "186",
-          "sales": 9,
-          "lastSale": "2026-11-27",
+          "medianUsd": "150.50",
+          "sales": 10,
+          "firstSale": "2026-12-04",
+          "lastSale": "2026-12-07",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-tohoku-s-pikachu-special-box-pokemon-center"
         },
         "cgcPristine10": {
-          "status": "ok",
           "medianUsd": "190",
-          "medianGbp": "144.80",
           "sales": 9,
+          "firstSale": "2026-10-14",
           "lastSale": "2026-11-22",
-          "leavingGbp": "82.03",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-tohoku-s-pikachu-special-box-pokemon-center"
         }
       },
@@ -2061,23 +2107,30 @@
         "image": "assets/public-targets/japan-trip-fukuoka-pikachu-svp-289.webp",
         "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/049620_P_FUKUOKANOPIKACHIXYUU.jpg",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/49620",
+        "picker": "original",
         "kind": "guide",
         "rawGuideJpy": "10800",
-        "rawGuideGbp": "51.59",
         "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "12800",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-300/10089",
+          "inStock": true
+        },
         "psa10": {
-          "medianUsd": "150",
-          "sales": 9,
-          "lastSale": "2026-11-27",
+          "medianUsd": "134",
+          "sales": 10,
+          "firstSale": "2026-12-05",
+          "lastSale": "2026-12-07",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-fukuoka-s-pikachu-special-box-pokemon-center"
         },
         "cgcPristine10": {
-          "status": "ok",
           "medianUsd": "150",
-          "medianGbp": "114.31",
           "sales": 9,
-          "lastSale": "2026-11-13",
-          "leavingGbp": "47.72",
+          "firstSale": "2026-10-11",
+          "lastSale": "2026-12-06",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-sv-p-promo/2025-pokemon-japanese-sv-p-promo-fukuoka-s-pikachu-special-box-pokemon-center"
         }
       },
@@ -2092,23 +2145,30 @@
         "image": "assets/public-targets/japan-trip-charizard-vstar-s12a-212.webp",
         "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S12a/042862_P_RIZADONVSTAR.jpg",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/42862",
+        "picker": "original",
         "kind": "guide",
         "rawGuideJpy": "10000",
-        "rawGuideGbp": "47.77",
         "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "12800",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/s12a/10301",
+          "inStock": false
+        },
         "psa10": {
-          "medianUsd": "175",
-          "sales": 9,
-          "lastSale": "2026-11-27",
+          "medianUsd": "170",
+          "sales": 10,
+          "firstSale": "2026-12-01",
+          "lastSale": "2026-12-06",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-japanese-sword-shield-vstar-universe/2022-pokemon-japanese-sword-shield-vstar-universe-full-art-charizard-vstar-212"
         },
         "cgcPristine10": {
-          "status": "ok",
-          "medianUsd": "151",
-          "medianGbp": "115.07",
-          "sales": 9,
-          "lastSale": "2026-11-23",
-          "leavingGbp": "52.30",
+          "medianUsd": "143.50",
+          "sales": 10,
+          "firstSale": "2026-11-18",
+          "lastSale": "2026-11-29",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-japanese-sword-shield-vstar-universe/2022-pokemon-japanese-sword-shield-vstar-universe-full-art-charizard-vstar-212"
         }
       },
@@ -2123,23 +2183,30 @@
         "image": "assets/public-targets/japan-trip-yu-nagaba-sylveon-svp-070.webp",
         "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/043699_P_NINFUIA.jpg",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/43699",
+        "picker": "original",
         "kind": "guide",
         "rawGuideJpy": "9000",
-        "rawGuideGbp": "42.99",
         "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "9980",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-100/10070",
+          "inStock": false
+        },
         "psa10": {
-          "medianUsd": "165",
-          "sales": 9,
-          "lastSale": "2026-11-27",
+          "medianUsd": "155",
+          "sales": 10,
+          "firstSale": "2026-11-30",
+          "lastSale": "2026-12-06",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-sylveon-yu-nagaba-x-pokemon-card-game-campaign"
         },
         "cgcPristine10": {
-          "status": "ok",
-          "medianUsd": "160",
-          "medianGbp": "121.93",
+          "medianUsd": "175",
           "sales": 9,
-          "lastSale": "2026-11-26",
-          "leavingGbp": "63.94",
+          "firstSale": "2026-10-25",
+          "lastSale": "2026-12-05",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-sylveon-yu-nagaba-x-pokemon-card-game-campaign"
         }
       },
@@ -2154,23 +2221,30 @@
         "image": "assets/public-targets/japan-trip-detective-pikachu-svp-098.webp",
         "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/044245_P_MEITANTEIPIKACHIXYUU.jpg",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/44245",
+        "picker": "original",
         "kind": "stretch",
         "rawGuideJpy": "24000",
-        "rawGuideGbp": "114.65",
         "benchmarkNote": "Japan A-condition raw median ¥25,800 from 55 sales in November (Alex's PDF benchmark)",
+        "raw": {
+          "currency": "JPY",
+          "amount": "29800",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-100/10098",
+          "inStock": true
+        },
         "psa10": {
-          "medianUsd": "287",
-          "sales": 9,
-          "lastSale": "2026-11-27",
+          "medianUsd": "292.50",
+          "sales": 10,
+          "firstSale": "2026-12-06",
+          "lastSale": "2026-12-07",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-detective-pikachu-detective-pikachu-returns"
         },
         "cgcPristine10": {
-          "status": "ok",
           "medianUsd": "280",
-          "medianGbp": "213.38",
           "sales": 9,
-          "lastSale": "2026-11-24",
-          "leavingGbp": "83.73",
+          "firstSale": "2026-11-02",
+          "lastSale": "2026-12-07",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv-p-promo/2023-pokemon-japanese-sv-p-promo-detective-pikachu-detective-pikachu-returns"
         }
       },
@@ -2185,23 +2259,30 @@
         "image": "assets/public-targets/japan-trip-reds-pikachu-smp-270.webp",
         "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/035399_P_REDDONOPIKACHUU.jpg",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/35399",
+        "picker": "original",
         "kind": "watch",
         "rawGuideJpy": null,
-        "rawGuideGbp": null,
         "benchmarkNote": "Japan A-condition raw median ¥95,000 from 5 sales in November (Alex's PDF benchmark)",
+        "raw": {
+          "currency": "JPY",
+          "amount": "99800",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/smpromo-300/10070",
+          "inStock": false
+        },
         "psa10": {
-          "medianUsd": "950",
-          "sales": 9,
-          "lastSale": "2026-11-26",
+          "medianUsd": "885",
+          "sales": 10,
+          "firstSale": "2026-12-04",
+          "lastSale": "2026-12-07",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2018-pokemon-japanese-sm-promo/red-s-pikachu-pokemon-center-20th-anniversary-campaign-270"
         },
         "cgcPristine10": {
-          "status": "ok",
           "medianUsd": "1000",
-          "medianGbp": "762.08",
           "sales": 5,
+          "firstSale": "2026-09-20",
           "lastSale": "2026-11-12",
-          "leavingGbp": null,
           "sourceUrl": "https://courtyard.io/prices/pokemon/2018-pokemon-japanese-sm-promo/red-s-pikachu-pokemon-center-20th-anniversary-campaign-270"
         }
       },
@@ -2216,7 +2297,32 @@
         "image": "assets/public-targets/japan-trip-palafin-ex-sv8a-207.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV8a/207/high.webp",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47128",
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "1480",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10452",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "46.50",
+          "sales": 10,
+          "firstSale": "2026-11-25",
+          "lastSale": "2026-12-07",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-palafin-ex-special-art-rare-207"
+        },
+        "cgcPristine10": {
+          "medianUsd": "34",
+          "sales": 9,
+          "firstSale": "2026-09-21",
+          "lastSale": "2026-11-15",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-palafin-ex-special-art-rare-207"
+        }
       },
       {
         "id": "japan-trip-roaring-moon-ex-sv8a-218",
@@ -2229,7 +2335,32 @@
         "image": "assets/public-targets/japan-trip-roaring-moon-ex-sv8a-218.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV8a/218/high.webp",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47139",
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "2480",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10463",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "69",
+          "sales": 10,
+          "firstSale": "2026-11-30",
+          "lastSale": "2026-12-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-roaring-moon-ex-special-art-rare-218"
+        },
+        "cgcPristine10": {
+          "medianUsd": "50",
+          "sales": 9,
+          "firstSale": "2026-10-29",
+          "lastSale": "2026-12-01",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-roaring-moon-ex-special-art-rare-218"
+        }
       },
       {
         "id": "japan-trip-walking-wake-ex-sv8a-235",
@@ -2242,7 +2373,32 @@
         "image": "assets/public-targets/japan-trip-walking-wake-ex-sv8a-235.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV8a/235/high.webp",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47156",
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "680",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10480",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "54",
+          "sales": 8,
+          "firstSale": "2026-09-20",
+          "lastSale": "2026-11-29",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-walking-wake-ex-ultra-rare-235"
+        },
+        "cgcPristine10": {
+          "medianUsd": "23.75",
+          "sales": 6,
+          "firstSale": "2026-09-17",
+          "lastSale": "2026-12-05",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-walking-wake-ex-ultra-rare-235"
+        }
       },
       {
         "id": "japan-trip-hydreigon-ex-sv08-240-en",
@@ -2255,7 +2411,32 @@
         "image": "assets/public-targets/japan-trip-hydreigon-ex-sv08-240-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv08/240/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "27.16",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23651/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "90",
+          "sales": 10,
+          "firstSale": "2026-11-24",
+          "lastSale": "2026-12-05",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-ssp-en-surging-sparks/2024-pokemon-ssp-en-surging-sparks-hydreigon-ex-special-illustration-rare-240"
+        },
+        "cgcPristine10": {
+          "medianUsd": "115",
+          "sales": 7,
+          "firstSale": "2026-09-18",
+          "lastSale": "2026-11-15",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-ssp-en-surging-sparks/2024-pokemon-ssp-en-surging-sparks-hydreigon-ex-special-illustration-rare-240"
+        }
       },
       {
         "id": "japan-trip-alolan-exeggutor-ex-sv08-242-en",
@@ -2268,7 +2449,20 @@
         "image": "assets/public-targets/japan-trip-alolan-exeggutor-ex-sv08-242-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv08/242/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "19.12",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23651/prices",
+          "inStock": null
+        },
+        "psa10": null,
+        "cgcPristine10": null
       },
       {
         "id": "japan-trip-hydrapple-ex-sv07-167-en",
@@ -2281,7 +2475,32 @@
         "image": "assets/public-targets/japan-trip-hydrapple-ex-sv07-167-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv07/167/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "36.70",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23537/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "100",
+          "sales": 10,
+          "firstSale": "2026-11-01",
+          "lastSale": "2026-12-07",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-scr-en-stellar-crown/2024-pokemon-scr-en-stellar-crown-hydrapple-ex-special-illustration-rare-167"
+        },
+        "cgcPristine10": {
+          "medianUsd": "112",
+          "sales": 1,
+          "firstSale": "2026-11-15",
+          "lastSale": "2026-11-15",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-scr-en-stellar-crown/2024-pokemon-scr-en-stellar-crown-hydrapple-ex-special-illustration-rare-167"
+        }
       },
       {
         "id": "japan-trip-terapagos-ex-sv07-170-en",
@@ -2294,7 +2513,32 @@
         "image": "assets/public-targets/japan-trip-terapagos-ex-sv07-170-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv07/170/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "34.14",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23537/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "174",
+          "sales": 10,
+          "firstSale": "2026-11-19",
+          "lastSale": "2026-11-30",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-scr-en-stellar-crown/2024-pokemon-scr-en-stellar-crown-terapagos-ex-special-illustration-rare-170"
+        },
+        "cgcPristine10": {
+          "medianUsd": "144",
+          "sales": 1,
+          "firstSale": "2026-11-01",
+          "lastSale": "2026-11-01",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-scr-en-stellar-crown/2024-pokemon-scr-en-stellar-crown-terapagos-ex-special-illustration-rare-170"
+        }
       },
       {
         "id": "japan-trip-tatsugiri-sv06-186-en",
@@ -2307,7 +2551,32 @@
         "image": "assets/public-targets/japan-trip-tatsugiri-sv06-186-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv06/186/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "23.81",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23473/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "112.50",
+          "sales": 10,
+          "firstSale": "2026-11-22",
+          "lastSale": "2026-12-07",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-twm-en-twilight-masquerade/2024-pokemon-twm-en-twilight-masquerade-tatsugiri-illustration-rare-186"
+        },
+        "cgcPristine10": {
+          "medianUsd": "71",
+          "sales": 1,
+          "firstSale": "2026-11-16",
+          "lastSale": "2026-11-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-twm-en-twilight-masquerade/2024-pokemon-twm-en-twilight-masquerade-tatsugiri-illustration-rare-186"
+        }
       },
       {
         "id": "japan-trip-eevee-sv5a-078",
@@ -2320,7 +2589,32 @@
         "image": "assets/public-targets/japan-trip-eevee-sv5a-078.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV5a/078/high.webp",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/45673",
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "3980",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv05a/10078",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "68",
+          "sales": 10,
+          "firstSale": "2026-11-29",
+          "lastSale": "2026-12-07",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv5a-crimson-haze/2024-pokemon-japanese-sv5a-crimson-haze-eevee-art-rare-078"
+        },
+        "cgcPristine10": {
+          "medianUsd": "70",
+          "sales": 9,
+          "firstSale": "2026-11-20",
+          "lastSale": "2026-12-04",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv5a-crimson-haze/2024-pokemon-japanese-sv5a-crimson-haze-eevee-art-rare-078"
+        }
       },
       {
         "id": "japan-trip-swablu-sv4m-076",
@@ -2333,7 +2627,20 @@
         "image": "assets/public-targets/japan-trip-swablu-sv4m-076.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV4M/076/high.webp",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/44455",
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "680",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv04m/10076",
+          "inStock": true
+        },
+        "psa10": null,
+        "cgcPristine10": null
       },
       {
         "id": "japan-trip-psyduck-sv03-5-175-en",
@@ -2346,7 +2653,32 @@
         "image": "assets/public-targets/japan-trip-psyduck-sv03-5-175-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv03.5/175/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "51.30",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23237/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "332.50",
+          "sales": 10,
+          "firstSale": "2026-11-25",
+          "lastSale": "2026-12-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-mew-en-151/2023-pokemon-mew-en-151-psyduck-illustration-rare-175"
+        },
+        "cgcPristine10": {
+          "medianUsd": "415",
+          "sales": 3,
+          "firstSale": "2026-09-13",
+          "lastSale": "2026-10-28",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-mew-en-151/2023-pokemon-mew-en-151-psyduck-illustration-rare-175"
+        }
       },
       {
         "id": "japan-trip-poliwhirl-sv03-5-176-en",
@@ -2359,7 +2691,32 @@
         "image": "assets/public-targets/japan-trip-poliwhirl-sv03-5-176-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv03.5/176/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "35.33",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23237/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "235.50",
+          "sales": 10,
+          "firstSale": "2026-11-29",
+          "lastSale": "2026-12-07",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-mew-en-151/2023-pokemon-mew-en-151-poliwhirl-illustration-rare-176"
+        },
+        "cgcPristine10": {
+          "medianUsd": "326",
+          "sales": 4,
+          "firstSale": "2026-09-14",
+          "lastSale": "2026-12-02",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-mew-en-151/2023-pokemon-mew-en-151-poliwhirl-illustration-rare-176"
+        }
       },
       {
         "id": "japan-trip-cleffa-sv03-202-en",
@@ -2372,7 +2729,32 @@
         "image": "assets/public-targets/japan-trip-cleffa-sv03-202-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv03/202/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "30.80",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "357",
+          "sales": 9,
+          "firstSale": "2026-11-17",
+          "lastSale": "2026-12-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-obf-en-obsidian-flames/2023-pokemon-obf-en-obsidian-flames-cleffa-illustration-rare-202"
+        },
+        "cgcPristine10": {
+          "medianUsd": "385",
+          "sales": 2,
+          "firstSale": "2026-10-28",
+          "lastSale": "2026-11-28",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-obf-en-obsidian-flames/2023-pokemon-obf-en-obsidian-flames-cleffa-illustration-rare-202"
+        }
       },
       {
         "id": "japan-trip-quaxly-sv02-206-en",
@@ -2385,7 +2767,26 @@
         "image": "assets/public-targets/japan-trip-quaxly-sv02-206-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv02/206/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "13.96",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23120/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "226.50",
+          "sales": 6,
+          "firstSale": "2026-10-07",
+          "lastSale": "2026-11-29",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-pal-en-paldea-evolved/2023-pokemon-pal-en-paldea-evolved-quaxly-illustration-rare-206"
+        },
+        "cgcPristine10": null
       },
       {
         "id": "japan-trip-quaquaval-ex-sv02-260-en",
@@ -2398,7 +2799,32 @@
         "image": "assets/public-targets/japan-trip-quaquaval-ex-sv02-260-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv02/260/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "13.40",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23120/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "61.70",
+          "sales": 10,
+          "firstSale": "2026-11-08",
+          "lastSale": "2026-12-04",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-pal-en-paldea-evolved/2023-pokemon-pal-en-paldea-evolved-quaquaval-ex-special-illustration-rare-260"
+        },
+        "cgcPristine10": {
+          "medianUsd": "74.99",
+          "sales": 1,
+          "firstSale": "2026-12-02",
+          "lastSale": "2026-12-02",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-pal-en-paldea-evolved/2023-pokemon-pal-en-paldea-evolved-quaquaval-ex-special-illustration-rare-260"
+        }
       },
       {
         "id": "japan-trip-tinkaton-ex-sv02-262-en",
@@ -2411,7 +2837,32 @@
         "image": "assets/public-targets/japan-trip-tinkaton-ex-sv02-262-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv02/262/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "43.95",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23120/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "170",
+          "sales": 10,
+          "firstSale": "2026-10-19",
+          "lastSale": "2026-12-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-pal-en-paldea-evolved/2023-pokemon-pal-en-paldea-evolved-tinkaton-ex-special-illustration-rare-262"
+        },
+        "cgcPristine10": {
+          "medianUsd": "172",
+          "sales": 2,
+          "firstSale": "2026-11-08",
+          "lastSale": "2026-11-08",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-pal-en-paldea-evolved/2023-pokemon-pal-en-paldea-evolved-tinkaton-ex-special-illustration-rare-262"
+        }
       },
       {
         "id": "japan-trip-ditto-swsh12pt5gg-gg22-en",
@@ -2424,7 +2875,32 @@
         "image": "assets/public-targets/japan-trip-ditto-swsh12pt5gg-gg22-en.webp",
         "imageSourceUrl": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/SWSH12PT5GG/SWSH12PT5GG_EN_GG22.png",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "15.84",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/17689/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "457.50",
+          "sales": 10,
+          "firstSale": "2026-11-05",
+          "lastSale": "2026-12-07",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-sword-and-shield-crown-zenith/full-art-ditto-gg22"
+        },
+        "cgcPristine10": {
+          "medianUsd": "360",
+          "sales": 2,
+          "firstSale": "2026-11-08",
+          "lastSale": "2026-11-29",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-sword-and-shield-crown-zenith/full-art-ditto-gg22"
+        }
       },
       {
         "id": "japan-trip-suicune-v-swsh12pt5gg-gg38-en",
@@ -2437,7 +2913,32 @@
         "image": "assets/public-targets/japan-trip-suicune-v-swsh12pt5gg-gg38-en.webp",
         "imageSourceUrl": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/SWSH12PT5GG/SWSH12PT5GG_EN_GG38.png",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "58.08",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/17689/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "192.50",
+          "sales": 10,
+          "firstSale": "2026-11-28",
+          "lastSale": "2026-12-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-sword-and-shield-crown-zenith/full-art-suicune-v-gg38"
+        },
+        "cgcPristine10": {
+          "medianUsd": "202.50",
+          "sales": 8,
+          "firstSale": "2026-09-17",
+          "lastSale": "2026-11-19",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-sword-and-shield-crown-zenith/full-art-suicune-v-gg38"
+        }
       },
       {
         "id": "japan-trip-hoopa-v-swsh12pt5gg-gg53-en",
@@ -2450,7 +2951,32 @@
         "image": "assets/public-targets/japan-trip-hoopa-v-swsh12pt5gg-gg53-en.webp",
         "imageSourceUrl": "https://assets.pokemon.com/static-assets/content-assets/cms2/img/cards/web/SWSH12PT5GG/SWSH12PT5GG_EN_GG53.png",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "10.89",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/17689/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "114",
+          "sales": 10,
+          "firstSale": "2026-11-14",
+          "lastSale": "2026-12-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-sword-and-shield-crown-zenith/full-art-hoopa-v-gg53"
+        },
+        "cgcPristine10": {
+          "medianUsd": "84.30",
+          "sales": 4,
+          "firstSale": "2026-09-16",
+          "lastSale": "2026-12-02",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-sword-and-shield-crown-zenith/full-art-hoopa-v-gg53"
+        }
       },
       {
         "id": "japan-trip-radiant-charizard-swsh10-5-011-en",
@@ -2463,7 +2989,32 @@
         "image": "assets/public-targets/japan-trip-radiant-charizard-swsh10-5-011-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/swsh/swsh10.5/011/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "18.91",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/3064/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "140",
+          "sales": 10,
+          "firstSale": "2026-12-04",
+          "lastSale": "2026-12-07",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-go/radiant-charizard-011"
+        },
+        "cgcPristine10": {
+          "medianUsd": "202",
+          "sales": 3,
+          "firstSale": "2026-09-27",
+          "lastSale": "2026-11-28",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-go/radiant-charizard-011"
+        }
       },
       {
         "id": "japan-trip-vaporeon-swsh9tg-tg02-en",
@@ -2476,7 +3027,32 @@
         "image": "assets/public-targets/japan-trip-vaporeon-swsh9tg-tg02-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/swsh/swsh9/TG02/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "23.30",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "468",
+          "sales": 10,
+          "firstSale": "2026-11-19",
+          "lastSale": "2026-12-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-sword-shield-brilliant-stars/2022-pokemon-sword-shield-brilliant-stars-full-art-vaporeon-tg02"
+        },
+        "cgcPristine10": {
+          "medianUsd": "285",
+          "sales": 7,
+          "firstSale": "2026-09-15",
+          "lastSale": "2026-11-02",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-sword-shield-brilliant-stars/2022-pokemon-sword-shield-brilliant-stars-full-art-vaporeon-tg02"
+        }
       },
       {
         "id": "japan-trip-mega-diancie-ex-m2a-238",
@@ -2489,7 +3065,32 @@
         "image": "assets/public-targets/japan-trip-mega-diancie-ex-m2a-238.webp",
         "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/M2a/049998_P_MDEIANSHIEX.jpg",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/49998",
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "1980",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/m02a/10474",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "40.05",
+          "sales": 10,
+          "firstSale": "2026-11-21",
+          "lastSale": "2026-12-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m2a-mega-dream-ex/2025-pokemon-japanese-m2a-mega-dream-ex-mega-diancie-ex-special-art-rare-238"
+        },
+        "cgcPristine10": {
+          "medianUsd": "32.40",
+          "sales": 9,
+          "firstSale": "2026-10-18",
+          "lastSale": "2026-12-02",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m2a-mega-dream-ex/2025-pokemon-japanese-m2a-mega-dream-ex-mega-diancie-ex-special-art-rare-238"
+        }
       },
       {
         "id": "japan-trip-mewtwo-sv2a-183",
@@ -2502,7 +3103,32 @@
         "image": "assets/public-targets/japan-trip-mewtwo-sv2a-183.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/ja/SV/SV2a/183/high.webp",
         "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/43968",
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "3480",
+          "observedOn": "2026-12-10",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv02a/10489",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "80",
+          "sales": 10,
+          "firstSale": "2026-12-03",
+          "lastSale": "2026-12-07",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv2a-pokemon-151/2023-pokemon-japanese-sv2a-pokemon-151-mewtwo-art-rare-183"
+        },
+        "cgcPristine10": {
+          "medianUsd": "68.25",
+          "sales": 10,
+          "firstSale": "2026-11-23",
+          "lastSale": "2026-12-05",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv2a-pokemon-151/2023-pokemon-japanese-sv2a-pokemon-151-mewtwo-art-rare-183"
+        }
       },
       {
         "id": "japan-trip-lumineon-v-swsh9-156-en",
@@ -2515,7 +3141,26 @@
         "image": "assets/public-targets/japan-trip-lumineon-v-swsh9-156-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/swsh/swsh9/156/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "13.47",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "63",
+          "sales": 9,
+          "firstSale": "2026-11-06",
+          "lastSale": "2026-11-30",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2022-pokemon-sword-shield-brilliant-stars/2022-pokemon-sword-shield-brilliant-stars-full-art-lumineon-v-156"
+        },
+        "cgcPristine10": null
       },
       {
         "id": "japan-trip-milotic-ex-sv08-237-en",
@@ -2528,7 +3173,32 @@
         "image": "assets/public-targets/japan-trip-milotic-ex-sv08-237-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv08/237/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "97.10",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23651/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "223",
+          "sales": 10,
+          "firstSale": "2026-11-30",
+          "lastSale": "2026-12-07",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-ssp-en-surging-sparks/2024-pokemon-ssp-en-surging-sparks-milotic-ex-special-illustration-rare-237"
+        },
+        "cgcPristine10": {
+          "medianUsd": "228",
+          "sales": 7,
+          "firstSale": "2026-10-22",
+          "lastSale": "2026-11-26",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-ssp-en-surging-sparks/2024-pokemon-ssp-en-surging-sparks-milotic-ex-special-illustration-rare-237"
+        }
       },
       {
         "id": "japan-trip-raging-bolt-ex-sv05-208-en",
@@ -2541,7 +3211,32 @@
         "image": "assets/public-targets/japan-trip-raging-bolt-ex-sv05-208-en.webp",
         "imageSourceUrl": "https://assets.tcgdex.net/en/sv/sv05/208/high.webp",
         "officialCardUrl": null,
-        "kind": "pending"
+        "picker": "added",
+        "kind": "shop",
+        "rawGuideJpy": null,
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "USD",
+          "amount": "54.36",
+          "observedOn": "2026-12-09",
+          "source": "TCGplayer market via TCGCSV",
+          "sourceUrl": "https://tcgcsv.com/tcgplayer/3/23381/prices",
+          "inStock": null
+        },
+        "psa10": {
+          "medianUsd": "176.50",
+          "sales": 10,
+          "firstSale": "2026-11-22",
+          "lastSale": "2026-12-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-tef-en-temporal-forces/2024-pokemon-tef-en-temporal-forces-raging-bolt-ex-special-illustration-rare-208"
+        },
+        "cgcPristine10": {
+          "medianUsd": "400",
+          "sales": 1,
+          "firstSale": "2026-11-05",
+          "lastSale": "2026-11-05",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-tef-en-temporal-forces/2024-pokemon-tef-en-temporal-forces-raging-bolt-ex-special-illustration-rare-208"
+        }
       }
     ]
   }
