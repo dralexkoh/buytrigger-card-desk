@@ -378,13 +378,14 @@ function validTripGrade(g,now,checkedAt){
  return exactKeys(g,['medianUsd','sales','firstSale','lastSale','sourceUrl'])&&usdText(g.medianUsd)!==null&&validSales(g.sales)&&dayNotFuture(g.firstSale,now)&&dayNotFuture(g.lastSale,now)&&g.firstSale<=g.lastSale&&g.lastSale<=checkedAt&&validCourtyard(g.sourceUrl);
 }
 function validJapanCard(c,now,checkedAt){
- const fields=['id','name','number','series','printing','releaseYear','language','image','imageSourceUrl','officialCardUrl','picker','kind','rawGuideJpy','benchmarkNote','raw','psa10','cgcPristine10'];
+ const fields=['id','name','number','series','printing','releaseYear','language','image','imageSourceUrl','officialCardUrl','enEquivalent','picker','kind','rawGuideJpy','benchmarkNote','raw','psa10','cgcPristine10'];
  if(!exactKeys(c,fields)||!['en','ja'].includes(c.language)||typeof c.id!=='string'||!/^japan-trip-[a-z0-9-]{1,80}$/.test(c.id))return false;
  if(!['name','number','series','printing'].every(k=>typeof c[k]==='string'&&c[k].trim()&&c[k].length<=120&&!PRIVATE_COPY.test(c[k])))return false;
  if(typeof c.releaseYear!=='string'||!/^\d{4}$/.test(c.releaseYear))return false;
  if(typeof c.image!=='string'||!/^assets\/public-targets\/japan-trip-[a-z0-9-]+\.webp$/.test(c.image))return false;
  if(typeof c.imageSourceUrl!=='string'||!SOURCE_URLS.imageSourceUrl.test(c.imageSourceUrl))return false;
  if(c.officialCardUrl===null?c.language!=='en':(typeof c.officialCardUrl!=='string'||!OFFICIAL_CARD_URL.test(c.officialCardUrl)))return false;
+ if(c.enEquivalent!==null&&!(typeof c.enEquivalent==='string'&&/^English [A-Za-z0-9é.\x27\/ -]{3,70}$/.test(c.enEquivalent)))return false;
  if(!['original','added'].includes(c.picker))return false;
  if(c.picker==='original'){
   if(!['guide','stretch','watch'].includes(c.kind))return false;
@@ -415,11 +416,15 @@ function japanScenario(c,fx,now=Date.now()){
  const ten=pristine!==null?pristine:psa10;
  return {raw,pristine,psa10,ten,route,fee,best:ten-raw-fee,expected:expectedMarginMinor(ten,psa10,raw,fee)};
 }
+// One display format for every figure: the source currency, then pounds at the list's single dated rate.
+function gbpOf(minor,from,fx){const v=convertMinor(minor,from,'GBP',fx&&fx.pairs);return v===null?null:money(v);}
+function yenGbp(text,fx){const g=gbpOf(Number(text),'JPY',fx);return g?`${yenText(text)} \u00b7 ${g}`:yenText(text);}
+function usdGbp(text,fx){const g=gbpOf(usdStringToMinor(text),'USD',fx);return g?`${usdText(text)} \u00b7 ${g}`:usdText(text);}
+function fxLine(fx){const p=fx.pairs;return `Pound figures use one rate, \u00a31 = \u00a5${p.GBPJPY} = $${p.GBPUSD} ($1 = \u00a5${p.USDJPY}), the ${fx.source} of ${date(fx.observedOn)}.`;}
 function tripRawText(c,fx){
  const r=c.raw;
- if(r.currency==='JPY')return yenText(r.amount);
- const usd=usdStringToMinor(r.amount),jpy=convertMinor(usd,'USD','JPY',fx.pairs);
- return `${usdText(r.amount)}${jpy!==null?` (≈${yenText(String(jpy))})`:''}`;
+ if(r.currency==='JPY')return yenGbp(r.amount,fx);
+ return usdGbp(r.amount,fx);
 }
 function stockText(r){return r.inStock===true?'in stock':r.inStock===false?'sold out':'';}
 function japanCard(c,fx,now=Date.now()){
@@ -430,20 +435,21 @@ function japanCard(c,fx,now=Date.now()){
  const scene=japanScenario(c,fx,now);
  const pill=c.kind==='stretch'?'<span class="pill yellow">Stretch alert</span>':c.kind==='watch'?'<span class="pill">Watch only</span>':!scene?'<span class="pill">Not yet priced</span>':'';
  const rows=[];
- if(c.picker==='original'&&c.kind!=='watch')rows.push(textRow(c.kind==='stretch'?'Stretch alert':'Raw guide',yenText(c.rawGuideJpy)));
- if(c.raw&&fresh){
-  const label=c.picker==='original'?'Shop price':c.raw.currency==='JPY'?'Raw (shop)':'Raw (TCGplayer)';
-  rows.push(textRow(label,`${tripRawText(c,fx)} · ${dayMonth(c.raw.observedOn)}`));
- }
+ if(c.picker==='original'&&c.kind!=='watch')rows.push(textRow(c.kind==='stretch'?'Stretch alert':'Raw guide',yenGbp(c.rawGuideJpy,fx)));
+ if(c.raw&&fresh)rows.push(textRow('Shop price',`${tripRawText(c,fx)} · ${dayMonth(c.raw.observedOn)}`));
+ const gradeRows=()=>{
+  if(c.cgcPristine10)rows.push(textRow('CGC Pristine 10',usdGbp(c.cgcPristine10.medianUsd,fx)));
+  if(c.psa10)rows.push(textRow(c.cgcPristine10||c.kind==='watch'?'PSA 10':'PSA 10 (no Pristine sales)',usdGbp(c.psa10.medianUsd,fx)));
+ };
  if(scene){
-  rows.push(textRow('Raw in pounds',money(scene.raw)));
+  gradeRows();
   rows.push(textRow(scene.route==='cgc'?'CGC grading':'PSA grading',money(scene.fee)));
-  rows.push(textRow(scene.route==='cgc'?'CGC Pristine 10':'PSA 10 (no Pristine sales)',usdText(scene.route==='cgc'?c.cgcPristine10.medianUsd:c.psa10.medianUsd)));
   rows.push(textRow('Best case',money(scene.best),true));
   rows.push(textRow('Expected margin',money(scene.expected),false,'target-expected'));
  }else if(c.kind==='watch'){
-  if(c.cgcPristine10)rows.push(textRow('CGC Pristine 10',usdText(c.cgcPristine10.medianUsd)));
+  gradeRows();
  }else{
+  gradeRows();
   rows.push(textRow('Best case','Not yet priced'));
   rows.push(textRow('Expected margin','Not yet priced',false,'target-expected'));
  }
@@ -452,12 +458,13 @@ function japanCard(c,fx,now=Date.now()){
  else if(c.raw)bits.push(`Raw price from ${date(c.raw.observedOn)} is more than 14 days old, so it is hidden.`);
  else bits.push('No dated raw price yet.');
  if(c.picker==='original'&&c.kind!=='watch')bits.push('Margins use the raw guide, not the shop price.');
- if(c.cgcPristine10){const thin=c.cgcPristine10.sales<3?' Thin.':'';bits.push(`CGC Pristine 10 median from ${saleCount(c.cgcPristine10.sales)}, ${dayMonth(c.cgcPristine10.firstSale)} to ${date(c.cgcPristine10.lastSale)}.${thin}`);}
+ if(c.enEquivalent)bits.push(`Japanese printing of the same art as ${esc(c.enEquivalent)}.`);
+ if(c.cgcPristine10){const thin=c.cgcPristine10.sales<3?' Thin.':'';bits.push(`CGC Pristine 10 median ${usdText(c.cgcPristine10.medianUsd)} from ${saleCount(c.cgcPristine10.sales)}, ${dayMonth(c.cgcPristine10.firstSale)} to ${date(c.cgcPristine10.lastSale)}.${thin}`);}
  else bits.push('No CGC Pristine 10 sales in the last 90 days.');
  if(scene&&scene.route==='psa')bits.push('Best case and Expected margin use the PSA 10 price as the 10 outcome, with PSA grading.');
  if(!scene&&c.kind!=='watch')bits.push(c.psa10?'':'No graded sales found yet, so no margin is shown.');
  if(c.benchmarkNote)bits.push(esc(c.benchmarkNote));
- const psa=c.psa10?`PSA 10 now: ${usdText(c.psa10.medianUsd)} median, ${saleCount(c.psa10.sales)}, ${dayMonth(c.psa10.firstSale)} to ${date(c.psa10.lastSale)}.`:'PSA 10: no completed sales found.';
+ const psa=c.psa10?`PSA 10 now: ${usdText(c.psa10.medianUsd)} median, ${saleCount(c.psa10.sales)}, ${dayMonth(c.psa10.firstSale)} to ${date(c.psa10.lastSale)}.${c.psa10.sales<3?' Thin.':''}`:'PSA 10: no completed sales found.';
  const links=[];
  if(c.raw)links.push(`<li><a href="${esc(c.raw.sourceUrl)}">${esc(c.raw.source)}</a></li>`);
  const grades=[c.cgcPristine10&&['Courtyard CGC Pristine 10',c.cgcPristine10.sourceUrl],c.psa10&&['Courtyard PSA 10',c.psa10.sourceUrl]].filter(Boolean);
@@ -484,7 +491,7 @@ function japanBody(trip,fx=trip.fx,now=Date.now()){
  const groups=JAPAN_PICKERS.map(([id,label,sub])=>({id,label,sub,cards:trip.cards.filter(c=>c.picker===id)}));
  const tallies=groups.map(g=>japanTally(g.cards,fx,now));
  const lead=tallies[0].priced&&tallies[1].priced?(tallies[0].expected===tallies[1].expected?'Level on expected margin.':`${tallies[0].expected>tallies[1].expected?groups[0].label:groups[1].label} lead on total expected margin, by ${money(Math.abs(tallies[0].expected-tallies[1].expected))}.`):'';
- const strip=`<section class="japan-head-to-head" aria-labelledby="japan-h2h-title"><span class="kicker">HEAD TO HEAD</span><h2 id="japan-h2h-title">Alex vs Oscar</h2><div class="japan-tallies">${groups.map((g,i)=>tallyStrip(g.label,tallies[i])).join('<span class="japan-vs" aria-hidden="true">VS</span>')}</div><p class="target-context">${lead} Totals add only the rows with a current raw price and graded sales. Postage and selling fees are not included.</p></section>`;
+ const strip=`<section class="japan-head-to-head" aria-labelledby="japan-h2h-title"><span class="kicker">HEAD TO HEAD</span><h2 id="japan-h2h-title">Alex vs Oscar</h2><p class="target-context japan-fx">${esc(fxLine(fx))}</p><div class="japan-tallies">${groups.map((g,i)=>tallyStrip(g.label,tallies[i])).join('<span class="japan-vs" aria-hidden="true">VS</span>')}</div><p class="target-context">${lead} Totals add only the rows with a current raw price and graded sales. Postage and selling fees are not included.</p></section>`;
  const sections=groups.map(g=>`<section class="japan-picks" id="japan-picks-${g.id}" aria-labelledby="japan-picks-${g.id}-title"><header><h2 id="japan-picks-${g.id}-title">${g.label}</h2><p>${esc(g.sub)} · ${g.cards.length} printings</p></header><div class="public-target-list">${g.cards.map(c=>japanCard(c,fx,now)).join('')}</div></section>`).join('');
  return strip+sections;
 }

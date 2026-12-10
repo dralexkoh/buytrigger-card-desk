@@ -27,7 +27,7 @@ targets=json.loads((d/'public-targets-config.json').read_text())
 assert set(targets)=={'schemaVersion','enabled','endpoint','review','fx','japanShoppingTrip'}
 trip=targets['japanShoppingTrip']
 assert set(trip)=={'checkedAt','note','fx','cards'} and re.fullmatch(r'\d{4}-\d{2}-\d{2}',trip['checkedAt'])
-assert trip['note'].startswith('Two picks lists for the Japan trip. Prices are guides, not offers;')
+assert trip['note'].startswith('Two picks lists for the Japan trip, all Japanese printings. Prices are guides, not offers;')
 assert 'Japan Shopping Trip List' not in json.dumps(trip)
 banned=re.compile(r'ceiling|budget|\boscar\b|school|buy up to|holdings|receipt|usual raw', re.I)
 assert not banned.search(json.dumps(trip))
@@ -36,6 +36,10 @@ added=[card for card in trip['cards'] if card['picker']=='added']
 assert len(original)==10 and len(added)==26 and len(trip['cards'])==36
 assert [card['kind'] for card in original].count('watch')==1 and original[9]['kind']=='watch' and original[8]['kind']=='stretch'
 assert all(card['kind']=='shop' and card['rawGuideJpy'] is None for card in added)
+assert all(card['language']=='ja' and card['number'] and card['officialCardUrl'].startswith('https://www.pokemon-card.com/card-search/details.php/card/') for card in trip['cards'])
+assert all(card['raw'] is None or (card['raw']['currency']=='JPY' and card['raw']['source']=='Yuyu-tei') for card in trip['cards'])
+assert all(card['enEquivalent'] is None for card in original) and sum(card['enEquivalent'] is not None for card in added)==19
+assert trip['fx']['observedOn']<=trip['checkedAt']
 for card in trip['cards']:
  raw=card['raw']
  assert raw is None or (re.fullmatch(r'\d{4}-\d{2}-\d{2}',raw['observedOn']) and raw['observedOn']<=trip['checkedAt'])
