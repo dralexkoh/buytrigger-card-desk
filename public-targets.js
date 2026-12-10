@@ -338,8 +338,19 @@ function validReference(r,now=Date.now()){
  if(Object.hasOwn(raw,'observedOn')&&!dayNotFuture(raw.observedOn,now))return false;
  return true;
 }
+function validPendingJapanCard(c){
+ // Cards added to the trip list before any price has been checked: no price fields, artwork and official page only.
+ if(!['en','ja'].includes(c.language)||typeof c.id!=='string'||!/^japan-trip-[a-z0-9-]{1,80}$/.test(c.id))return false;
+ if(!['name','number','series','printing'].every(k=>typeof c[k]==='string'&&c[k].trim()&&c[k].length<=120&&!PRIVATE_COPY.test(c[k])))return false;
+ if(typeof c.releaseYear!=='string'||!/^\d{4}$/.test(c.releaseYear))return false;
+ if(typeof c.image!=='string'||!/^assets\/public-targets\/japan-trip-[a-z0-9-]+\.webp$/.test(c.image))return false;
+ if(typeof c.imageSourceUrl!=='string'||!SOURCE_URLS.imageSourceUrl.test(c.imageSourceUrl))return false;
+ return c.officialCardUrl===null?c.language==='en':(typeof c.officialCardUrl==='string'&&OFFICIAL_CARD_URL.test(c.officialCardUrl));
+}
 function validJapanCard(c,now){
  const fields=['id','name','number','series','printing','releaseYear','language','image','imageSourceUrl','officialCardUrl','kind','rawGuideJpy','rawGuideGbp','benchmarkNote','psa10','cgcPristine10'];
+ const pendingFields=['id','name','number','series','printing','releaseYear','language','image','imageSourceUrl','officialCardUrl','kind'];
+ if(object(c)&&c.kind==='pending')return exactKeys(c,pendingFields)&&validPendingJapanCard(c);
  if(!exactKeys(c,fields)||c.language!=='ja'||typeof c.id!=='string'||!/^japan-trip-[a-z0-9-]{1,80}$/.test(c.id))return false;
  if(!['name','number','series','printing'].every(k=>typeof c[k]==='string'&&c[k].trim()&&c[k].length<=120&&!PRIVATE_COPY.test(c[k])))return false;
  if(typeof c.releaseYear!=='string'||!/^\d{4}$/.test(c.releaseYear))return false;
@@ -358,8 +369,8 @@ function validJapanCard(c,now){
 }
 function validJapanTrip(trip,now=Date.now()){
  if(!exactKeys(trip,['checkedAt','note','cards'])||!dayNotFuture(trip.checkedAt,now)||!publicCopy(trip.note))return false;
- if(!Array.isArray(trip.cards)||trip.cards.length!==10)return false;
- if(new Set(trip.cards.map(card=>card&&card.id)).size!==10)return false;
+ if(!Array.isArray(trip.cards)||trip.cards.length<10||trip.cards.length>80)return false;
+ if(new Set(trip.cards.map(card=>card&&card.id)).size!==trip.cards.length)return false;
  return trip.cards.every(card=>validJapanCard(card,now));
 }
 function referenceBlock(c){
@@ -381,7 +392,7 @@ function textRow(label,value,profit,extraClass){
  return `<div${cls?` class="${cls}"`:''}><dt>${label}</dt><dd>${value}</dd></div>`;
 }
 function japanScenario(c,fx){
- if(c.kind==='watch')return null;
+ if(c.kind==='watch'||c.kind==='pending')return null;
  const raw=gbpStringToMinor(c.rawGuideGbp);
  const pristine=gbpStringToMinor(c.cgcPristine10.medianGbp);
  const psa10Usd=usdStringToMinor(c.psa10.medianUsd);
@@ -389,7 +400,19 @@ function japanScenario(c,fx){
  if(raw===null||pristine===null||psa10===null)return null;
  return {raw,pristine,psa10,fee:CGC_FEE_MINOR,best:pristine-raw-CGC_FEE_MINOR,expected:expectedMarginMinor(pristine,psa10,raw,CGC_FEE_MINOR)};
 }
+function pendingJapanCard(c){
+ const printing=`${c.series} · ${c.number} · ${c.printing} · ${c.releaseYear}`;
+ const lang=c.language==='ja'?'JAPANESE':'ENGLISH';
+ const links=[`<li><a href="${esc(c.imageSourceUrl)}">Official Pokémon card artwork</a></li>`];
+ if(c.officialCardUrl)links.push(`<li><a href="${esc(c.officialCardUrl)}">Official card page</a></li>`);
+ return `<article class="public-target" id="pick-${esc(c.id)}">
+  <button type="button" class="target-picture" data-target-art="${esc(c.id)}" aria-label="Enlarge ${esc(c.name)} card artwork"><img src="${esc(c.image)}" alt="${esc(c.name+' · '+c.series+' · '+c.number)}"><span>View artwork ↗</span></button>
+  <div class="target-copy"><span class="kicker">${lang} · RESEARCH WATCH</span><span class="pill">Not yet priced</span><h3>${esc(c.name)}</h3><p class="target-printing">${esc(printing)}</p><p class="target-date">Added 10 Dec 2026 · prices not yet checked</p></div>
+  <div class="target-outcomes"><dl class="target-upside-figures">${[textRow('Raw guide','Not yet priced'),textRow('Best case','Not yet priced'),textRow('Expected margin','Not yet priced',false,'target-expected')].join('')}</dl><p class="target-context">Added to the Japan Shopping Trip List on 10 Dec 2026. No dated raw, PSA 10 or CGC Pristine 10 price has been checked for this printing yet, so no margin is shown.</p><details><summary>Prices &amp; sources</summary><ul>${links.join('')}</ul></details></div>
+ </article>`;
+}
 function japanCard(c,fx){
+ if(c.kind==='pending')return pendingJapanCard(c);
  const art='Official Pokémon card artwork';
  const printing=`${c.series} · ${c.number} · ${c.printing} · ${c.releaseYear}`;
  const cgc=c.cgcPristine10;
@@ -593,7 +616,7 @@ function mount(language){
    if(language==='shop'){
     const trip=config.japanShoppingTrip;
     items=isFreshShoppingTrip(trip)?(trip?.cards||[]):[];
-    status.textContent=items.length?`${items.length} Japanese printings`:'No current list';
+    status.textContent=items.length?`${items.length} printings`:'No current list';
     host.innerHTML=items.length?items.map(card=>japanCard(card,config.fx)).join(''):'<div class="opportunity-empty"><h3>No current list</h3><p>The next reviewed printings will appear here.</p></div>';
     pictureErrors();
     return;

@@ -194,7 +194,7 @@ for route,filename,language,code in [('targets','undervalued.html','English','en
 shop=BeautifulSoup((P/'index.html').read_text(),'html.parser');shop.body['data-route']='japan-shopping'
 shop_title='Japan Shopping List'
 shop.title.string=shop_title+' · BuyTrigger.Cards'
-shop_description='Research watch for ten Japanese printings. Prices are guides, not offers. Best-case and expected margins exclude postage and selling fees. Reference sales via Courtyard, checked 30 Nov 2026.'
+shop_description='Research watch for Japanese and English printings on the Japan shopping list. Prices are guides, not offers. Best-case and expected margins exclude postage and selling fees. Reference sales via Courtyard, checked 30 Nov 2026.'
 for tag,key,value in [('link[rel=canonical]','href',BASE+'undervalued-japan-shopping.html'),('meta[property="og:url"]','content',BASE+'undervalued-japan-shopping.html'),('meta[property="og:title"]','content',shop_title+' · BuyTrigger.Cards'),('meta[property="og:description"]','content',shop_description),('meta[name=description]','content',shop_description)]:
  shop.select_one(tag)[key]=value
 shop_nav='<nav class="opportunity-languages" aria-label="Grading scenario sections"><a href="undervalued.html">English</a><a href="undervalued-japanese.html">Japanese</a><a href="undervalued-japan-shopping.html" aria-current="page">Japan Shopping List</a></nav>'

@@ -257,15 +257,15 @@ test('English cards keep the UK line and add the 30 Nov reference block',()=>{
 
 test('Japan Shopping Trip List stays public-safe and uses the heading constant',()=>{
  const trip=datedConfig.japanShoppingTrip;
- assert.equal(trip.cards.length,10);
- assert.deepEqual(trip.cards.map(card=>card.name),[
+ assert.equal(trip.cards.length,36);
+ assert.deepEqual(trip.cards.slice(0,10).map(card=>card.name),[
   'Mewtwo VSTAR','Yu Nagaba Pikachu',"Hiroshima's Pikachu",'Yu Nagaba Umbreon',"Tohoku's Pikachu",
   "Fukuoka's Pikachu",'Charizard VSTAR','Yu Nagaba Sylveon','Detective Pikachu & Growlithe',"Red's Pikachu"
  ]);
  const html=japanSection(trip,datedConfig.fx);
  assert.match(html,/<h2 id="japan-trip-title">Japan Shopping Trip List<\/h2>/);
  assert.equal(JAPAN_SHOPPING_TRIP_HEADING,'Japan Shopping Trip List');
- assert.match(html,/Research watch for Japanese printings\. Prices are guides, not offers; a real copy&#39;s condition decides any deal\. Reference sales via Courtyard, checked 30 Nov 2026\./);
+ assert.match(html,/Research watch for Japanese and English printings\. Prices are guides, not offers; a real copy&#39;s condition decides any deal\. Reference sales via Courtyard, checked 30 Nov 2026\. Cards added 10 Dec 2026 are not yet priced\./);
  assert.match(html,/data-reference-checked="2026-11-30"/);
  const mewtwo=html.slice(html.indexOf('id="pick-japan-trip-mewtwo'),html.indexOf('id="pick-japan-trip-yu-nagaba-pikachu'));
  assert.match(mewtwo,/class="target-upside-figures"/);
