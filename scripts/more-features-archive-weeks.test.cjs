@@ -102,13 +102,13 @@ test('archive weeks are Monday–Sunday publish-date buckets and grow when a new
 
 test('current edition more-features rail and week filters follow live editorial data',()=>{
   const editorial=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial.json'),'utf8'));
-  assert.equal(editorial.featuredArticle,'the-pokemon-card-crash-is-a-crease');
+  assert.equal(editorial.featuredArticle,'best-raw-pikachu-040-ebay-uk-dead-centred-copy');
   const api=select(editorial);
   assert.equal(api.desk,'psa-value-returns');
   assert.deepEqual(api.more.map(a=>a.slug),[
+    'the-pokemon-card-crash-is-a-crease',
     'cgc-pristine-10-vs-psa-10',
     'why-pay-50-for-psa',
-    'modern-card-prices-is-it-just-bad-copies',
   ]);
   assert.ok(api.more.every(a=>a.slug!==editorial.featuredArticle&&a.slug!==api.desk&&a.status==='published'));
   assert.deepEqual(api.weeks,[
