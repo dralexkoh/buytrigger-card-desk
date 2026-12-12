@@ -1,0 +1,186 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-12",
+  "story": "every-30th-celebration-chase-fell-this-week-2026-12-12",
+  "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 717610, 696688, 717603, 712954 and 714372, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia and 7 Dec 2026 UPC promo brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+  "credit_line": "Card images: TCGplayer · Card artwork © Pokémon · Prices: TCGplayer via TCGCSV, as of 11 Dec 2026 · Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size 1600x900",
+    "390px phone width",
+    "72x64 rail thumbnail",
+    "48x40 rail thumbnail"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/nr20261212/work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
+  "hook_image": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-12-01-gengar-ex-154-128.png (TCGplayer catalogue image 717610, format conversion only)",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261212/every-30th-celebration-chase-fell-hero.webp",
+      "sha256": "081d554837b9be959f682ee75b95917fdd4c33afcf6029605f812d7213e79d7b",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "story": "every-30th-celebration-chase-fell-this-week-2026-12-12",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261212/work/src/717610.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/717610_in_1000x1000.jpg",
+          "sha256": "e07667527d66408788a6484a60aa434b9954c75bb13887cbdfb73f8a419e0e51",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 165989
+        },
+        {
+          "path": "/workspace/nr20261212/work/src/696688.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/696688_in_1000x1000.jpg",
+          "sha256": "ebb0728172c6cf10082702f05b0637fc07ccaa9bed9c8df75401c4c9245868cf",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 111697
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "class": "brand-asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "bytes": 116277
+        },
+        {
+          "path": "assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "class": "brand-asset",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "bytes": 6311
+        }
+      ],
+      "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 717610, 696688, 717603, 712954 and 714372, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia and 7 Dec 2026 UPC promo brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+      "credit_line": "Card images: TCGplayer · Card artwork © Pokémon · Prices: TCGplayer via TCGCSV, as of 11 Dec 2026 · Graphic: BuyTrigger.Cards",
+      "tool": "Pillow composition (/workspace/nr20261212/work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
+      "generation_prompt": null,
+      "crops_checked": [
+        "full-size 1600x900",
+        "390px phone width",
+        "72x64 rail thumbnail",
+        "48x40 rail thumbnail"
+      ],
+      "qc_sheet": "/workspace/nr20261212/work/qc/hero-contact-sheet.jpg",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-12"
+    },
+    {
+      "path": "assets/newsroom-20261212/thirtieth-gengar-ex-154-128.webp",
+      "sha256": "5e4b3057700e322951a7673c91f86f2272d213e1159e3cfca22a777af192714e",
+      "size_px": [
+        660,
+        920
+      ],
+      "class": "permitted-media (format conversion only)",
+      "story": "every-30th-celebration-chase-fell-this-week-2026-12-12",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261212/work/src/717610.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/717610_in_1000x1000.jpg",
+          "sha256": "e07667527d66408788a6484a60aa434b9954c75bb13887cbdfb73f8a419e0e51",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 165989
+        }
+      ],
+      "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 717610, 696688, 717603, 712954 and 714372, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia and 7 Dec 2026 UPC promo brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+      "credit_line": "Card images: TCGplayer. Card artwork © Pokémon.",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-12"
+    },
+    {
+      "path": "assets/newsroom-20261212/thirtieth-mew-ex-158-128.webp",
+      "sha256": "9d46180b03b30bc4bd92b01af0f6ff65ba1dc62df1e33a7ce10b61720ffe24fa",
+      "size_px": [
+        716,
+        1000
+      ],
+      "class": "permitted-media (format conversion only)",
+      "story": "every-30th-celebration-chase-fell-this-week-2026-12-12",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261212/work/src/696688.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/696688_in_1000x1000.jpg",
+          "sha256": "ebb0728172c6cf10082702f05b0637fc07ccaa9bed9c8df75401c4c9245868cf",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 111697
+        }
+      ],
+      "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 717610, 696688, 717603, 712954 and 714372, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia and 7 Dec 2026 UPC promo brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+      "credit_line": "Card images: TCGplayer. Card artwork © Pokémon.",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-12"
+    },
+    {
+      "path": "assets/newsroom-20261212/thirtieth-mewtwo-ex-151-128.webp",
+      "sha256": "25168ba981015fe10868234d435851778d668115d83839bb5977e400daa0fe8b",
+      "size_px": [
+        660,
+        920
+      ],
+      "class": "permitted-media (format conversion only)",
+      "story": "every-30th-celebration-chase-fell-this-week-2026-12-12",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261212/work/src/717603.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/717603_in_1000x1000.jpg",
+          "sha256": "7b5246a8085e4d497d434cd047d7c72319b23b56f4e3e2c2bc3211ceb6ff9f26",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 189956
+        }
+      ],
+      "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 717610, 696688, 717603, 712954 and 714372, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia and 7 Dec 2026 UPC promo brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+      "credit_line": "Card images: TCGplayer. Card artwork © Pokémon.",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-12"
+    },
+    {
+      "path": "assets/newsroom-20261212/thirtieth-pikachu-ex-150-128.webp",
+      "sha256": "82d7526540f44b8521a6a279f1786dbb4bda8bacd952356e56c6dd34575f53c5",
+      "size_px": [
+        660,
+        920
+      ],
+      "class": "permitted-media (format conversion only)",
+      "story": "every-30th-celebration-chase-fell-this-week-2026-12-12",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261212/work/src/712954.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/712954_in_1000x1000.jpg",
+          "sha256": "ad510b9f5ac71f8cb81ee5346cc736f97d76a30ab3faf6d5c5db32f8f7d0534c",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 159082
+        }
+      ],
+      "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 717610, 696688, 717603, 712954 and 714372, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia and 7 Dec 2026 UPC promo brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+      "credit_line": "Card images: TCGplayer. Card artwork © Pokémon.",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-12"
+    },
+    {
+      "path": "assets/newsroom-20261212/thirtieth-charizard-classic-collection-4-102.webp",
+      "sha256": "f8673d33c761df477ebbe61b5c97100de5af3948f86181eb495f9935a4c5b51f",
+      "size_px": [
+        717,
+        1000
+      ],
+      "class": "permitted-media (format conversion only)",
+      "story": "every-30th-celebration-chase-fell-this-week-2026-12-12",
+      "inputs": [
+        {
+          "path": "/workspace/nr20261212/work/src/714372.jpg",
+          "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/714372_in_1000x1000.jpg",
+          "sha256": "80fbbccfb625e62d3b29c39f1a263efb201527333723773b5e8888995eb228ce",
+          "class": "permitted-media (TCGplayer catalogue card image, credited)",
+          "bytes": 135487
+        }
+      ],
+      "rights_basis": "Official TCGplayer catalogue card images (tcgplayer-cdn.tcgplayer.com product images for TCGplayer products 717610, 696688, 717603, 712954 and 714372, the same catalogue images the site's /prices/thirtieth-anniversary/ page uses), used editorially with credit per the 29 Nov 2026 Classic Lugia and 7 Dec 2026 UPC promo brief precedent. Card artwork © Pokémon. Cards shown whole and unaltered (rounded-corner mask and soft shadow only). No generated or redrawn franchise characters. Composed on the owner-locked BuyTrigger.Cards brand canvas (paper #F6F3ED, red top rule, uncropped badge + wordmark v2 PNG, Barlow Condensed / IBM Plex Sans).",
+      "credit_line": "Card images: TCGplayer. Card artwork © Pokémon.",
+      "reviewer": "Vault Newsroom",
+      "review_date": "2026-12-12"
+    }
+  ]
+}
