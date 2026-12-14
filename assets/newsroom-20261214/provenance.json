@@ -1,0 +1,33 @@
+{
+  "reviewer": "Vault Captain executor (Crash or Crease ep3 run)",
+  "review_date": "2026-12-14",
+  "rights_basis": "Brand assets used unchanged. Card scan is the official printing image, credited. No sold-copy photos used (eBay UK returned an error page to this box).",
+  "credit_line": "Card pictures: official Giratina V 186/196 scan (TCGdex), not the sold copies. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "1080x1350 full size",
+    "~393px phone width",
+    "Instagram 3:4 centre crop (34px each side)",
+    "72x90 and 48x60 rail thumbnails",
+    "story page desktop 1280 px and 390 px renders (hero shows small on desktop, same as ep2)"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (episode folder build_card.py), WebP conversion quality 90",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261214/giratina-v-crash-or-crease-ep3-2026-12-14-hero.webp",
+      "sha256": "5a48ee27104d22fb25da610c36c64a63db684f7becd69d0e7c260e73ffb6c363",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/social/series/crash-or-crease/episodes/ep3-giratina-v/card-1080x1350.png",
+          "sha256": "c9f0619ed276de0beb2c12ed106f7ae1b79367ed6c7bd7b77fdc1308280b7f3a",
+          "class": "episode card (official card scan + brand assets)"
+        }
+      ]
+    }
+  ]
+}
