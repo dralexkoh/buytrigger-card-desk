@@ -1,0 +1,46 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-15",
+  "rights_basis": "PSA's own official announcement graphic (image 2 of 3) attached to the official @PSAcard post on X of 15 Dec 2026, used unchanged (resized, rounded corners, soft shadow) as the story's news illustration of PSA's announcement, credited to PSA / @PSAcard. No PSA logo appears in the graphic. No generated or redrawn art.",
+  "credit_line": "Images: PSA / @PSAcard on X. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size 1600x900",
+    "390px phone width",
+    "rail thumbnail 72x64",
+    "rail thumbnail 48x40"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/psa-london/work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py). Wordmark from publisher-logo-600x60.png.",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261215/psa-london-receiving-centre-uk-2026-12-15-hero.webp",
+      "sha256": "900b159646eb765cccfa41f8226a73c59b10361cb8e55a585b90c85372dd78c1",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/workspace/psa-london/src/p2.png",
+          "source_url": "https://pbs.twimg.com/media/HZjKNMrXIAI9YkP.png (post https://x.com/PSAcard/status/2132747739872059680)",
+          "sha256": "6e57a0efd7ce69a3d13d8904e81364ac19ca7e401aeebc4001e0d86e24a1be41",
+          "class": "permitted-media (official PSA announcement graphic, @PSAcard)"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "class": "brand-asset"
+        },
+        {
+          "path": "/workspace/psa-london/desk/assets/publisher-logo-600x60.png",
+          "source_url": "owner brand asset",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "class": "brand-asset"
+        }
+      ]
+    }
+  ]
+}
