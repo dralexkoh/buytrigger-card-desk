@@ -223,3 +223,12 @@
  .editorial-page .wire-list .illustrated-wire h3.card-title{margin:0 0 4px}
  .news-more{width:100%}
 }
+
+/* News brief pages (/news/<id>/): the story hero reuses the wire thumbnail class .wire-visual,
+   a fixed 145px-tall band, so on desktop the hero was shrunk to about 258px wide and centred.
+   Show the story hero at its natural aspect ratio, full width of the 1130px reading column for
+   landscape heroes, nothing cropped. Portrait heroes are capped at the same 636px height and
+   centred. List and rail thumbnails and linked-video heroes are not affected. */
+.editorial-page main>.wire-visual:not(.wire-video){height:auto;min-height:0;overflow:visible;max-width:1130px;margin:0 auto 32px;background:transparent;text-align:center}
+.editorial-page main>.wire-visual:not(.wire-video)>img{display:block;width:auto;max-width:100%;height:auto;max-height:636px;margin:0 auto;object-fit:contain}
+@media(max-width:650px){.editorial-page main>.wire-visual:not(.wire-video){margin:0 0 25px}.editorial-page main>.wire-visual:not(.wire-video)>img{max-height:none}}
