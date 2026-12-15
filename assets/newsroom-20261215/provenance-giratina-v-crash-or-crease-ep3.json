@@ -14,7 +14,7 @@
   "tool": "Pillow composition (episode folder build_card.py), WebP conversion quality 90",
   "outputs": [
     {
-      "path": "assets/newsroom-20261214/giratina-v-crash-or-crease-ep3-2026-12-14-hero.webp",
+      "path": "assets/newsroom-20261215/giratina-v-crash-or-crease-ep3-2026-12-15-hero.webp",
       "sha256": "5a48ee27104d22fb25da610c36c64a63db684f7becd69d0e7c260e73ffb6c363",
       "size_px": [
         1080,
@@ -29,5 +29,7 @@
         }
       ]
     }
-  ]
+  ],
+  "published_date": "2026-12-15",
+  "note": "Crash or Crease ep3 provenance, drafted 14 Dec 2026 and published 15 Dec 2026. Stored here because this folder already holds the PSA London story provenance.json."
 }

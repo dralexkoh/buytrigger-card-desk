@@ -23,7 +23,7 @@ MISSING = {
     'Espeon ex|108|30th Celebration',
     'Pikachu ex|107|30th Celebration',
     'Pikachu ex|109|30th Celebration',
-    # Crash or Crease ep3, 14 Dec 2026: tie-in regular Giratina V 130/196 has no shipped local picture.
+    # Crash or Crease ep3, 15 Dec 2026: tie-in regular Giratina V 130/196 has no shipped local picture.
     'Giratina V|130/196|Lost Origin',
 }
 
