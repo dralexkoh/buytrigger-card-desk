@@ -25,6 +25,8 @@ MISSING = {
     'Pikachu ex|109|30th Celebration',
     # Crash or Crease ep3, 15 Dec 2026: tie-in regular Giratina V 130/196 has no shipped local picture.
     'Giratina V|130/196|Lost Origin',
+    # Crash or Crease ep4, 16 Dec 2026: tie-in regular Rayquaza VMAX 111/203 has no shipped local picture.
+    'Rayquaza VMAX|111/203|Evolving Skies',
 }
 
 
@@ -34,7 +36,7 @@ class CardImages(unittest.TestCase):
         self.images = card_images(ROOT)
 
     def test_blocks_match_shipped_files_and_leave_three_without_a_picture(self):
-        self.assertEqual(len(self.cards), 67)
+        self.assertEqual(len(self.cards), 68)
         self.assertEqual(len(self.images), 56)
         keys = {f"{card['name']}|{card['number']}|{card['set']}" for card in self.cards}
         self.assertEqual(set(self.images) | MISSING, keys)
