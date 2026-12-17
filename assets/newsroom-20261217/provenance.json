@@ -1,0 +1,91 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-17",
+  "rights_basis": "Goldin's own auction lot photograph, as posted by Goldin (@GoldinCo) on X on 17 Dec 2026, used editorially with credit, following the 30 Nov and 7 Dec 2026 Goldin story precedents (assets/newsroom-20261130, assets/newsroom-20261207). Composed on the owner-locked BuyTrigger.Cards brand canvas. Slab photo used uncropped, without Goldin price text. The Xime Pikachu strip image is reused unchanged from assets/newsroom-20261207 (see its provenance.json). Prices from goldin.co lot pages, checked 17 Dec 2026. No generated or redrawn franchise characters.",
+  "credit_line": "Image: Goldin. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size 1600x900",
+    "390px phone width",
+    "72x64 rail thumbnail",
+    "48x40 rail thumbnail"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/newsroom-1217/work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261217/a-fan-drawn-gourgeist-just-sold-for-884k-2026-12-17-hero.webp",
+      "sha256": "2a4f523a0d9cb50b1f8626b23cc5aac8c91fcf672930c5b3950e4a63b3c81237",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/workspace/newsroom-1217/gourgeist.jpg",
+          "source_url": "https://pbs.twimg.com/media/HZuAoLPXoAAoUe6.jpg",
+          "sha256": "108a2490184bcc36079d061a1bc88f83a1c9908ca538a65eabdd672d0cb4ecc8",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 301755,
+          "post_url": "https://x.com/GoldinCo/status/2133440279868788780"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "class": "brand-asset",
+          "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+          "bytes": 116277
+        },
+        {
+          "path": "assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "class": "brand-asset",
+          "sha256": "ae4ac346e762dfc13bb5a5b11211a6fc9d05f6117a3588e55a2b8ea2283d6aac",
+          "bytes": 6311
+        }
+      ],
+      "credit_line": "Image: Goldin · Prices: Goldin, 17 Dec and 25 Oct 2026 · Graphic: BuyTrigger.Cards"
+    },
+    {
+      "path": "assets/newsroom-20261217/goldin-rina-gourgeist-psa10-176246497.webp",
+      "sha256": "4c4bd443c76b4da7985f227c6a3e79b4c92a3f8242e65628ff71c76bc8d5ed30",
+      "size_px": [
+        593,
+        1000
+      ],
+      "class": "permitted-media (resized only)",
+      "inputs": [
+        {
+          "path": "/workspace/newsroom-1217/gourgeist-oct.jpg",
+          "source_url": "https://pbs.twimg.com/media/HVhxip5XgAAEHPQ.jpg?name=orig",
+          "sha256": "bb9b388cbf5bcdba1f1433b6b9f0d34a132ad99271431c83214498940ee0df42",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 316715,
+          "post_url": "https://x.com/GoldinCo/status/2114564867642269766"
+        }
+      ],
+      "credit_line": "Image: Goldin"
+    },
+    {
+      "path": "assets/newsroom-20261217/goldin-rina-gourgeist-psa10-180986481.webp",
+      "sha256": "59f5b162bd2783d0e55396b5d1a4cabe7ef6cfa81461178b82e868f44fad7124",
+      "size_px": [
+        594,
+        1000
+      ],
+      "class": "permitted-media (resized only)",
+      "inputs": [
+        {
+          "path": "/workspace/newsroom-1217/gourgeist.jpg",
+          "source_url": "https://pbs.twimg.com/media/HZuAoLPXoAAoUe6.jpg",
+          "sha256": "108a2490184bcc36079d061a1bc88f83a1c9908ca538a65eabdd672d0cb4ecc8",
+          "class": "permitted-media (Goldin auction lot photograph, posted by @GoldinCo on X, credited)",
+          "bytes": 301755,
+          "post_url": "https://x.com/GoldinCo/status/2133440279868788780"
+        }
+      ],
+      "credit_line": "Image: Goldin"
+    }
+  ]
+}
