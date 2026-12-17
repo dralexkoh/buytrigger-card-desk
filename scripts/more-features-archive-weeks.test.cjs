@@ -106,9 +106,9 @@ test('current edition more-features rail and week filters follow live editorial 
   const api=select(editorial);
   assert.equal(api.desk,'psa-value-returns');
   assert.deepEqual(api.more.map(a=>a.slug),[
+    'japanese-vs-english-same-art-chase-prices',
     'the-pokemon-card-crash-is-a-crease',
     'cgc-pristine-10-vs-psa-10',
-    'why-pay-50-for-psa',
   ]);
   assert.ok(api.more.every(a=>a.slug!==editorial.featuredArticle&&a.slug!==api.desk&&a.status==='published'));
   assert.deepEqual(api.weeks,[
@@ -119,5 +119,6 @@ test('current edition more-features rail and week filters follow live editorial 
     ['2026-11-23','23–29 Nov'],
     ['2026-11-30','30 Nov–6 Dec'],
     ['2026-12-07','7–13 Dec'],
+    ['2026-12-14','14–20 Dec'],
   ]);
 });

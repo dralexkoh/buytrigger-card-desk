@@ -29,6 +29,35 @@ MISSING = {
     'Rayquaza VMAX|111/203|Evolving Skies',
     # Crash or Crease ep5, 17 Dec 2026: tie-in regular Giratina VSTAR 131/196 has no shipped local picture.
     'Giratina VSTAR|131/196|Lost Origin',
+    # Japanese vs English same-art Feature, 17 Dec 2026: Japanese printings have no shipped local picture for the eBay block.
+    'Blastoise ex|202/165|Japanese Pokémon Card 151',
+    'Charizard ex|201/165|Japanese Pokémon Card 151',
+    'Dawn|115/080|Japanese Inferno X',
+    'Dragonair|182/165|Japanese Pokémon Card 151',
+    'Eevee ex|223/187|Japanese Terastal Fest ex',
+    "Erika's Invitation|206/165|Japanese Pokémon Card 151",
+    'Espeon ex|211/187|Japanese Terastal Fest ex',
+    'Gengar ex|131/103|Japanese 30th Celebration',
+    "Lillie's Determination|091/063|Japanese Mega Brave",
+    'Mega Charizard X ex|110/080|Japanese Inferno X',
+    'Mega Charizard X ex|116/080|Japanese Inferno X',
+    'Mega Darkrai ex|118/081|Japanese Abyss Eye',
+    'Mega Dragonite ex|246/193|Japanese MEGA Dream ex',
+    'Mega Dragonite ex|250/193|Japanese MEGA Dream ex',
+    'Mega Gengar ex|240/193|Japanese MEGA Dream ex',
+    'Mega Greninja ex|120/083|Japanese Ninja Spinner',
+    'Mega Lucario ex|088/063|Japanese Mega Brave',
+    'Mega Rayquaza ex|110/076|Japanese Storm Emeralda',
+    'Mega Rayquaza ex|113/076|Japanese Storm Emeralda',
+    'Mew ex|135/103|Japanese 30th Celebration',
+    'Mewtwo ex|134/103|Japanese 30th Celebration',
+    'Pikachu ex|234/193|Japanese MEGA Dream ex',
+    'Roaring Moon ex|218/187|Japanese Terastal Fest ex',
+    "Rosa's Encouragement|115/080|Japanese Nihil Zero",
+    'Sylveon ex|212/187|Japanese Terastal Fest ex',
+    'Umbreon ex|217/187|Japanese Terastal Fest ex',
+    'Venusaur ex|200/165|Japanese Pokémon Card 151',
+    'Zapdos ex|204/165|Japanese Pokémon Card 151',
 }
 
 
@@ -38,8 +67,8 @@ class CardImages(unittest.TestCase):
         self.images = card_images(ROOT)
 
     def test_blocks_match_shipped_files_and_leave_three_without_a_picture(self):
-        self.assertEqual(len(self.cards), 69)
-        self.assertEqual(len(self.images), 56)
+        self.assertEqual(len(self.cards), 111)
+        self.assertEqual(len(self.images), 70)
         keys = {f"{card['name']}|{card['number']}|{card['set']}" for card in self.cards}
         self.assertEqual(set(self.images) | MISSING, keys)
         for key in MISSING:

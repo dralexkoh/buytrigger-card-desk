@@ -1,0 +1,4487 @@
+{
+ "slug": "japanese-vs-english-same-art-chase-prices",
+ "status": "ready-for-alex, NOT approved",
+ "price_basis": "TCGplayer market price (guide), raw/ungraded, USD, via TCGCSV. Category 3 = Pokémon (English), category 85 = Pokémon Japan. These are guide prices, not completed sales.",
+ "as_of": {
+  "tcgcsv_last_updated_utc": "2026-12-16T20:06:25+00:00",
+  "tcgcsv_last_updated_jst": "2026-12-17 05:06 JST",
+  "label": "as of 16 Dec 2026 (TCGCSV build 20:06 UTC)",
+  "downloaded_utc": "2026-12-17T10:00:53Z",
+  "downloaded_jst": "2026-12-17 19:00 JST"
+ },
+ "history_sources": {
+  "2026-11-17": "https://tcgcsv.com/archive/tcgplayer/prices-2026-11-17.ppmd.7z",
+  "2026-12-01": "https://tcgcsv.com/archive/tcgplayer/prices-2026-12-01.ppmd.7z",
+  "2026-12-09": "https://tcgcsv.com/archive/tcgplayer/prices-2026-12-09.ppmd.7z"
+ },
+ "fx_reference": {
+  "USDJPY": 162.01,
+  "USDGBP": 0.78368,
+  "date": "2026-12-16",
+  "source": "https://api.frankfurter.dev/v1/latest?from=USD&to=JPY,GBP (ECB reference)",
+  "note": "Not used in the article; both guides are in USD."
+ },
+ "pairs_total": 78,
+ "summary_all": {
+  "n": 78,
+  "median_jp_over_en": 0.5244,
+  "median_jp_cheaper_pct": 47.6,
+  "min_jp_over_en": 0.1745,
+  "max_jp_over_en": 2.9139,
+  "jp_cheaper_count": 57,
+  "jp_dearer_count": 21
+ },
+ "groups": {
+  "151-illustration-rares": {
+   "n": 10,
+   "median_jp_over_en": 0.2819,
+   "median_jp_cheaper_pct": 71.8,
+   "min_jp_over_en": 0.2489,
+   "max_jp_over_en": 0.3668,
+   "jp_cheaper_count": 10,
+   "jp_dearer_count": 0,
+   "median_jp_over_en_2026-11-17": 0.291,
+   "median_jp_over_en_2026-12-01": 0.2865,
+   "median_jp_over_en_2026-12-09": 0.274
+  },
+  "151-special-illustration-rares": {
+   "n": 7,
+   "median_jp_over_en": 1.0933,
+   "median_jp_cheaper_pct": -9.3,
+   "min_jp_over_en": 0.9105,
+   "max_jp_over_en": 2.2873,
+   "jp_cheaper_count": 2,
+   "jp_dearer_count": 5,
+   "median_jp_over_en_2026-11-17": 1.2832,
+   "median_jp_over_en_2026-12-01": 1.1925,
+   "median_jp_over_en_2026-12-09": 1.108
+  },
+  "30th-celebration": {
+   "n": 9,
+   "median_jp_over_en": 0.9469,
+   "median_jp_cheaper_pct": 5.3,
+   "min_jp_over_en": 0.7039,
+   "max_jp_over_en": 1.3354,
+   "jp_cheaper_count": 5,
+   "jp_dearer_count": 4,
+   "median_jp_over_en_2026-11-17": 1.001,
+   "median_jp_over_en_2026-12-01": 0.7258,
+   "median_jp_over_en_2026-12-09": 0.8553
+  },
+  "mega-era-gold": {
+   "n": 8,
+   "median_jp_over_en": 2.0221,
+   "median_jp_cheaper_pct": -102.2,
+   "min_jp_over_en": 1.0623,
+   "max_jp_over_en": 2.9139,
+   "jp_cheaper_count": 0,
+   "jp_dearer_count": 8,
+   "median_jp_over_en_2026-11-17": 2.1017,
+   "median_jp_over_en_2026-12-01": 1.9548,
+   "median_jp_over_en_2026-12-09": 1.9587
+  },
+  "mega-era-special-illustration-rares": {
+   "n": 34,
+   "median_jp_over_en": 0.5112,
+   "median_jp_cheaper_pct": 48.9,
+   "min_jp_over_en": 0.3124,
+   "max_jp_over_en": 1.2366,
+   "jp_cheaper_count": 30,
+   "jp_dearer_count": 4,
+   "median_jp_over_en_2026-11-17": 0.5027,
+   "median_jp_over_en_2026-12-01": 0.5094,
+   "median_jp_over_en_2026-12-09": 0.5147
+  },
+  "prismatic-vs-terastal-fest": {
+   "n": 10,
+   "median_jp_over_en": 0.2449,
+   "median_jp_cheaper_pct": 75.5,
+   "min_jp_over_en": 0.1745,
+   "max_jp_over_en": 0.2969,
+   "jp_cheaper_count": 10,
+   "jp_dearer_count": 0,
+   "median_jp_over_en_2026-11-17": 0.2512,
+   "median_jp_over_en_2026-12-01": 0.2498,
+   "median_jp_over_en_2026-12-09": 0.2444
+  }
+ },
+ "mega_era_lead_sirs_en_guide_90_plus": {
+  "n": 13,
+  "median_jp_over_en": 0.4821,
+  "median_jp_cheaper_pct": 51.8,
+  "min_jp_over_en": 0.3284,
+  "max_jp_over_en": 1.0862,
+  "jp_cheaper_count": 12,
+  "jp_dearer_count": 1
+ },
+ "pairs": [
+  {
+   "key": "151-venusaur",
+   "label": "Venusaur ex SIR",
+   "rarity_class": "SIR",
+   "group": "151-special-illustration-rares",
+   "english": {
+    "productId": 517044,
+    "name": "Venusaur ex - 198/165",
+    "number": "198/165",
+    "rarity": "Special Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 83.46,
+    "low_usd": 72.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517044/pokemon-sv-scarlet-and-violet-151-venusaur-ex-198-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517044_in_1000x1000.jpg",
+    "local_image": "art/en-517044.jpg"
+   },
+   "japanese": {
+    "productId": 566543,
+    "name": "Venusaur ex - 200/165",
+    "number": "200/165",
+    "rarity": "Special Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 95.81,
+    "low_usd": 92.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566543/pokemon-japan-sv2a-pokemon-card-151-venusaur-ex-200-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566543_in_1000x1000.jpg",
+    "local_image": "art/jp-566543.jpg"
+   },
+   "jp_over_en": 1.148,
+   "jp_cheaper_pct": -14.8,
+   "history_jp_over_en": {
+    "2026-11-17": 1.1786,
+    "2026-12-01": 1.2474,
+    "2026-12-09": 1.1242
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 86.34,
+     "jp": 101.76
+    },
+    "2026-12-01": {
+     "en": 78.38,
+     "jp": 97.77
+    },
+    "2026-12-09": {
+     "en": 86.01,
+     "jp": 96.69
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-charizard",
+   "label": "Charizard ex SIR",
+   "rarity_class": "SIR",
+   "group": "151-special-illustration-rares",
+   "english": {
+    "productId": 517045,
+    "name": "Charizard ex - 199/165",
+    "number": "199/165",
+    "rarity": "Special Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 300.44,
+    "low_usd": 233.49,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517045/pokemon-sv-scarlet-and-violet-151-charizard-ex-199-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517045_in_1000x1000.jpg",
+    "local_image": "art/en-517045.jpg"
+   },
+   "japanese": {
+    "productId": 566544,
+    "name": "Charizard ex - 201/165",
+    "number": "201/165",
+    "rarity": "Special Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 328.47,
+    "low_usd": 284.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566544/pokemon-japan-sv2a-pokemon-card-151-charizard-ex-201-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566544_in_1000x1000.jpg",
+    "local_image": "art/jp-566544.jpg"
+   },
+   "jp_over_en": 1.0933,
+   "jp_cheaper_pct": -9.3,
+   "history_jp_over_en": {
+    "2026-11-17": 1.3087,
+    "2026-12-01": 1.1925,
+    "2026-12-09": 1.108
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 283.39,
+     "jp": 370.86
+    },
+    "2026-12-01": {
+     "en": 291.59,
+     "jp": 347.71
+    },
+    "2026-12-09": {
+     "en": 300.18,
+     "jp": 332.59
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-blastoise",
+   "label": "Blastoise ex SIR",
+   "rarity_class": "SIR",
+   "group": "151-special-illustration-rares",
+   "english": {
+    "productId": 517046,
+    "name": "Blastoise ex - 200/165",
+    "number": "200/165",
+    "rarity": "Special Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 105.45,
+    "low_usd": 88.49,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517046/pokemon-sv-scarlet-and-violet-151-blastoise-ex-200-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517046_in_1000x1000.jpg",
+    "local_image": "art/en-517046.jpg"
+   },
+   "japanese": {
+    "productId": 566545,
+    "name": "Blastoise ex - 202/165",
+    "number": "202/165",
+    "rarity": "Special Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 102.4,
+    "low_usd": 100.42,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566545/pokemon-japan-sv2a-pokemon-card-151-blastoise-ex-202-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566545_in_1000x1000.jpg",
+    "local_image": "art/jp-566545.jpg"
+   },
+   "jp_over_en": 0.9711,
+   "jp_cheaper_pct": 2.9,
+   "history_jp_over_en": {
+    "2026-11-17": 1.2139,
+    "2026-12-01": 1.0119,
+    "2026-12-09": 0.9828
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 104.18,
+     "jp": 126.46
+    },
+    "2026-12-01": {
+     "en": 104.59,
+     "jp": 105.83
+    },
+    "2026-12-09": {
+     "en": 105.76,
+     "jp": 103.94
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-alakazam",
+   "label": "Alakazam ex SIR",
+   "rarity_class": "SIR",
+   "group": "151-special-illustration-rares",
+   "english": {
+    "productId": 517047,
+    "name": "Alakazam ex - 201/165",
+    "number": "201/165",
+    "rarity": "Special Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 50.63,
+    "low_usd": 43.21,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517047/pokemon-sv-scarlet-and-violet-151-alakazam-ex-201-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517047_in_1000x1000.jpg",
+    "local_image": "art/en-517047.jpg"
+   },
+   "japanese": {
+    "productId": 566546,
+    "name": "Alakazam ex - 203/165",
+    "number": "203/165",
+    "rarity": "Special Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 51.04,
+    "low_usd": 45.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566546/pokemon-japan-sv2a-pokemon-card-151-alakazam-ex-203-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566546_in_1000x1000.jpg",
+    "local_image": "art/jp-566546.jpg"
+   },
+   "jp_over_en": 1.0081,
+   "jp_cheaper_pct": -0.8,
+   "history_jp_over_en": {
+    "2026-11-17": 1.045,
+    "2026-12-01": 1.0156,
+    "2026-12-09": 1.0327
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 51.35,
+     "jp": 53.66
+    },
+    "2026-12-01": {
+     "en": 52.02,
+     "jp": 52.83
+    },
+    "2026-12-09": {
+     "en": 50.11,
+     "jp": 51.75
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-zapdos",
+   "label": "Zapdos ex SIR",
+   "rarity_class": "SIR",
+   "group": "151-special-illustration-rares",
+   "english": {
+    "productId": 517048,
+    "name": "Zapdos ex - 202/165",
+    "number": "202/165",
+    "rarity": "Special Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 71.51,
+    "low_usd": 61.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517048/pokemon-sv-scarlet-and-violet-151-zapdos-ex-202-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517048_in_1000x1000.jpg",
+    "local_image": "art/en-517048.jpg"
+   },
+   "japanese": {
+    "productId": 566547,
+    "name": "Zapdos ex - 204/165",
+    "number": "204/165",
+    "rarity": "Special Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 65.11,
+    "low_usd": 58.28,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566547/pokemon-japan-sv2a-pokemon-card-151-zapdos-ex-204-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566547_in_1000x1000.jpg",
+    "local_image": "art/jp-566547.jpg"
+   },
+   "jp_over_en": 0.9105,
+   "jp_cheaper_pct": 8.9,
+   "history_jp_over_en": {
+    "2026-11-17": 1.2832,
+    "2026-12-01": 1.1503,
+    "2026-12-09": 0.9791
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 63.18,
+     "jp": 81.07
+    },
+    "2026-12-01": {
+     "en": 68.12,
+     "jp": 78.36
+    },
+    "2026-12-09": {
+     "en": 71.32,
+     "jp": 69.83
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-erika",
+   "label": "Erika's Invitation SIR",
+   "rarity_class": "SIR",
+   "group": "151-special-illustration-rares",
+   "english": {
+    "productId": 517049,
+    "name": "Erika's Invitation - 203/165",
+    "number": "203/165",
+    "rarity": "Special Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 11.8,
+    "low_usd": 11.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517049/pokemon-sv-scarlet-and-violet-151-erikas-invitation-203-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517049_in_1000x1000.jpg",
+    "local_image": "art/en-517049.jpg"
+   },
+   "japanese": {
+    "productId": 566548,
+    "name": "Erika's Invitation - 206/165",
+    "number": "206/165",
+    "rarity": "Special Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 26.99,
+    "low_usd": 26.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566548/pokemon-japan-sv2a-pokemon-card-151-erikas-invitation-206-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566548_in_1000x1000.jpg",
+    "local_image": "art/jp-566548.jpg"
+   },
+   "jp_over_en": 2.2873,
+   "jp_cheaper_pct": -128.7,
+   "history_jp_over_en": {
+    "2026-11-17": 2.2127,
+    "2026-12-01": 2.0731,
+    "2026-12-09": 1.9594
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 13.02,
+     "jp": 28.81
+    },
+    "2026-12-01": {
+     "en": 13.13,
+     "jp": 27.22
+    },
+    "2026-12-09": {
+     "en": 13.79,
+     "jp": 27.02
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-giovanni",
+   "label": "Giovanni's Charisma SIR",
+   "rarity_class": "SIR",
+   "group": "151-special-illustration-rares",
+   "english": {
+    "productId": 517050,
+    "name": "Giovanni's Charisma - 204/165",
+    "number": "204/165",
+    "rarity": "Special Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 14.18,
+    "low_usd": 11.5,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517050/pokemon-sv-scarlet-and-violet-151-giovannis-charisma-204-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517050_in_1000x1000.jpg",
+    "local_image": "art/en-517050.jpg"
+   },
+   "japanese": {
+    "productId": 566549,
+    "name": "Giovanni's Charisma - 207/165",
+    "number": "207/165",
+    "rarity": "Special Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 18.21,
+    "low_usd": 18.21,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566549/pokemon-japan-sv2a-pokemon-card-151-giovannis-charisma-207-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566549_in_1000x1000.jpg",
+    "local_image": "art/jp-566549.jpg"
+   },
+   "jp_over_en": 1.2842,
+   "jp_cheaper_pct": -28.4,
+   "history_jp_over_en": {
+    "2026-11-17": 1.3748,
+    "2026-12-01": 1.3254,
+    "2026-12-09": 1.1871
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 13.42,
+     "jp": 18.45
+    },
+    "2026-12-01": {
+     "en": 13.8,
+     "jp": 18.29
+    },
+    "2026-12-09": {
+     "en": 15.39,
+     "jp": 18.27
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-ir-bulbasaur",
+   "label": "Bulbasaur IR",
+   "rarity_class": "IR",
+   "group": "151-illustration-rares",
+   "english": {
+    "productId": 516997,
+    "name": "Bulbasaur - 166/165",
+    "number": "166/165",
+    "rarity": "Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 55.71,
+    "low_usd": 45.5,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/516997/pokemon-sv-scarlet-and-violet-151-bulbasaur-166-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/516997_in_1000x1000.jpg",
+    "local_image": "art/en-516997.jpg"
+   },
+   "japanese": {
+    "productId": 566511,
+    "name": "Bulbasaur - 166/165",
+    "number": "166/165",
+    "rarity": "Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 16.03,
+    "low_usd": 15.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566511/pokemon-japan-sv2a-pokemon-card-151-bulbasaur-166-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566511_in_1000x1000.jpg",
+    "local_image": "art/jp-566511.jpg"
+   },
+   "jp_over_en": 0.2877,
+   "jp_cheaper_pct": 71.2,
+   "history_jp_over_en": {
+    "2026-11-17": 0.3033,
+    "2026-12-01": 0.2917,
+    "2026-12-09": 0.2728
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 50.75,
+     "jp": 15.39
+    },
+    "2026-12-01": {
+     "en": 53.55,
+     "jp": 15.62
+    },
+    "2026-12-09": {
+     "en": 57.51,
+     "jp": 15.69
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-ir-ivysaur",
+   "label": "Ivysaur IR",
+   "rarity_class": "IR",
+   "group": "151-illustration-rares",
+   "english": {
+    "productId": 516998,
+    "name": "Ivysaur - 167/165",
+    "number": "167/165",
+    "rarity": "Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 38.76,
+    "low_usd": 30.49,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/516998/pokemon-sv-scarlet-and-violet-151-ivysaur-167-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/516998_in_1000x1000.jpg",
+    "local_image": "art/en-516998.jpg"
+   },
+   "japanese": {
+    "productId": 566512,
+    "name": "Ivysaur - 167/165",
+    "number": "167/165",
+    "rarity": "Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 11.9,
+    "low_usd": 11.24,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566512/pokemon-japan-sv2a-pokemon-card-151-ivysaur-167-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566512_in_1000x1000.jpg",
+    "local_image": "art/jp-566512.jpg"
+   },
+   "jp_over_en": 0.307,
+   "jp_cheaper_pct": 69.3,
+   "history_jp_over_en": {
+    "2026-11-17": 0.3691,
+    "2026-12-01": 0.3463,
+    "2026-12-09": 0.3052
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 35.65,
+     "jp": 13.16
+    },
+    "2026-12-01": {
+     "en": 35.81,
+     "jp": 12.4
+    },
+    "2026-12-09": {
+     "en": 40.92,
+     "jp": 12.49
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-ir-charmander",
+   "label": "Charmander IR",
+   "rarity_class": "IR",
+   "group": "151-illustration-rares",
+   "english": {
+    "productId": 502556,
+    "name": "Charmander - 168/165",
+    "number": "168/165",
+    "rarity": "Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 82.08,
+    "low_usd": 69.98,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/502556/pokemon-sv-scarlet-and-violet-151-charmander-168-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/502556_in_1000x1000.jpg",
+    "local_image": "art/en-502556.jpg"
+   },
+   "japanese": {
+    "productId": 566513,
+    "name": "Charmander - 168/165",
+    "number": "168/165",
+    "rarity": "Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 22.26,
+    "low_usd": 20.22,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566513/pokemon-japan-sv2a-pokemon-card-151-charmander-168-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566513_in_1000x1000.jpg",
+    "local_image": "art/jp-566513.jpg"
+   },
+   "jp_over_en": 0.2712,
+   "jp_cheaper_pct": 72.9,
+   "history_jp_over_en": {
+    "2026-11-17": 0.2787,
+    "2026-12-01": 0.2625,
+    "2026-12-09": 0.2594
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 77.07,
+     "jp": 21.48
+    },
+    "2026-12-01": {
+     "en": 79.1,
+     "jp": 20.76
+    },
+    "2026-12-09": {
+     "en": 85.36,
+     "jp": 22.14
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-ir-charmeleon",
+   "label": "Charmeleon IR",
+   "rarity_class": "IR",
+   "group": "151-illustration-rares",
+   "english": {
+    "productId": 517018,
+    "name": "Charmeleon - 169/165",
+    "number": "169/165",
+    "rarity": "Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 52.66,
+    "low_usd": 43.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517018/pokemon-sv-scarlet-and-violet-151-charmeleon-169-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517018_in_1000x1000.jpg",
+    "local_image": "art/en-517018.jpg"
+   },
+   "japanese": {
+    "productId": 566514,
+    "name": "Charmeleon - 169/165",
+    "number": "169/165",
+    "rarity": "Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 14.45,
+    "low_usd": 13.5,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566514/pokemon-japan-sv2a-pokemon-card-151-charmeleon-169-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566514_in_1000x1000.jpg",
+    "local_image": "art/jp-566514.jpg"
+   },
+   "jp_over_en": 0.2744,
+   "jp_cheaper_pct": 72.6,
+   "history_jp_over_en": {
+    "2026-11-17": 0.2577,
+    "2026-12-01": 0.2813,
+    "2026-12-09": 0.2685
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 55.85,
+     "jp": 14.39
+    },
+    "2026-12-01": {
+     "en": 52.65,
+     "jp": 14.81
+    },
+    "2026-12-09": {
+     "en": 55.19,
+     "jp": 14.82
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-ir-squirtle",
+   "label": "Squirtle IR",
+   "rarity_class": "IR",
+   "group": "151-illustration-rares",
+   "english": {
+    "productId": 502549,
+    "name": "Squirtle - 170/165",
+    "number": "170/165",
+    "rarity": "Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 76.58,
+    "low_usd": 71.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/502549/pokemon-sv-scarlet-and-violet-151-squirtle-170-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/502549_in_1000x1000.jpg",
+    "local_image": "art/en-502549.jpg"
+   },
+   "japanese": {
+    "productId": 566515,
+    "name": "Squirtle - 170/165",
+    "number": "170/165",
+    "rarity": "Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 19.98,
+    "low_usd": 19.49,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566515/pokemon-japan-sv2a-pokemon-card-151-squirtle-170-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566515_in_1000x1000.jpg",
+    "local_image": "art/jp-566515.jpg"
+   },
+   "jp_over_en": 0.2609,
+   "jp_cheaper_pct": 73.9,
+   "history_jp_over_en": {
+    "2026-11-17": 0.2611,
+    "2026-12-01": 0.2508,
+    "2026-12-09": 0.2548
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 79.7,
+     "jp": 20.81
+    },
+    "2026-12-01": {
+     "en": 82.51,
+     "jp": 20.69
+    },
+    "2026-12-09": {
+     "en": 82.21,
+     "jp": 20.95
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-ir-wartortle",
+   "label": "Wartortle IR",
+   "rarity_class": "IR",
+   "group": "151-illustration-rares",
+   "english": {
+    "productId": 517038,
+    "name": "Wartortle - 171/165",
+    "number": "171/165",
+    "rarity": "Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 49.01,
+    "low_usd": 36.67,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517038/pokemon-sv-scarlet-and-violet-151-wartortle-171-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517038_in_1000x1000.jpg",
+    "local_image": "art/en-517038.jpg"
+   },
+   "japanese": {
+    "productId": 566516,
+    "name": "Wartortle - 171/165",
+    "number": "171/165",
+    "rarity": "Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 12.2,
+    "low_usd": 10.9,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566516/pokemon-japan-sv2a-pokemon-card-151-wartortle-171-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566516_in_1000x1000.jpg",
+    "local_image": "art/jp-566516.jpg"
+   },
+   "jp_over_en": 0.2489,
+   "jp_cheaper_pct": 75.1,
+   "history_jp_over_en": {
+    "2026-11-17": 0.2712,
+    "2026-12-01": 0.2735,
+    "2026-12-09": 0.2663
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 45.46,
+     "jp": 12.33
+    },
+    "2026-12-01": {
+     "en": 44.27,
+     "jp": 12.11
+    },
+    "2026-12-09": {
+     "en": 46.46,
+     "jp": 12.37
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-ir-pikachu",
+   "label": "Pikachu IR",
+   "rarity_class": "IR",
+   "group": "151-illustration-rares",
+   "english": {
+    "productId": 513721,
+    "name": "Pikachu - 173/165",
+    "number": "173/165",
+    "rarity": "Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 51.84,
+    "low_usd": 44.44,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/513721/pokemon-sv-scarlet-and-violet-151-pikachu-173-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/513721_in_1000x1000.jpg",
+    "local_image": "art/en-513721.jpg"
+   },
+   "japanese": {
+    "productId": 566518,
+    "name": "Pikachu - 173/165",
+    "number": "173/165",
+    "rarity": "Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 18.05,
+    "low_usd": 18.14,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566518/pokemon-japan-sv2a-pokemon-card-151-pikachu-173-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566518_in_1000x1000.jpg",
+    "local_image": "art/jp-566518.jpg"
+   },
+   "jp_over_en": 0.3482,
+   "jp_cheaper_pct": 65.2,
+   "history_jp_over_en": {
+    "2026-11-17": 0.3738,
+    "2026-12-01": 0.3749,
+    "2026-12-09": 0.3471
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 50.64,
+     "jp": 18.93
+    },
+    "2026-12-01": {
+     "en": 49.56,
+     "jp": 18.58
+    },
+    "2026-12-09": {
+     "en": 52.86,
+     "jp": 18.35
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-ir-psyduck",
+   "label": "Psyduck IR",
+   "rarity_class": "IR",
+   "group": "151-illustration-rares",
+   "english": {
+    "productId": 517035,
+    "name": "Psyduck - 175/165",
+    "number": "175/165",
+    "rarity": "Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 53.33,
+    "low_usd": 42.01,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517035/pokemon-sv-scarlet-and-violet-151-psyduck-175-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517035_in_1000x1000.jpg",
+    "local_image": "art/en-517035.jpg"
+   },
+   "japanese": {
+    "productId": 566520,
+    "name": "Psyduck - 175/165",
+    "number": "175/165",
+    "rarity": "Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 19.56,
+    "low_usd": 18.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566520/pokemon-japan-sv2a-pokemon-card-151-psyduck-175-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566520_in_1000x1000.jpg",
+    "local_image": "art/jp-566520.jpg"
+   },
+   "jp_over_en": 0.3668,
+   "jp_cheaper_pct": 63.3,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4209,
+    "2026-12-01": 0.3775,
+    "2026-12-09": 0.3811
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 45.78,
+     "jp": 19.27
+    },
+    "2026-12-01": {
+     "en": 50.44,
+     "jp": 19.04
+    },
+    "2026-12-09": {
+     "en": 51.3,
+     "jp": 19.55
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-ir-poliwhirl",
+   "label": "Poliwhirl IR",
+   "rarity_class": "IR",
+   "group": "151-illustration-rares",
+   "english": {
+    "productId": 517034,
+    "name": "Poliwhirl - 176/165",
+    "number": "176/165",
+    "rarity": "Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 37.7,
+    "low_usd": 29.64,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517034/pokemon-sv-scarlet-and-violet-151-poliwhirl-176-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517034_in_1000x1000.jpg",
+    "local_image": "art/en-517034.jpg"
+   },
+   "japanese": {
+    "productId": 566521,
+    "name": "Poliwhirl - 176/165",
+    "number": "176/165",
+    "rarity": "Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 11.8,
+    "low_usd": 10.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566521/pokemon-japan-sv2a-pokemon-card-151-poliwhirl-176-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566521_in_1000x1000.jpg",
+    "local_image": "art/jp-566521.jpg"
+   },
+   "jp_over_en": 0.313,
+   "jp_cheaper_pct": 68.7,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4222,
+    "2026-12-01": 0.3659,
+    "2026-12-09": 0.3368
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 31.31,
+     "jp": 13.22
+    },
+    "2026-12-01": {
+     "en": 33.53,
+     "jp": 12.27
+    },
+    "2026-12-09": {
+     "en": 35.33,
+     "jp": 11.9
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "151-ir-dragonair",
+   "label": "Dragonair IR",
+   "rarity_class": "IR",
+   "group": "151-illustration-rares",
+   "english": {
+    "productId": 517020,
+    "name": "Dragonair - 181/165",
+    "number": "181/165",
+    "rarity": "Illustration Rare",
+    "set": "Scarlet & Violet 151",
+    "tcgcsv_group": 23237,
+    "market_usd": 36.98,
+    "low_usd": 31.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/517020/pokemon-sv-scarlet-and-violet-151-dragonair-181-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/517020_in_1000x1000.jpg",
+    "local_image": "art/en-517020.jpg"
+   },
+   "japanese": {
+    "productId": 566526,
+    "name": "Dragonair - 182/165",
+    "number": "182/165",
+    "rarity": "Art Rare",
+    "set": "SV2a: Pokémon Card 151",
+    "tcgcsv_group": 23599,
+    "market_usd": 10.21,
+    "low_usd": 7.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/566526/pokemon-japan-sv2a-pokemon-card-151-dragonair-182-165",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566526_in_1000x1000.jpg",
+    "local_image": "art/jp-566526.jpg"
+   },
+   "jp_over_en": 0.2761,
+   "jp_cheaper_pct": 72.4,
+   "history_jp_over_en": {
+    "2026-11-17": 0.2403,
+    "2026-12-01": 0.2679,
+    "2026-12-09": 0.2752
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 37.16,
+     "jp": 8.93
+    },
+    "2026-12-01": {
+     "en": 35.46,
+     "jp": 9.5
+    },
+    "2026-12-09": {
+     "en": 36.48,
+     "jp": 10.04
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pre-leafeon",
+   "label": "Leafeon ex SIR",
+   "rarity_class": "SIR",
+   "group": "prismatic-vs-terastal-fest",
+   "english": {
+    "productId": 610499,
+    "name": "Leafeon ex - 144/131",
+    "number": "144/131",
+    "rarity": "Special Illustration Rare",
+    "set": "Prismatic Evolutions",
+    "tcgcsv_group": 23821,
+    "market_usd": 228.49,
+    "low_usd": 219.5,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/610499/pokemon-sv-prismatic-evolutions-leafeon-ex-144-131",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/610499_in_1000x1000.jpg",
+    "local_image": "art/en-610499.jpg"
+   },
+   "japanese": {
+    "productId": 602664,
+    "name": "Leafeon ex - 200/187",
+    "number": "200/187",
+    "rarity": "Special Art Rare",
+    "set": "SV8a: Terastal Fest ex",
+    "tcgcsv_group": 23909,
+    "market_usd": 55.39,
+    "low_usd": 54.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/602664/pokemon-japan-sv8a-terastal-fest-ex-leafeon-ex-200-187",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/602664_in_1000x1000.jpg",
+    "local_image": "art/jp-602664.jpg"
+   },
+   "jp_over_en": 0.2424,
+   "jp_cheaper_pct": 75.8,
+   "history_jp_over_en": {
+    "2026-11-17": 0.1717,
+    "2026-12-01": 0.2061,
+    "2026-12-09": 0.22
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 259.02,
+     "jp": 44.47
+    },
+    "2026-12-01": {
+     "en": 236.42,
+     "jp": 48.73
+    },
+    "2026-12-09": {
+     "en": 232.32,
+     "jp": 51.1
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pre-flareon",
+   "label": "Flareon ex SIR",
+   "rarity_class": "SIR",
+   "group": "prismatic-vs-terastal-fest",
+   "english": {
+    "productId": 610501,
+    "name": "Flareon ex - 146/131",
+    "number": "146/131",
+    "rarity": "Special Illustration Rare",
+    "set": "Prismatic Evolutions",
+    "tcgcsv_group": 23821,
+    "market_usd": 155.75,
+    "low_usd": 144.51,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/610501/pokemon-sv-prismatic-evolutions-flareon-ex-146-131",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/610501_in_1000x1000.jpg",
+    "local_image": "art/en-610501.jpg"
+   },
+   "japanese": {
+    "productId": 602666,
+    "name": "Flareon ex - 202/187",
+    "number": "202/187",
+    "rarity": "Special Art Rare",
+    "set": "SV8a: Terastal Fest ex",
+    "tcgcsv_group": 23909,
+    "market_usd": 36.83,
+    "low_usd": 37.29,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/602666/pokemon-japan-sv8a-terastal-fest-ex-flareon-ex-202-187",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/602666_in_1000x1000.jpg",
+    "local_image": "art/jp-602666.jpg"
+   },
+   "jp_over_en": 0.2365,
+   "jp_cheaper_pct": 76.4,
+   "history_jp_over_en": {
+    "2026-11-17": 0.277,
+    "2026-12-01": 0.2369,
+    "2026-12-09": 0.2352
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 162.43,
+     "jp": 44.99
+    },
+    "2026-12-01": {
+     "en": 156.89,
+     "jp": 37.16
+    },
+    "2026-12-09": {
+     "en": 157.3,
+     "jp": 37.0
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pre-vaporeon",
+   "label": "Vaporeon ex SIR",
+   "rarity_class": "SIR",
+   "group": "prismatic-vs-terastal-fest",
+   "english": {
+    "productId": 610504,
+    "name": "Vaporeon ex - 149/131",
+    "number": "149/131",
+    "rarity": "Special Illustration Rare",
+    "set": "Prismatic Evolutions",
+    "tcgcsv_group": 23821,
+    "market_usd": 185.44,
+    "low_usd": 159.95,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/610504/pokemon-sv-prismatic-evolutions-vaporeon-ex-149-131",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/610504_in_1000x1000.jpg",
+    "local_image": "art/en-610504.jpg"
+   },
+   "japanese": {
+    "productId": 602669,
+    "name": "Vaporeon ex - 205/187",
+    "number": "205/187",
+    "rarity": "Special Art Rare",
+    "set": "SV8a: Terastal Fest ex",
+    "tcgcsv_group": 23909,
+    "market_usd": 47.29,
+    "low_usd": 45.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/602669/pokemon-japan-sv8a-terastal-fest-ex-vaporeon-ex-205-187",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/602669_in_1000x1000.jpg",
+    "local_image": "art/jp-602669.jpg"
+   },
+   "jp_over_en": 0.255,
+   "jp_cheaper_pct": 74.5,
+   "history_jp_over_en": {
+    "2026-11-17": 0.2504,
+    "2026-12-01": 0.2683,
+    "2026-12-09": 0.267
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 203.48,
+     "jp": 50.96
+    },
+    "2026-12-01": {
+     "en": 184.33,
+     "jp": 49.46
+    },
+    "2026-12-09": {
+     "en": 184.2,
+     "jp": 49.19
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pre-glaceon",
+   "label": "Glaceon ex SIR",
+   "rarity_class": "SIR",
+   "group": "prismatic-vs-terastal-fest",
+   "english": {
+    "productId": 610505,
+    "name": "Glaceon ex - 150/131",
+    "number": "150/131",
+    "rarity": "Special Illustration Rare",
+    "set": "Prismatic Evolutions",
+    "tcgcsv_group": 23821,
+    "market_usd": 194.1,
+    "low_usd": 179.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/610505/pokemon-sv-prismatic-evolutions-glaceon-ex-150-131",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/610505_in_1000x1000.jpg",
+    "local_image": "art/en-610505.jpg"
+   },
+   "japanese": {
+    "productId": 602670,
+    "name": "Glaceon ex - 206/187",
+    "number": "206/187",
+    "rarity": "Special Art Rare",
+    "set": "SV8a: Terastal Fest ex",
+    "tcgcsv_group": 23909,
+    "market_usd": 47.67,
+    "low_usd": 46.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/602670/pokemon-japan-sv8a-terastal-fest-ex-glaceon-ex-206-187",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/602670_in_1000x1000.jpg",
+    "local_image": "art/jp-602670.jpg"
+   },
+   "jp_over_en": 0.2456,
+   "jp_cheaper_pct": 75.4,
+   "history_jp_over_en": {
+    "2026-11-17": 0.246,
+    "2026-12-01": 0.2471,
+    "2026-12-09": 0.2396
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 221.46,
+     "jp": 54.49
+    },
+    "2026-12-01": {
+     "en": 206.79,
+     "jp": 51.1
+    },
+    "2026-12-09": {
+     "en": 199.81,
+     "jp": 47.88
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pre-jolteon",
+   "label": "Jolteon ex SIR",
+   "rarity_class": "SIR",
+   "group": "prismatic-vs-terastal-fest",
+   "english": {
+    "productId": 610508,
+    "name": "Jolteon ex - 153/131",
+    "number": "153/131",
+    "rarity": "Special Illustration Rare",
+    "set": "Prismatic Evolutions",
+    "tcgcsv_group": 23821,
+    "market_usd": 137.32,
+    "low_usd": 131.48,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/610508/pokemon-sv-prismatic-evolutions-jolteon-ex-153-131",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/610508_in_1000x1000.jpg",
+    "local_image": "art/en-610508.jpg"
+   },
+   "japanese": {
+    "productId": 602673,
+    "name": "Jolteon ex - 209/187",
+    "number": "209/187",
+    "rarity": "Special Art Rare",
+    "set": "SV8a: Terastal Fest ex",
+    "tcgcsv_group": 23909,
+    "market_usd": 33.53,
+    "low_usd": 32.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/602673/pokemon-japan-sv8a-terastal-fest-ex-jolteon-ex-209-187",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/602673_in_1000x1000.jpg",
+    "local_image": "art/jp-602673.jpg"
+   },
+   "jp_over_en": 0.2442,
+   "jp_cheaper_pct": 75.6,
+   "history_jp_over_en": {
+    "2026-11-17": 0.2757,
+    "2026-12-01": 0.2526,
+    "2026-12-09": 0.2491
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 154.09,
+     "jp": 42.48
+    },
+    "2026-12-01": {
+     "en": 137.77,
+     "jp": 34.8
+    },
+    "2026-12-09": {
+     "en": 137.47,
+     "jp": 34.24
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pre-espeon",
+   "label": "Espeon ex SIR",
+   "rarity_class": "SIR",
+   "group": "prismatic-vs-terastal-fest",
+   "english": {
+    "productId": 610510,
+    "name": "Espeon ex - 155/131",
+    "number": "155/131",
+    "rarity": "Special Illustration Rare",
+    "set": "Prismatic Evolutions",
+    "tcgcsv_group": 23821,
+    "market_usd": 182.02,
+    "low_usd": 181.02,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/610510/pokemon-sv-prismatic-evolutions-espeon-ex-155-131",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/610510_in_1000x1000.jpg",
+    "local_image": "art/en-610510.jpg"
+   },
+   "japanese": {
+    "productId": 602675,
+    "name": "Espeon ex - 211/187",
+    "number": "211/187",
+    "rarity": "Special Art Rare",
+    "set": "SV8a: Terastal Fest ex",
+    "tcgcsv_group": 23909,
+    "market_usd": 54.05,
+    "low_usd": 48.82,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/602675/pokemon-japan-sv8a-terastal-fest-ex-espeon-ex-211-187",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/602675_in_1000x1000.jpg",
+    "local_image": "art/jp-602675.jpg"
+   },
+   "jp_over_en": 0.2969,
+   "jp_cheaper_pct": 70.3,
+   "history_jp_over_en": {
+    "2026-11-17": 0.2521,
+    "2026-12-01": 0.2655,
+    "2026-12-09": 0.3004
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 226.1,
+     "jp": 57.01
+    },
+    "2026-12-01": {
+     "en": 206.0,
+     "jp": 54.7
+    },
+    "2026-12-09": {
+     "en": 181.6,
+     "jp": 54.56
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pre-sylveon",
+   "label": "Sylveon ex SIR",
+   "rarity_class": "SIR",
+   "group": "prismatic-vs-terastal-fest",
+   "english": {
+    "productId": 610511,
+    "name": "Sylveon ex - 156/131",
+    "number": "156/131",
+    "rarity": "Special Illustration Rare",
+    "set": "Prismatic Evolutions",
+    "tcgcsv_group": 23821,
+    "market_usd": 344.02,
+    "low_usd": 310.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/610511/pokemon-sv-prismatic-evolutions-sylveon-ex-156-131",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/610511_in_1000x1000.jpg",
+    "local_image": "art/en-610511.jpg"
+   },
+   "japanese": {
+    "productId": 602676,
+    "name": "Sylveon ex - 212/187",
+    "number": "212/187",
+    "rarity": "Special Art Rare",
+    "set": "SV8a: Terastal Fest ex",
+    "tcgcsv_group": 23909,
+    "market_usd": 99.61,
+    "low_usd": 99.6,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/602676/pokemon-japan-sv8a-terastal-fest-ex-sylveon-ex-212-187",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/602676_in_1000x1000.jpg",
+    "local_image": "art/jp-602676.jpg"
+   },
+   "jp_over_en": 0.2895,
+   "jp_cheaper_pct": 71.0,
+   "history_jp_over_en": {
+    "2026-11-17": 0.2615,
+    "2026-12-01": 0.2871,
+    "2026-12-09": 0.2928
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 379.53,
+     "jp": 99.25
+    },
+    "2026-12-01": {
+     "en": 340.32,
+     "jp": 97.7
+    },
+    "2026-12-09": {
+     "en": 337.4,
+     "jp": 98.8
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pre-umbreon",
+   "label": "Umbreon ex SIR",
+   "rarity_class": "SIR",
+   "group": "prismatic-vs-terastal-fest",
+   "english": {
+    "productId": 610516,
+    "name": "Umbreon ex - 161/131",
+    "number": "161/131",
+    "rarity": "Special Illustration Rare",
+    "set": "Prismatic Evolutions",
+    "tcgcsv_group": 23821,
+    "market_usd": 1010.74,
+    "low_usd": 914.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/610516/pokemon-sv-prismatic-evolutions-umbreon-ex-161-131",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/610516_in_1000x1000.jpg",
+    "local_image": "art/en-610516.jpg"
+   },
+   "japanese": {
+    "productId": 602681,
+    "name": "Umbreon ex - 217/187",
+    "number": "217/187",
+    "rarity": "Special Art Rare",
+    "set": "SV8a: Terastal Fest ex",
+    "tcgcsv_group": 23909,
+    "market_usd": 291.42,
+    "low_usd": 290.32,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/602681/pokemon-japan-sv8a-terastal-fest-ex-umbreon-ex-217-187",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/602681_in_1000x1000.jpg",
+    "local_image": "art/jp-602681.jpg"
+   },
+   "jp_over_en": 0.2883,
+   "jp_cheaper_pct": 71.2,
+   "history_jp_over_en": {
+    "2026-11-17": 0.2871,
+    "2026-12-01": 0.2765,
+    "2026-12-09": 0.2861
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 1175.85,
+     "jp": 337.53
+    },
+    "2026-12-01": {
+     "en": 1077.81,
+     "jp": 298.04
+    },
+    "2026-12-09": {
+     "en": 1026.32,
+     "jp": 293.63
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pre-eevee",
+   "label": "Eevee ex SIR",
+   "rarity_class": "SIR",
+   "group": "prismatic-vs-terastal-fest",
+   "english": {
+    "productId": 610522,
+    "name": "Eevee ex - 167/131",
+    "number": "167/131",
+    "rarity": "Special Illustration Rare",
+    "set": "Prismatic Evolutions",
+    "tcgcsv_group": 23821,
+    "market_usd": 142.98,
+    "low_usd": 115.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/610522/pokemon-sv-prismatic-evolutions-eevee-ex-167-131",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/610522_in_1000x1000.jpg",
+    "local_image": "art/en-610522.jpg"
+   },
+   "japanese": {
+    "productId": 602687,
+    "name": "Eevee ex - 223/187",
+    "number": "223/187",
+    "rarity": "Special Art Rare",
+    "set": "SV8a: Terastal Fest ex",
+    "tcgcsv_group": 23909,
+    "market_usd": 28.59,
+    "low_usd": 25.55,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/602687/pokemon-japan-sv8a-terastal-fest-ex-eevee-ex-223-187",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/602687_in_1000x1000.jpg",
+    "local_image": "art/jp-602687.jpg"
+   },
+   "jp_over_en": 0.2,
+   "jp_cheaper_pct": 80.0,
+   "history_jp_over_en": {
+    "2026-11-17": 0.2254,
+    "2026-12-01": 0.2049,
+    "2026-12-09": 0.2007
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 152.98,
+     "jp": 34.48
+    },
+    "2026-12-01": {
+     "en": 140.2,
+     "jp": 28.72
+    },
+    "2026-12-09": {
+     "en": 142.32,
+     "jp": 28.57
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pre-roaring",
+   "label": "Roaring Moon ex SIR",
+   "rarity_class": "SIR",
+   "group": "prismatic-vs-terastal-fest",
+   "english": {
+    "productId": 610517,
+    "name": "Roaring Moon ex",
+    "number": "162/131",
+    "rarity": "Special Illustration Rare",
+    "set": "Prismatic Evolutions",
+    "tcgcsv_group": 23821,
+    "market_usd": 128.2,
+    "low_usd": 115.4,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/610517/pokemon-sv-prismatic-evolutions-roaring-moon-ex",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/610517_in_1000x1000.jpg",
+    "local_image": "art/en-610517.jpg"
+   },
+   "japanese": {
+    "productId": 602682,
+    "name": "Roaring Moon ex - 218/187",
+    "number": "218/187",
+    "rarity": "Special Art Rare",
+    "set": "SV8a: Terastal Fest ex",
+    "tcgcsv_group": 23909,
+    "market_usd": 22.37,
+    "low_usd": 19.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/602682/pokemon-japan-sv8a-terastal-fest-ex-roaring-moon-ex-218-187",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/602682_in_1000x1000.jpg",
+    "local_image": "art/jp-602682.jpg"
+   },
+   "jp_over_en": 0.1745,
+   "jp_cheaper_pct": 82.6,
+   "history_jp_over_en": {
+    "2026-11-17": 0.1383,
+    "2026-12-01": 0.1599,
+    "2026-12-09": 0.1699
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 140.54,
+     "jp": 19.43
+    },
+    "2026-12-01": {
+     "en": 130.71,
+     "jp": 20.9
+    },
+    "2026-12-09": {
+     "en": 130.46,
+     "jp": 22.16
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "30-mew",
+   "label": "Mew ex SIR",
+   "rarity_class": "SIR",
+   "group": "30th-celebration",
+   "english": {
+    "productId": 717605,
+    "name": "Mew ex - 152/128",
+    "number": "152/128",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: 30th Celebration",
+    "tcgcsv_group": 24722,
+    "market_usd": 59.5,
+    "low_usd": 49.49,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/717605/pokemon-me-30th-celebration-mew-ex-152-128",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/717605_in_1000x1000.jpg",
+    "local_image": "art/en-717605.jpg"
+   },
+   "japanese": {
+    "productId": 719553,
+    "name": "Mew ex - 129/103",
+    "number": "129/103",
+    "rarity": "Special Art Rare",
+    "set": "M6a: MEGA Expansion 30th Celebration",
+    "tcgcsv_group": 24721,
+    "market_usd": 56.34,
+    "low_usd": 54.17,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/719553/pokemon-japan-m6a-mega-expansion-30th-celebration-mew-ex-129-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/719553_in_1000x1000.jpg",
+    "local_image": "art/jp-719553.jpg"
+   },
+   "jp_over_en": 0.9469,
+   "jp_cheaper_pct": 5.3,
+   "history_jp_over_en": {
+    "2026-11-17": 0.6495,
+    "2026-12-01": 0.6148,
+    "2026-12-09": 0.8047
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 59.63,
+     "jp": 38.73
+    },
+    "2026-12-01": {
+     "en": 72.41,
+     "jp": 44.52
+    },
+    "2026-12-09": {
+     "en": 70.62,
+     "jp": 56.83
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "30-gengar",
+   "label": "Gengar ex SIR",
+   "rarity_class": "SIR",
+   "group": "30th-celebration",
+   "english": {
+    "productId": 717610,
+    "name": "Gengar ex - 154/128",
+    "number": "154/128",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: 30th Celebration",
+    "tcgcsv_group": 24722,
+    "market_usd": 47.91,
+    "low_usd": 45.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/717610/pokemon-me-30th-celebration-gengar-ex-154-128",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/717610_in_1000x1000.jpg",
+    "local_image": "art/en-717610.jpg"
+   },
+   "japanese": {
+    "productId": 719554,
+    "name": "Gengar ex - 131/103",
+    "number": "131/103",
+    "rarity": "Special Art Rare",
+    "set": "M6a: MEGA Expansion 30th Celebration",
+    "tcgcsv_group": 24721,
+    "market_usd": 39.24,
+    "low_usd": 35.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/719554/pokemon-japan-m6a-mega-expansion-30th-celebration-gengar-ex-131-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/719554_in_1000x1000.jpg",
+    "local_image": "art/jp-719554.jpg"
+   },
+   "jp_over_en": 0.819,
+   "jp_cheaper_pct": 18.1,
+   "history_jp_over_en": {
+    "2026-11-17": 0.6548,
+    "2026-12-01": 0.6566,
+    "2026-12-09": 0.8553
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 45.37,
+     "jp": 29.71
+    },
+    "2026-12-01": {
+     "en": 59.7,
+     "jp": 39.2
+    },
+    "2026-12-09": {
+     "en": 52.09,
+     "jp": 44.55
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "30-mewtwo",
+   "label": "Mewtwo ex SIR",
+   "rarity_class": "SIR",
+   "group": "30th-celebration",
+   "english": {
+    "productId": 717603,
+    "name": "Mewtwo ex - 151/128",
+    "number": "151/128",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: 30th Celebration",
+    "tcgcsv_group": 24722,
+    "market_usd": 29.62,
+    "low_usd": 27.49,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/717603/pokemon-me-30th-celebration-mewtwo-ex-151-128",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/717603_in_1000x1000.jpg",
+    "local_image": "art/en-717603.jpg"
+   },
+   "japanese": {
+    "productId": 719552,
+    "name": "Mewtwo ex - 128/103",
+    "number": "128/103",
+    "rarity": "Special Art Rare",
+    "set": "M6a: MEGA Expansion 30th Celebration",
+    "tcgcsv_group": 24721,
+    "market_usd": 22.28,
+    "low_usd": 20.31,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/719552/pokemon-japan-m6a-mega-expansion-30th-celebration-mewtwo-ex-128-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/719552_in_1000x1000.jpg",
+    "local_image": "art/jp-719552.jpg"
+   },
+   "jp_over_en": 0.7522,
+   "jp_cheaper_pct": 24.8,
+   "history_jp_over_en": {
+    "2026-11-17": 1.001,
+    "2026-12-01": 0.513,
+    "2026-12-09": 0.6609
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 31.47,
+     "jp": 31.5
+    },
+    "2026-12-01": {
+     "en": 39.2,
+     "jp": 20.11
+    },
+    "2026-12-09": {
+     "en": 36.01,
+     "jp": 23.8
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "30-pikachu-a",
+   "label": "Pikachu ex SIR A",
+   "rarity_class": "SIR",
+   "group": "30th-celebration",
+   "english": {
+    "productId": 712953,
+    "name": "Pikachu ex - 149/128",
+    "number": "149/128",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: 30th Celebration",
+    "tcgcsv_group": 24722,
+    "market_usd": 31.48,
+    "low_usd": 28.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/712953/pokemon-me-30th-celebration-pikachu-ex-149-128",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/712953_in_1000x1000.jpg",
+    "local_image": "art/en-712953.jpg"
+   },
+   "japanese": {
+    "productId": 716926,
+    "name": "Pikachu ex - 126/103",
+    "number": "126/103",
+    "rarity": "Special Art Rare",
+    "set": "M6a: MEGA Expansion 30th Celebration",
+    "tcgcsv_group": 24721,
+    "market_usd": 31.93,
+    "low_usd": 28.09,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/716926/pokemon-japan-m6a-mega-expansion-30th-celebration-pikachu-ex-126-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/716926_in_1000x1000.jpg",
+    "local_image": "art/jp-716926.jpg"
+   },
+   "jp_over_en": 1.0143,
+   "jp_cheaper_pct": -1.4,
+   "history_jp_over_en": {
+    "2026-11-17": 1.2674,
+    "2026-12-01": 0.7786,
+    "2026-12-09": 0.9025
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 32.84,
+     "jp": 41.62
+    },
+    "2026-12-01": {
+     "en": 41.38,
+     "jp": 32.22
+    },
+    "2026-12-09": {
+     "en": 36.22,
+     "jp": 32.69
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "30-pikachu-b",
+   "label": "Pikachu ex SIR B",
+   "rarity_class": "SIR",
+   "group": "30th-celebration",
+   "english": {
+    "productId": 712954,
+    "name": "Pikachu ex - 150/128",
+    "number": "150/128",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: 30th Celebration",
+    "tcgcsv_group": 24722,
+    "market_usd": 34.26,
+    "low_usd": 31.5,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/712954/pokemon-me-30th-celebration-pikachu-ex-150-128",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/712954_in_1000x1000.jpg",
+    "local_image": "art/en-712954.jpg"
+   },
+   "japanese": {
+    "productId": 716927,
+    "name": "Pikachu ex - 127/103",
+    "number": "127/103",
+    "rarity": "Special Art Rare",
+    "set": "M6a: MEGA Expansion 30th Celebration",
+    "tcgcsv_group": 24721,
+    "market_usd": 42.98,
+    "low_usd": 28.74,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/716927/pokemon-japan-m6a-mega-expansion-30th-celebration-pikachu-ex-127-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/716927_in_1000x1000.jpg",
+    "local_image": "art/jp-716927.jpg"
+   },
+   "jp_over_en": 1.2545,
+   "jp_cheaper_pct": -25.5,
+   "history_jp_over_en": {
+    "2026-11-17": 1.0597,
+    "2026-12-01": 0.7982,
+    "2026-12-09": 1.0169
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 38.85,
+     "jp": 41.17
+    },
+    "2026-12-01": {
+     "en": 50.2,
+     "jp": 40.07
+    },
+    "2026-12-09": {
+     "en": 41.99,
+     "jp": 42.7
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "30-sylveon",
+   "label": "Sylveon ex SIR",
+   "rarity_class": "SIR",
+   "group": "30th-celebration",
+   "english": {
+    "productId": 716231,
+    "name": "Sylveon ex - 153/128",
+    "number": "153/128",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: 30th Celebration",
+    "tcgcsv_group": 24722,
+    "market_usd": 29.38,
+    "low_usd": 27.16,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/716231/pokemon-me-30th-celebration-sylveon-ex-153-128",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/716231_in_1000x1000.jpg",
+    "local_image": "art/en-716231.jpg"
+   },
+   "japanese": {
+    "productId": 716928,
+    "name": "Sylveon ex - 130/103",
+    "number": "130/103",
+    "rarity": "Special Art Rare",
+    "set": "M6a: MEGA Expansion 30th Celebration",
+    "tcgcsv_group": 24721,
+    "market_usd": 20.93,
+    "low_usd": 19.48,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/716928/pokemon-japan-m6a-mega-expansion-30th-celebration-sylveon-ex-130-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/716928_in_1000x1000.jpg",
+    "local_image": "art/jp-716928.jpg"
+   },
+   "jp_over_en": 0.7124,
+   "jp_cheaper_pct": 28.8,
+   "history_jp_over_en": {
+    "2026-11-17": 0.8788,
+    "2026-12-01": 0.5883,
+    "2026-12-09": 0.5737
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 30.36,
+     "jp": 26.68
+    },
+    "2026-12-01": {
+     "en": 35.68,
+     "jp": 20.99
+    },
+    "2026-12-09": {
+     "en": 35.14,
+     "jp": 20.16
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "30-jirachi",
+   "label": "Jirachi ex SIR",
+   "rarity_class": "SIR",
+   "group": "30th-celebration",
+   "english": {
+    "productId": 716232,
+    "name": "Jirachi ex - 155/128",
+    "number": "155/128",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: 30th Celebration",
+    "tcgcsv_group": 24722,
+    "market_usd": 24.99,
+    "low_usd": 21.3,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/716232/pokemon-me-30th-celebration-jirachi-ex-155-128",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/716232_in_1000x1000.jpg",
+    "local_image": "art/en-716232.jpg"
+   },
+   "japanese": {
+    "productId": 716929,
+    "name": "Jirachi ex - 132/103",
+    "number": "132/103",
+    "rarity": "Special Art Rare",
+    "set": "M6a: MEGA Expansion 30th Celebration",
+    "tcgcsv_group": 24721,
+    "market_usd": 17.59,
+    "low_usd": 17.16,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/716929/pokemon-japan-m6a-mega-expansion-30th-celebration-jirachi-ex-132-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/716929_in_1000x1000.jpg",
+    "local_image": "art/jp-716929.jpg"
+   },
+   "jp_over_en": 0.7039,
+   "jp_cheaper_pct": 29.6,
+   "history_jp_over_en": {
+    "2026-11-17": 0.9041,
+    "2026-12-01": 0.7258,
+    "2026-12-09": 0.5891
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 27.62,
+     "jp": 24.97
+    },
+    "2026-12-01": {
+     "en": 32.64,
+     "jp": 23.69
+    },
+    "2026-12-09": {
+     "en": 29.57,
+     "jp": 17.42
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "30-fr-mewtwo",
+   "label": "Mewtwo ex Futuristic Rare",
+   "rarity_class": "FR",
+   "group": "30th-celebration",
+   "english": {
+    "productId": 696687,
+    "name": "Mewtwo ex - 157/128",
+    "number": "157/128",
+    "rarity": "Futuristic Rare",
+    "set": "ME: 30th Celebration",
+    "tcgcsv_group": 24722,
+    "market_usd": 19.74,
+    "low_usd": 19.12,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/696687/pokemon-me-30th-celebration-mewtwo-ex-157-128",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/696687_in_1000x1000.jpg",
+    "local_image": "art/en-696687.jpg"
+   },
+   "japanese": {
+    "productId": 716931,
+    "name": "Mewtwo ex - 134/103",
+    "number": "134/103",
+    "rarity": "Futuristic Rare",
+    "set": "M6a: MEGA Expansion 30th Celebration",
+    "tcgcsv_group": 24721,
+    "market_usd": 26.36,
+    "low_usd": 20.87,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/716931/pokemon-japan-m6a-mega-expansion-30th-celebration-mewtwo-ex-134-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/716931_in_1000x1000.jpg",
+    "local_image": "art/jp-716931.jpg"
+   },
+   "jp_over_en": 1.3354,
+   "jp_cheaper_pct": -33.5,
+   "history_jp_over_en": {
+    "2026-11-17": 1.1349,
+    "2026-12-01": 1.0754,
+    "2026-12-09": 1.2106
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 24.75,
+     "jp": 28.09
+    },
+    "2026-12-01": {
+     "en": 25.07,
+     "jp": 26.96
+    },
+    "2026-12-09": {
+     "en": 21.99,
+     "jp": 26.62
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "30-fr-mew",
+   "label": "Mew ex Futuristic Rare",
+   "rarity_class": "FR",
+   "group": "30th-celebration",
+   "english": {
+    "productId": 696688,
+    "name": "Mew ex - 158/128",
+    "number": "158/128",
+    "rarity": "Futuristic Rare",
+    "set": "ME: 30th Celebration",
+    "tcgcsv_group": 24722,
+    "market_usd": 28.49,
+    "low_usd": 24.6,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/696688/pokemon-me-30th-celebration-mew-ex-158-128",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/696688_in_1000x1000.jpg",
+    "local_image": "art/en-696688.jpg"
+   },
+   "japanese": {
+    "productId": 716932,
+    "name": "Mew ex - 135/103",
+    "number": "135/103",
+    "rarity": "Futuristic Rare",
+    "set": "M6a: MEGA Expansion 30th Celebration",
+    "tcgcsv_group": 24721,
+    "market_usd": 34.58,
+    "low_usd": 33.75,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/716932/pokemon-japan-m6a-mega-expansion-30th-celebration-mew-ex-135-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/716932_in_1000x1000.jpg",
+    "local_image": "art/jp-716932.jpg"
+   },
+   "jp_over_en": 1.2138,
+   "jp_cheaper_pct": -21.4,
+   "history_jp_over_en": {
+    "2026-11-17": 1.3163,
+    "2026-12-01": 1.0014,
+    "2026-12-09": 1.0195
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 28.23,
+     "jp": 37.16
+    },
+    "2026-12-01": {
+     "en": 34.61,
+     "jp": 34.66
+    },
+    "2026-12-09": {
+     "en": 34.29,
+     "jp": 34.96
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "dr-rayquaza-sir",
+   "label": "Mega Rayquaza ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 728061,
+    "name": "Mega Rayquaza ex - 138/103",
+    "number": "138/103",
+    "rarity": "Special Illustration Rare",
+    "set": "ME06: Delta Reign",
+    "tcgcsv_group": 24831,
+    "market_usd": 251.7,
+    "low_usd": 250.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/728061/pokemon-me06-delta-reign-mega-rayquaza-ex-138-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/728061_in_1000x1000.jpg",
+    "local_image": "art/en-728061.jpg"
+   },
+   "japanese": {
+    "productId": 709264,
+    "name": "Mega Rayquaza ex - 110/076",
+    "number": "110/076",
+    "rarity": "Special Art Rare",
+    "set": "M6: Storm Emeralda",
+    "tcgcsv_group": 24791,
+    "market_usd": 174.99,
+    "low_usd": 168.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/709264/pokemon-japan-m6-storm-emeralda-mega-rayquaza-ex-110-076",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/709264_in_1000x1000.jpg",
+    "local_image": "art/jp-709264.jpg"
+   },
+   "jp_over_en": 0.6952,
+   "jp_cheaper_pct": 30.5,
+   "history_jp_over_en": {
+    "2026-11-17": 0.7071,
+    "2026-12-01": 0.639,
+    "2026-12-09": 0.6499
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 292.85,
+     "jp": 207.07
+    },
+    "2026-12-01": {
+     "en": 302.85,
+     "jp": 193.52
+    },
+    "2026-12-09": {
+     "en": 279.5,
+     "jp": 181.66
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "dr-rayquaza-gold",
+   "label": "Mega Rayquaza ex gold",
+   "rarity_class": "GOLD",
+   "group": "mega-era-gold",
+   "english": {
+    "productId": 728062,
+    "name": "Mega Rayquaza ex - 141/103",
+    "number": "141/103",
+    "rarity": "Mega Hyper Rare",
+    "set": "ME06: Delta Reign",
+    "tcgcsv_group": 24831,
+    "market_usd": 192.75,
+    "low_usd": 183.93,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/728062/pokemon-me06-delta-reign-mega-rayquaza-ex-141-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/728062_in_1000x1000.jpg",
+    "local_image": "art/en-728062.jpg"
+   },
+   "japanese": {
+    "productId": 709267,
+    "name": "Mega Rayquaza ex - 113/076",
+    "number": "113/076",
+    "rarity": "Mega Ultra Rare",
+    "set": "M6: Storm Emeralda",
+    "tcgcsv_group": 24791,
+    "market_usd": 408.12,
+    "low_usd": 449.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/709267/pokemon-japan-m6-storm-emeralda-mega-rayquaza-ex-113-076",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/709267_in_1000x1000.jpg",
+    "local_image": "art/jp-709267.jpg"
+   },
+   "jp_over_en": 2.1174,
+   "jp_cheaper_pct": -111.7,
+   "history_jp_over_en": {
+    "2026-11-17": 2.1848,
+    "2026-12-01": 1.9367,
+    "2026-12-09": 1.9912
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 222.22,
+     "jp": 485.51
+    },
+    "2026-12-01": {
+     "en": 210.92,
+     "jp": 408.48
+    },
+    "2026-12-09": {
+     "en": 202.68,
+     "jp": 403.57
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "dr-raikou",
+   "label": "Raikou ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 726574,
+    "name": "Raikou ex",
+    "number": "136/103",
+    "rarity": "Special Illustration Rare",
+    "set": "ME06: Delta Reign",
+    "tcgcsv_group": 24831,
+    "market_usd": 97.48,
+    "low_usd": 90.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/726574/pokemon-me06-delta-reign-raikou-ex",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/726574_in_1000x1000.jpg",
+    "local_image": "art/en-726574.jpg"
+   },
+   "japanese": {
+    "productId": 709261,
+    "name": "Raikou ex - 108/076",
+    "number": "108/076",
+    "rarity": "Special Art Rare",
+    "set": "M6: Storm Emeralda",
+    "tcgcsv_group": 24791,
+    "market_usd": 33.27,
+    "low_usd": 32.32,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/709261/pokemon-japan-m6-storm-emeralda-raikou-ex-108-076",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/709261_in_1000x1000.jpg",
+    "local_image": "art/jp-709261.jpg"
+   },
+   "jp_over_en": 0.3413,
+   "jp_cheaper_pct": 65.9,
+   "history_jp_over_en": {
+    "2026-11-17": 0.322,
+    "2026-12-01": 0.3457,
+    "2026-12-09": 0.3845
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 116.01,
+     "jp": 37.36
+    },
+    "2026-12-01": {
+     "en": 100.66,
+     "jp": 34.8
+    },
+    "2026-12-09": {
+     "en": 98.36,
+     "jp": 37.82
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "dr-golisopod",
+   "label": "Mega Golisopod ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 727592,
+    "name": "Mega Golisopod ex - 135/103",
+    "number": "135/103",
+    "rarity": "Special Illustration Rare",
+    "set": "ME06: Delta Reign",
+    "tcgcsv_group": 24831,
+    "market_usd": 28.81,
+    "low_usd": 27.1,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/727592/pokemon-me06-delta-reign-mega-golisopod-ex-135-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/727592_in_1000x1000.jpg",
+    "local_image": "art/en-727592.jpg"
+   },
+   "japanese": {
+    "productId": 709260,
+    "name": "Mega Golisopod ex - 107/076",
+    "number": "107/076",
+    "rarity": "Special Art Rare",
+    "set": "M6: Storm Emeralda",
+    "tcgcsv_group": 24791,
+    "market_usd": 9.0,
+    "low_usd": 8.01,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/709260/pokemon-japan-m6-storm-emeralda-mega-golisopod-ex-107-076",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/709260_in_1000x1000.jpg",
+    "local_image": "art/jp-709260.jpg"
+   },
+   "jp_over_en": 0.3124,
+   "jp_cheaper_pct": 68.8,
+   "history_jp_over_en": {
+    "2026-11-17": 0.3448,
+    "2026-12-01": 0.1893,
+    "2026-12-09": 0.2989
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 25.96,
+     "jp": 8.95
+    },
+    "2026-12-01": {
+     "en": 38.36,
+     "jp": 7.26
+    },
+    "2026-12-09": {
+     "en": 31.88,
+     "jp": 9.53
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "dr-golurk",
+   "label": "Mega Golurk ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 728060,
+    "name": "Mega Golurk ex - 137/103",
+    "number": "137/103",
+    "rarity": "Special Illustration Rare",
+    "set": "ME06: Delta Reign",
+    "tcgcsv_group": 24831,
+    "market_usd": 28.64,
+    "low_usd": 27.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/728060/pokemon-me06-delta-reign-mega-golurk-ex-137-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/728060_in_1000x1000.jpg",
+    "local_image": "art/en-728060.jpg"
+   },
+   "japanese": {
+    "productId": 709262,
+    "name": "Mega Golurk ex - 109/076",
+    "number": "109/076",
+    "rarity": "Special Art Rare",
+    "set": "M6: Storm Emeralda",
+    "tcgcsv_group": 24791,
+    "market_usd": 9.48,
+    "low_usd": 9.25,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/709262/pokemon-japan-m6-storm-emeralda-mega-golurk-ex-109-076",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/709262_in_1000x1000.jpg",
+    "local_image": "art/jp-709262.jpg"
+   },
+   "jp_over_en": 0.331,
+   "jp_cheaper_pct": 66.9,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4636,
+    "2026-12-01": 0.2694,
+    "2026-12-09": 0.3588
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 27.63,
+     "jp": 12.81
+    },
+    "2026-12-01": {
+     "en": 36.89,
+     "jp": 9.94
+    },
+    "2026-12-09": {
+     "en": 26.48,
+     "jp": 9.5
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "dr-zinnia",
+   "label": "Zinnia's Trust SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 726576,
+    "name": "Zinnia's Trust - 140/103",
+    "number": "140/103",
+    "rarity": "Special Illustration Rare",
+    "set": "ME06: Delta Reign",
+    "tcgcsv_group": 24831,
+    "market_usd": 27.64,
+    "low_usd": 25.49,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/726576/pokemon-me06-delta-reign-zinnias-trust-140-103",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/726576_in_1000x1000.jpg",
+    "local_image": "art/en-726576.jpg"
+   },
+   "japanese": {
+    "productId": 709266,
+    "name": "Zinnia's Trust - 112/076",
+    "number": "112/076",
+    "rarity": "Special Art Rare",
+    "set": "M6: Storm Emeralda",
+    "tcgcsv_group": 24791,
+    "market_usd": 13.92,
+    "low_usd": 12.65,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/709266/pokemon-japan-m6-storm-emeralda-zinnias-trust-112-076",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/709266_in_1000x1000.jpg",
+    "local_image": "art/jp-709266.jpg"
+   },
+   "jp_over_en": 0.5036,
+   "jp_cheaper_pct": 49.6,
+   "history_jp_over_en": {
+    "2026-11-17": 0.6282,
+    "2026-12-01": 0.3872,
+    "2026-12-09": 0.5497
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 31.79,
+     "jp": 19.97
+    },
+    "2026-12-01": {
+     "en": 34.87,
+     "jp": 13.5
+    },
+    "2026-12-09": {
+     "en": 29.05,
+     "jp": 15.97
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pb-darkrai-sir",
+   "label": "Mega Darkrai ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 704873,
+    "name": "Mega Darkrai ex - 116/084",
+    "number": "116/084",
+    "rarity": "Special Illustration Rare",
+    "set": "ME05: Pitch Black",
+    "tcgcsv_group": 24688,
+    "market_usd": 139.28,
+    "low_usd": 130.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/704873/pokemon-me05-pitch-black-mega-darkrai-ex-116-084",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/704873_in_1000x1000.jpg",
+    "local_image": "art/en-704873.jpg"
+   },
+   "japanese": {
+    "productId": 694999,
+    "name": "Mega Darkrai ex - 114/081",
+    "number": "114/081",
+    "rarity": "Special Art Rare",
+    "set": "M5: Abyss Eye",
+    "tcgcsv_group": 24711,
+    "market_usd": 98.33,
+    "low_usd": 80.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/694999/pokemon-japan-m5-abyss-eye-mega-darkrai-ex-114-081",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/694999_in_1000x1000.jpg",
+    "local_image": "art/jp-694999.jpg"
+   },
+   "jp_over_en": 0.706,
+   "jp_cheaper_pct": 29.4,
+   "history_jp_over_en": {
+    "2026-11-17": 0.9213,
+    "2026-12-01": 0.7473,
+    "2026-12-09": 0.7249
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 129.39,
+     "jp": 119.21
+    },
+    "2026-12-01": {
+     "en": 140.57,
+     "jp": 105.05
+    },
+    "2026-12-09": {
+     "en": 141.82,
+     "jp": 102.81
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pb-darkrai-gold",
+   "label": "Mega Darkrai ex gold",
+   "rarity_class": "GOLD",
+   "group": "mega-era-gold",
+   "english": {
+    "productId": 704877,
+    "name": "Mega Darkrai ex - 120/084",
+    "number": "120/084",
+    "rarity": "Mega Hyper Rare",
+    "set": "ME05: Pitch Black",
+    "tcgcsv_group": 24688,
+    "market_usd": 122.46,
+    "low_usd": 111.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/704877/pokemon-me05-pitch-black-mega-darkrai-ex-120-084",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/704877_in_1000x1000.jpg",
+    "local_image": "art/en-704877.jpg"
+   },
+   "japanese": {
+    "productId": 695000,
+    "name": "Mega Darkrai ex - 118/081",
+    "number": "118/081",
+    "rarity": "Mega Ultra Rare",
+    "set": "M5: Abyss Eye",
+    "tcgcsv_group": 24711,
+    "market_usd": 332.2,
+    "low_usd": 219.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/695000/pokemon-japan-m5-abyss-eye-mega-darkrai-ex-118-081",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/695000_in_1000x1000.jpg",
+    "local_image": "art/jp-695000.jpg"
+   },
+   "jp_over_en": 2.7127,
+   "jp_cheaper_pct": -171.3,
+   "history_jp_over_en": {
+    "2026-11-17": 3.2119,
+    "2026-12-01": 2.7556,
+    "2026-12-09": 2.8821
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 114.65,
+     "jp": 368.24
+    },
+    "2026-12-01": {
+     "en": 127.89,
+     "jp": 352.42
+    },
+    "2026-12-09": {
+     "en": 122.28,
+     "jp": 352.42
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pb-morpeko",
+   "label": "Morpeko ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 704874,
+    "name": "Morpeko ex - 117/084",
+    "number": "117/084",
+    "rarity": "Special Illustration Rare",
+    "set": "ME05: Pitch Black",
+    "tcgcsv_group": 24688,
+    "market_usd": 58.49,
+    "low_usd": 56.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/704874/pokemon-me05-pitch-black-morpeko-ex-117-084",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/704874_in_1000x1000.jpg",
+    "local_image": "art/en-704874.jpg"
+   },
+   "japanese": {
+    "productId": 695089,
+    "name": "Morpeko ex - 115/081",
+    "number": "115/081",
+    "rarity": "Special Art Rare",
+    "set": "M5: Abyss Eye",
+    "tcgcsv_group": 24711,
+    "market_usd": 27.93,
+    "low_usd": 29.95,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/695089/pokemon-japan-m5-abyss-eye-morpeko-ex-115-081",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/695089_in_1000x1000.jpg",
+    "local_image": "art/jp-695089.jpg"
+   },
+   "jp_over_en": 0.4775,
+   "jp_cheaper_pct": 52.2,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4131,
+    "2026-12-01": 0.3981,
+    "2026-12-09": 0.4202
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 56.93,
+     "jp": 23.52
+    },
+    "2026-12-01": {
+     "en": 58.9,
+     "jp": 23.45
+    },
+    "2026-12-09": {
+     "en": 62.35,
+     "jp": 26.2
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pb-zeraora",
+   "label": "Mega Zeraora ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 704871,
+    "name": "Mega Zeraora ex - 114/084",
+    "number": "114/084",
+    "rarity": "Special Illustration Rare",
+    "set": "ME05: Pitch Black",
+    "tcgcsv_group": 24688,
+    "market_usd": 33.66,
+    "low_usd": 29.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/704871/pokemon-me05-pitch-black-mega-zeraora-ex-114-084",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/704871_in_1000x1000.jpg",
+    "local_image": "art/en-704871.jpg"
+   },
+   "japanese": {
+    "productId": 695051,
+    "name": "Mega Zeraora ex - 112/081",
+    "number": "112/081",
+    "rarity": "Special Art Rare",
+    "set": "M5: Abyss Eye",
+    "tcgcsv_group": 24711,
+    "market_usd": 14.31,
+    "low_usd": 13.59,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/695051/pokemon-japan-m5-abyss-eye-mega-zeraora-ex-112-081",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/695051_in_1000x1000.jpg",
+    "local_image": "art/jp-695051.jpg"
+   },
+   "jp_over_en": 0.4251,
+   "jp_cheaper_pct": 57.5,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4412,
+    "2026-12-01": 0.4246,
+    "2026-12-09": 0.4221
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 32.46,
+     "jp": 14.32
+    },
+    "2026-12-01": {
+     "en": 33.84,
+     "jp": 14.37
+    },
+    "2026-12-09": {
+     "en": 33.95,
+     "jp": 14.33
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pb-chandelure",
+   "label": "Mega Chandelure ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 704872,
+    "name": "Mega Chandelure ex - 115/084",
+    "number": "115/084",
+    "rarity": "Special Illustration Rare",
+    "set": "ME05: Pitch Black",
+    "tcgcsv_group": 24688,
+    "market_usd": 28.41,
+    "low_usd": 24.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/704872/pokemon-me05-pitch-black-mega-chandelure-ex-115-084",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/704872_in_1000x1000.jpg",
+    "local_image": "art/en-704872.jpg"
+   },
+   "japanese": {
+    "productId": 695037,
+    "name": "Mega Chandelure ex - 113/081",
+    "number": "113/081",
+    "rarity": "Special Art Rare",
+    "set": "M5: Abyss Eye",
+    "tcgcsv_group": 24711,
+    "market_usd": 10.04,
+    "low_usd": 9.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/695037/pokemon-japan-m5-abyss-eye-mega-chandelure-ex-113-081",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/695037_in_1000x1000.jpg",
+    "local_image": "art/jp-695037.jpg"
+   },
+   "jp_over_en": 0.3534,
+   "jp_cheaper_pct": 64.7,
+   "history_jp_over_en": {
+    "2026-11-17": 0.3933,
+    "2026-12-01": 0.3596,
+    "2026-12-09": 0.3628
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 28.02,
+     "jp": 11.02
+    },
+    "2026-12-01": {
+     "en": 26.5,
+     "jp": 9.53
+    },
+    "2026-12-09": {
+     "en": 27.23,
+     "jp": 9.88
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "cr-greninja-sir",
+   "label": "Mega Greninja ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 693517,
+    "name": "Mega Greninja ex - 116/086",
+    "number": "116/086",
+    "rarity": "Special Illustration Rare",
+    "set": "ME04: Chaos Rising",
+    "tcgcsv_group": 24655,
+    "market_usd": 119.85,
+    "low_usd": 109.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/693517/pokemon-me04-chaos-rising-mega-greninja-ex-116-086",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/693517_in_1000x1000.jpg",
+    "local_image": "art/en-693517.jpg"
+   },
+   "japanese": {
+    "productId": 683765,
+    "name": "Mega Greninja ex - 114/083",
+    "number": "114/083",
+    "rarity": "Special Art Rare",
+    "set": "M4: Ninja Spinner",
+    "tcgcsv_group": 24653,
+    "market_usd": 88.79,
+    "low_usd": 84.95,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/683765/pokemon-japan-m4-ninja-spinner-mega-greninja-ex-114-083",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/683765_in_1000x1000.jpg",
+    "local_image": "art/jp-683765.jpg"
+   },
+   "jp_over_en": 0.7408,
+   "jp_cheaper_pct": 25.9,
+   "history_jp_over_en": {
+    "2026-11-17": 1.2685,
+    "2026-12-01": 0.7402,
+    "2026-12-09": 0.6978
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 104.66,
+     "jp": 132.76
+    },
+    "2026-12-01": {
+     "en": 121.08,
+     "jp": 89.62
+    },
+    "2026-12-09": {
+     "en": 128.12,
+     "jp": 89.4
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "cr-greninja-gold",
+   "label": "Mega Greninja ex gold",
+   "rarity_class": "GOLD",
+   "group": "mega-era-gold",
+   "english": {
+    "productId": 693518,
+    "name": "Mega Greninja ex - 122/086",
+    "number": "122/086",
+    "rarity": "Mega Hyper Rare",
+    "set": "ME04: Chaos Rising",
+    "tcgcsv_group": 24655,
+    "market_usd": 105.77,
+    "low_usd": 101.47,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/693518/pokemon-me04-chaos-rising-mega-greninja-ex-122-086",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/693518_in_1000x1000.jpg",
+    "local_image": "art/en-693518.jpg"
+   },
+   "japanese": {
+    "productId": 683771,
+    "name": "Mega Greninja ex - 120/083",
+    "number": "120/083",
+    "rarity": "Mega Ultra Rare",
+    "set": "M4: Ninja Spinner",
+    "tcgcsv_group": 24653,
+    "market_usd": 265.64,
+    "low_usd": 201.29,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/683771/pokemon-japan-m4-ninja-spinner-mega-greninja-ex-120-083",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/683771_in_1000x1000.jpg",
+    "local_image": "art/jp-683771.jpg"
+   },
+   "jp_over_en": 2.5115,
+   "jp_cheaper_pct": -151.1,
+   "history_jp_over_en": {
+    "2026-11-17": 3.4314,
+    "2026-12-01": 3.1642,
+    "2026-12-09": 2.7518
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 109.4,
+     "jp": 375.39
+    },
+    "2026-12-01": {
+     "en": 104.15,
+     "jp": 329.55
+    },
+    "2026-12-09": {
+     "en": 106.89,
+     "jp": 294.14
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "cr-cinccino",
+   "label": "Cinccino ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 693465,
+    "name": "Cinccino ex - 119/086",
+    "number": "119/086",
+    "rarity": "Special Illustration Rare",
+    "set": "ME04: Chaos Rising",
+    "tcgcsv_group": 24655,
+    "market_usd": 33.65,
+    "low_usd": 29.84,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/693465/pokemon-me04-chaos-rising-cinccino-ex-119-086",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/693465_in_1000x1000.jpg",
+    "local_image": "art/en-693465.jpg"
+   },
+   "japanese": {
+    "productId": 683768,
+    "name": "Cinccino ex - 117/083",
+    "number": "117/083",
+    "rarity": "Special Art Rare",
+    "set": "M4: Ninja Spinner",
+    "tcgcsv_group": 24653,
+    "market_usd": 26.96,
+    "low_usd": 24.32,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/683768/pokemon-japan-m4-ninja-spinner-cinccino-ex-117-083",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/683768_in_1000x1000.jpg",
+    "local_image": "art/jp-683768.jpg"
+   },
+   "jp_over_en": 0.8012,
+   "jp_cheaper_pct": 19.9,
+   "history_jp_over_en": {
+    "2026-11-17": 0.7571,
+    "2026-12-01": 0.7821,
+    "2026-12-09": 0.7399
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 36.48,
+     "jp": 27.62
+    },
+    "2026-12-01": {
+     "en": 34.56,
+     "jp": 27.03
+    },
+    "2026-12-09": {
+     "en": 36.25,
+     "jp": 26.82
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "cr-dragalge",
+   "label": "Mega Dragalge ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 693510,
+    "name": "Mega Dragalge ex - 118/086",
+    "number": "118/086",
+    "rarity": "Special Illustration Rare",
+    "set": "ME04: Chaos Rising",
+    "tcgcsv_group": 24655,
+    "market_usd": 22.48,
+    "low_usd": 19.46,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/693510/pokemon-me04-chaos-rising-mega-dragalge-ex-118-086",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/693510_in_1000x1000.jpg",
+    "local_image": "art/en-693510.jpg"
+   },
+   "japanese": {
+    "productId": 683767,
+    "name": "Mega Dragalge ex - 116/083",
+    "number": "116/083",
+    "rarity": "Special Art Rare",
+    "set": "M4: Ninja Spinner",
+    "tcgcsv_group": 24653,
+    "market_usd": 11.74,
+    "low_usd": 8.98,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/683767/pokemon-japan-m4-ninja-spinner-mega-dragalge-ex-116-083",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/683767_in_1000x1000.jpg",
+    "local_image": "art/jp-683767.jpg"
+   },
+   "jp_over_en": 0.5222,
+   "jp_cheaper_pct": 47.8,
+   "history_jp_over_en": {
+    "2026-11-17": 0.5508,
+    "2026-12-01": 0.5562,
+    "2026-12-09": 0.5292
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 20.57,
+     "jp": 11.33
+    },
+    "2026-12-01": {
+     "en": 20.37,
+     "jp": 11.33
+    },
+    "2026-12-09": {
+     "en": 22.64,
+     "jp": 11.98
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "cr-floette",
+   "label": "Mega Floette ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 693513,
+    "name": "Mega Floette ex - 117/086",
+    "number": "117/086",
+    "rarity": "Special Illustration Rare",
+    "set": "ME04: Chaos Rising",
+    "tcgcsv_group": 24655,
+    "market_usd": 17.85,
+    "low_usd": 15.49,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/693513/pokemon-me04-chaos-rising-mega-floette-ex-117-086",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/693513_in_1000x1000.jpg",
+    "local_image": "art/en-693513.jpg"
+   },
+   "japanese": {
+    "productId": 683766,
+    "name": "Mega Floette ex - 115/083",
+    "number": "115/083",
+    "rarity": "Special Art Rare",
+    "set": "M4: Ninja Spinner",
+    "tcgcsv_group": 24653,
+    "market_usd": 9.03,
+    "low_usd": 7.49,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/683766/pokemon-japan-m4-ninja-spinner-mega-floette-ex-115-083",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/683766_in_1000x1000.jpg",
+    "local_image": "art/jp-683766.jpg"
+   },
+   "jp_over_en": 0.5059,
+   "jp_cheaper_pct": 49.4,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4437,
+    "2026-12-01": 0.4838,
+    "2026-12-09": 0.453
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 19.54,
+     "jp": 8.67
+    },
+    "2026-12-01": {
+     "en": 17.88,
+     "jp": 8.65
+    },
+    "2026-12-09": {
+     "en": 19.69,
+     "jp": 8.92
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "po-meowth",
+   "label": "Meowth ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 684342,
+    "name": "Meowth ex - 121/088",
+    "number": "121/088",
+    "rarity": "Special Illustration Rare",
+    "set": "ME03: Perfect Order",
+    "tcgcsv_group": 24587,
+    "market_usd": 79.74,
+    "low_usd": 78.2,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/684342/pokemon-me03-perfect-order-meowth-ex-121-088",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/684342_in_1000x1000.jpg",
+    "local_image": "art/en-684342.jpg"
+   },
+   "japanese": {
+    "productId": 674433,
+    "name": "Meowth ex - 114/080",
+    "number": "114/080",
+    "rarity": "Special Art Rare",
+    "set": "M3: Nihil Zero",
+    "tcgcsv_group": 24600,
+    "market_usd": 56.52,
+    "low_usd": 48.98,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/674433/pokemon-japan-m3-nihil-zero-meowth-ex-114-080",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/674433_in_1000x1000.jpg",
+    "local_image": "art/jp-674433.jpg"
+   },
+   "jp_over_en": 0.7088,
+   "jp_cheaper_pct": 29.1,
+   "history_jp_over_en": {
+    "2026-11-17": 0.845,
+    "2026-12-01": 0.775,
+    "2026-12-09": 0.7095
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 74.95,
+     "jp": 63.33
+    },
+    "2026-12-01": {
+     "en": 76.54,
+     "jp": 59.32
+    },
+    "2026-12-09": {
+     "en": 82.1,
+     "jp": 58.25
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "po-zygarde-sir",
+   "label": "Mega Zygarde ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 684338,
+    "name": "Mega Zygarde ex - 120/088",
+    "number": "120/088",
+    "rarity": "Special Illustration Rare",
+    "set": "ME03: Perfect Order",
+    "tcgcsv_group": 24587,
+    "market_usd": 38.4,
+    "low_usd": 35.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/684338/pokemon-me03-perfect-order-mega-zygarde-ex-120-088",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/684338_in_1000x1000.jpg",
+    "local_image": "art/en-684338.jpg"
+   },
+   "japanese": {
+    "productId": 674432,
+    "name": "Mega Zygarde ex - 113/080",
+    "number": "113/080",
+    "rarity": "Special Art Rare",
+    "set": "M3: Nihil Zero",
+    "tcgcsv_group": 24600,
+    "market_usd": 20.88,
+    "low_usd": 17.84,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/674432/pokemon-japan-m3-nihil-zero-mega-zygarde-ex-113-080",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/674432_in_1000x1000.jpg",
+    "local_image": "art/jp-674432.jpg"
+   },
+   "jp_over_en": 0.5437,
+   "jp_cheaper_pct": 45.6,
+   "history_jp_over_en": {
+    "2026-11-17": 0.5857,
+    "2026-12-01": 0.5388,
+    "2026-12-09": 0.508
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 38.69,
+     "jp": 22.66
+    },
+    "2026-12-01": {
+     "en": 38.64,
+     "jp": 20.82
+    },
+    "2026-12-09": {
+     "en": 41.32,
+     "jp": 20.99
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "po-zygarde-gold",
+   "label": "Mega Zygarde ex gold",
+   "rarity_class": "GOLD",
+   "group": "mega-era-gold",
+   "english": {
+    "productId": 684339,
+    "name": "Mega Zygarde ex - 124/088",
+    "number": "124/088",
+    "rarity": "Mega Hyper Rare",
+    "set": "ME03: Perfect Order",
+    "tcgcsv_group": 24587,
+    "market_usd": 84.79,
+    "low_usd": 82.8,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/684339/pokemon-me03-perfect-order-mega-zygarde-ex-124-088",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/684339_in_1000x1000.jpg",
+    "local_image": "art/en-684339.jpg"
+   },
+   "japanese": {
+    "productId": 674436,
+    "name": "Mega Zygarde ex - 117/080",
+    "number": "117/080",
+    "rarity": "Mega Ultra Rare",
+    "set": "M3: Nihil Zero",
+    "tcgcsv_group": 24600,
+    "market_usd": 163.38,
+    "low_usd": 149.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/674436/pokemon-japan-m3-nihil-zero-mega-zygarde-ex-117-080",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/674436_in_1000x1000.jpg",
+    "local_image": "art/jp-674436.jpg"
+   },
+   "jp_over_en": 1.9269,
+   "jp_cheaper_pct": -92.7,
+   "history_jp_over_en": {
+    "2026-11-17": 2.0186,
+    "2026-12-01": 1.9728,
+    "2026-12-09": 1.9261
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 82.07,
+     "jp": 165.67
+    },
+    "2026-12-01": {
+     "en": 83.18,
+     "jp": 164.1
+    },
+    "2026-12-09": {
+     "en": 84.99,
+     "jp": 163.7
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "po-clefable",
+   "label": "Mega Clefable ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 684385,
+    "name": "Mega Clefable ex - 119/088",
+    "number": "119/088",
+    "rarity": "Special Illustration Rare",
+    "set": "ME03: Perfect Order",
+    "tcgcsv_group": 24587,
+    "market_usd": 34.06,
+    "low_usd": 28.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/684385/pokemon-me03-perfect-order-mega-clefable-ex-119-088",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/684385_in_1000x1000.jpg",
+    "local_image": "art/en-684385.jpg"
+   },
+   "japanese": {
+    "productId": 674431,
+    "name": "Mega Clefable ex - 112/080",
+    "number": "112/080",
+    "rarity": "Special Art Rare",
+    "set": "M3: Nihil Zero",
+    "tcgcsv_group": 24600,
+    "market_usd": 18.82,
+    "low_usd": 18.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/674431/pokemon-japan-m3-nihil-zero-mega-clefable-ex-112-080",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/674431_in_1000x1000.jpg",
+    "local_image": "art/jp-674431.jpg"
+   },
+   "jp_over_en": 0.5526,
+   "jp_cheaper_pct": 44.7,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4882,
+    "2026-12-01": 0.5263,
+    "2026-12-09": 0.5272
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 33.8,
+     "jp": 16.5
+    },
+    "2026-12-01": {
+     "en": 34.24,
+     "jp": 18.02
+    },
+    "2026-12-09": {
+     "en": 34.73,
+     "jp": 18.31
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "po-starmie",
+   "label": "Mega Starmie ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 684362,
+    "name": "Mega Starmie ex - 118/088",
+    "number": "118/088",
+    "rarity": "Special Illustration Rare",
+    "set": "ME03: Perfect Order",
+    "tcgcsv_group": 24587,
+    "market_usd": 30.99,
+    "low_usd": 26.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/684362/pokemon-me03-perfect-order-mega-starmie-ex-118-088",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/684362_in_1000x1000.jpg",
+    "local_image": "art/en-684362.jpg"
+   },
+   "japanese": {
+    "productId": 674430,
+    "name": "Mega Starmie ex - 111/080",
+    "number": "111/080",
+    "rarity": "Special Art Rare",
+    "set": "M3: Nihil Zero",
+    "tcgcsv_group": 24600,
+    "market_usd": 16.01,
+    "low_usd": 14.59,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/674430/pokemon-japan-m3-nihil-zero-mega-starmie-ex-111-080",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/674430_in_1000x1000.jpg",
+    "local_image": "art/jp-674430.jpg"
+   },
+   "jp_over_en": 0.5166,
+   "jp_cheaper_pct": 48.3,
+   "history_jp_over_en": {
+    "2026-11-17": 0.5951,
+    "2026-12-01": 0.5665,
+    "2026-12-09": 0.5213
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 27.86,
+     "jp": 16.58
+    },
+    "2026-12-01": {
+     "en": 28.56,
+     "jp": 16.18
+    },
+    "2026-12-09": {
+     "en": 30.94,
+     "jp": 16.13
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "po-rosa",
+   "label": "Rosa's Encouragement SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 684392,
+    "name": "Rosa's Encouragement - 123/088",
+    "number": "123/088",
+    "rarity": "Special Illustration Rare",
+    "set": "ME03: Perfect Order",
+    "tcgcsv_group": 24587,
+    "market_usd": 30.18,
+    "low_usd": 27.74,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/684392/pokemon-me03-perfect-order-rosas-encouragement-123-088",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/684392_in_1000x1000.jpg",
+    "local_image": "art/en-684392.jpg"
+   },
+   "japanese": {
+    "productId": 674434,
+    "name": "Rosa's Encouragement - 115/080",
+    "number": "115/080",
+    "rarity": "Special Art Rare",
+    "set": "M3: Nihil Zero",
+    "tcgcsv_group": 24600,
+    "market_usd": 37.32,
+    "low_usd": 26.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/674434/pokemon-japan-m3-nihil-zero-rosas-encouragement-115-080",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/674434_in_1000x1000.jpg",
+    "local_image": "art/jp-674434.jpg"
+   },
+   "jp_over_en": 1.2366,
+   "jp_cheaper_pct": -23.7,
+   "history_jp_over_en": {
+    "2026-11-17": 1.3856,
+    "2026-12-01": 1.2545,
+    "2026-12-09": 1.1607
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 33.35,
+     "jp": 46.21
+    },
+    "2026-12-01": {
+     "en": 32.1,
+     "jp": 40.27
+    },
+    "2026-12-09": {
+     "en": 32.86,
+     "jp": 38.14
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pf-charizardx-sir",
+   "label": "Mega Charizard X ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 662184,
+    "name": "Mega Charizard X ex - 125/094",
+    "number": "125/094",
+    "rarity": "Special Illustration Rare",
+    "set": "ME02: Phantasmal Flames",
+    "tcgcsv_group": 24448,
+    "market_usd": 536.18,
+    "low_usd": 500.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/662184/pokemon-me02-phantasmal-flames-mega-charizard-x-ex-125-094",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/662184_in_1000x1000.jpg",
+    "local_image": "art/en-662184.jpg"
+   },
+   "japanese": {
+    "productId": 655886,
+    "name": "Mega Charizard X ex - 110/080",
+    "number": "110/080",
+    "rarity": "Special Art Rare",
+    "set": "M2: Inferno X",
+    "tcgcsv_group": 24459,
+    "market_usd": 582.39,
+    "low_usd": 485.98,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/655886/pokemon-japan-m2-inferno-x-mega-charizard-x-ex-110-080",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/655886_in_1000x1000.jpg",
+    "local_image": "art/jp-655886.jpg"
+   },
+   "jp_over_en": 1.0862,
+   "jp_cheaper_pct": -8.6,
+   "history_jp_over_en": {
+    "2026-11-17": 1.2432,
+    "2026-12-01": 1.2029,
+    "2026-12-09": 1.2226
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 526.42,
+     "jp": 654.46
+    },
+    "2026-12-01": {
+     "en": 525.07,
+     "jp": 631.6
+    },
+    "2026-12-09": {
+     "en": 513.5,
+     "jp": 627.8
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pf-charizardx-gold",
+   "label": "Mega Charizard X ex gold",
+   "rarity_class": "GOLD",
+   "group": "mega-era-gold",
+   "english": {
+    "productId": 662185,
+    "name": "Mega Charizard X ex - 130/094",
+    "number": "130/094",
+    "rarity": "Mega Hyper Rare",
+    "set": "ME02: Phantasmal Flames",
+    "tcgcsv_group": 24448,
+    "market_usd": 182.85,
+    "low_usd": 169.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/662185/pokemon-me02-phantasmal-flames-mega-charizard-x-ex-130-094",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/662185_in_1000x1000.jpg",
+    "local_image": "art/en-662185.jpg"
+   },
+   "japanese": {
+    "productId": 655892,
+    "name": "Mega Charizard X ex - 116/080",
+    "number": "116/080",
+    "rarity": "Mega Ultra Rare",
+    "set": "M2: Inferno X",
+    "tcgcsv_group": 24459,
+    "market_usd": 532.81,
+    "low_usd": 499.97,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/655892/pokemon-japan-m2-inferno-x-mega-charizard-x-ex-116-080",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/655892_in_1000x1000.jpg",
+    "local_image": "art/jp-655892.jpg"
+   },
+   "jp_over_en": 2.9139,
+   "jp_cheaper_pct": -191.4,
+   "history_jp_over_en": {
+    "2026-11-17": 3.4869,
+    "2026-12-01": 3.0472,
+    "2026-12-09": 3.0068
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 181.57,
+     "jp": 633.12
+    },
+    "2026-12-01": {
+     "en": 174.85,
+     "jp": 532.81
+    },
+    "2026-12-09": {
+     "en": 177.2,
+     "jp": 532.81
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pf-sharpedo",
+   "label": "Mega Sharpedo ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 662193,
+    "name": "Mega Sharpedo ex - 127/094",
+    "number": "127/094",
+    "rarity": "Special Illustration Rare",
+    "set": "ME02: Phantasmal Flames",
+    "tcgcsv_group": 24448,
+    "market_usd": 16.37,
+    "low_usd": 14.77,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/662193/pokemon-me02-phantasmal-flames-mega-sharpedo-ex-127-094",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/662193_in_1000x1000.jpg",
+    "local_image": "art/en-662193.jpg"
+   },
+   "japanese": {
+    "productId": 655889,
+    "name": "Mega Sharpedo ex - 113/080",
+    "number": "113/080",
+    "rarity": "Special Art Rare",
+    "set": "M2: Inferno X",
+    "tcgcsv_group": 24459,
+    "market_usd": 8.62,
+    "low_usd": 5.89,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/655889/pokemon-japan-m2-inferno-x-mega-sharpedo-ex-113-080",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/655889_in_1000x1000.jpg",
+    "local_image": "art/jp-655889.jpg"
+   },
+   "jp_over_en": 0.5266,
+   "jp_cheaper_pct": 47.3,
+   "history_jp_over_en": {
+    "2026-11-17": 0.6099,
+    "2026-12-01": 0.5518,
+    "2026-12-09": 0.5275
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 16.33,
+     "jp": 9.96
+    },
+    "2026-12-01": {
+     "en": 16.6,
+     "jp": 9.16
+    },
+    "2026-12-09": {
+     "en": 16.91,
+     "jp": 8.92
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pf-lopunny",
+   "label": "Mega Lopunny ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 662190,
+    "name": "Mega Lopunny ex - 128/094",
+    "number": "128/094",
+    "rarity": "Special Illustration Rare",
+    "set": "ME02: Phantasmal Flames",
+    "tcgcsv_group": 24448,
+    "market_usd": 11.1,
+    "low_usd": 9.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/662190/pokemon-me02-phantasmal-flames-mega-lopunny-ex-128-094",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/662190_in_1000x1000.jpg",
+    "local_image": "art/en-662190.jpg"
+   },
+   "japanese": {
+    "productId": 655890,
+    "name": "Mega Lopunny ex - 114/080",
+    "number": "114/080",
+    "rarity": "Special Art Rare",
+    "set": "M2: Inferno X",
+    "tcgcsv_group": 24459,
+    "market_usd": 6.55,
+    "low_usd": 5.98,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/655890/pokemon-japan-m2-inferno-x-mega-lopunny-ex-114-080",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/655890_in_1000x1000.jpg",
+    "local_image": "art/jp-655890.jpg"
+   },
+   "jp_over_en": 0.5901,
+   "jp_cheaper_pct": 41.0,
+   "history_jp_over_en": {
+    "2026-11-17": 0.5683,
+    "2026-12-01": 0.5928,
+    "2026-12-09": 0.5592
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 11.12,
+     "jp": 6.32
+    },
+    "2026-12-01": {
+     "en": 11.05,
+     "jp": 6.55
+    },
+    "2026-12-09": {
+     "en": 11.82,
+     "jp": 6.61
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "pf-dawn",
+   "label": "Dawn SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 662150,
+    "name": "Dawn - 129/094",
+    "number": "129/094",
+    "rarity": "Special Illustration Rare",
+    "set": "ME02: Phantasmal Flames",
+    "tcgcsv_group": 24448,
+    "market_usd": 16.21,
+    "low_usd": 13.72,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/662150/pokemon-me02-phantasmal-flames-dawn-129-094",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/662150_in_1000x1000.jpg",
+    "local_image": "art/en-662150.jpg"
+   },
+   "japanese": {
+    "productId": 655891,
+    "name": "Dawn - 115/080",
+    "number": "115/080",
+    "rarity": "Special Art Rare",
+    "set": "M2: Inferno X",
+    "tcgcsv_group": 24459,
+    "market_usd": 18.29,
+    "low_usd": 13.5,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/655891/pokemon-japan-m2-inferno-x-dawn-115-080",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/655891_in_1000x1000.jpg",
+    "local_image": "art/jp-655891.jpg"
+   },
+   "jp_over_en": 1.1283,
+   "jp_cheaper_pct": -12.8,
+   "history_jp_over_en": {
+    "2026-11-17": 1.3098,
+    "2026-12-01": 1.2715,
+    "2026-12-09": 1.1757
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 15.59,
+     "jp": 20.42
+    },
+    "2026-12-01": {
+     "en": 15.21,
+     "jp": 19.34
+    },
+    "2026-12-09": {
+     "en": 16.05,
+     "jp": 18.87
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "me-lucario-sir",
+   "label": "Mega Lucario ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 654518,
+    "name": "Mega Lucario ex - 179/132",
+    "number": "179/132",
+    "rarity": "Special Illustration Rare",
+    "set": "ME01: Mega Evolution",
+    "tcgcsv_group": 24380,
+    "market_usd": 151.37,
+    "low_usd": 139.49,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/654518/pokemon-me01-mega-evolution-mega-lucario-ex-179-132",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/654518_in_1000x1000.jpg",
+    "local_image": "art/en-654518.jpg"
+   },
+   "japanese": {
+    "productId": 647197,
+    "name": "Mega Lucario ex - 088/063",
+    "number": "088/063",
+    "rarity": "Special Art Rare",
+    "set": "M1L: Mega Brave",
+    "tcgcsv_group": 24399,
+    "market_usd": 49.71,
+    "low_usd": 51.44,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/647197/pokemon-japan-m1l-mega-brave-mega-lucario-ex-088-063",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/647197_in_1000x1000.jpg",
+    "local_image": "art/jp-647197.jpg"
+   },
+   "jp_over_en": 0.3284,
+   "jp_cheaper_pct": 67.2,
+   "history_jp_over_en": {
+    "2026-11-17": 0.3208,
+    "2026-12-01": 0.3069,
+    "2026-12-09": 0.3285
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 158.13,
+     "jp": 50.73
+    },
+    "2026-12-01": {
+     "en": 149.54,
+     "jp": 45.9
+    },
+    "2026-12-09": {
+     "en": 145.59,
+     "jp": 47.82
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "me-lucario-gold",
+   "label": "Mega Lucario ex gold",
+   "rarity_class": "GOLD",
+   "group": "mega-era-gold",
+   "english": {
+    "productId": 654527,
+    "name": "Mega Lucario ex - 188/132",
+    "number": "188/132",
+    "rarity": "Mega Hyper Rare",
+    "set": "ME01: Mega Evolution",
+    "tcgcsv_group": 24380,
+    "market_usd": 164.18,
+    "low_usd": 130.54,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/654527/pokemon-me01-mega-evolution-mega-lucario-ex-188-132",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/654527_in_1000x1000.jpg",
+    "local_image": "art/en-654527.jpg"
+   },
+   "japanese": {
+    "productId": 647201,
+    "name": "Mega Lucario ex - 092/063",
+    "number": "092/063",
+    "rarity": "Mega Ultra Rare",
+    "set": "M1L: Mega Brave",
+    "tcgcsv_group": 24399,
+    "market_usd": 240.35,
+    "low_usd": 200.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/647201/pokemon-japan-m1l-mega-brave-mega-lucario-ex-092-063",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/647201_in_1000x1000.jpg",
+    "local_image": "art/jp-647201.jpg"
+   },
+   "jp_over_en": 1.4639,
+   "jp_cheaper_pct": -46.4,
+   "history_jp_over_en": {
+    "2026-11-17": 1.3299,
+    "2026-12-01": 1.4429,
+    "2026-12-09": 1.4592
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 190.51,
+     "jp": 253.35
+    },
+    "2026-12-01": {
+     "en": 166.58,
+     "jp": 240.35
+    },
+    "2026-12-09": {
+     "en": 164.71,
+     "jp": 240.35
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "me-venusaur",
+   "label": "Mega Venusaur ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 654516,
+    "name": "Mega Venusaur ex - 177/132",
+    "number": "177/132",
+    "rarity": "Special Illustration Rare",
+    "set": "ME01: Mega Evolution",
+    "tcgcsv_group": 24380,
+    "market_usd": 102.86,
+    "low_usd": 98.84,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/654516/pokemon-me01-mega-evolution-mega-venusaur-ex-177-132",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/654516_in_1000x1000.jpg",
+    "local_image": "art/en-654516.jpg"
+   },
+   "japanese": {
+    "productId": 647196,
+    "name": "Mega Venusaur ex - 087/063",
+    "number": "087/063",
+    "rarity": "Special Art Rare",
+    "set": "M1L: Mega Brave",
+    "tcgcsv_group": 24399,
+    "market_usd": 35.55,
+    "low_usd": 32.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/647196/pokemon-japan-m1l-mega-brave-mega-venusaur-ex-087-063",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/647196_in_1000x1000.jpg",
+    "local_image": "art/jp-647196.jpg"
+   },
+   "jp_over_en": 0.3456,
+   "jp_cheaper_pct": 65.4,
+   "history_jp_over_en": {
+    "2026-11-17": 0.3896,
+    "2026-12-01": 0.3868,
+    "2026-12-09": 0.3697
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 100.38,
+     "jp": 39.11
+    },
+    "2026-12-01": {
+     "en": 95.36,
+     "jp": 36.89
+    },
+    "2026-12-09": {
+     "en": 100.31,
+     "jp": 37.08
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "me-absol",
+   "label": "Mega Absol ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 654519,
+    "name": "Mega Absol ex - 180/132",
+    "number": "180/132",
+    "rarity": "Special Illustration Rare",
+    "set": "ME01: Mega Evolution",
+    "tcgcsv_group": 24380,
+    "market_usd": 44.64,
+    "low_usd": 43.69,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/654519/pokemon-me01-mega-evolution-mega-absol-ex-180-132",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/654519_in_1000x1000.jpg",
+    "local_image": "art/en-654519.jpg"
+   },
+   "japanese": {
+    "productId": 647198,
+    "name": "Mega Absol ex - 089/063",
+    "number": "089/063",
+    "rarity": "Special Art Rare",
+    "set": "M1L: Mega Brave",
+    "tcgcsv_group": 24399,
+    "market_usd": 20.83,
+    "low_usd": 18.88,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/647198/pokemon-japan-m1l-mega-brave-mega-absol-ex-089-063",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/647198_in_1000x1000.jpg",
+    "local_image": "art/jp-647198.jpg"
+   },
+   "jp_over_en": 0.4666,
+   "jp_cheaper_pct": 53.3,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4133,
+    "2026-12-01": 0.3994,
+    "2026-12-09": 0.4326
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 40.16,
+     "jp": 16.6
+    },
+    "2026-12-01": {
+     "en": 43.79,
+     "jp": 17.49
+    },
+    "2026-12-09": {
+     "en": 44.48,
+     "jp": 19.24
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "me-lillie",
+   "label": "Lillie's Determination SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 654523,
+    "name": "Lillie's Determination - 184/132",
+    "number": "184/132",
+    "rarity": "Special Illustration Rare",
+    "set": "ME01: Mega Evolution",
+    "tcgcsv_group": 24380,
+    "market_usd": 48.57,
+    "low_usd": 46.32,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/654523/pokemon-me01-mega-evolution-lillies-determination-184-132",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/654523_in_1000x1000.jpg",
+    "local_image": "art/en-654523.jpg"
+   },
+   "japanese": {
+    "productId": 647200,
+    "name": "Lillie's Determination - 091/063",
+    "number": "091/063",
+    "rarity": "Special Art Rare",
+    "set": "M1L: Mega Brave",
+    "tcgcsv_group": 24399,
+    "market_usd": 51.95,
+    "low_usd": 42.01,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/647200/pokemon-japan-m1l-mega-brave-lillies-determination-091-063",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/647200_in_1000x1000.jpg",
+    "local_image": "art/jp-647200.jpg"
+   },
+   "jp_over_en": 1.0696,
+   "jp_cheaper_pct": -7.0,
+   "history_jp_over_en": {
+    "2026-11-17": 1.9831,
+    "2026-12-01": 1.3699,
+    "2026-12-09": 1.2209
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 40.25,
+     "jp": 79.82
+    },
+    "2026-12-01": {
+     "en": 45.04,
+     "jp": 61.7
+    },
+    "2026-12-09": {
+     "en": 46.32,
+     "jp": 56.55
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "me-gardevoir-sir",
+   "label": "Mega Gardevoir ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 654517,
+    "name": "Mega Gardevoir ex - 178/132",
+    "number": "178/132",
+    "rarity": "Special Illustration Rare",
+    "set": "ME01: Mega Evolution",
+    "tcgcsv_group": 24380,
+    "market_usd": 139.17,
+    "low_usd": 134.81,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/654517/pokemon-me01-mega-evolution-mega-gardevoir-ex-178-132",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/654517_in_1000x1000.jpg",
+    "local_image": "art/en-654517.jpg"
+   },
+   "japanese": {
+    "productId": 647206,
+    "name": "Mega Gardevoir ex - 087/063",
+    "number": "087/063",
+    "rarity": "Special Art Rare",
+    "set": "M1S: Mega Symphonia",
+    "tcgcsv_group": 24400,
+    "market_usd": 74.34,
+    "low_usd": 70.97,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/647206/pokemon-japan-m1s-mega-symphonia-mega-gardevoir-ex-087-063",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/647206_in_1000x1000.jpg",
+    "local_image": "art/jp-647206.jpg"
+   },
+   "jp_over_en": 0.5342,
+   "jp_cheaper_pct": 46.6,
+   "history_jp_over_en": {
+    "2026-11-17": 0.5043,
+    "2026-12-01": 0.5239,
+    "2026-12-09": 0.5252
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 147.82,
+     "jp": 74.55
+    },
+    "2026-12-01": {
+     "en": 139.54,
+     "jp": 73.11
+    },
+    "2026-12-09": {
+     "en": 140.95,
+     "jp": 74.03
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "me-gardevoir-gold",
+   "label": "Mega Gardevoir ex gold",
+   "rarity_class": "GOLD",
+   "group": "mega-era-gold",
+   "english": {
+    "productId": 654526,
+    "name": "Mega Gardevoir ex - 187/132",
+    "number": "187/132",
+    "rarity": "Mega Hyper Rare",
+    "set": "ME01: Mega Evolution",
+    "tcgcsv_group": 24380,
+    "market_usd": 133.67,
+    "low_usd": 130.75,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/654526/pokemon-me01-mega-evolution-mega-gardevoir-ex-187-132",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/654526_in_1000x1000.jpg",
+    "local_image": "art/en-654526.jpg"
+   },
+   "japanese": {
+    "productId": 647207,
+    "name": "Mega Gardevoir ex - 092/063",
+    "number": "092/063",
+    "rarity": "Mega Ultra Rare",
+    "set": "M1S: Mega Symphonia",
+    "tcgcsv_group": 24400,
+    "market_usd": 200.82,
+    "low_usd": 178.58,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/647207/pokemon-japan-m1s-mega-symphonia-mega-gardevoir-ex-092-063",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/647207_in_1000x1000.jpg",
+    "local_image": "art/jp-647207.jpg"
+   },
+   "jp_over_en": 1.5024,
+   "jp_cheaper_pct": -50.2,
+   "history_jp_over_en": {
+    "2026-11-17": 1.466,
+    "2026-12-01": 1.5098,
+    "2026-12-09": 1.525
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 148.58,
+     "jp": 217.82
+    },
+    "2026-12-01": {
+     "en": 132.71,
+     "jp": 200.36
+    },
+    "2026-12-09": {
+     "en": 132.45,
+     "jp": 201.98
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "me-kangaskhan",
+   "label": "Mega Kangaskhan ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 654521,
+    "name": "Mega Kangaskhan ex - 182/132",
+    "number": "182/132",
+    "rarity": "Special Illustration Rare",
+    "set": "ME01: Mega Evolution",
+    "tcgcsv_group": 24380,
+    "market_usd": 65.1,
+    "low_usd": 64.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/654521/pokemon-me01-mega-evolution-mega-kangaskhan-ex-182-132",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/654521_in_1000x1000.jpg",
+    "local_image": "art/en-654521.jpg"
+   },
+   "japanese": {
+    "productId": 647240,
+    "name": "Mega Kangaskhan ex - 089/063",
+    "number": "089/063",
+    "rarity": "Special Art Rare",
+    "set": "M1S: Mega Symphonia",
+    "tcgcsv_group": 24400,
+    "market_usd": 23.29,
+    "low_usd": 20.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/647240/pokemon-japan-m1s-mega-symphonia-mega-kangaskhan-ex-089-063",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/647240_in_1000x1000.jpg",
+    "local_image": "art/jp-647240.jpg"
+   },
+   "jp_over_en": 0.3578,
+   "jp_cheaper_pct": 64.2,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4912,
+    "2026-12-01": 0.4082,
+    "2026-12-09": 0.3634
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 52.18,
+     "jp": 25.63
+    },
+    "2026-12-01": {
+     "en": 58.94,
+     "jp": 24.06
+    },
+    "2026-12-09": {
+     "en": 64.22,
+     "jp": 23.34
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "me-latias",
+   "label": "Mega Latias ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 654520,
+    "name": "Mega Latias ex - 181/132",
+    "number": "181/132",
+    "rarity": "Special Illustration Rare",
+    "set": "ME01: Mega Evolution",
+    "tcgcsv_group": 24380,
+    "market_usd": 56.86,
+    "low_usd": 55.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/654520/pokemon-me01-mega-evolution-mega-latias-ex-181-132",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/654520_in_1000x1000.jpg",
+    "local_image": "art/en-654520.jpg"
+   },
+   "japanese": {
+    "productId": 647217,
+    "name": "Mega Latias ex - 088/063",
+    "number": "088/063",
+    "rarity": "Special Art Rare",
+    "set": "M1S: Mega Symphonia",
+    "tcgcsv_group": 24400,
+    "market_usd": 20.56,
+    "low_usd": 19.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/647217/pokemon-japan-m1s-mega-symphonia-mega-latias-ex-088-063",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/647217_in_1000x1000.jpg",
+    "local_image": "art/jp-647217.jpg"
+   },
+   "jp_over_en": 0.3616,
+   "jp_cheaper_pct": 63.8,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4378,
+    "2026-12-01": 0.3549,
+    "2026-12-09": 0.3653
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 57.35,
+     "jp": 25.11
+    },
+    "2026-12-01": {
+     "en": 54.41,
+     "jp": 19.31
+    },
+    "2026-12-09": {
+     "en": 54.77,
+     "jp": 20.01
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "ah-gengar",
+   "label": "Mega Gengar ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 676096,
+    "name": "Mega Gengar ex - 284/217",
+    "number": "284/217",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: Ascended Heroes",
+    "tcgcsv_group": 24541,
+    "market_usd": 618.58,
+    "low_usd": 620.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/676096/pokemon-me-ascended-heroes-mega-gengar-ex-284-217",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/676096_in_1000x1000.jpg",
+    "local_image": "art/en-676096.jpg"
+   },
+   "japanese": {
+    "productId": 665911,
+    "name": "Mega Gengar ex - 240/193",
+    "number": "240/193",
+    "rarity": "Special Art Rare",
+    "set": "M2a: High Class Pack MEGA Dream ex",
+    "tcgcsv_group": 24499,
+    "market_usd": 229.97,
+    "low_usd": 213.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/665911/pokemon-japan-m2a-high-class-pack-mega-dream-ex-mega-gengar-ex-240-193",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/665911_in_1000x1000.jpg",
+    "local_image": "art/jp-665911.jpg"
+   },
+   "jp_over_en": 0.3718,
+   "jp_cheaper_pct": 62.8,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4427,
+    "2026-12-01": 0.4468,
+    "2026-12-09": 0.408
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 549.44,
+     "jp": 243.23
+    },
+    "2026-12-01": {
+     "en": 528.42,
+     "jp": 236.11
+    },
+    "2026-12-09": {
+     "en": 570.08,
+     "jp": 232.6
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "ah-pikachu",
+   "label": "Pikachu ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 676089,
+    "name": "Pikachu ex - 277/217",
+    "number": "277/217",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: Ascended Heroes",
+    "tcgcsv_group": 24541,
+    "market_usd": 191.52,
+    "low_usd": 172.19,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/676089/pokemon-me-ascended-heroes-pikachu-ex-277-217",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/676089_in_1000x1000.jpg",
+    "local_image": "art/en-676089.jpg"
+   },
+   "japanese": {
+    "productId": 665905,
+    "name": "Pikachu ex - 234/193",
+    "number": "234/193",
+    "rarity": "Special Art Rare",
+    "set": "M2a: High Class Pack MEGA Dream ex",
+    "tcgcsv_group": 24499,
+    "market_usd": 120.49,
+    "low_usd": 113.98,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/665905/pokemon-japan-m2a-high-class-pack-mega-dream-ex-pikachu-ex-234-193",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/665905_in_1000x1000.jpg",
+    "local_image": "art/jp-665905.jpg"
+   },
+   "jp_over_en": 0.6291,
+   "jp_cheaper_pct": 37.1,
+   "history_jp_over_en": {
+    "2026-11-17": 1.043,
+    "2026-12-01": 0.7463,
+    "2026-12-09": 0.6406
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 206.56,
+     "jp": 215.45
+    },
+    "2026-12-01": {
+     "en": 188.67,
+     "jp": 140.81
+    },
+    "2026-12-09": {
+     "en": 194.89,
+     "jp": 124.85
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "ah-dragonite-sir",
+   "label": "Mega Dragonite ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 676102,
+    "name": "Mega Dragonite ex - 290/217",
+    "number": "290/217",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: Ascended Heroes",
+    "tcgcsv_group": 24541,
+    "market_usd": 352.6,
+    "low_usd": 343.4,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/676102/pokemon-me-ascended-heroes-mega-dragonite-ex-290-217",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/676102_in_1000x1000.jpg",
+    "local_image": "art/en-676102.jpg"
+   },
+   "japanese": {
+    "productId": 665917,
+    "name": "Mega Dragonite ex - 246/193",
+    "number": "246/193",
+    "rarity": "Special Art Rare",
+    "set": "M2a: High Class Pack MEGA Dream ex",
+    "tcgcsv_group": 24499,
+    "market_usd": 131.39,
+    "low_usd": 133.46,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/665917/pokemon-japan-m2a-high-class-pack-mega-dream-ex-mega-dragonite-ex-246-193",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/665917_in_1000x1000.jpg",
+    "local_image": "art/jp-665917.jpg"
+   },
+   "jp_over_en": 0.3726,
+   "jp_cheaper_pct": 62.7,
+   "history_jp_over_en": {
+    "2026-11-17": 0.3922,
+    "2026-12-01": 0.3668,
+    "2026-12-09": 0.3637
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 374.59,
+     "jp": 146.93
+    },
+    "2026-12-01": {
+     "en": 360.99,
+     "jp": 132.41
+    },
+    "2026-12-09": {
+     "en": 361.6,
+     "jp": 131.51
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "ah-trmewtwo",
+   "label": "Team Rocket's Mewtwo ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 676093,
+    "name": "Team Rocket's Mewtwo ex - 281/217",
+    "number": "281/217",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: Ascended Heroes",
+    "tcgcsv_group": 24541,
+    "market_usd": 181.98,
+    "low_usd": 188.95,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/676093/pokemon-me-ascended-heroes-team-rockets-mewtwo-ex-281-217",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/676093_in_1000x1000.jpg",
+    "local_image": "art/en-676093.jpg"
+   },
+   "japanese": {
+    "productId": 665908,
+    "name": "Team Rocket's Mewtwo ex - 237/193",
+    "number": "237/193",
+    "rarity": "Special Art Rare",
+    "set": "M2a: High Class Pack MEGA Dream ex",
+    "tcgcsv_group": 24499,
+    "market_usd": 66.61,
+    "low_usd": 64.01,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/665908/pokemon-japan-m2a-high-class-pack-mega-dream-ex-team-rockets-mewtwo-ex-237-193",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/665908_in_1000x1000.jpg",
+    "local_image": "art/jp-665908.jpg"
+   },
+   "jp_over_en": 0.366,
+   "jp_cheaper_pct": 63.4,
+   "history_jp_over_en": {
+    "2026-11-17": 0.4725,
+    "2026-12-01": 0.4264,
+    "2026-12-09": 0.4002
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 159.35,
+     "jp": 75.29
+    },
+    "2026-12-01": {
+     "en": 170.0,
+     "jp": 72.48
+    },
+    "2026-12-09": {
+     "en": 175.68,
+     "jp": 70.3
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "ah-zoroark",
+   "label": "N's Zoroark ex SIR",
+   "rarity_class": "SIR",
+   "group": "mega-era-special-illustration-rares",
+   "english": {
+    "productId": 676098,
+    "name": "N's Zoroark ex - 286/217",
+    "number": "286/217",
+    "rarity": "Special Illustration Rare",
+    "set": "ME: Ascended Heroes",
+    "tcgcsv_group": 24541,
+    "market_usd": 93.64,
+    "low_usd": 92.83,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/676098/pokemon-me-ascended-heroes-ns-zoroark-ex-286-217",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/676098_in_1000x1000.jpg",
+    "local_image": "art/en-676098.jpg"
+   },
+   "japanese": {
+    "productId": 665913,
+    "name": "N's Zoroark ex - 242/193",
+    "number": "242/193",
+    "rarity": "Special Art Rare",
+    "set": "M2a: High Class Pack MEGA Dream ex",
+    "tcgcsv_group": 24499,
+    "market_usd": 45.14,
+    "low_usd": 43.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/665913/pokemon-japan-m2a-high-class-pack-mega-dream-ex-ns-zoroark-ex-242-193",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/665913_in_1000x1000.jpg",
+    "local_image": "art/jp-665913.jpg"
+   },
+   "jp_over_en": 0.4821,
+   "jp_cheaper_pct": 51.8,
+   "history_jp_over_en": {
+    "2026-11-17": 0.501,
+    "2026-12-01": 0.4949,
+    "2026-12-09": 0.4859
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 92.45,
+     "jp": 46.32
+    },
+    "2026-12-01": {
+     "en": 91.54,
+     "jp": 45.3
+    },
+    "2026-12-09": {
+     "en": 92.3,
+     "jp": 44.85
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  },
+  {
+   "key": "ah-dragonite-gold",
+   "label": "Mega Dragonite ex gold",
+   "rarity_class": "GOLD",
+   "group": "mega-era-gold",
+   "english": {
+    "productId": 676107,
+    "name": "Mega Dragonite ex - 295/217",
+    "number": "295/217",
+    "rarity": "Mega Hyper Rare",
+    "set": "ME: Ascended Heroes",
+    "tcgcsv_group": 24541,
+    "market_usd": 114.56,
+    "low_usd": 109.0,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/676107/pokemon-me-ascended-heroes-mega-dragonite-ex-295-217",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/676107_in_1000x1000.jpg",
+    "local_image": "art/en-676107.jpg"
+   },
+   "japanese": {
+    "productId": 665921,
+    "name": "Mega Dragonite ex - 250/193",
+    "number": "250/193",
+    "rarity": "Mega Ultra Rare",
+    "set": "M2a: High Class Pack MEGA Dream ex",
+    "tcgcsv_group": 24499,
+    "market_usd": 121.7,
+    "low_usd": 99.99,
+    "subType": "Holofoil",
+    "product_url": "https://www.tcgplayer.com/product/665921/pokemon-japan-m2a-high-class-pack-mega-dream-ex-mega-dragonite-ex-250-193",
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/665921_in_1000x1000.jpg",
+    "local_image": "art/jp-665921.jpg"
+   },
+   "jp_over_en": 1.0623,
+   "jp_cheaper_pct": -6.2,
+   "history_jp_over_en": {
+    "2026-11-17": 1.2608,
+    "2026-12-01": 1.0624,
+    "2026-12-09": 1.065
+   },
+   "history_prices": {
+    "2026-11-17": {
+     "en": 142.36,
+     "jp": 179.49
+    },
+    "2026-12-01": {
+     "en": 123.17,
+     "jp": 130.86
+    },
+    "2026-12-09": {
+     "en": 116.86,
+     "jp": 124.46
+    }
+   },
+   "same_artwork_check": "both TCGplayer product scans viewed side by side on 17 Dec 2026; illustration matches"
+  }
+ ]
+}
