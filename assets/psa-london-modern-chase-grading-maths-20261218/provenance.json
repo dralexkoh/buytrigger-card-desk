@@ -1,0 +1,436 @@
+{
+ "slug": "psa-london-modern-chase-grading-maths",
+ "created": "18 Dec 2026 (JST)",
+ "status": "published 18 Dec 2026; Alex approved via Vault Captain 18 Dec 2026 10:49 JST (\"Good! Both approved go\"): headline \"PSA London Is Coming. Is Your Chase Worth Grading?\", credited official TCGplayer scans, labelled guide/reference price basis",
+ "outputs": [
+  {
+   "output": "figures/fig-breakeven-1080x1350.png",
+   "sha256": "155d324e8cc05792a29833e609da69c08ffd44759623662f19d4f1c8f221acec",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "figures/fig-breakeven-1600x900.png",
+   "sha256": "56f2a85793481e66694d9708585dec7d05247538699902a186d8e887b9eae276",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "figures/fig-margin-contrast-1080x1350.png",
+   "sha256": "b8e899be25f739c84976a97a584e075214c839c2d2ba0998124f122f87145c5e",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "figures/fig-margin-contrast-1600x900.png",
+   "sha256": "378f3b21c766594bb024a6ba23b2ae320e8e3e1ddf859501047fc53fc15a51ed",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "figures/fig-raw-vs-psa10-1080x1350.png",
+   "sha256": "4e137680283caca2b2fb87bcd50dd3568adbaf2ae5baa903de074e9eb908f73e",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "figures/fig-raw-vs-psa10-1600x900.png",
+   "sha256": "91ec3b05ca753102d45b51137ba79b1fc1cb55b658392c37c01a06a1b75aa915",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "hero-1080x1350.png",
+   "sha256": "8d2d14afdd1007136098c8afc74a4802cd7815a30a021c767e9cf8cc8554a849",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "hero-1600x900.png",
+   "sha256": "caa3d9063b6dbe83359627d8c924c6cedcf655f9a4b6ffc5916780b9aac19b56",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "live/figures/fig-breakeven-1080x1350.png",
+   "sha256": "c2cf1a9289e37326e0bc8f5891895a8e6499e8605a9549adce4c8273fe612617",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "live/figures/fig-breakeven-1600x900.png",
+   "sha256": "4d110a94feb0372ea0f7916fe32263cd22b9e6cdb0545436ea275b071d9ca54d",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "live/figures/fig-margin-contrast-1080x1350.png",
+   "sha256": "856a0c457b8686baaffe93598ed7d8203acb4add38b340b2fdf20a6345ac5ebf",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "live/figures/fig-margin-contrast-1600x900.png",
+   "sha256": "f91ef0809c650df8be7d8ff945174b83cff23d0d9ecc689351989dc2be841ee8",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "live/figures/fig-raw-vs-psa10-1080x1350.png",
+   "sha256": "a4329ba40d0a2e36149ea7313124b97e29f5e59732c9e2710e09ec04937ec0b0",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "live/figures/fig-raw-vs-psa10-1600x900.png",
+   "sha256": "8ed10ba3fcef05825d1c64afd1ac370219079c4fba4020e44b753c3cd96beaa6",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "live/hero-1080x1350.png",
+   "sha256": "842c95ca975cf0a5396e9d2bffcc6a860764adfb9948dcd06959e7cbee41c71a",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "live/hero-1600x900.png",
+   "sha256": "c26d2b70002958aa9cc78bf87f4f58b5d5df229dde4c9c4d84ca1e1e5b517b6c",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/carousel-01-hero.png",
+   "sha256": "842c95ca975cf0a5396e9d2bffcc6a860764adfb9948dcd06959e7cbee41c71a",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/carousel-02-test.png",
+   "sha256": "fe7d7089b41ebb3f7aa612a295cb085e33c9cdf4f50873ef032bb44385697a75",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/carousel-03-leaders.png",
+   "sha256": "df6b54aad78378aa23e7fd159d58248e1a4d2dfd3c7f56328ecf3b9d57943b2f",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/carousel-04-breakeven.png",
+   "sha256": "c2cf1a9289e37326e0bc8f5891895a8e6499e8605a9549adce4c8273fe612617",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/carousel-05-contrast.png",
+   "sha256": "856a0c457b8686baaffe93598ed7d8203acb4add38b340b2fdf20a6345ac5ebf",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/carousel-06-takeaway.png",
+   "sha256": "5bb3f3a722cb2ce83613b6fe97d8da7942c2d6b13e25b52add6694098cec34df",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": false,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/review-carousel-01-hero.png",
+   "sha256": "8d2d14afdd1007136098c8afc74a4802cd7815a30a021c767e9cf8cc8554a849",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/review-carousel-02-test.png",
+   "sha256": "359ff709ec2b130f5ce0566a50a93da8b2bb9fae10c8b956dac7684cdfccca97",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/review-carousel-03-leaders.png",
+   "sha256": "8e9ec891c68053fa02fe3ca92c11051bcf0d30ab925655f1bd20ebe022ebb915",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/review-carousel-04-breakeven.png",
+   "sha256": "155d324e8cc05792a29833e609da69c08ffd44759623662f19d4f1c8f221acec",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/review-carousel-05-contrast.png",
+   "sha256": "b8e899be25f739c84976a97a584e075214c839c2d2ba0998124f122f87145c5e",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  },
+  {
+   "output": "social/review-carousel-06-takeaway.png",
+   "sha256": "a9c92e8ab28252073d7ebd168a73196906dd5849f9f8342f322b67a4fc063515",
+   "tool": "Python/Pillow (build/make_graphics.py, build/make_carousel.py) with brand assets; no image generation",
+   "draftWatermark": true,
+   "creditLine": "Graphic: buytrigger.cards; Card images: TCGplayer; Card artwork © Pokémon"
+  }
+ ],
+ "card_images": [
+  {
+   "card": "Magikarp 203/193 (Paldea Evolved, English)",
+   "local": "art/en-497606.jpg",
+   "sha256": "fbc92a17eea849822dc9e4afdd4701b113e172a471042f6f722b45f7a2ef7bea",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/497606_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Umbreon ex 161/131 (Prismatic Evolutions, English)",
+   "local": "art/en-610516.jpg",
+   "sha256": "a4043f249af0ffb52f4676649c7aa224dc8158c76f1ca0ecf1b8cb88d0ed9b86",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/610516_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Mew ex 232/091 (Paldean Fates, English)",
+   "local": "art/en-534919.jpg",
+   "sha256": "63d6c612e029dc89f9556a648fe4a65d1fe05889eb7f3e1db35057ecfe02c6d1",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/534919_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Sylveon ex 156/131 (Prismatic Evolutions, English)",
+   "local": "art/en-610511.jpg",
+   "sha256": "a155120165a518ee1db0264b009a5ec2ec2a6224bfe0c967ff9c5e4d1955c1a4",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/610511_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Victini 172/086 (White Flare, English)",
+   "local": "art/en-644350.jpg",
+   "sha256": "0a5bff707cc0673db7c63f57298fba264c8942400c5090e6ec8d9544f697af66",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/644350_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Zekrom ex 172/086 (Black Bolt, English)",
+   "local": "art/en-642623.jpg",
+   "sha256": "3d5244d71457fd17664555bc6d1aece06c2e5e9f2f90b84c4559808f5a7e91f7",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/642623_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Pikachu ex 276/217 (Ascended Heroes, English)",
+   "local": "art/en-676088.jpg",
+   "sha256": "ed222803e9837ad7aad5853010a510aa23f4fcd49b8f818345450cd496ed7dd1",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/676088_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Reshiram ex 173/086 (White Flare, English)",
+   "local": "art/en-642289.jpg",
+   "sha256": "2fcdef8cfa272b47eeec00b17f51a99d5f34e5dd07c89cef61b21731e1334931",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/642289_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Mega Dragonite ex 290/217 (Ascended Heroes, English)",
+   "local": "art/en-676102.jpg",
+   "sha256": "7c0d6741053ca3cad99650c8c4ecb8571998b48094702db9ac320b6b76042c72",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/676102_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Pikachu ex 238/191 (Surging Sparks, English)",
+   "local": "art/en-590027.jpg",
+   "sha256": "388db06661ddebf65f9900615368c1cd0d5d8273756c70f3cba5c7758056a3b2",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/590027_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Mega Gengar ex 284/217 (Ascended Heroes, English)",
+   "local": "art/en-676096.jpg",
+   "sha256": "43d6e6cb037ebdc800c834eac6513f1a9998c39530137cfd06ac46931ee996e9",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/676096_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Victini 171/086 (Black Bolt, English)",
+   "local": "art/en-642546.jpg",
+   "sha256": "3be655740d6b8eb501849309544ff704e1e562c8603427ccb0a61fee0f1b54ee",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/642546_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Mega Charizard X ex 125/094 (Phantasmal Flames, English)",
+   "local": "art/en-662184.jpg",
+   "sha256": "9678be256f516ee3203971cec6b7c42ad26ef57dfc95863b42727a427f58ccb4",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/662184_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Team Rocket's Mewtwo ex 231/182 (Destined Rivals, English)",
+   "local": "art/en-633031.jpg",
+   "sha256": "eb7183c8ad3c8dcd099b550b6eae340abfed5fb18e2caef0e4c0a21716e671e9",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/633031_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Greninja ex 214/167 (Twilight Masquerade, English)",
+   "local": "art/en-550258.jpg",
+   "sha256": "d49b34c7fcf9d0326da9c68ec7fdb615f4a01a232b662d450dc3ed7ad068d4ae",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/550258_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Pikachu ex 277/217 (Ascended Heroes, English)",
+   "local": "art/en-676089.jpg",
+   "sha256": "ae7f3fafc15610ff8467781360e2b960ca6d4964b58dac56bf7c792b0a02cd3c",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/676089_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Team Rocket's Mewtwo ex 281/217 (Ascended Heroes, English)",
+   "local": "art/en-676093.jpg",
+   "sha256": "825c6642937b9b8c2f17e75ae8bf466c9f2b146521d7f271200f8913962cfe54",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/676093_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  },
+  {
+   "card": "Mega Gengar ex 269/217 (Ascended Heroes, English)",
+   "local": "art/en-676081.jpg",
+   "sha256": "a4f974fa7df3260c5f2bbd010bc7a00e47dc0a32cf47c2a3b5a89f36b23de583",
+   "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/676081_in_1000x1000.jpg",
+   "accessed": "18 Dec 2026 (JST)",
+   "class": "permitted-media (TCGplayer product scan, same source class credited in the approved Japanese vs English Feature)",
+   "rights_basis": "Official TCGplayer product scan used for identification; credited. Alex approved credited TCGplayer scans for this Feature on 18 Dec 2026.",
+   "credit": "Card images: TCGplayer. Card artwork © Pokémon."
+  }
+ ],
+ "brand_assets": [
+  {
+   "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+   "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+   "class": "brand-asset",
+   "use": "unchanged, full circle"
+  },
+  {
+   "path": "/workspace/jp-en-feature/brand/wm.png",
+   "sha256": "9149b9dc7063edc94725e677fc283ef25e9de3763ff514bed67bc9c709e1ee41",
+   "class": "brand-asset",
+   "use": "wordmark v2 rendered from SVG (reused from JP vs EN Feature build)"
+  }
+ ],
+ "data_sources": [
+  {
+   "name": "TCGplayer market price via TCGCSV",
+   "url": "https://tcgcsv.com/tcgplayer/3/<groupId>/prices",
+   "accessed": "18 Dec 2026 ~10:00 JST",
+   "as_of": "TCGCSV prices Last-Modified 17 Dec 2026 20:02 UTC (18 Dec 05:02 JST)",
+   "type": "guide price, raw"
+  },
+  {
+   "name": "buytrigger.cards public PSA 10 route (CardZ Marketcap, CC BY 4.0)",
+   "url": "https://buytrigger.cards/ (public PSA 10 list; CardZ Marketcap route, read-only)",
+   "accessed": "18 Dec 2026 09:59 JST",
+   "as_of": "route rows 2026-12-17 for the 18 modern cards",
+   "type": "PSA 10 reference price (read-only GET; no DB write)"
+  },
+  {
+   "name": "CardZ Marketcap card records",
+   "url": "https://cardzmarketcap.com/api/v1/cards/<cmc_id>",
+   "accessed": "18 Dec 2026 (JST)",
+   "as_of": "source period 30 Nov to 4 Dec 2026; checkedAt 17-18 Dec 2026",
+   "type": "PSA 10 reference price, verification"
+  },
+  {
+   "name": "PSA pricing page",
+   "url": "https://www.psacard.com/pricing",
+   "accessed": "18 Dec 2026 (JST)",
+   "type": "official fee list, USD"
+  },
+  {
+   "name": "PSA UK Receiving Centre article",
+   "url": "https://www.psacard.com/articles/articleview/15799/psa-new-uk-receiving-center",
+   "accessed": "18 Dec 2026 (JST)",
+   "type": "official announcement, 14 Dec 2026"
+  }
+ ],
+ "not_used": "PSA population / gem-rate data (PSA terms do not allow republishing). No eBay sales used. No generated Pokémon art.",
+ "reviewer": "Vault Newsroom executor, 18 Dec 2026; crops checked: full size, phone 393, rail 72x64 and 48x40, IG grid crop (previews/contact-sheet.png). Alex review pending."
+}

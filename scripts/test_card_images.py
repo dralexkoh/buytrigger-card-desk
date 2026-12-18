@@ -58,6 +58,18 @@ MISSING = {
     'Umbreon ex|217/187|Japanese Terastal Fest ex',
     'Venusaur ex|200/165|Japanese Pokémon Card 151',
     'Zapdos ex|204/165|Japanese Pokémon Card 151',
+    # Japan chase budget tiers Feature, 18 Dec 2026: Japanese printings have no shipped local picture for the eBay block.
+    'Giratina VSTAR|261/172|Japanese VSTAR Universe',
+    'Iono|096/071|Japanese Clay Burst',
+    'Mega Garchomp Z ex|111/078|Japanese Aura Seeker',
+    'Mega Lucario Z ex|110/078|Japanese Aura Seeker',
+    'Mega Lucario ex|092/063|Japanese Mega Brave',
+    'Mew ex|129/103|Japanese MEGA Expansion 30th Celebration',
+    'Mew ex|135/103|Japanese MEGA Expansion 30th Celebration',
+    'Mew ex|347/190|Japanese Shiny Treasure ex',
+    'Mewtwo VSTAR|221/172|Japanese VSTAR Universe',
+    "Team Rocket's Mewtwo ex|125/098|Japanese The Glory of Team Rocket",
+    'Tinkaton ex|093/071|Japanese Clay Burst',
 }
 
 
@@ -67,8 +79,8 @@ class CardImages(unittest.TestCase):
         self.images = card_images(ROOT)
 
     def test_blocks_match_shipped_files_and_leave_three_without_a_picture(self):
-        self.assertEqual(len(self.cards), 118)
-        self.assertEqual(len(self.images), 77)
+        self.assertEqual(len(self.cards), 139)
+        self.assertEqual(len(self.images), 87)
         keys = {f"{card['name']}|{card['number']}|{card['set']}" for card in self.cards}
         self.assertEqual(set(self.images) | MISSING, keys)
         for key in MISSING:

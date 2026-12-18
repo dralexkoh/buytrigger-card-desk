@@ -106,9 +106,9 @@ test('current edition more-features rail and week filters follow live editorial 
   const api=select(editorial);
   assert.equal(api.desk,'psa-value-returns');
   assert.deepEqual(api.more.map(a=>a.slug),[
+    'japan-chase-budget-tiers-yen',
+    'psa-london-modern-chase-grading-maths',
     'japanese-vs-english-same-art-chase-prices',
-    'the-pokemon-card-crash-is-a-crease',
-    'cgc-pristine-10-vs-psa-10',
   ]);
   assert.ok(api.more.every(a=>a.slug!==editorial.featuredArticle&&a.slug!==api.desk&&a.status==='published'));
   assert.deepEqual(api.weeks,[
