@@ -1,0 +1,46 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-18",
+  "stories": [
+    {
+      "slug": "pokemon-china-gem-pack-vol-8-flaaffy-art-rare-2026-12-18",
+      "rights_basis": "Official pokemon.cn images from the 18 Dec 2026 announcement '噼啪闪烁，骤然现宝！ Pokémon宝石包第八弹即将发售' (key art banner, booster pack and Flaaffy Art Rare 06 07/07), used editorially with credit on the owner-locked BuyTrigger.Cards canvas.",
+      "credit_line": "Images: The Pokémon Company China / pokemon.cn. Graphic: BuyTrigger.Cards",
+      "crops_checked": [
+        "full-size 1600x900"
+      ],
+      "outputs": [
+        {
+          "path": "assets/newsroom-20261218/pokemon-china-gem-pack-vol-8-flaaffy-art-rare-2026-12-18-hero.webp",
+          "sha256": "812aaf03964f28ad93352a39c9fe26f88905a6ccec24dc2830d033a66d0550be"
+        },
+        {
+          "path": "assets/newsroom-20261218/gem-pack-vol-8-flaaffy-ar-06-07.webp",
+          "sha256": "0328a90e3553fa8798a4846f26a26407d66eef2342c71d2ba8398e4fc5a26ad6"
+        },
+        {
+          "path": "assets/newsroom-20261218/gem-pack-vol-8-booster-pack.webp",
+          "sha256": "5bbcb6e8014ab7078af391e1e06cdb8381f5abecad3556a9ea6c0af9a3da8e4e"
+        },
+        {
+          "path": "assets/newsroom-20261218/gem-pack-vol-8-key-art.webp",
+          "sha256": "c587dcfafec9cad881da232c618e7fcbe58e0c91586b1be8faa331bc153f641b"
+        }
+      ]
+    },
+    {
+      "slug": "thirtieth-celebration-lugia-drops-below-charizard-2026-12-18",
+      "rights_basis": "Official Pokémon / TCGplayer card scans already shipped in assets/thirtieth/ (714386, 714372, 717605, 712954), composed on the owner-locked BuyTrigger.Cards canvas with dated TCGCSV raw market guide figures as of 17 Dec 2026.",
+      "credit_line": "Card images: Pokémon / TCGplayer. Source: TCGCSV raw market guide, as of 17 Dec 2026. Graphic: BuyTrigger.Cards",
+      "crops_checked": [
+        "full-size 1600x900"
+      ],
+      "outputs": [
+        {
+          "path": "assets/newsroom-20261218/thirtieth-celebration-lugia-drops-below-charizard-2026-12-18-hero.webp",
+          "sha256": "ee7717543fa525b3d9dece6728d0cdb9b6b2d68eb72bf94b7de9e2fa8dc43772"
+        }
+      ]
+    }
+  ]
+}
