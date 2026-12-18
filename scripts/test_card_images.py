@@ -29,6 +29,8 @@ MISSING = {
     'Rayquaza VMAX|111/203|Evolving Skies',
     # Crash or Crease ep5, 17 Dec 2026: tie-in regular Giratina VSTAR 131/196 has no shipped local picture.
     'Giratina VSTAR|131/196|Lost Origin',
+    # Crash or Crease ep6, 18 Dec 2026: tie-in regular Evolving Skies Espeon VMAX 065/203 has no shipped local picture.
+    'Espeon VMAX|065/203|Evolving Skies',
     # Japanese vs English same-art Feature, 17 Dec 2026: Japanese printings have no shipped local picture for the eBay block.
     'Blastoise ex|202/165|Japanese Pokémon Card 151',
     'Charizard ex|201/165|Japanese Pokémon Card 151',
@@ -79,7 +81,7 @@ class CardImages(unittest.TestCase):
         self.images = card_images(ROOT)
 
     def test_blocks_match_shipped_files_and_leave_three_without_a_picture(self):
-        self.assertEqual(len(self.cards), 139)
+        self.assertEqual(len(self.cards), 140)
         self.assertEqual(len(self.images), 87)
         keys = {f"{card['name']}|{card['number']}|{card['set']}" for card in self.cards}
         self.assertEqual(set(self.images) | MISSING, keys)

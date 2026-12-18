@@ -1,0 +1,32 @@
+{
+  "reviewer": "Vault Captain executor (Crash or Crease ep6 run)",
+  "review_date": "2026-12-18",
+  "rights_basis": "Brand assets used unchanged. Card scan is the official printing image, credited. No sold-copy photos used (eBay UK returned HTTP 403 to this box).",
+  "credit_line": "Card pictures: official Espeon VMAX 270/264 scan (TCGdex), not the sold copies. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "1080x1350 full size",
+    "~393px phone width",
+    "Instagram 3:4 centre crop (34px each side)",
+    "72x90 and 48x60 rail thumbnails"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (episode folder build_card.py), WebP conversion quality 90",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261218/espeon-vmax-crash-or-crease-ep6-2026-12-18-hero.webp",
+      "sha256": "4709198e85648c25d0526d6dd30a69024d5d02fad7390e2ddad6df5a179ddf30",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/social/series/crash-or-crease/episodes/ep6-espeon-vmax/card-1080x1350.png",
+          "sha256": "fec90e6370ddc82f02d9ab9109f2c125ce45c3ca467cfa1a8e761b85b2966e57",
+          "class": "episode card (official card scan + brand assets)"
+        }
+      ]
+    }
+  ]
+}
