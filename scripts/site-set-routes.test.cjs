@@ -8,7 +8,7 @@ const pairs = [...site.matchAll(/\[?'([a-z0-9-]+)'\]?:\(\)=>window\.(BT[A-Za-z0-
 
 test('site.js has set tracker page routes to check', () => {
   const routes = pairs.map(p => p[0]);
-  for (const r of ['surging-sparks', 'ascended-heroes', 'pitch-black', 'mega-evolution', 'chaos-rising', 'phantasmal-flames', 'perfect-order']) {
+  for (const r of ['surging-sparks', 'ascended-heroes', 'pitch-black', 'mega-evolution', 'chaos-rising', 'phantasmal-flames', 'perfect-order', 'paldea-evolved', 'obsidian-flames', 'twilight-masquerade', 'black-bolt', 'white-flare', 'evolving-skies', 'silver-tempest', 'lost-origin']) {
     assert.ok(routes.includes(r), `missing page route ${r}`);
   }
 });

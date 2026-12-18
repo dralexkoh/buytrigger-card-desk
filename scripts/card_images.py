@@ -38,6 +38,14 @@ INDEX_FOLDER = {
     'chaos-rising': 'chaos-rising',
     'phantasmal-flames': 'phantasmal-flames',
     'perfect-order': 'perfect-order',
+    'paldea-evolved': 'paldea-evolved',
+    'obsidian-flames': 'obsidian-flames',
+    'twilight-masquerade': 'twilight-masquerade',
+    'black-bolt': 'black-bolt',
+    'white-flare': 'white-flare',
+    'evolving-skies': 'evolving-skies',
+    'silver-tempest': 'silver-tempest',
+    'lost-origin': 'lost-origin',
     'thirtieth-anniversary': 'thirtieth',
 }
 SET_JPG = re.compile(r'^assets/[a-z0-9-]+/\d+\.jpg$')

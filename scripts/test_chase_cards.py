@@ -28,6 +28,14 @@ import mega_evolution_prices
 import chaos_rising_prices
 import phantasmal_flames_prices
 import perfect_order_prices
+import paldea_evolved_prices
+import obsidian_flames_prices
+import twilight_masquerade_prices
+import black_bolt_prices
+import white_flare_prices
+import evolving_skies_prices
+import silver_tempest_prices
+import lost_origin_prices
 from chase_cards import render_chase_cards, validate_chase_cards
 from editorial_visuals import validate_editorial_visuals
 
@@ -47,6 +55,14 @@ KEEPER = {
     'chaos-rising': ['693517', '693518', '693465', '693510', '693513', '693451', '693542', '693516', '693564', '693489'],
     'phantasmal-flames': ['662184', '662185', '662183', '662193', '662150', '662195', '662215', '662190', '662222', '662182'],
     'perfect-order': ['684339', '684342', '684338', '684385', '684392', '684362', '684395', '684415', '684341', '684333'],
+    'paldea-evolved': ['497606', '497629', '497614', '497625', '497681', '497599', '497678', '497689', '497604', '497607'],
+    'obsidian-flames': ['509980', '509945', '509949', '509989', '509944', '509963', '509983', '509952', '509955', '509957'],
+    'twilight-masquerade': ['550258', '550264', '550232', '550231', '550261', '550260', '550254', '550263', '550225', '550230'],
+    'black-bolt': ['642546', '642623', '642618', '642558', '642617', '642622', '642601', '642553', '642605', '642584'],
+    'white-flare': ['644350', '642289', '642283', '642217', '642286', '642551', '642284', '642256', '642219', '642250'],
+    'evolving-skies': ['246723', '246733', '246728', '246758', '246719', '246696', '246704', '246756', '246689', '246700'],
+    'silver-tempest': ['451834', '452034', '451995', '452009', '452030', '451825', '452048', '452031', '451987', '451833'],
+    'lost-origin': ['284137', '284122', '284278', '284283', '284266', '284258', '284303', '284156', '284270', '284251'],
 }
 MODULES = {
     'delta-reign': delta_reign_prices,
@@ -63,6 +79,14 @@ MODULES = {
     'chaos-rising': chaos_rising_prices,
     'phantasmal-flames': phantasmal_flames_prices,
     'perfect-order': perfect_order_prices,
+    'paldea-evolved': paldea_evolved_prices,
+    'obsidian-flames': obsidian_flames_prices,
+    'twilight-masquerade': twilight_masquerade_prices,
+    'black-bolt': black_bolt_prices,
+    'white-flare': white_flare_prices,
+    'evolving-skies': evolving_skies_prices,
+    'silver-tempest': silver_tempest_prices,
+    'lost-origin': lost_origin_prices,
 }
 
 

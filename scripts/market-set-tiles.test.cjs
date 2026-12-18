@@ -21,13 +21,21 @@ const expected = [
   ['Ascended Heroes Index (2026)', 'ascended-heroes-index.html', 'ascended-heroes'],
   ['Phantasmal Flames Index (2025)', 'phantasmal-flames-index.html', 'phantasmal-flames'],
   ['Mega Evolution Index (2025)', 'mega-evolution-index.html', 'mega-evolution'],
+  ['Black Bolt Index (2025)', 'black-bolt-index.html', 'black-bolt'],
+  ['White Flare Index (2025)', 'white-flare-index.html', 'white-flare'],
   ['Destined Rivals Index (2025)', 'destined-rivals-index.html', 'destined-rivals'],
   ['Prismatic Evolutions Index (2025)', 'prismatic-evolutions-index.html', 'prismatic-evolutions'],
   ['Surging Sparks Index (2024)', 'surging-sparks-index.html', 'surging-sparks'],
+  ['Twilight Masquerade Index (2024)', 'twilight-masquerade-index.html', 'twilight-masquerade'],
   ['Paldean Fates Index (2024)', 'paldean-fates-index.html', 'paldean-fates'],
   ['SV 151 Index (2023)', 'sv-151-index.html', 'sv-151'],
+  ['Obsidian Flames Index (2023)', 'obsidian-flames-index.html', 'obsidian-flames'],
+  ['Paldea Evolved Index (2023)', 'paldea-evolved-index.html', 'paldea-evolved'],
   ['Crown Zenith Index (2023)', 'crown-zenith-index.html', 'crown-zenith'],
+  ['Silver Tempest Index (2022)', 'silver-tempest-index.html', 'silver-tempest'],
+  ['Lost Origin Index (2022)', 'lost-origin-index.html', 'lost-origin'],
   ['Fusion Strike Index (2021)', 'fusion-strike-index.html', 'fusion-strike'],
+  ['Evolving Skies Index (2021)', 'evolving-skies-index.html', 'evolving-skies'],
 ];
 
 function tiles(markup) {
@@ -48,7 +56,7 @@ test('market set tiles show the English release year, newest first', () => {
 test('benchmark headings stay without a release year', () => {
   assert.match(html, /<h3>TCG Modern Index<\/h3>/);
   assert.match(html, /<h3>BlueChip Index<\/h3>/);
-  assert.equal(tiles(html).length, 15);
+  assert.equal(tiles(html).length, 23);
 });
 
 test('the six mega-era tiles still point at their trackers', () => {

@@ -58,6 +58,8 @@ class PublicHealth(unittest.TestCase):
         self.assertEqual(health.CACHES, (
             'thirtieth', 'tcg-modern', 'crown-zenith', 'delta-reign', 'destined-rivals',
             'fusion-strike', 'paldean-fates', 'prismatic-evolutions', 'surging-sparks', 'sv-151',
+            'paldea-evolved', 'obsidian-flames', 'twilight-masquerade', 'black-bolt', 'white-flare',
+            'evolving-skies', 'silver-tempest', 'lost-origin',
         ))
         # The daily publisher tests a copy of the site that omits .github.
         workflow = ROOT / '.github/workflows/health.yml'

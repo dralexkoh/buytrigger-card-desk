@@ -1,0 +1,4383 @@
+{
+  "schemaVersion": 1,
+  "index": "obsidian-flames",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-17",
+  "sourceBuildAt": "2026-12-17T20:04:39+00:00",
+  "expiresAt": "2026-12-19T20:04:39+00:00",
+  "cards": [
+    {
+      "productId": "509637",
+      "groupId": "23228",
+      "name": "Oddish",
+      "set": "SV03: Obsidian Flames",
+      "number": "001/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509637.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509653",
+      "groupId": "23228",
+      "name": "Gloom",
+      "set": "SV03: Obsidian Flames",
+      "number": "002/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509653.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509654",
+      "groupId": "23228",
+      "name": "Bellossom",
+      "set": "SV03: Obsidian Flames",
+      "number": "003/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509654.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509655",
+      "groupId": "23228",
+      "name": "Scyther",
+      "set": "SV03: Obsidian Flames",
+      "number": "004/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509655.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509657",
+      "groupId": "23228",
+      "name": "Shuckle",
+      "set": "SV03: Obsidian Flames",
+      "number": "005/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509657.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509658",
+      "groupId": "23228",
+      "name": "Surskit",
+      "set": "SV03: Obsidian Flames",
+      "number": "006/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509658.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509660",
+      "groupId": "23228",
+      "name": "Masquerain",
+      "set": "SV03: Obsidian Flames",
+      "number": "007/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509660.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509662",
+      "groupId": "23228",
+      "name": "Combee",
+      "set": "SV03: Obsidian Flames",
+      "number": "008/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509662.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509665",
+      "groupId": "23228",
+      "name": "Foongus",
+      "set": "SV03: Obsidian Flames",
+      "number": "009/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509665.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509700",
+      "groupId": "23228",
+      "name": "Amoonguss",
+      "set": "SV03: Obsidian Flames",
+      "number": "010/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509700.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509671",
+      "groupId": "23228",
+      "name": "Phantump",
+      "set": "SV03: Obsidian Flames",
+      "number": "011/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509671.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509672",
+      "groupId": "23228",
+      "name": "Trevenant",
+      "set": "SV03: Obsidian Flames",
+      "number": "012/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509672.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509692",
+      "groupId": "23228",
+      "name": "Rowlet",
+      "set": "SV03: Obsidian Flames",
+      "number": "013/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509692.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509705",
+      "groupId": "23228",
+      "name": "Dartrix",
+      "set": "SV03: Obsidian Flames",
+      "number": "014/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509705.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509719",
+      "groupId": "23228",
+      "name": "Decidueye ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "015/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509719.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509734",
+      "groupId": "23228",
+      "name": "Bounsweet",
+      "set": "SV03: Obsidian Flames",
+      "number": "016/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509734.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509748",
+      "groupId": "23228",
+      "name": "Steenee",
+      "set": "SV03: Obsidian Flames",
+      "number": "017/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509748.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509751",
+      "groupId": "23228",
+      "name": "Tsareena",
+      "set": "SV03: Obsidian Flames",
+      "number": "018/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509751.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509754",
+      "groupId": "23228",
+      "name": "Smoliv",
+      "set": "SV03: Obsidian Flames",
+      "number": "019/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509754.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509757",
+      "groupId": "23228",
+      "name": "Dolliv",
+      "set": "SV03: Obsidian Flames",
+      "number": "020/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509757.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509762",
+      "groupId": "23228",
+      "name": "Arboliva",
+      "set": "SV03: Obsidian Flames",
+      "number": "021/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509762.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509767",
+      "groupId": "23228",
+      "name": "Toedscruel ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "022/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509767.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509771",
+      "groupId": "23228",
+      "name": "Capsakid - 023/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "023/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509771.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "510900",
+      "groupId": "23228",
+      "name": "Capsakid - 024/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "024/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/510900.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509776",
+      "groupId": "23228",
+      "name": "Scovillain",
+      "set": "SV03: Obsidian Flames",
+      "number": "025/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509776.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509703",
+      "groupId": "23228",
+      "name": "Charmander",
+      "set": "SV03: Obsidian Flames",
+      "number": "026/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509703.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509708",
+      "groupId": "23228",
+      "name": "Charmeleon",
+      "set": "SV03: Obsidian Flames",
+      "number": "027/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509708.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509717",
+      "groupId": "23228",
+      "name": "Vulpix",
+      "set": "SV03: Obsidian Flames",
+      "number": "028/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509717.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509724",
+      "groupId": "23228",
+      "name": "Ninetales",
+      "set": "SV03: Obsidian Flames",
+      "number": "029/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509724.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509725",
+      "groupId": "23228",
+      "name": "Entei",
+      "set": "SV03: Obsidian Flames",
+      "number": "030/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509725.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509726",
+      "groupId": "23228",
+      "name": "Numel",
+      "set": "SV03: Obsidian Flames",
+      "number": "031/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509726.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509728",
+      "groupId": "23228",
+      "name": "Camerupt",
+      "set": "SV03: Obsidian Flames",
+      "number": "032/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509728.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509731",
+      "groupId": "23228",
+      "name": "Victini ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "033/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509731.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509733",
+      "groupId": "23228",
+      "name": "Darumaka",
+      "set": "SV03: Obsidian Flames",
+      "number": "034/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509733.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509735",
+      "groupId": "23228",
+      "name": "Darmanitan",
+      "set": "SV03: Obsidian Flames",
+      "number": "035/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509735.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509737",
+      "groupId": "23228",
+      "name": "Litwick",
+      "set": "SV03: Obsidian Flames",
+      "number": "036/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509737.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509739",
+      "groupId": "23228",
+      "name": "Lampent",
+      "set": "SV03: Obsidian Flames",
+      "number": "037/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509739.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509742",
+      "groupId": "23228",
+      "name": "Chandelure",
+      "set": "SV03: Obsidian Flames",
+      "number": "038/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509742.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509744",
+      "groupId": "23228",
+      "name": "Heatmor",
+      "set": "SV03: Obsidian Flames",
+      "number": "039/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509744.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509746",
+      "groupId": "23228",
+      "name": "Larvesta",
+      "set": "SV03: Obsidian Flames",
+      "number": "040/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509746.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509747",
+      "groupId": "23228",
+      "name": "Volcarona",
+      "set": "SV03: Obsidian Flames",
+      "number": "041/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509747.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509753",
+      "groupId": "23228",
+      "name": "Eiscue ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "042/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509753.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509755",
+      "groupId": "23228",
+      "name": "Charcadet",
+      "set": "SV03: Obsidian Flames",
+      "number": "043/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509755.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509756",
+      "groupId": "23228",
+      "name": "Armarouge",
+      "set": "SV03: Obsidian Flames",
+      "number": "044/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509756.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509761",
+      "groupId": "23228",
+      "name": "Lapras",
+      "set": "SV03: Obsidian Flames",
+      "number": "045/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509761.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509763",
+      "groupId": "23228",
+      "name": "Carvanha",
+      "set": "SV03: Obsidian Flames",
+      "number": "046/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509763.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509770",
+      "groupId": "23228",
+      "name": "Sharpedo",
+      "set": "SV03: Obsidian Flames",
+      "number": "047/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509770.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509772",
+      "groupId": "23228",
+      "name": "Buizel",
+      "set": "SV03: Obsidian Flames",
+      "number": "048/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509772.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509774",
+      "groupId": "23228",
+      "name": "Floatzel",
+      "set": "SV03: Obsidian Flames",
+      "number": "049/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509774.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509775",
+      "groupId": "23228",
+      "name": "Tympole",
+      "set": "SV03: Obsidian Flames",
+      "number": "050/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509775.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509794",
+      "groupId": "23228",
+      "name": "Palpitoad",
+      "set": "SV03: Obsidian Flames",
+      "number": "051/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509794.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509796",
+      "groupId": "23228",
+      "name": "Seismitoad",
+      "set": "SV03: Obsidian Flames",
+      "number": "052/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509796.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509798",
+      "groupId": "23228",
+      "name": "Cubchoo",
+      "set": "SV03: Obsidian Flames",
+      "number": "053/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509798.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509800",
+      "groupId": "23228",
+      "name": "Beartic",
+      "set": "SV03: Obsidian Flames",
+      "number": "054/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509800.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509802",
+      "groupId": "23228",
+      "name": "Cryogonal",
+      "set": "SV03: Obsidian Flames",
+      "number": "055/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509802.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509803",
+      "groupId": "23228",
+      "name": "Froakie",
+      "set": "SV03: Obsidian Flames",
+      "number": "056/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509803.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509805",
+      "groupId": "23228",
+      "name": "Frogadier",
+      "set": "SV03: Obsidian Flames",
+      "number": "057/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509805.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509807",
+      "groupId": "23228",
+      "name": "Wiglett",
+      "set": "SV03: Obsidian Flames",
+      "number": "058/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509807.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509810",
+      "groupId": "23228",
+      "name": "Wugtrio",
+      "set": "SV03: Obsidian Flames",
+      "number": "059/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509810.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509812",
+      "groupId": "23228",
+      "name": "Finizen - 060/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "060/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509812.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509816",
+      "groupId": "23228",
+      "name": "Finizen - 061/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "061/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509816.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509819",
+      "groupId": "23228",
+      "name": "Palafin",
+      "set": "SV03: Obsidian Flames",
+      "number": "062/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509819.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509823",
+      "groupId": "23228",
+      "name": "Magnemite",
+      "set": "SV03: Obsidian Flames",
+      "number": "063/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509823.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509826",
+      "groupId": "23228",
+      "name": "Magneton",
+      "set": "SV03: Obsidian Flames",
+      "number": "064/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509826.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509829",
+      "groupId": "23228",
+      "name": "Magnezone",
+      "set": "SV03: Obsidian Flames",
+      "number": "065/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509829.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509831",
+      "groupId": "23228",
+      "name": "Tyranitar ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "066/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509831.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509832",
+      "groupId": "23228",
+      "name": "Tynamo",
+      "set": "SV03: Obsidian Flames",
+      "number": "067/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509832.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509834",
+      "groupId": "23228",
+      "name": "Eelektrik",
+      "set": "SV03: Obsidian Flames",
+      "number": "068/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509834.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509835",
+      "groupId": "23228",
+      "name": "Eelektross",
+      "set": "SV03: Obsidian Flames",
+      "number": "069/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509835.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509837",
+      "groupId": "23228",
+      "name": "Thundurus",
+      "set": "SV03: Obsidian Flames",
+      "number": "070/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509837.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509841",
+      "groupId": "23228",
+      "name": "Toxel",
+      "set": "SV03: Obsidian Flames",
+      "number": "071/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509841.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509844",
+      "groupId": "23228",
+      "name": "Toxtricity",
+      "set": "SV03: Obsidian Flames",
+      "number": "072/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509844.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509846",
+      "groupId": "23228",
+      "name": "Pawmot ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "073/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509846.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509850",
+      "groupId": "23228",
+      "name": "Tadbulb - 074/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "074/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509850.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509851",
+      "groupId": "23228",
+      "name": "Tadbulb - 075/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "075/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509851.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509853",
+      "groupId": "23228",
+      "name": "Tadbulb - 076/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "076/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509853.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509858",
+      "groupId": "23228",
+      "name": "Bellibolt - 077/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "077/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509858.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509862",
+      "groupId": "23228",
+      "name": "Bellibolt - 078/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "078/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509862.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509864",
+      "groupId": "23228",
+      "name": "Miraidon ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "079/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509864.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.73,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509809",
+      "groupId": "23228",
+      "name": "Cleffa",
+      "set": "SV03: Obsidian Flames",
+      "number": "080/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509809.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509811",
+      "groupId": "23228",
+      "name": "Clefairy",
+      "set": "SV03: Obsidian Flames",
+      "number": "081/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509811.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509821",
+      "groupId": "23228",
+      "name": "Clefable ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "082/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509821.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509825",
+      "groupId": "23228",
+      "name": "Togepi",
+      "set": "SV03: Obsidian Flames",
+      "number": "083/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509825.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509833",
+      "groupId": "23228",
+      "name": "Togetic",
+      "set": "SV03: Obsidian Flames",
+      "number": "084/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509833.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509840",
+      "groupId": "23228",
+      "name": "Togekiss",
+      "set": "SV03: Obsidian Flames",
+      "number": "085/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509840.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509848",
+      "groupId": "23228",
+      "name": "Espeon",
+      "set": "SV03: Obsidian Flames",
+      "number": "086/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509848.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509854",
+      "groupId": "23228",
+      "name": "Snubbull",
+      "set": "SV03: Obsidian Flames",
+      "number": "087/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509854.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509860",
+      "groupId": "23228",
+      "name": "Granbull",
+      "set": "SV03: Obsidian Flames",
+      "number": "088/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509860.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "511758",
+      "groupId": "23228",
+      "name": "Mawile - 089/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "089/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/511758.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509863",
+      "groupId": "23228",
+      "name": "Spoink",
+      "set": "SV03: Obsidian Flames",
+      "number": "090/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509863.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509867",
+      "groupId": "23228",
+      "name": "Grumpig",
+      "set": "SV03: Obsidian Flames",
+      "number": "091/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509867.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509871",
+      "groupId": "23228",
+      "name": "Lunatone",
+      "set": "SV03: Obsidian Flames",
+      "number": "092/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509871.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509872",
+      "groupId": "23228",
+      "name": "Solrock",
+      "set": "SV03: Obsidian Flames",
+      "number": "093/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509872.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509876",
+      "groupId": "23228",
+      "name": "Baltoy",
+      "set": "SV03: Obsidian Flames",
+      "number": "094/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509876.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509924",
+      "groupId": "23228",
+      "name": "Claydol",
+      "set": "SV03: Obsidian Flames",
+      "number": "095/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509924.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509926",
+      "groupId": "23228",
+      "name": "Vespiquen ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "096/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509926.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509930",
+      "groupId": "23228",
+      "name": "Sinistea",
+      "set": "SV03: Obsidian Flames",
+      "number": "097/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509930.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509931",
+      "groupId": "23228",
+      "name": "Polteageist",
+      "set": "SV03: Obsidian Flames",
+      "number": "098/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509931.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509933",
+      "groupId": "23228",
+      "name": "Greavard - 099/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "099/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509933.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509947",
+      "groupId": "23228",
+      "name": "Greavard - 100/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "100/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509947.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509953",
+      "groupId": "23228",
+      "name": "Houndstone",
+      "set": "SV03: Obsidian Flames",
+      "number": "101/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509953.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509958",
+      "groupId": "23228",
+      "name": "Houndstone ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "102/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509958.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.69,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509790",
+      "groupId": "23228",
+      "name": "Diglett",
+      "set": "SV03: Obsidian Flames",
+      "number": "103/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509790.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509791",
+      "groupId": "23228",
+      "name": "Dugtrio",
+      "set": "SV03: Obsidian Flames",
+      "number": "104/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509791.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509792",
+      "groupId": "23228",
+      "name": "Larvitar",
+      "set": "SV03: Obsidian Flames",
+      "number": "105/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509792.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509793",
+      "groupId": "23228",
+      "name": "Pupitar",
+      "set": "SV03: Obsidian Flames",
+      "number": "106/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509793.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509795",
+      "groupId": "23228",
+      "name": "Nosepass",
+      "set": "SV03: Obsidian Flames",
+      "number": "107/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509795.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509797",
+      "groupId": "23228",
+      "name": "Barboach",
+      "set": "SV03: Obsidian Flames",
+      "number": "108/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509797.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509801",
+      "groupId": "23228",
+      "name": "Whiscash",
+      "set": "SV03: Obsidian Flames",
+      "number": "109/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509801.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509804",
+      "groupId": "23228",
+      "name": "Bonsly",
+      "set": "SV03: Obsidian Flames",
+      "number": "110/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509804.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509808",
+      "groupId": "23228",
+      "name": "Drilbur",
+      "set": "SV03: Obsidian Flames",
+      "number": "111/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509808.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509814",
+      "groupId": "23228",
+      "name": "Stunfisk",
+      "set": "SV03: Obsidian Flames",
+      "number": "112/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509814.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509836",
+      "groupId": "23228",
+      "name": "Diggersby",
+      "set": "SV03: Obsidian Flames",
+      "number": "113/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509836.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509839",
+      "groupId": "23228",
+      "name": "Crabrawler",
+      "set": "SV03: Obsidian Flames",
+      "number": "114/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509839.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509842",
+      "groupId": "23228",
+      "name": "Crabominable",
+      "set": "SV03: Obsidian Flames",
+      "number": "115/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509842.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509856",
+      "groupId": "23228",
+      "name": "Rockruff",
+      "set": "SV03: Obsidian Flames",
+      "number": "116/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509856.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509865",
+      "groupId": "23228",
+      "name": "Lycanroc",
+      "set": "SV03: Obsidian Flames",
+      "number": "117/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509865.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509866",
+      "groupId": "23228",
+      "name": "Toedscool",
+      "set": "SV03: Obsidian Flames",
+      "number": "118/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509866.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509868",
+      "groupId": "23228",
+      "name": "Toedscruel",
+      "set": "SV03: Obsidian Flames",
+      "number": "119/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509868.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509869",
+      "groupId": "23228",
+      "name": "Klawf ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "120/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509869.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509873",
+      "groupId": "23228",
+      "name": "Glimmet - 121/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "121/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509873.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509875",
+      "groupId": "23228",
+      "name": "Glimmet - 122/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "122/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509875.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509877",
+      "groupId": "23228",
+      "name": "Glimmora ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "123/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509877.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509878",
+      "groupId": "23228",
+      "name": "Koraidon ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "124/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509878.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509879",
+      "groupId": "23228",
+      "name": "Charizard ex - 125/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "125/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509879.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509880",
+      "groupId": "23228",
+      "name": "Paldean Wooper - 126/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "126/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509880.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509883",
+      "groupId": "23228",
+      "name": "Paldean Wooper - 127/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "127/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509883.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509884",
+      "groupId": "23228",
+      "name": "Paldean Clodsire - 128/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "128/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509884.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509887",
+      "groupId": "23228",
+      "name": "Paldean Clodsire - 129/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "129/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509887.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509888",
+      "groupId": "23228",
+      "name": "Umbreon",
+      "set": "SV03: Obsidian Flames",
+      "number": "130/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509888.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.38,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509890",
+      "groupId": "23228",
+      "name": "Houndour - 131/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "131/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509890.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509891",
+      "groupId": "23228",
+      "name": "Houndour - 132/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "132/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509891.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509893",
+      "groupId": "23228",
+      "name": "Houndoom",
+      "set": "SV03: Obsidian Flames",
+      "number": "133/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509893.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509894",
+      "groupId": "23228",
+      "name": "Houndoom ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "134/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509894.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509898",
+      "groupId": "23228",
+      "name": "Absol ex - 135/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "135/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509898.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509900",
+      "groupId": "23228",
+      "name": "Darkrai",
+      "set": "SV03: Obsidian Flames",
+      "number": "136/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509900.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509901",
+      "groupId": "23228",
+      "name": "Inkay",
+      "set": "SV03: Obsidian Flames",
+      "number": "137/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509901.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509909",
+      "groupId": "23228",
+      "name": "Malamar",
+      "set": "SV03: Obsidian Flames",
+      "number": "138/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509909.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509911",
+      "groupId": "23228",
+      "name": "Salandit",
+      "set": "SV03: Obsidian Flames",
+      "number": "139/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509911.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509912",
+      "groupId": "23228",
+      "name": "Salazzle",
+      "set": "SV03: Obsidian Flames",
+      "number": "140/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509912.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509919",
+      "groupId": "23228",
+      "name": "Scizor",
+      "set": "SV03: Obsidian Flames",
+      "number": "141/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509919.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509920",
+      "groupId": "23228",
+      "name": "Skarmory",
+      "set": "SV03: Obsidian Flames",
+      "number": "142/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509920.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509922",
+      "groupId": "23228",
+      "name": "Mawile - 143/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "143/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509922.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509928",
+      "groupId": "23228",
+      "name": "Bronzor",
+      "set": "SV03: Obsidian Flames",
+      "number": "144/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509928.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509929",
+      "groupId": "23228",
+      "name": "Bronzong",
+      "set": "SV03: Obsidian Flames",
+      "number": "145/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509929.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509932",
+      "groupId": "23228",
+      "name": "Probopass",
+      "set": "SV03: Obsidian Flames",
+      "number": "146/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509932.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509934",
+      "groupId": "23228",
+      "name": "Excadrill",
+      "set": "SV03: Obsidian Flames",
+      "number": "147/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509934.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509935",
+      "groupId": "23228",
+      "name": "Pawniard",
+      "set": "SV03: Obsidian Flames",
+      "number": "148/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509935.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509936",
+      "groupId": "23228",
+      "name": "Bisharp",
+      "set": "SV03: Obsidian Flames",
+      "number": "149/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509936.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509937",
+      "groupId": "23228",
+      "name": "Kingambit",
+      "set": "SV03: Obsidian Flames",
+      "number": "150/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509937.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509938",
+      "groupId": "23228",
+      "name": "Togedemaru",
+      "set": "SV03: Obsidian Flames",
+      "number": "151/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509938.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509939",
+      "groupId": "23228",
+      "name": "Meltan",
+      "set": "SV03: Obsidian Flames",
+      "number": "152/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509939.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509940",
+      "groupId": "23228",
+      "name": "Melmetal ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "153/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509940.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509941",
+      "groupId": "23228",
+      "name": "Varoom - 154/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "154/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509941.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509942",
+      "groupId": "23228",
+      "name": "Varoom - 155/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "155/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509942.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509943",
+      "groupId": "23228",
+      "name": "Revavroom ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "156/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509943.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509636",
+      "groupId": "23228",
+      "name": "Dratini",
+      "set": "SV03: Obsidian Flames",
+      "number": "157/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509636.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509644",
+      "groupId": "23228",
+      "name": "Dragonair",
+      "set": "SV03: Obsidian Flames",
+      "number": "158/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509644.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509646",
+      "groupId": "23228",
+      "name": "Dragonite ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "159/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509646.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509663",
+      "groupId": "23228",
+      "name": "Altaria",
+      "set": "SV03: Obsidian Flames",
+      "number": "160/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509663.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509664",
+      "groupId": "23228",
+      "name": "Drampa",
+      "set": "SV03: Obsidian Flames",
+      "number": "161/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509664.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509666",
+      "groupId": "23228",
+      "name": "Pidgey",
+      "set": "SV03: Obsidian Flames",
+      "number": "162/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509666.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509669",
+      "groupId": "23228",
+      "name": "Pidgeotto",
+      "set": "SV03: Obsidian Flames",
+      "number": "163/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509669.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509670",
+      "groupId": "23228",
+      "name": "Pidgeot ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "164/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509670.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.46,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509673",
+      "groupId": "23228",
+      "name": "Kangaskhan",
+      "set": "SV03: Obsidian Flames",
+      "number": "165/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509673.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509689",
+      "groupId": "23228",
+      "name": "Eevee",
+      "set": "SV03: Obsidian Flames",
+      "number": "166/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509689.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509690",
+      "groupId": "23228",
+      "name": "Zigzagoon",
+      "set": "SV03: Obsidian Flames",
+      "number": "167/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509690.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509696",
+      "groupId": "23228",
+      "name": "Linoone",
+      "set": "SV03: Obsidian Flames",
+      "number": "168/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509696.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509698",
+      "groupId": "23228",
+      "name": "Swablu",
+      "set": "SV03: Obsidian Flames",
+      "number": "169/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509698.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509707",
+      "groupId": "23228",
+      "name": "Lillipup",
+      "set": "SV03: Obsidian Flames",
+      "number": "170/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509707.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509711",
+      "groupId": "23228",
+      "name": "Herdier",
+      "set": "SV03: Obsidian Flames",
+      "number": "171/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509711.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509713",
+      "groupId": "23228",
+      "name": "Stoutland",
+      "set": "SV03: Obsidian Flames",
+      "number": "172/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509713.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509714",
+      "groupId": "23228",
+      "name": "Audino",
+      "set": "SV03: Obsidian Flames",
+      "number": "173/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509714.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509718",
+      "groupId": "23228",
+      "name": "Bouffalant",
+      "set": "SV03: Obsidian Flames",
+      "number": "174/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509718.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509727",
+      "groupId": "23228",
+      "name": "Bunnelby",
+      "set": "SV03: Obsidian Flames",
+      "number": "175/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509727.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509729",
+      "groupId": "23228",
+      "name": "Yungoos",
+      "set": "SV03: Obsidian Flames",
+      "number": "176/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509729.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509730",
+      "groupId": "23228",
+      "name": "Gumshoos",
+      "set": "SV03: Obsidian Flames",
+      "number": "177/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509730.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509732",
+      "groupId": "23228",
+      "name": "Skwovet",
+      "set": "SV03: Obsidian Flames",
+      "number": "178/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509732.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509759",
+      "groupId": "23228",
+      "name": "Greedent ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "179/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509759.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509760",
+      "groupId": "23228",
+      "name": "Lechonk - 180/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "180/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509760.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509764",
+      "groupId": "23228",
+      "name": "Lechonk - 181/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "181/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509764.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509766",
+      "groupId": "23228",
+      "name": "Lechonk - 182/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "182/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509766.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509769",
+      "groupId": "23228",
+      "name": "Oinkologne - 183/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "183/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509769.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509773",
+      "groupId": "23228",
+      "name": "Oinkologne - 184/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "184/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509773.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "510901",
+      "groupId": "23228",
+      "name": "Flamigo",
+      "set": "SV03: Obsidian Flames",
+      "number": "185/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/510901.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509778",
+      "groupId": "23228",
+      "name": "Arven",
+      "set": "SV03: Obsidian Flames",
+      "number": "186/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509778.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.33,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509779",
+      "groupId": "23228",
+      "name": "Brassius",
+      "set": "SV03: Obsidian Flames",
+      "number": "187/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509779.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509780",
+      "groupId": "23228",
+      "name": "Geeta",
+      "set": "SV03: Obsidian Flames",
+      "number": "188/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509780.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509781",
+      "groupId": "23228",
+      "name": "Letter of Encouragement",
+      "set": "SV03: Obsidian Flames",
+      "number": "189/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509781.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509782",
+      "groupId": "23228",
+      "name": "Ortega",
+      "set": "SV03: Obsidian Flames",
+      "number": "190/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509782.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509783",
+      "groupId": "23228",
+      "name": "Patrol Cap",
+      "set": "SV03: Obsidian Flames",
+      "number": "191/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509783.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509784",
+      "groupId": "23228",
+      "name": "Pokemon League Headquarters",
+      "set": "SV03: Obsidian Flames",
+      "number": "192/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509784.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509785",
+      "groupId": "23228",
+      "name": "Poppy",
+      "set": "SV03: Obsidian Flames",
+      "number": "193/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509785.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509786",
+      "groupId": "23228",
+      "name": "Ryme",
+      "set": "SV03: Obsidian Flames",
+      "number": "194/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509786.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509787",
+      "groupId": "23228",
+      "name": "Team Star Grunt",
+      "set": "SV03: Obsidian Flames",
+      "number": "195/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509787.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509788",
+      "groupId": "23228",
+      "name": "Town Store",
+      "set": "SV03: Obsidian Flames",
+      "number": "196/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509788.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "510898",
+      "groupId": "23228",
+      "name": "Vengeful Punch",
+      "set": "SV03: Obsidian Flames",
+      "number": "197/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/510898.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509944",
+      "groupId": "23228",
+      "name": "Gloom - 198/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "198/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509944.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 18.54,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509945",
+      "groupId": "23228",
+      "name": "Ninetales - 199/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "199/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509945.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 34.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509946",
+      "groupId": "23228",
+      "name": "Palafin - 200/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "200/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509946.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509948",
+      "groupId": "23228",
+      "name": "Bellibolt - 201/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "201/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509948.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.57,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509949",
+      "groupId": "23228",
+      "name": "Cleffa - 202/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "202/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509949.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 32.92,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509950",
+      "groupId": "23228",
+      "name": "Larvitar - 203/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "203/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509950.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.53,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509951",
+      "groupId": "23228",
+      "name": "Houndour - 204/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "204/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509951.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509952",
+      "groupId": "23228",
+      "name": "Scizor - 205/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "205/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509952.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 12.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509954",
+      "groupId": "23228",
+      "name": "Varoom - 206/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "206/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509954.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509955",
+      "groupId": "23228",
+      "name": "Pidgey - 207/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "207/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509955.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509956",
+      "groupId": "23228",
+      "name": "Pidgeotto - 208/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "208/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509956.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 10.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509957",
+      "groupId": "23228",
+      "name": "Lechonk - 209/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "209/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509957.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 10.59,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509959",
+      "groupId": "23228",
+      "name": "Eiscue ex - 210/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "210/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509959.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.54,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509960",
+      "groupId": "23228",
+      "name": "Tyranitar ex - 211/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "211/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509960.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.94,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509961",
+      "groupId": "23228",
+      "name": "Vespiquen ex - 212/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "212/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509961.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509962",
+      "groupId": "23228",
+      "name": "Glimmora ex - 213/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "213/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509962.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.86,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509964",
+      "groupId": "23228",
+      "name": "Absol ex - 214/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "214/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509964.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509963",
+      "groupId": "23228",
+      "name": "Charizard ex - 215/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "215/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509963.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 16.96,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509965",
+      "groupId": "23228",
+      "name": "Revavroom ex - 216/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "216/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509965.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509966",
+      "groupId": "23228",
+      "name": "Pidgeot ex - 217/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "217/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509966.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.56,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509967",
+      "groupId": "23228",
+      "name": "Geeta - 218/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "218/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509967.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509970",
+      "groupId": "23228",
+      "name": "Ortega - 219/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "219/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509970.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.97,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509973",
+      "groupId": "23228",
+      "name": "Poppy - 220/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "220/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509973.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509975",
+      "groupId": "23228",
+      "name": "Ryme - 221/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "221/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509975.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509979",
+      "groupId": "23228",
+      "name": "Eiscue ex - 222/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "222/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509979.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.91,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509980",
+      "groupId": "23228",
+      "name": "Charizard ex - 223/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "223/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509980.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 95.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509982",
+      "groupId": "23228",
+      "name": "Revavroom ex - 224/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "224/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509982.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.8,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509983",
+      "groupId": "23228",
+      "name": "Pidgeot ex - 225/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "225/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509983.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 16.91,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509986",
+      "groupId": "23228",
+      "name": "Geeta - 226/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "226/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509986.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509987",
+      "groupId": "23228",
+      "name": "Poppy - 227/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "227/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509987.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.57,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509989",
+      "groupId": "23228",
+      "name": "Charizard ex - 228/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "228/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509989.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 32.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509990",
+      "groupId": "23228",
+      "name": "Artazon - 229/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "229/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509990.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    },
+    {
+      "productId": "509992",
+      "groupId": "23228",
+      "name": "Basic Fire Energy - 230/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "230/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509992.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23228/prices",
+          "sourceSha256": "5c55eb463b5c10a239b886a0cee0a2600e26325e116083ddc342500e68be0c79"
+        }
+      ]
+    }
+  ]
+}

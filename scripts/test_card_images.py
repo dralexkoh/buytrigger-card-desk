@@ -23,14 +23,6 @@ MISSING = {
     'Espeon ex|108|30th Celebration',
     'Pikachu ex|107|30th Celebration',
     'Pikachu ex|109|30th Celebration',
-    # Crash or Crease ep3, 15 Dec 2026: tie-in regular Giratina V 130/196 has no shipped local picture.
-    'Giratina V|130/196|Lost Origin',
-    # Crash or Crease ep4, 16 Dec 2026: tie-in regular Rayquaza VMAX 111/203 has no shipped local picture.
-    'Rayquaza VMAX|111/203|Evolving Skies',
-    # Crash or Crease ep5, 17 Dec 2026: tie-in regular Giratina VSTAR 131/196 has no shipped local picture.
-    'Giratina VSTAR|131/196|Lost Origin',
-    # Crash or Crease ep6, 18 Dec 2026: tie-in regular Evolving Skies Espeon VMAX 065/203 has no shipped local picture.
-    'Espeon VMAX|065/203|Evolving Skies',
     # Japanese vs English same-art Feature, 17 Dec 2026: Japanese printings have no shipped local picture for the eBay block.
     'Blastoise ex|202/165|Japanese Pokémon Card 151',
     'Charizard ex|201/165|Japanese Pokémon Card 151',
@@ -82,7 +74,7 @@ class CardImages(unittest.TestCase):
 
     def test_blocks_match_shipped_files_and_leave_three_without_a_picture(self):
         self.assertEqual(len(self.cards), 140)
-        self.assertEqual(len(self.images), 87)
+        self.assertEqual(len(self.images), 91)
         keys = {f"{card['name']}|{card['number']}|{card['set']}" for card in self.cards}
         self.assertEqual(set(self.images) | MISSING, keys)
         for key in MISSING:
@@ -96,6 +88,10 @@ class CardImages(unittest.TestCase):
         self.assertEqual(self.images['Mega Rayquaza ex|138/103|Delta Reign'], 'assets/delta-reign/728061.jpg')
         self.assertEqual(self.images['Pikachu ex|238/191|Surging Sparks'], 'assets/surging-sparks/590027.jpg')
         self.assertEqual(self.images['Mega Darkrai ex|116/084|Pitch Black'], 'assets/pitch-black/704873.jpg')
+        self.assertEqual(self.images['Espeon VMAX|065/203|Evolving Skies'], 'assets/evolving-skies/246690.jpg')
+        self.assertEqual(self.images['Rayquaza VMAX|111/203|Evolving Skies'], 'assets/evolving-skies/246730.jpg')
+        self.assertEqual(self.images['Giratina V|130/196|Lost Origin'], 'assets/lost-origin/284050.jpg')
+        self.assertEqual(self.images['Giratina VSTAR|131/196|Lost Origin'], 'assets/lost-origin/284051.jpg')
         self.assertEqual(self.images['Charizard|4/102|30th Celebration'], 'assets/thirtieth/714372.jpg')
         self.assertEqual(self.images['Lugia|149/147|30th Celebration'], 'assets/thirtieth/714386.jpg')
         self.assertIsNone(image_for(ROOT, 'Charizard', '4/102', 'Base Set'))

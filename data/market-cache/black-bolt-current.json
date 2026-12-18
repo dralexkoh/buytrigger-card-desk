@@ -1,0 +1,3281 @@
+{
+  "schemaVersion": 1,
+  "index": "black-bolt",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-17",
+  "sourceBuildAt": "2026-12-17T20:04:39+00:00",
+  "expiresAt": "2026-12-19T20:04:39+00:00",
+  "cards": [
+    {
+      "productId": "642450",
+      "groupId": "24325",
+      "name": "Snivy",
+      "set": "SV: Black Bolt",
+      "number": "001/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642450.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642451",
+      "groupId": "24325",
+      "name": "Servine",
+      "set": "SV: Black Bolt",
+      "number": "002/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642451.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642452",
+      "groupId": "24325",
+      "name": "Serperior ex",
+      "set": "SV: Black Bolt",
+      "number": "003/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642452.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642453",
+      "groupId": "24325",
+      "name": "Pansage",
+      "set": "SV: Black Bolt",
+      "number": "004/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642453.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642454",
+      "groupId": "24325",
+      "name": "Simisage",
+      "set": "SV: Black Bolt",
+      "number": "005/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642454.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642455",
+      "groupId": "24325",
+      "name": "Petilil",
+      "set": "SV: Black Bolt",
+      "number": "006/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642455.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642456",
+      "groupId": "24325",
+      "name": "Lilligant",
+      "set": "SV: Black Bolt",
+      "number": "007/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642456.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642457",
+      "groupId": "24325",
+      "name": "Maractus",
+      "set": "SV: Black Bolt",
+      "number": "008/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642457.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642458",
+      "groupId": "24325",
+      "name": "Karrablast",
+      "set": "SV: Black Bolt",
+      "number": "009/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642458.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642459",
+      "groupId": "24325",
+      "name": "Foongus",
+      "set": "SV: Black Bolt",
+      "number": "010/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642459.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642460",
+      "groupId": "24325",
+      "name": "Amoonguss",
+      "set": "SV: Black Bolt",
+      "number": "011/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642460.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642461",
+      "groupId": "24325",
+      "name": "Victini",
+      "set": "SV: Black Bolt",
+      "number": "012/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642461.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642462",
+      "groupId": "24325",
+      "name": "Darumaka",
+      "set": "SV: Black Bolt",
+      "number": "013/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642462.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642463",
+      "groupId": "24325",
+      "name": "Darmanitan",
+      "set": "SV: Black Bolt",
+      "number": "014/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642463.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642467",
+      "groupId": "24325",
+      "name": "Larvesta",
+      "set": "SV: Black Bolt",
+      "number": "015/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642467.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642468",
+      "groupId": "24325",
+      "name": "Volcarona",
+      "set": "SV: Black Bolt",
+      "number": "016/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642468.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642469",
+      "groupId": "24325",
+      "name": "Panpour",
+      "set": "SV: Black Bolt",
+      "number": "017/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642469.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642470",
+      "groupId": "24325",
+      "name": "Simipour",
+      "set": "SV: Black Bolt",
+      "number": "018/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642470.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642471",
+      "groupId": "24325",
+      "name": "Tympole",
+      "set": "SV: Black Bolt",
+      "number": "019/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642471.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642472",
+      "groupId": "24325",
+      "name": "Palpitoad",
+      "set": "SV: Black Bolt",
+      "number": "020/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642472.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642473",
+      "groupId": "24325",
+      "name": "Seismitoad",
+      "set": "SV: Black Bolt",
+      "number": "021/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642473.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642474",
+      "groupId": "24325",
+      "name": "Tirtouga",
+      "set": "SV: Black Bolt",
+      "number": "022/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642474.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642475",
+      "groupId": "24325",
+      "name": "Carracosta",
+      "set": "SV: Black Bolt",
+      "number": "023/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642475.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642476",
+      "groupId": "24325",
+      "name": "Alomomola",
+      "set": "SV: Black Bolt",
+      "number": "024/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642476.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642477",
+      "groupId": "24325",
+      "name": "Cubchoo",
+      "set": "SV: Black Bolt",
+      "number": "025/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642477.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642478",
+      "groupId": "24325",
+      "name": "Beartic",
+      "set": "SV: Black Bolt",
+      "number": "026/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642478.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642479",
+      "groupId": "24325",
+      "name": "Cryogonal",
+      "set": "SV: Black Bolt",
+      "number": "027/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642479.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642480",
+      "groupId": "24325",
+      "name": "Kyurem ex",
+      "set": "SV: Black Bolt",
+      "number": "028/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642480.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.46,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642481",
+      "groupId": "24325",
+      "name": "Emolga",
+      "set": "SV: Black Bolt",
+      "number": "029/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642481.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642482",
+      "groupId": "24325",
+      "name": "Tynamo",
+      "set": "SV: Black Bolt",
+      "number": "030/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642482.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642483",
+      "groupId": "24325",
+      "name": "Eelektrik",
+      "set": "SV: Black Bolt",
+      "number": "031/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642483.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642484",
+      "groupId": "24325",
+      "name": "Eelektross",
+      "set": "SV: Black Bolt",
+      "number": "032/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642484.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642485",
+      "groupId": "24325",
+      "name": "Thundurus",
+      "set": "SV: Black Bolt",
+      "number": "033/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642485.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642486",
+      "groupId": "24325",
+      "name": "Zekrom ex",
+      "set": "SV: Black Bolt",
+      "number": "034/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642486.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.57,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642487",
+      "groupId": "24325",
+      "name": "Munna",
+      "set": "SV: Black Bolt",
+      "number": "035/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642487.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642488",
+      "groupId": "24325",
+      "name": "Musharna",
+      "set": "SV: Black Bolt",
+      "number": "036/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642488.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642489",
+      "groupId": "24325",
+      "name": "Solosis",
+      "set": "SV: Black Bolt",
+      "number": "037/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642489.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642490",
+      "groupId": "24325",
+      "name": "Duosion",
+      "set": "SV: Black Bolt",
+      "number": "038/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642490.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642491",
+      "groupId": "24325",
+      "name": "Reuniclus",
+      "set": "SV: Black Bolt",
+      "number": "039/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642491.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642492",
+      "groupId": "24325",
+      "name": "Elgyem",
+      "set": "SV: Black Bolt",
+      "number": "040/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642492.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642493",
+      "groupId": "24325",
+      "name": "Beheeyem",
+      "set": "SV: Black Bolt",
+      "number": "041/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642493.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642494",
+      "groupId": "24325",
+      "name": "Golett",
+      "set": "SV: Black Bolt",
+      "number": "042/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642494.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642495",
+      "groupId": "24325",
+      "name": "Golurk",
+      "set": "SV: Black Bolt",
+      "number": "043/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642495.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642496",
+      "groupId": "24325",
+      "name": "Meloetta ex",
+      "set": "SV: Black Bolt",
+      "number": "044/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642496.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642497",
+      "groupId": "24325",
+      "name": "Drilbur",
+      "set": "SV: Black Bolt",
+      "number": "045/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642497.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642498",
+      "groupId": "24325",
+      "name": "Excadrill ex",
+      "set": "SV: Black Bolt",
+      "number": "046/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642498.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642499",
+      "groupId": "24325",
+      "name": "Timburr",
+      "set": "SV: Black Bolt",
+      "number": "047/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642499.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642500",
+      "groupId": "24325",
+      "name": "Gurdurr",
+      "set": "SV: Black Bolt",
+      "number": "048/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642500.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642501",
+      "groupId": "24325",
+      "name": "Conkeldurr",
+      "set": "SV: Black Bolt",
+      "number": "049/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642501.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642502",
+      "groupId": "24325",
+      "name": "Throh",
+      "set": "SV: Black Bolt",
+      "number": "050/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642502.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642503",
+      "groupId": "24325",
+      "name": "Dwebble",
+      "set": "SV: Black Bolt",
+      "number": "051/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642503.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642504",
+      "groupId": "24325",
+      "name": "Crustle",
+      "set": "SV: Black Bolt",
+      "number": "052/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642504.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642505",
+      "groupId": "24325",
+      "name": "Landorus",
+      "set": "SV: Black Bolt",
+      "number": "053/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642505.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642506",
+      "groupId": "24325",
+      "name": "Venipede",
+      "set": "SV: Black Bolt",
+      "number": "054/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642506.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642507",
+      "groupId": "24325",
+      "name": "Whirlipede",
+      "set": "SV: Black Bolt",
+      "number": "055/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642507.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642508",
+      "groupId": "24325",
+      "name": "Scolipede",
+      "set": "SV: Black Bolt",
+      "number": "056/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642508.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642509",
+      "groupId": "24325",
+      "name": "Sandile",
+      "set": "SV: Black Bolt",
+      "number": "057/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642509.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642510",
+      "groupId": "24325",
+      "name": "Krokorok",
+      "set": "SV: Black Bolt",
+      "number": "058/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642510.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642511",
+      "groupId": "24325",
+      "name": "Krookodile",
+      "set": "SV: Black Bolt",
+      "number": "059/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642511.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642514",
+      "groupId": "24325",
+      "name": "Escavalier",
+      "set": "SV: Black Bolt",
+      "number": "060/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642514.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642180",
+      "groupId": "24325",
+      "name": "Klink",
+      "set": "SV: Black Bolt",
+      "number": "061/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642180.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642181",
+      "groupId": "24325",
+      "name": "Klang",
+      "set": "SV: Black Bolt",
+      "number": "062/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642181.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642182",
+      "groupId": "24325",
+      "name": "Klinklang",
+      "set": "SV: Black Bolt",
+      "number": "063/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642182.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642515",
+      "groupId": "24325",
+      "name": "Pawniard",
+      "set": "SV: Black Bolt",
+      "number": "064/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642515.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642516",
+      "groupId": "24325",
+      "name": "Bisharp",
+      "set": "SV: Black Bolt",
+      "number": "065/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642516.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642517",
+      "groupId": "24325",
+      "name": "Cobalion",
+      "set": "SV: Black Bolt",
+      "number": "066/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642517.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642518",
+      "groupId": "24325",
+      "name": "Genesect ex",
+      "set": "SV: Black Bolt",
+      "number": "067/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642518.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642519",
+      "groupId": "24325",
+      "name": "Axew",
+      "set": "SV: Black Bolt",
+      "number": "068/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642519.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642520",
+      "groupId": "24325",
+      "name": "Fraxure",
+      "set": "SV: Black Bolt",
+      "number": "069/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642520.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642521",
+      "groupId": "24325",
+      "name": "Haxorus",
+      "set": "SV: Black Bolt",
+      "number": "070/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642521.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642522",
+      "groupId": "24325",
+      "name": "Pidove",
+      "set": "SV: Black Bolt",
+      "number": "071/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642522.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642523",
+      "groupId": "24325",
+      "name": "Tranquill",
+      "set": "SV: Black Bolt",
+      "number": "072/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642523.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642524",
+      "groupId": "24325",
+      "name": "Unfezant",
+      "set": "SV: Black Bolt",
+      "number": "073/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642524.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642525",
+      "groupId": "24325",
+      "name": "Audino - 074/086",
+      "set": "SV: Black Bolt",
+      "number": "074/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642525.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642526",
+      "groupId": "24325",
+      "name": "Minccino",
+      "set": "SV: Black Bolt",
+      "number": "075/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642526.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642527",
+      "groupId": "24325",
+      "name": "Cinccino",
+      "set": "SV: Black Bolt",
+      "number": "076/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642527.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642191",
+      "groupId": "24325",
+      "name": "Rufflet",
+      "set": "SV: Black Bolt",
+      "number": "077/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642191.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642192",
+      "groupId": "24325",
+      "name": "Braviary",
+      "set": "SV: Black Bolt",
+      "number": "078/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642192.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642531",
+      "groupId": "24325",
+      "name": "Air Balloon",
+      "set": "SV: Black Bolt",
+      "number": "079/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642531.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642529",
+      "groupId": "24325",
+      "name": "Antique Cover Fossil",
+      "set": "SV: Black Bolt",
+      "number": "080/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642529.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642528",
+      "groupId": "24325",
+      "name": "Energy Coin",
+      "set": "SV: Black Bolt",
+      "number": "081/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642528.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642534",
+      "groupId": "24325",
+      "name": "Fennel",
+      "set": "SV: Black Bolt",
+      "number": "082/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642534.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642532",
+      "groupId": "24325",
+      "name": "N's Plan",
+      "set": "SV: Black Bolt",
+      "number": "083/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642532.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642530",
+      "groupId": "24325",
+      "name": "Pokegear 3.0",
+      "set": "SV: Black Bolt",
+      "number": "084/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642530.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642533",
+      "groupId": "24325",
+      "name": "Professor's Research [Professor Juniper]",
+      "set": "SV: Black Bolt",
+      "number": "085/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642533.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642535",
+      "groupId": "24325",
+      "name": "Prism Energy",
+      "set": "SV: Black Bolt",
+      "number": "086/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642535.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642536",
+      "groupId": "24325",
+      "name": "Snivy - 087/086",
+      "set": "SV: Black Bolt",
+      "number": "087/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642536.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 19.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642537",
+      "groupId": "24325",
+      "name": "Servine - 088/086",
+      "set": "SV: Black Bolt",
+      "number": "088/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642537.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 12.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642538",
+      "groupId": "24325",
+      "name": "Pansage - 089/086",
+      "set": "SV: Black Bolt",
+      "number": "089/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642538.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 10.52,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642539",
+      "groupId": "24325",
+      "name": "Simisage - 090/086",
+      "set": "SV: Black Bolt",
+      "number": "090/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642539.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642540",
+      "groupId": "24325",
+      "name": "Petilil - 091/086",
+      "set": "SV: Black Bolt",
+      "number": "091/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642540.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 13.75,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642541",
+      "groupId": "24325",
+      "name": "Lilligant - 092/086",
+      "set": "SV: Black Bolt",
+      "number": "092/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642541.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 37.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642542",
+      "groupId": "24325",
+      "name": "Maractus - 093/086",
+      "set": "SV: Black Bolt",
+      "number": "093/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642542.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642543",
+      "groupId": "24325",
+      "name": "Karrablast - 094/086",
+      "set": "SV: Black Bolt",
+      "number": "094/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642543.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.52,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642544",
+      "groupId": "24325",
+      "name": "Foongus - 095/086",
+      "set": "SV: Black Bolt",
+      "number": "095/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642544.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 14.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642545",
+      "groupId": "24325",
+      "name": "Amoonguss - 096/086",
+      "set": "SV: Black Bolt",
+      "number": "096/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642545.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 35.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642547",
+      "groupId": "24325",
+      "name": "Darumaka - 097/086",
+      "set": "SV: Black Bolt",
+      "number": "097/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642547.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642548",
+      "groupId": "24325",
+      "name": "Darmanitan - 098/086",
+      "set": "SV: Black Bolt",
+      "number": "098/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642548.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642552",
+      "groupId": "24325",
+      "name": "Larvesta - 099/086",
+      "set": "SV: Black Bolt",
+      "number": "099/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642552.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642553",
+      "groupId": "24325",
+      "name": "Volcarona - 100/086",
+      "set": "SV: Black Bolt",
+      "number": "100/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642553.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 44.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642554",
+      "groupId": "24325",
+      "name": "Panpour - 101/086",
+      "set": "SV: Black Bolt",
+      "number": "101/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642554.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642555",
+      "groupId": "24325",
+      "name": "Simipour - 102/086",
+      "set": "SV: Black Bolt",
+      "number": "102/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642555.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642556",
+      "groupId": "24325",
+      "name": "Tympole - 103/086",
+      "set": "SV: Black Bolt",
+      "number": "103/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642556.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.94,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642557",
+      "groupId": "24325",
+      "name": "Palpitoad - 104/086",
+      "set": "SV: Black Bolt",
+      "number": "104/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642557.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642558",
+      "groupId": "24325",
+      "name": "Seismitoad - 105/086",
+      "set": "SV: Black Bolt",
+      "number": "105/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642558.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 173.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642559",
+      "groupId": "24325",
+      "name": "Tirtouga - 106/086",
+      "set": "SV: Black Bolt",
+      "number": "106/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642559.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 23.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642560",
+      "groupId": "24325",
+      "name": "Carracosta - 107/086",
+      "set": "SV: Black Bolt",
+      "number": "107/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642560.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642561",
+      "groupId": "24325",
+      "name": "Alomomola - 108/086",
+      "set": "SV: Black Bolt",
+      "number": "108/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642561.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 15.52,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642562",
+      "groupId": "24325",
+      "name": "Cubchoo - 109/086",
+      "set": "SV: Black Bolt",
+      "number": "109/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642562.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 13.95,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642563",
+      "groupId": "24325",
+      "name": "Beartic - 110/086",
+      "set": "SV: Black Bolt",
+      "number": "110/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642563.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642564",
+      "groupId": "24325",
+      "name": "Cryogonal - 111/086",
+      "set": "SV: Black Bolt",
+      "number": "111/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642564.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642565",
+      "groupId": "24325",
+      "name": "Emolga - 112/086",
+      "set": "SV: Black Bolt",
+      "number": "112/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642565.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.41,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642566",
+      "groupId": "24325",
+      "name": "Tynamo - 113/086",
+      "set": "SV: Black Bolt",
+      "number": "113/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642566.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 15.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642567",
+      "groupId": "24325",
+      "name": "Eelektrik - 114/086",
+      "set": "SV: Black Bolt",
+      "number": "114/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642567.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 16.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642568",
+      "groupId": "24325",
+      "name": "Eelektross - 115/086",
+      "set": "SV: Black Bolt",
+      "number": "115/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642568.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 13.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642570",
+      "groupId": "24325",
+      "name": "Munna - 116/086",
+      "set": "SV: Black Bolt",
+      "number": "116/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642570.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 13.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642571",
+      "groupId": "24325",
+      "name": "Musharna - 117/086",
+      "set": "SV: Black Bolt",
+      "number": "117/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642571.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.56,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642572",
+      "groupId": "24325",
+      "name": "Solosis - 118/086",
+      "set": "SV: Black Bolt",
+      "number": "118/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642572.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 21.41,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642573",
+      "groupId": "24325",
+      "name": "Duosion - 119/086",
+      "set": "SV: Black Bolt",
+      "number": "119/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642573.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 10.74,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642575",
+      "groupId": "24325",
+      "name": "Elgyem - 120/086",
+      "set": "SV: Black Bolt",
+      "number": "120/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642575.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642576",
+      "groupId": "24325",
+      "name": "Beheeyem - 121/086",
+      "set": "SV: Black Bolt",
+      "number": "121/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642576.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642577",
+      "groupId": "24325",
+      "name": "Golett - 122/086",
+      "set": "SV: Black Bolt",
+      "number": "122/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642577.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642578",
+      "groupId": "24325",
+      "name": "Golurk - 123/086",
+      "set": "SV: Black Bolt",
+      "number": "123/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642578.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 12.38,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642579",
+      "groupId": "24325",
+      "name": "Drilbur - 124/086",
+      "set": "SV: Black Bolt",
+      "number": "124/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642579.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642580",
+      "groupId": "24325",
+      "name": "Timburr - 125/086",
+      "set": "SV: Black Bolt",
+      "number": "125/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642580.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642581",
+      "groupId": "24325",
+      "name": "Gurdurr - 126/086",
+      "set": "SV: Black Bolt",
+      "number": "126/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642581.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642582",
+      "groupId": "24325",
+      "name": "Conkeldurr - 127/086",
+      "set": "SV: Black Bolt",
+      "number": "127/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642582.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 20.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642583",
+      "groupId": "24325",
+      "name": "Throh - 128/086",
+      "set": "SV: Black Bolt",
+      "number": "128/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642583.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.38,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642584",
+      "groupId": "24325",
+      "name": "Dwebble - 129/086",
+      "set": "SV: Black Bolt",
+      "number": "129/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642584.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 38.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642585",
+      "groupId": "24325",
+      "name": "Crustle - 130/086",
+      "set": "SV: Black Bolt",
+      "number": "130/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642585.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642586",
+      "groupId": "24325",
+      "name": "Landorus - 131/086",
+      "set": "SV: Black Bolt",
+      "number": "131/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642586.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 24.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642587",
+      "groupId": "24325",
+      "name": "Venipede - 132/086",
+      "set": "SV: Black Bolt",
+      "number": "132/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642587.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642588",
+      "groupId": "24325",
+      "name": "Whirlipede - 133/086",
+      "set": "SV: Black Bolt",
+      "number": "133/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642588.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.89,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642589",
+      "groupId": "24325",
+      "name": "Scolipede - 134/086",
+      "set": "SV: Black Bolt",
+      "number": "134/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642589.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 21.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642590",
+      "groupId": "24325",
+      "name": "Sandile - 135/086",
+      "set": "SV: Black Bolt",
+      "number": "135/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642590.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642591",
+      "groupId": "24325",
+      "name": "Krokorok - 136/086",
+      "set": "SV: Black Bolt",
+      "number": "136/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642591.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642592",
+      "groupId": "24325",
+      "name": "Krookodile - 137/086",
+      "set": "SV: Black Bolt",
+      "number": "137/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642592.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 36.98,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642595",
+      "groupId": "24325",
+      "name": "Escavalier - 138/086",
+      "set": "SV: Black Bolt",
+      "number": "138/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642595.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 13.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642261",
+      "groupId": "24325",
+      "name": "Klink - 139/086",
+      "set": "SV: Black Bolt",
+      "number": "139/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642261.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.53,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642262",
+      "groupId": "24325",
+      "name": "Klang - 140/086",
+      "set": "SV: Black Bolt",
+      "number": "140/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642262.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642263",
+      "groupId": "24325",
+      "name": "Klinklang - 141/086",
+      "set": "SV: Black Bolt",
+      "number": "141/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642263.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 30.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642596",
+      "groupId": "24325",
+      "name": "Pawniard - 142/086",
+      "set": "SV: Black Bolt",
+      "number": "142/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642596.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.74,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642597",
+      "groupId": "24325",
+      "name": "Bisharp - 143/086",
+      "set": "SV: Black Bolt",
+      "number": "143/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642597.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642598",
+      "groupId": "24325",
+      "name": "Cobalion - 144/086",
+      "set": "SV: Black Bolt",
+      "number": "144/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642598.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 22.48,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642599",
+      "groupId": "24325",
+      "name": "Axew - 145/086",
+      "set": "SV: Black Bolt",
+      "number": "145/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642599.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 15.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642600",
+      "groupId": "24325",
+      "name": "Fraxure - 146/086",
+      "set": "SV: Black Bolt",
+      "number": "146/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642600.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 21.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642601",
+      "groupId": "24325",
+      "name": "Haxorus - 147/086",
+      "set": "SV: Black Bolt",
+      "number": "147/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642601.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 48.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642602",
+      "groupId": "24325",
+      "name": "Pidove - 148/086",
+      "set": "SV: Black Bolt",
+      "number": "148/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642602.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 25.73,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642603",
+      "groupId": "24325",
+      "name": "Tranquill - 149/086",
+      "set": "SV: Black Bolt",
+      "number": "149/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642603.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642604",
+      "groupId": "24325",
+      "name": "Unfezant - 150/086",
+      "set": "SV: Black Bolt",
+      "number": "150/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642604.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 22.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642605",
+      "groupId": "24325",
+      "name": "Audino - 151/086",
+      "set": "SV: Black Bolt",
+      "number": "151/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642605.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 39.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642606",
+      "groupId": "24325",
+      "name": "Minccino - 152/086",
+      "set": "SV: Black Bolt",
+      "number": "152/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642606.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 21.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642607",
+      "groupId": "24325",
+      "name": "Cinccino - 153/086",
+      "set": "SV: Black Bolt",
+      "number": "153/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642607.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 20.54,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642271",
+      "groupId": "24325",
+      "name": "Rufflet - 154/086",
+      "set": "SV: Black Bolt",
+      "number": "154/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642271.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642272",
+      "groupId": "24325",
+      "name": "Braviary - 155/086",
+      "set": "SV: Black Bolt",
+      "number": "155/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642272.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.0,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642608",
+      "groupId": "24325",
+      "name": "Serperior ex - 156/086",
+      "set": "SV: Black Bolt",
+      "number": "156/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642608.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642609",
+      "groupId": "24325",
+      "name": "Kyurem ex - 157/086",
+      "set": "SV: Black Bolt",
+      "number": "157/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642609.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642610",
+      "groupId": "24325",
+      "name": "Zekrom ex - 158/086",
+      "set": "SV: Black Bolt",
+      "number": "158/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642610.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642611",
+      "groupId": "24325",
+      "name": "Meloetta ex - 159/086",
+      "set": "SV: Black Bolt",
+      "number": "159/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642611.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642612",
+      "groupId": "24325",
+      "name": "Excadrill ex - 160/086",
+      "set": "SV: Black Bolt",
+      "number": "160/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642612.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642613",
+      "groupId": "24325",
+      "name": "Genesect ex - 161/086",
+      "set": "SV: Black Bolt",
+      "number": "161/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642613.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.48,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642615",
+      "groupId": "24325",
+      "name": "Fennel - 162/086",
+      "set": "SV: Black Bolt",
+      "number": "162/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642615.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642614",
+      "groupId": "24325",
+      "name": "N's Plan - 163/086",
+      "set": "SV: Black Bolt",
+      "number": "163/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642614.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642616",
+      "groupId": "24325",
+      "name": "Serperior ex - 164/086",
+      "set": "SV: Black Bolt",
+      "number": "164/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642616.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 34.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642617",
+      "groupId": "24325",
+      "name": "Kyurem ex - 165/086",
+      "set": "SV: Black Bolt",
+      "number": "165/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642617.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 56.74,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642618",
+      "groupId": "24325",
+      "name": "Zekrom ex - 166/086",
+      "set": "SV: Black Bolt",
+      "number": "166/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642618.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 186.74,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642619",
+      "groupId": "24325",
+      "name": "Meloetta ex - 167/086",
+      "set": "SV: Black Bolt",
+      "number": "167/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642619.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 27.95,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642620",
+      "groupId": "24325",
+      "name": "Excadrill ex - 168/086",
+      "set": "SV: Black Bolt",
+      "number": "168/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642620.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 15.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642621",
+      "groupId": "24325",
+      "name": "Genesect ex - 169/086",
+      "set": "SV: Black Bolt",
+      "number": "169/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642621.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 31.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642622",
+      "groupId": "24325",
+      "name": "N's Plan - 170/086",
+      "set": "SV: Black Bolt",
+      "number": "170/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642622.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 49.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642546",
+      "groupId": "24325",
+      "name": "Victini - 171/086",
+      "set": "SV: Black Bolt",
+      "number": "171/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642546.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 562.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    },
+    {
+      "productId": "642623",
+      "groupId": "24325",
+      "name": "Zekrom ex - 172/086",
+      "set": "SV: Black Bolt",
+      "number": "172/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642623.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 485.8,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24325/prices",
+          "sourceSha256": "16e7947e7036e0d8ae11661f8d620fb658fc0da4254dc66a9972262656a32455"
+        }
+      ]
+    }
+  ]
+}

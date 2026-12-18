@@ -1,0 +1,1747 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "black-bolt",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-black-bolt-642450-holofoil",
+      "name": "Snivy",
+      "set": "SV: Black Bolt",
+      "number": "001/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642450.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642451-normal",
+      "name": "Servine",
+      "set": "SV: Black Bolt",
+      "number": "002/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642451.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642452-holofoil",
+      "name": "Serperior ex",
+      "set": "SV: Black Bolt",
+      "number": "003/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642452.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-black-bolt-642453-normal",
+      "name": "Pansage",
+      "set": "SV: Black Bolt",
+      "number": "004/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642453.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642454-normal",
+      "name": "Simisage",
+      "set": "SV: Black Bolt",
+      "number": "005/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642454.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642455-normal",
+      "name": "Petilil",
+      "set": "SV: Black Bolt",
+      "number": "006/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642455.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642456-normal",
+      "name": "Lilligant",
+      "set": "SV: Black Bolt",
+      "number": "007/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642456.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642457-normal",
+      "name": "Maractus",
+      "set": "SV: Black Bolt",
+      "number": "008/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642457.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642458-normal",
+      "name": "Karrablast",
+      "set": "SV: Black Bolt",
+      "number": "009/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642458.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642459-normal",
+      "name": "Foongus",
+      "set": "SV: Black Bolt",
+      "number": "010/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642459.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642460-normal",
+      "name": "Amoonguss",
+      "set": "SV: Black Bolt",
+      "number": "011/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642460.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642461-holofoil",
+      "name": "Victini",
+      "set": "SV: Black Bolt",
+      "number": "012/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642461.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-black-bolt-642462-normal",
+      "name": "Darumaka",
+      "set": "SV: Black Bolt",
+      "number": "013/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642462.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642463-normal",
+      "name": "Darmanitan",
+      "set": "SV: Black Bolt",
+      "number": "014/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642463.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642467-normal",
+      "name": "Larvesta",
+      "set": "SV: Black Bolt",
+      "number": "015/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642467.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642468-holofoil",
+      "name": "Volcarona",
+      "set": "SV: Black Bolt",
+      "number": "016/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642468.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-black-bolt-642469-normal",
+      "name": "Panpour",
+      "set": "SV: Black Bolt",
+      "number": "017/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642469.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642470-normal",
+      "name": "Simipour",
+      "set": "SV: Black Bolt",
+      "number": "018/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642470.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642471-normal",
+      "name": "Tympole",
+      "set": "SV: Black Bolt",
+      "number": "019/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642471.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642472-normal",
+      "name": "Palpitoad",
+      "set": "SV: Black Bolt",
+      "number": "020/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642472.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642473-normal",
+      "name": "Seismitoad",
+      "set": "SV: Black Bolt",
+      "number": "021/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642473.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642474-normal",
+      "name": "Tirtouga",
+      "set": "SV: Black Bolt",
+      "number": "022/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642474.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642475-holofoil",
+      "name": "Carracosta",
+      "set": "SV: Black Bolt",
+      "number": "023/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642475.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-black-bolt-642476-normal",
+      "name": "Alomomola",
+      "set": "SV: Black Bolt",
+      "number": "024/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642476.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642477-normal",
+      "name": "Cubchoo",
+      "set": "SV: Black Bolt",
+      "number": "025/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642477.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642478-holofoil",
+      "name": "Beartic",
+      "set": "SV: Black Bolt",
+      "number": "026/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642478.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-black-bolt-642479-normal",
+      "name": "Cryogonal",
+      "set": "SV: Black Bolt",
+      "number": "027/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642479.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642480-holofoil",
+      "name": "Kyurem ex",
+      "set": "SV: Black Bolt",
+      "number": "028/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642480.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-black-bolt-642481-normal",
+      "name": "Emolga",
+      "set": "SV: Black Bolt",
+      "number": "029/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642481.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642482-normal",
+      "name": "Tynamo",
+      "set": "SV: Black Bolt",
+      "number": "030/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642482.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642483-normal",
+      "name": "Eelektrik",
+      "set": "SV: Black Bolt",
+      "number": "031/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642483.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642484-normal",
+      "name": "Eelektross",
+      "set": "SV: Black Bolt",
+      "number": "032/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642484.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642485-holofoil",
+      "name": "Thundurus",
+      "set": "SV: Black Bolt",
+      "number": "033/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642485.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-black-bolt-642486-holofoil",
+      "name": "Zekrom ex",
+      "set": "SV: Black Bolt",
+      "number": "034/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642486.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-black-bolt-642487-normal",
+      "name": "Munna",
+      "set": "SV: Black Bolt",
+      "number": "035/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642487.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642488-normal",
+      "name": "Musharna",
+      "set": "SV: Black Bolt",
+      "number": "036/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642488.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642489-normal",
+      "name": "Solosis",
+      "set": "SV: Black Bolt",
+      "number": "037/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642489.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642490-normal",
+      "name": "Duosion",
+      "set": "SV: Black Bolt",
+      "number": "038/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642490.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642491-normal",
+      "name": "Reuniclus",
+      "set": "SV: Black Bolt",
+      "number": "039/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642491.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642492-normal",
+      "name": "Elgyem",
+      "set": "SV: Black Bolt",
+      "number": "040/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642492.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642493-normal",
+      "name": "Beheeyem",
+      "set": "SV: Black Bolt",
+      "number": "041/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642493.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642494-normal",
+      "name": "Golett",
+      "set": "SV: Black Bolt",
+      "number": "042/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642494.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642495-normal",
+      "name": "Golurk",
+      "set": "SV: Black Bolt",
+      "number": "043/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642495.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642496-holofoil",
+      "name": "Meloetta ex",
+      "set": "SV: Black Bolt",
+      "number": "044/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642496.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-black-bolt-642497-normal",
+      "name": "Drilbur",
+      "set": "SV: Black Bolt",
+      "number": "045/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642497.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642498-holofoil",
+      "name": "Excadrill ex",
+      "set": "SV: Black Bolt",
+      "number": "046/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642498.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-black-bolt-642499-normal",
+      "name": "Timburr",
+      "set": "SV: Black Bolt",
+      "number": "047/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642499.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642500-normal",
+      "name": "Gurdurr",
+      "set": "SV: Black Bolt",
+      "number": "048/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642500.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642501-holofoil",
+      "name": "Conkeldurr",
+      "set": "SV: Black Bolt",
+      "number": "049/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642501.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-black-bolt-642502-normal",
+      "name": "Throh",
+      "set": "SV: Black Bolt",
+      "number": "050/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642502.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642503-normal",
+      "name": "Dwebble",
+      "set": "SV: Black Bolt",
+      "number": "051/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642503.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642504-normal",
+      "name": "Crustle",
+      "set": "SV: Black Bolt",
+      "number": "052/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642504.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642505-holofoil",
+      "name": "Landorus",
+      "set": "SV: Black Bolt",
+      "number": "053/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642505.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-black-bolt-642506-normal",
+      "name": "Venipede",
+      "set": "SV: Black Bolt",
+      "number": "054/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642506.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642507-normal",
+      "name": "Whirlipede",
+      "set": "SV: Black Bolt",
+      "number": "055/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642507.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642508-normal",
+      "name": "Scolipede",
+      "set": "SV: Black Bolt",
+      "number": "056/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642508.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642509-normal",
+      "name": "Sandile",
+      "set": "SV: Black Bolt",
+      "number": "057/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642509.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642510-normal",
+      "name": "Krokorok",
+      "set": "SV: Black Bolt",
+      "number": "058/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642510.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642511-normal",
+      "name": "Krookodile",
+      "set": "SV: Black Bolt",
+      "number": "059/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642511.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642514-normal",
+      "name": "Escavalier",
+      "set": "SV: Black Bolt",
+      "number": "060/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642514.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642180-normal",
+      "name": "Klink",
+      "set": "SV: Black Bolt",
+      "number": "061/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642180.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642181-normal",
+      "name": "Klang",
+      "set": "SV: Black Bolt",
+      "number": "062/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642181.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642182-holofoil",
+      "name": "Klinklang",
+      "set": "SV: Black Bolt",
+      "number": "063/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642182.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-black-bolt-642515-normal",
+      "name": "Pawniard",
+      "set": "SV: Black Bolt",
+      "number": "064/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642515.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642516-normal",
+      "name": "Bisharp",
+      "set": "SV: Black Bolt",
+      "number": "065/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642516.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642517-holofoil",
+      "name": "Cobalion",
+      "set": "SV: Black Bolt",
+      "number": "066/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642517.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-black-bolt-642518-holofoil",
+      "name": "Genesect ex",
+      "set": "SV: Black Bolt",
+      "number": "067/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642518.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-black-bolt-642519-normal",
+      "name": "Axew",
+      "set": "SV: Black Bolt",
+      "number": "068/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642519.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642520-normal",
+      "name": "Fraxure",
+      "set": "SV: Black Bolt",
+      "number": "069/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642520.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642521-holofoil",
+      "name": "Haxorus",
+      "set": "SV: Black Bolt",
+      "number": "070/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642521.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-black-bolt-642522-normal",
+      "name": "Pidove",
+      "set": "SV: Black Bolt",
+      "number": "071/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642522.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642523-normal",
+      "name": "Tranquill",
+      "set": "SV: Black Bolt",
+      "number": "072/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642523.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642524-normal",
+      "name": "Unfezant",
+      "set": "SV: Black Bolt",
+      "number": "073/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642524.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642525-normal",
+      "name": "Audino - 074/086",
+      "set": "SV: Black Bolt",
+      "number": "074/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642525.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642526-normal",
+      "name": "Minccino",
+      "set": "SV: Black Bolt",
+      "number": "075/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642526.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642527-normal",
+      "name": "Cinccino",
+      "set": "SV: Black Bolt",
+      "number": "076/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642527.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642191-normal",
+      "name": "Rufflet",
+      "set": "SV: Black Bolt",
+      "number": "077/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642191.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642192-normal",
+      "name": "Braviary",
+      "set": "SV: Black Bolt",
+      "number": "078/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642192.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642531-normal",
+      "name": "Air Balloon",
+      "set": "SV: Black Bolt",
+      "number": "079/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642531.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642529-normal",
+      "name": "Antique Cover Fossil",
+      "set": "SV: Black Bolt",
+      "number": "080/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642529.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-black-bolt-642528-normal",
+      "name": "Energy Coin",
+      "set": "SV: Black Bolt",
+      "number": "081/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642528.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642534-normal",
+      "name": "Fennel",
+      "set": "SV: Black Bolt",
+      "number": "082/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642534.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642532-normal",
+      "name": "N's Plan",
+      "set": "SV: Black Bolt",
+      "number": "083/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642532.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642530-normal",
+      "name": "Pokegear 3.0",
+      "set": "SV: Black Bolt",
+      "number": "084/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642530.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642533-normal",
+      "name": "Professor's Research [Professor Juniper]",
+      "set": "SV: Black Bolt",
+      "number": "085/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642533.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642535-normal",
+      "name": "Prism Energy",
+      "set": "SV: Black Bolt",
+      "number": "086/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/black-bolt/642535.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-black-bolt-642536-holofoil",
+      "name": "Snivy - 087/086",
+      "set": "SV: Black Bolt",
+      "number": "087/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642536.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642537-holofoil",
+      "name": "Servine - 088/086",
+      "set": "SV: Black Bolt",
+      "number": "088/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642537.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642538-holofoil",
+      "name": "Pansage - 089/086",
+      "set": "SV: Black Bolt",
+      "number": "089/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642538.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642539-holofoil",
+      "name": "Simisage - 090/086",
+      "set": "SV: Black Bolt",
+      "number": "090/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642539.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642540-holofoil",
+      "name": "Petilil - 091/086",
+      "set": "SV: Black Bolt",
+      "number": "091/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642540.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642541-holofoil",
+      "name": "Lilligant - 092/086",
+      "set": "SV: Black Bolt",
+      "number": "092/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642541.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642542-holofoil",
+      "name": "Maractus - 093/086",
+      "set": "SV: Black Bolt",
+      "number": "093/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642542.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642543-holofoil",
+      "name": "Karrablast - 094/086",
+      "set": "SV: Black Bolt",
+      "number": "094/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642543.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642544-holofoil",
+      "name": "Foongus - 095/086",
+      "set": "SV: Black Bolt",
+      "number": "095/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642544.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642545-holofoil",
+      "name": "Amoonguss - 096/086",
+      "set": "SV: Black Bolt",
+      "number": "096/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642545.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642547-holofoil",
+      "name": "Darumaka - 097/086",
+      "set": "SV: Black Bolt",
+      "number": "097/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642547.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642548-holofoil",
+      "name": "Darmanitan - 098/086",
+      "set": "SV: Black Bolt",
+      "number": "098/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642548.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642552-holofoil",
+      "name": "Larvesta - 099/086",
+      "set": "SV: Black Bolt",
+      "number": "099/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642552.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642553-holofoil",
+      "name": "Volcarona - 100/086",
+      "set": "SV: Black Bolt",
+      "number": "100/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642553.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642554-holofoil",
+      "name": "Panpour - 101/086",
+      "set": "SV: Black Bolt",
+      "number": "101/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642554.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642555-holofoil",
+      "name": "Simipour - 102/086",
+      "set": "SV: Black Bolt",
+      "number": "102/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642555.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642556-holofoil",
+      "name": "Tympole - 103/086",
+      "set": "SV: Black Bolt",
+      "number": "103/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642556.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642557-holofoil",
+      "name": "Palpitoad - 104/086",
+      "set": "SV: Black Bolt",
+      "number": "104/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642557.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642558-holofoil",
+      "name": "Seismitoad - 105/086",
+      "set": "SV: Black Bolt",
+      "number": "105/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642558.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642559-holofoil",
+      "name": "Tirtouga - 106/086",
+      "set": "SV: Black Bolt",
+      "number": "106/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642559.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642560-holofoil",
+      "name": "Carracosta - 107/086",
+      "set": "SV: Black Bolt",
+      "number": "107/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642560.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642561-holofoil",
+      "name": "Alomomola - 108/086",
+      "set": "SV: Black Bolt",
+      "number": "108/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642561.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642562-holofoil",
+      "name": "Cubchoo - 109/086",
+      "set": "SV: Black Bolt",
+      "number": "109/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642562.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642563-holofoil",
+      "name": "Beartic - 110/086",
+      "set": "SV: Black Bolt",
+      "number": "110/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642563.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642564-holofoil",
+      "name": "Cryogonal - 111/086",
+      "set": "SV: Black Bolt",
+      "number": "111/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642564.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642565-holofoil",
+      "name": "Emolga - 112/086",
+      "set": "SV: Black Bolt",
+      "number": "112/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642565.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642566-holofoil",
+      "name": "Tynamo - 113/086",
+      "set": "SV: Black Bolt",
+      "number": "113/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642566.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642567-holofoil",
+      "name": "Eelektrik - 114/086",
+      "set": "SV: Black Bolt",
+      "number": "114/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642567.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642568-holofoil",
+      "name": "Eelektross - 115/086",
+      "set": "SV: Black Bolt",
+      "number": "115/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642568.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642570-holofoil",
+      "name": "Munna - 116/086",
+      "set": "SV: Black Bolt",
+      "number": "116/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642570.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642571-holofoil",
+      "name": "Musharna - 117/086",
+      "set": "SV: Black Bolt",
+      "number": "117/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642571.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642572-holofoil",
+      "name": "Solosis - 118/086",
+      "set": "SV: Black Bolt",
+      "number": "118/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642572.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642573-holofoil",
+      "name": "Duosion - 119/086",
+      "set": "SV: Black Bolt",
+      "number": "119/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642573.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642575-holofoil",
+      "name": "Elgyem - 120/086",
+      "set": "SV: Black Bolt",
+      "number": "120/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642575.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642576-holofoil",
+      "name": "Beheeyem - 121/086",
+      "set": "SV: Black Bolt",
+      "number": "121/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642576.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642577-holofoil",
+      "name": "Golett - 122/086",
+      "set": "SV: Black Bolt",
+      "number": "122/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642577.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642578-holofoil",
+      "name": "Golurk - 123/086",
+      "set": "SV: Black Bolt",
+      "number": "123/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642578.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642579-holofoil",
+      "name": "Drilbur - 124/086",
+      "set": "SV: Black Bolt",
+      "number": "124/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642579.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642580-holofoil",
+      "name": "Timburr - 125/086",
+      "set": "SV: Black Bolt",
+      "number": "125/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642580.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642581-holofoil",
+      "name": "Gurdurr - 126/086",
+      "set": "SV: Black Bolt",
+      "number": "126/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642581.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642582-holofoil",
+      "name": "Conkeldurr - 127/086",
+      "set": "SV: Black Bolt",
+      "number": "127/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642582.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642583-holofoil",
+      "name": "Throh - 128/086",
+      "set": "SV: Black Bolt",
+      "number": "128/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642583.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642584-holofoil",
+      "name": "Dwebble - 129/086",
+      "set": "SV: Black Bolt",
+      "number": "129/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642584.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642585-holofoil",
+      "name": "Crustle - 130/086",
+      "set": "SV: Black Bolt",
+      "number": "130/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642585.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642586-holofoil",
+      "name": "Landorus - 131/086",
+      "set": "SV: Black Bolt",
+      "number": "131/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642586.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642587-holofoil",
+      "name": "Venipede - 132/086",
+      "set": "SV: Black Bolt",
+      "number": "132/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642587.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642588-holofoil",
+      "name": "Whirlipede - 133/086",
+      "set": "SV: Black Bolt",
+      "number": "133/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642588.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642589-holofoil",
+      "name": "Scolipede - 134/086",
+      "set": "SV: Black Bolt",
+      "number": "134/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642589.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642590-holofoil",
+      "name": "Sandile - 135/086",
+      "set": "SV: Black Bolt",
+      "number": "135/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642590.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642591-holofoil",
+      "name": "Krokorok - 136/086",
+      "set": "SV: Black Bolt",
+      "number": "136/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642591.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642592-holofoil",
+      "name": "Krookodile - 137/086",
+      "set": "SV: Black Bolt",
+      "number": "137/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642592.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642595-holofoil",
+      "name": "Escavalier - 138/086",
+      "set": "SV: Black Bolt",
+      "number": "138/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642595.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642261-holofoil",
+      "name": "Klink - 139/086",
+      "set": "SV: Black Bolt",
+      "number": "139/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642261.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642262-holofoil",
+      "name": "Klang - 140/086",
+      "set": "SV: Black Bolt",
+      "number": "140/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642262.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642263-holofoil",
+      "name": "Klinklang - 141/086",
+      "set": "SV: Black Bolt",
+      "number": "141/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642263.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642596-holofoil",
+      "name": "Pawniard - 142/086",
+      "set": "SV: Black Bolt",
+      "number": "142/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642596.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642597-holofoil",
+      "name": "Bisharp - 143/086",
+      "set": "SV: Black Bolt",
+      "number": "143/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642597.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642598-holofoil",
+      "name": "Cobalion - 144/086",
+      "set": "SV: Black Bolt",
+      "number": "144/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642598.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642599-holofoil",
+      "name": "Axew - 145/086",
+      "set": "SV: Black Bolt",
+      "number": "145/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642599.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642600-holofoil",
+      "name": "Fraxure - 146/086",
+      "set": "SV: Black Bolt",
+      "number": "146/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642600.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642601-holofoil",
+      "name": "Haxorus - 147/086",
+      "set": "SV: Black Bolt",
+      "number": "147/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642601.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642602-holofoil",
+      "name": "Pidove - 148/086",
+      "set": "SV: Black Bolt",
+      "number": "148/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642602.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642603-holofoil",
+      "name": "Tranquill - 149/086",
+      "set": "SV: Black Bolt",
+      "number": "149/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642603.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642604-holofoil",
+      "name": "Unfezant - 150/086",
+      "set": "SV: Black Bolt",
+      "number": "150/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642604.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642605-holofoil",
+      "name": "Audino - 151/086",
+      "set": "SV: Black Bolt",
+      "number": "151/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642605.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642606-holofoil",
+      "name": "Minccino - 152/086",
+      "set": "SV: Black Bolt",
+      "number": "152/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642606.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642607-holofoil",
+      "name": "Cinccino - 153/086",
+      "set": "SV: Black Bolt",
+      "number": "153/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642607.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642271-holofoil",
+      "name": "Rufflet - 154/086",
+      "set": "SV: Black Bolt",
+      "number": "154/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642271.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642272-holofoil",
+      "name": "Braviary - 155/086",
+      "set": "SV: Black Bolt",
+      "number": "155/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642272.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642608-holofoil",
+      "name": "Serperior ex - 156/086",
+      "set": "SV: Black Bolt",
+      "number": "156/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642608.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-black-bolt-642609-holofoil",
+      "name": "Kyurem ex - 157/086",
+      "set": "SV: Black Bolt",
+      "number": "157/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642609.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-black-bolt-642610-holofoil",
+      "name": "Zekrom ex - 158/086",
+      "set": "SV: Black Bolt",
+      "number": "158/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642610.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-black-bolt-642611-holofoil",
+      "name": "Meloetta ex - 159/086",
+      "set": "SV: Black Bolt",
+      "number": "159/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642611.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-black-bolt-642612-holofoil",
+      "name": "Excadrill ex - 160/086",
+      "set": "SV: Black Bolt",
+      "number": "160/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642612.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-black-bolt-642613-holofoil",
+      "name": "Genesect ex - 161/086",
+      "set": "SV: Black Bolt",
+      "number": "161/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642613.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-black-bolt-642615-holofoil",
+      "name": "Fennel - 162/086",
+      "set": "SV: Black Bolt",
+      "number": "162/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642615.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-black-bolt-642614-holofoil",
+      "name": "N's Plan - 163/086",
+      "set": "SV: Black Bolt",
+      "number": "163/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642614.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-black-bolt-642616-holofoil",
+      "name": "Serperior ex - 164/086",
+      "set": "SV: Black Bolt",
+      "number": "164/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642616.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642617-holofoil",
+      "name": "Kyurem ex - 165/086",
+      "set": "SV: Black Bolt",
+      "number": "165/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642617.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642618-holofoil",
+      "name": "Zekrom ex - 166/086",
+      "set": "SV: Black Bolt",
+      "number": "166/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642618.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642619-holofoil",
+      "name": "Meloetta ex - 167/086",
+      "set": "SV: Black Bolt",
+      "number": "167/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642619.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642620-holofoil",
+      "name": "Excadrill ex - 168/086",
+      "set": "SV: Black Bolt",
+      "number": "168/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642620.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642621-holofoil",
+      "name": "Genesect ex - 169/086",
+      "set": "SV: Black Bolt",
+      "number": "169/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642621.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642622-holofoil",
+      "name": "N's Plan - 170/086",
+      "set": "SV: Black Bolt",
+      "number": "170/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642622.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-black-bolt-642546-holofoil",
+      "name": "Victini - 171/086",
+      "set": "SV: Black Bolt",
+      "number": "171/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642546.jpg",
+      "rarity": "Black White Rare"
+    },
+    {
+      "key": "en-black-bolt-642623-holofoil",
+      "name": "Zekrom ex - 172/086",
+      "set": "SV: Black Bolt",
+      "number": "172/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/black-bolt/642623.jpg",
+      "rarity": "Black White Rare"
+    }
+  ],
+  "sourceDate": "2026-12-17",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-17",
+      "url": "https://tcgcsv.com/tcgplayer/3/24325/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2025-07-18",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-17. The index start date is 18 July 2025. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "50b080f5ec61830bb5e3946e3d576ab866d2c490d2eb327b92839113c84ee8c2"
+}

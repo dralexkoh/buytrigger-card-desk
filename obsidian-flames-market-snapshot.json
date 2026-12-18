@@ -1,0 +1,2327 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "obsidian-flames",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-obsidian-flames-509637-normal",
+      "name": "Oddish",
+      "set": "SV03: Obsidian Flames",
+      "number": "001/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509637.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509653-normal",
+      "name": "Gloom",
+      "set": "SV03: Obsidian Flames",
+      "number": "002/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509653.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509654-normal",
+      "name": "Bellossom",
+      "set": "SV03: Obsidian Flames",
+      "number": "003/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509654.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509655-normal",
+      "name": "Scyther",
+      "set": "SV03: Obsidian Flames",
+      "number": "004/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509655.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509657-normal",
+      "name": "Shuckle",
+      "set": "SV03: Obsidian Flames",
+      "number": "005/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509657.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509658-normal",
+      "name": "Surskit",
+      "set": "SV03: Obsidian Flames",
+      "number": "006/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509658.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509660-normal",
+      "name": "Masquerain",
+      "set": "SV03: Obsidian Flames",
+      "number": "007/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509660.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509662-normal",
+      "name": "Combee",
+      "set": "SV03: Obsidian Flames",
+      "number": "008/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509662.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509665-normal",
+      "name": "Foongus",
+      "set": "SV03: Obsidian Flames",
+      "number": "009/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509665.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509700-normal",
+      "name": "Amoonguss",
+      "set": "SV03: Obsidian Flames",
+      "number": "010/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509700.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509671-normal",
+      "name": "Phantump",
+      "set": "SV03: Obsidian Flames",
+      "number": "011/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509671.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509672-normal",
+      "name": "Trevenant",
+      "set": "SV03: Obsidian Flames",
+      "number": "012/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509672.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509692-normal",
+      "name": "Rowlet",
+      "set": "SV03: Obsidian Flames",
+      "number": "013/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509692.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509705-normal",
+      "name": "Dartrix",
+      "set": "SV03: Obsidian Flames",
+      "number": "014/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509705.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509719-holofoil",
+      "name": "Decidueye ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "015/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509719.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509734-normal",
+      "name": "Bounsweet",
+      "set": "SV03: Obsidian Flames",
+      "number": "016/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509734.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509748-normal",
+      "name": "Steenee",
+      "set": "SV03: Obsidian Flames",
+      "number": "017/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509748.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509751-normal",
+      "name": "Tsareena",
+      "set": "SV03: Obsidian Flames",
+      "number": "018/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509751.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509754-normal",
+      "name": "Smoliv",
+      "set": "SV03: Obsidian Flames",
+      "number": "019/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509754.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509757-normal",
+      "name": "Dolliv",
+      "set": "SV03: Obsidian Flames",
+      "number": "020/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509757.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509762-normal",
+      "name": "Arboliva",
+      "set": "SV03: Obsidian Flames",
+      "number": "021/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509762.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509767-holofoil",
+      "name": "Toedscruel ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "022/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509767.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509771-normal",
+      "name": "Capsakid - 023/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "023/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509771.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-510900-normal",
+      "name": "Capsakid - 024/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "024/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/510900.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509776-holofoil",
+      "name": "Scovillain",
+      "set": "SV03: Obsidian Flames",
+      "number": "025/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509776.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509703-normal",
+      "name": "Charmander",
+      "set": "SV03: Obsidian Flames",
+      "number": "026/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509703.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509708-normal",
+      "name": "Charmeleon",
+      "set": "SV03: Obsidian Flames",
+      "number": "027/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509708.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509717-normal",
+      "name": "Vulpix",
+      "set": "SV03: Obsidian Flames",
+      "number": "028/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509717.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509724-normal",
+      "name": "Ninetales",
+      "set": "SV03: Obsidian Flames",
+      "number": "029/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509724.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509725-holofoil",
+      "name": "Entei",
+      "set": "SV03: Obsidian Flames",
+      "number": "030/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509725.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509726-normal",
+      "name": "Numel",
+      "set": "SV03: Obsidian Flames",
+      "number": "031/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509726.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509728-normal",
+      "name": "Camerupt",
+      "set": "SV03: Obsidian Flames",
+      "number": "032/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509728.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509731-holofoil",
+      "name": "Victini ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "033/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509731.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509733-normal",
+      "name": "Darumaka",
+      "set": "SV03: Obsidian Flames",
+      "number": "034/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509733.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509735-normal",
+      "name": "Darmanitan",
+      "set": "SV03: Obsidian Flames",
+      "number": "035/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509735.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509737-normal",
+      "name": "Litwick",
+      "set": "SV03: Obsidian Flames",
+      "number": "036/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509737.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509739-normal",
+      "name": "Lampent",
+      "set": "SV03: Obsidian Flames",
+      "number": "037/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509739.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509742-normal",
+      "name": "Chandelure",
+      "set": "SV03: Obsidian Flames",
+      "number": "038/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509742.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509744-normal",
+      "name": "Heatmor",
+      "set": "SV03: Obsidian Flames",
+      "number": "039/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509744.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509746-normal",
+      "name": "Larvesta",
+      "set": "SV03: Obsidian Flames",
+      "number": "040/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509746.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509747-normal",
+      "name": "Volcarona",
+      "set": "SV03: Obsidian Flames",
+      "number": "041/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509747.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509753-holofoil",
+      "name": "Eiscue ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "042/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509753.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509755-normal",
+      "name": "Charcadet",
+      "set": "SV03: Obsidian Flames",
+      "number": "043/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509755.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509756-normal",
+      "name": "Armarouge",
+      "set": "SV03: Obsidian Flames",
+      "number": "044/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509756.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509761-normal",
+      "name": "Lapras",
+      "set": "SV03: Obsidian Flames",
+      "number": "045/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509761.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509763-normal",
+      "name": "Carvanha",
+      "set": "SV03: Obsidian Flames",
+      "number": "046/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509763.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509770-normal",
+      "name": "Sharpedo",
+      "set": "SV03: Obsidian Flames",
+      "number": "047/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509770.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509772-normal",
+      "name": "Buizel",
+      "set": "SV03: Obsidian Flames",
+      "number": "048/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509772.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509774-normal",
+      "name": "Floatzel",
+      "set": "SV03: Obsidian Flames",
+      "number": "049/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509774.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509775-normal",
+      "name": "Tympole",
+      "set": "SV03: Obsidian Flames",
+      "number": "050/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509775.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509794-normal",
+      "name": "Palpitoad",
+      "set": "SV03: Obsidian Flames",
+      "number": "051/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509794.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509796-normal",
+      "name": "Seismitoad",
+      "set": "SV03: Obsidian Flames",
+      "number": "052/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509796.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509798-normal",
+      "name": "Cubchoo",
+      "set": "SV03: Obsidian Flames",
+      "number": "053/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509798.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509800-normal",
+      "name": "Beartic",
+      "set": "SV03: Obsidian Flames",
+      "number": "054/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509800.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509802-normal",
+      "name": "Cryogonal",
+      "set": "SV03: Obsidian Flames",
+      "number": "055/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509802.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509803-normal",
+      "name": "Froakie",
+      "set": "SV03: Obsidian Flames",
+      "number": "056/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509803.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509805-normal",
+      "name": "Frogadier",
+      "set": "SV03: Obsidian Flames",
+      "number": "057/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509805.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509807-normal",
+      "name": "Wiglett",
+      "set": "SV03: Obsidian Flames",
+      "number": "058/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509807.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509810-normal",
+      "name": "Wugtrio",
+      "set": "SV03: Obsidian Flames",
+      "number": "059/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509810.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509812-normal",
+      "name": "Finizen - 060/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "060/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509812.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509816-normal",
+      "name": "Finizen - 061/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "061/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509816.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509819-holofoil",
+      "name": "Palafin",
+      "set": "SV03: Obsidian Flames",
+      "number": "062/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509819.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509823-normal",
+      "name": "Magnemite",
+      "set": "SV03: Obsidian Flames",
+      "number": "063/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509823.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509826-normal",
+      "name": "Magneton",
+      "set": "SV03: Obsidian Flames",
+      "number": "064/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509826.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509829-normal",
+      "name": "Magnezone",
+      "set": "SV03: Obsidian Flames",
+      "number": "065/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509829.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509831-holofoil",
+      "name": "Tyranitar ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "066/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509831.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509832-normal",
+      "name": "Tynamo",
+      "set": "SV03: Obsidian Flames",
+      "number": "067/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509832.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509834-normal",
+      "name": "Eelektrik",
+      "set": "SV03: Obsidian Flames",
+      "number": "068/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509834.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509835-normal",
+      "name": "Eelektross",
+      "set": "SV03: Obsidian Flames",
+      "number": "069/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509835.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509837-holofoil",
+      "name": "Thundurus",
+      "set": "SV03: Obsidian Flames",
+      "number": "070/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509837.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509841-normal",
+      "name": "Toxel",
+      "set": "SV03: Obsidian Flames",
+      "number": "071/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509841.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509844-holofoil",
+      "name": "Toxtricity",
+      "set": "SV03: Obsidian Flames",
+      "number": "072/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509844.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509846-holofoil",
+      "name": "Pawmot ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "073/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509846.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509850-normal",
+      "name": "Tadbulb - 074/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "074/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509850.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509851-normal",
+      "name": "Tadbulb - 075/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "075/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509851.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509853-normal",
+      "name": "Tadbulb - 076/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "076/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509853.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509858-normal",
+      "name": "Bellibolt - 077/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "077/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509858.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509862-normal",
+      "name": "Bellibolt - 078/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "078/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509862.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509864-holofoil",
+      "name": "Miraidon ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "079/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509864.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509809-normal",
+      "name": "Cleffa",
+      "set": "SV03: Obsidian Flames",
+      "number": "080/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509809.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509811-normal",
+      "name": "Clefairy",
+      "set": "SV03: Obsidian Flames",
+      "number": "081/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509811.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509821-holofoil",
+      "name": "Clefable ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "082/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509821.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509825-normal",
+      "name": "Togepi",
+      "set": "SV03: Obsidian Flames",
+      "number": "083/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509825.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509833-normal",
+      "name": "Togetic",
+      "set": "SV03: Obsidian Flames",
+      "number": "084/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509833.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509840-holofoil",
+      "name": "Togekiss",
+      "set": "SV03: Obsidian Flames",
+      "number": "085/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509840.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509848-normal",
+      "name": "Espeon",
+      "set": "SV03: Obsidian Flames",
+      "number": "086/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509848.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509854-normal",
+      "name": "Snubbull",
+      "set": "SV03: Obsidian Flames",
+      "number": "087/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509854.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509860-normal",
+      "name": "Granbull",
+      "set": "SV03: Obsidian Flames",
+      "number": "088/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509860.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-511758-normal",
+      "name": "Mawile - 089/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "089/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/511758.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509863-normal",
+      "name": "Spoink",
+      "set": "SV03: Obsidian Flames",
+      "number": "090/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509863.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509867-normal",
+      "name": "Grumpig",
+      "set": "SV03: Obsidian Flames",
+      "number": "091/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509867.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509871-normal",
+      "name": "Lunatone",
+      "set": "SV03: Obsidian Flames",
+      "number": "092/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509871.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509872-normal",
+      "name": "Solrock",
+      "set": "SV03: Obsidian Flames",
+      "number": "093/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509872.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509876-normal",
+      "name": "Baltoy",
+      "set": "SV03: Obsidian Flames",
+      "number": "094/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509876.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509924-holofoil",
+      "name": "Claydol",
+      "set": "SV03: Obsidian Flames",
+      "number": "095/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509924.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509926-holofoil",
+      "name": "Vespiquen ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "096/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509926.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509930-normal",
+      "name": "Sinistea",
+      "set": "SV03: Obsidian Flames",
+      "number": "097/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509930.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509931-normal",
+      "name": "Polteageist",
+      "set": "SV03: Obsidian Flames",
+      "number": "098/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509931.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509933-normal",
+      "name": "Greavard - 099/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "099/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509933.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509947-normal",
+      "name": "Greavard - 100/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "100/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509947.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509953-normal",
+      "name": "Houndstone",
+      "set": "SV03: Obsidian Flames",
+      "number": "101/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509953.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509958-holofoil",
+      "name": "Houndstone ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "102/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509958.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509790-normal",
+      "name": "Diglett",
+      "set": "SV03: Obsidian Flames",
+      "number": "103/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509790.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509791-normal",
+      "name": "Dugtrio",
+      "set": "SV03: Obsidian Flames",
+      "number": "104/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509791.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509792-normal",
+      "name": "Larvitar",
+      "set": "SV03: Obsidian Flames",
+      "number": "105/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509792.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509793-normal",
+      "name": "Pupitar",
+      "set": "SV03: Obsidian Flames",
+      "number": "106/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509793.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509795-normal",
+      "name": "Nosepass",
+      "set": "SV03: Obsidian Flames",
+      "number": "107/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509795.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509797-normal",
+      "name": "Barboach",
+      "set": "SV03: Obsidian Flames",
+      "number": "108/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509797.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509801-normal",
+      "name": "Whiscash",
+      "set": "SV03: Obsidian Flames",
+      "number": "109/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509801.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509804-normal",
+      "name": "Bonsly",
+      "set": "SV03: Obsidian Flames",
+      "number": "110/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509804.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509808-normal",
+      "name": "Drilbur",
+      "set": "SV03: Obsidian Flames",
+      "number": "111/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509808.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509814-normal",
+      "name": "Stunfisk",
+      "set": "SV03: Obsidian Flames",
+      "number": "112/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509814.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509836-normal",
+      "name": "Diggersby",
+      "set": "SV03: Obsidian Flames",
+      "number": "113/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509836.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509839-normal",
+      "name": "Crabrawler",
+      "set": "SV03: Obsidian Flames",
+      "number": "114/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509839.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509842-normal",
+      "name": "Crabominable",
+      "set": "SV03: Obsidian Flames",
+      "number": "115/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509842.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509856-normal",
+      "name": "Rockruff",
+      "set": "SV03: Obsidian Flames",
+      "number": "116/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509856.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509865-normal",
+      "name": "Lycanroc",
+      "set": "SV03: Obsidian Flames",
+      "number": "117/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509865.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509866-normal",
+      "name": "Toedscool",
+      "set": "SV03: Obsidian Flames",
+      "number": "118/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509866.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509868-normal",
+      "name": "Toedscruel",
+      "set": "SV03: Obsidian Flames",
+      "number": "119/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509868.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509869-holofoil",
+      "name": "Klawf ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "120/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509869.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509873-normal",
+      "name": "Glimmet - 121/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "121/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509873.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509875-normal",
+      "name": "Glimmet - 122/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "122/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509875.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509877-holofoil",
+      "name": "Glimmora ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "123/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509877.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509878-holofoil",
+      "name": "Koraidon ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "124/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509878.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509879-holofoil",
+      "name": "Charizard ex - 125/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "125/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509879.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509880-normal",
+      "name": "Paldean Wooper - 126/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "126/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509880.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509883-normal",
+      "name": "Paldean Wooper - 127/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "127/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509883.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509884-normal",
+      "name": "Paldean Clodsire - 128/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "128/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509884.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509887-normal",
+      "name": "Paldean Clodsire - 129/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "129/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509887.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509888-normal",
+      "name": "Umbreon",
+      "set": "SV03: Obsidian Flames",
+      "number": "130/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509888.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509890-normal",
+      "name": "Houndour - 131/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "131/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509890.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509891-normal",
+      "name": "Houndour - 132/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "132/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509891.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509893-normal",
+      "name": "Houndoom",
+      "set": "SV03: Obsidian Flames",
+      "number": "133/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509893.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509894-holofoil",
+      "name": "Houndoom ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "134/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509894.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509898-holofoil",
+      "name": "Absol ex - 135/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "135/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509898.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509900-holofoil",
+      "name": "Darkrai",
+      "set": "SV03: Obsidian Flames",
+      "number": "136/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509900.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509901-normal",
+      "name": "Inkay",
+      "set": "SV03: Obsidian Flames",
+      "number": "137/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509901.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509909-normal",
+      "name": "Malamar",
+      "set": "SV03: Obsidian Flames",
+      "number": "138/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509909.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509911-normal",
+      "name": "Salandit",
+      "set": "SV03: Obsidian Flames",
+      "number": "139/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509911.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509912-normal",
+      "name": "Salazzle",
+      "set": "SV03: Obsidian Flames",
+      "number": "140/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509912.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509919-holofoil",
+      "name": "Scizor",
+      "set": "SV03: Obsidian Flames",
+      "number": "141/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509919.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509920-normal",
+      "name": "Skarmory",
+      "set": "SV03: Obsidian Flames",
+      "number": "142/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509920.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509922-normal",
+      "name": "Mawile - 143/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "143/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509922.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509928-normal",
+      "name": "Bronzor",
+      "set": "SV03: Obsidian Flames",
+      "number": "144/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509928.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509929-normal",
+      "name": "Bronzong",
+      "set": "SV03: Obsidian Flames",
+      "number": "145/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509929.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509932-normal",
+      "name": "Probopass",
+      "set": "SV03: Obsidian Flames",
+      "number": "146/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509932.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509934-normal",
+      "name": "Excadrill",
+      "set": "SV03: Obsidian Flames",
+      "number": "147/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509934.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509935-normal",
+      "name": "Pawniard",
+      "set": "SV03: Obsidian Flames",
+      "number": "148/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509935.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509936-normal",
+      "name": "Bisharp",
+      "set": "SV03: Obsidian Flames",
+      "number": "149/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509936.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509937-normal",
+      "name": "Kingambit",
+      "set": "SV03: Obsidian Flames",
+      "number": "150/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509937.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509938-normal",
+      "name": "Togedemaru",
+      "set": "SV03: Obsidian Flames",
+      "number": "151/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509938.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509939-normal",
+      "name": "Meltan",
+      "set": "SV03: Obsidian Flames",
+      "number": "152/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509939.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509940-holofoil",
+      "name": "Melmetal ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "153/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509940.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509941-normal",
+      "name": "Varoom - 154/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "154/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509941.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509942-normal",
+      "name": "Varoom - 155/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "155/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509942.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509943-holofoil",
+      "name": "Revavroom ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "156/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509943.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509636-normal",
+      "name": "Dratini",
+      "set": "SV03: Obsidian Flames",
+      "number": "157/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509636.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509644-normal",
+      "name": "Dragonair",
+      "set": "SV03: Obsidian Flames",
+      "number": "158/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509644.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509646-holofoil",
+      "name": "Dragonite ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "159/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509646.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509663-normal",
+      "name": "Altaria",
+      "set": "SV03: Obsidian Flames",
+      "number": "160/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509663.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509664-normal",
+      "name": "Drampa",
+      "set": "SV03: Obsidian Flames",
+      "number": "161/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509664.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509666-normal",
+      "name": "Pidgey",
+      "set": "SV03: Obsidian Flames",
+      "number": "162/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509666.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509669-normal",
+      "name": "Pidgeotto",
+      "set": "SV03: Obsidian Flames",
+      "number": "163/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509669.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509670-holofoil",
+      "name": "Pidgeot ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "164/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509670.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509673-normal",
+      "name": "Kangaskhan",
+      "set": "SV03: Obsidian Flames",
+      "number": "165/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509673.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509689-normal",
+      "name": "Eevee",
+      "set": "SV03: Obsidian Flames",
+      "number": "166/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509689.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509690-normal",
+      "name": "Zigzagoon",
+      "set": "SV03: Obsidian Flames",
+      "number": "167/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509690.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509696-normal",
+      "name": "Linoone",
+      "set": "SV03: Obsidian Flames",
+      "number": "168/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509696.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509698-normal",
+      "name": "Swablu",
+      "set": "SV03: Obsidian Flames",
+      "number": "169/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509698.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509707-normal",
+      "name": "Lillipup",
+      "set": "SV03: Obsidian Flames",
+      "number": "170/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509707.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509711-normal",
+      "name": "Herdier",
+      "set": "SV03: Obsidian Flames",
+      "number": "171/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509711.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509713-normal",
+      "name": "Stoutland",
+      "set": "SV03: Obsidian Flames",
+      "number": "172/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509713.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509714-normal",
+      "name": "Audino",
+      "set": "SV03: Obsidian Flames",
+      "number": "173/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509714.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509718-normal",
+      "name": "Bouffalant",
+      "set": "SV03: Obsidian Flames",
+      "number": "174/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509718.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509727-normal",
+      "name": "Bunnelby",
+      "set": "SV03: Obsidian Flames",
+      "number": "175/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509727.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509729-normal",
+      "name": "Yungoos",
+      "set": "SV03: Obsidian Flames",
+      "number": "176/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509729.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509730-normal",
+      "name": "Gumshoos",
+      "set": "SV03: Obsidian Flames",
+      "number": "177/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509730.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509732-normal",
+      "name": "Skwovet",
+      "set": "SV03: Obsidian Flames",
+      "number": "178/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509732.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509759-holofoil",
+      "name": "Greedent ex",
+      "set": "SV03: Obsidian Flames",
+      "number": "179/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509759.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509760-normal",
+      "name": "Lechonk - 180/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "180/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509760.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509764-normal",
+      "name": "Lechonk - 181/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "181/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509764.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509766-normal",
+      "name": "Lechonk - 182/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "182/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509766.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509769-normal",
+      "name": "Oinkologne - 183/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "183/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509769.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509773-normal",
+      "name": "Oinkologne - 184/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "184/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509773.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-510901-normal",
+      "name": "Flamigo",
+      "set": "SV03: Obsidian Flames",
+      "number": "185/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/510901.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509778-normal",
+      "name": "Arven",
+      "set": "SV03: Obsidian Flames",
+      "number": "186/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509778.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509779-normal",
+      "name": "Brassius",
+      "set": "SV03: Obsidian Flames",
+      "number": "187/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509779.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509780-holofoil",
+      "name": "Geeta",
+      "set": "SV03: Obsidian Flames",
+      "number": "188/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509780.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509781-normal",
+      "name": "Letter of Encouragement",
+      "set": "SV03: Obsidian Flames",
+      "number": "189/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509781.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509782-normal",
+      "name": "Ortega",
+      "set": "SV03: Obsidian Flames",
+      "number": "190/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509782.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509783-normal",
+      "name": "Patrol Cap",
+      "set": "SV03: Obsidian Flames",
+      "number": "191/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509783.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509784-normal",
+      "name": "Pokemon League Headquarters",
+      "set": "SV03: Obsidian Flames",
+      "number": "192/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509784.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509785-normal",
+      "name": "Poppy",
+      "set": "SV03: Obsidian Flames",
+      "number": "193/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509785.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509786-normal",
+      "name": "Ryme",
+      "set": "SV03: Obsidian Flames",
+      "number": "194/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509786.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-509787-normal",
+      "name": "Team Star Grunt",
+      "set": "SV03: Obsidian Flames",
+      "number": "195/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509787.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509788-normal",
+      "name": "Town Store",
+      "set": "SV03: Obsidian Flames",
+      "number": "196/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/509788.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-obsidian-flames-510898-normal",
+      "name": "Vengeful Punch",
+      "set": "SV03: Obsidian Flames",
+      "number": "197/197",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/obsidian-flames/510898.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-obsidian-flames-509944-holofoil",
+      "name": "Gloom - 198/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "198/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509944.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509945-holofoil",
+      "name": "Ninetales - 199/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "199/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509945.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509946-holofoil",
+      "name": "Palafin - 200/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "200/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509946.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509948-holofoil",
+      "name": "Bellibolt - 201/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "201/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509948.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509949-holofoil",
+      "name": "Cleffa - 202/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "202/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509949.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509950-holofoil",
+      "name": "Larvitar - 203/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "203/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509950.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509951-holofoil",
+      "name": "Houndour - 204/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "204/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509951.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509952-holofoil",
+      "name": "Scizor - 205/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "205/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509952.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509954-holofoil",
+      "name": "Varoom - 206/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "206/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509954.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509955-holofoil",
+      "name": "Pidgey - 207/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "207/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509955.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509956-holofoil",
+      "name": "Pidgeotto - 208/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "208/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509956.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509957-holofoil",
+      "name": "Lechonk - 209/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "209/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509957.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509959-holofoil",
+      "name": "Eiscue ex - 210/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "210/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509959.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509960-holofoil",
+      "name": "Tyranitar ex - 211/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "211/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509960.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509961-holofoil",
+      "name": "Vespiquen ex - 212/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "212/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509961.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509962-holofoil",
+      "name": "Glimmora ex - 213/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "213/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509962.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509964-holofoil",
+      "name": "Absol ex - 214/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "214/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509964.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509963-holofoil",
+      "name": "Charizard ex - 215/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "215/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509963.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509965-holofoil",
+      "name": "Revavroom ex - 216/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "216/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509965.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509966-holofoil",
+      "name": "Pidgeot ex - 217/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "217/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509966.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509967-holofoil",
+      "name": "Geeta - 218/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "218/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509967.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509970-holofoil",
+      "name": "Ortega - 219/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "219/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509970.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509973-holofoil",
+      "name": "Poppy - 220/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "220/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509973.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509975-holofoil",
+      "name": "Ryme - 221/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "221/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509975.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509979-holofoil",
+      "name": "Eiscue ex - 222/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "222/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509979.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509980-holofoil",
+      "name": "Charizard ex - 223/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "223/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509980.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509982-holofoil",
+      "name": "Revavroom ex - 224/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "224/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509982.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509983-holofoil",
+      "name": "Pidgeot ex - 225/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "225/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509983.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509986-holofoil",
+      "name": "Geeta - 226/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "226/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509986.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509987-holofoil",
+      "name": "Poppy - 227/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "227/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509987.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509989-holofoil",
+      "name": "Charizard ex - 228/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "228/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509989.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509990-holofoil",
+      "name": "Artazon - 229/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "229/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509990.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-obsidian-flames-509992-holofoil",
+      "name": "Basic Fire Energy - 230/197",
+      "set": "SV03: Obsidian Flames",
+      "number": "230/197",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/obsidian-flames/509992.jpg",
+      "rarity": "Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-17",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-17",
+      "url": "https://tcgcsv.com/tcgplayer/3/23228/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2023-08-11",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-17. The index start date is 11 August 2023. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "5a1acec2a4b135f4b41be1da71ecdebe06ae686adfa9932091d22bc41c2320a7"
+}

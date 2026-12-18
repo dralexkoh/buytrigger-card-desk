@@ -1,0 +1,4706 @@
+{
+  "schemaVersion": 1,
+  "index": "lost-origin",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-17",
+  "sourceBuildAt": "2026-12-17T20:04:39+00:00",
+  "expiresAt": "2026-12-19T20:04:39+00:00",
+  "cards": [
+    {
+      "productId": "283861",
+      "groupId": "3118",
+      "name": "Oddish",
+      "set": "SWSH11: Lost Origin",
+      "number": "001/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283861.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283862",
+      "groupId": "3118",
+      "name": "Gloom",
+      "set": "SWSH11: Lost Origin",
+      "number": "002/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283862.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283865",
+      "groupId": "3118",
+      "name": "Vileplume",
+      "set": "SWSH11: Lost Origin",
+      "number": "003/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283865.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283866",
+      "groupId": "3118",
+      "name": "Paras",
+      "set": "SWSH11: Lost Origin",
+      "number": "004/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283866.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283868",
+      "groupId": "3118",
+      "name": "Parasect",
+      "set": "SWSH11: Lost Origin",
+      "number": "005/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283868.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283870",
+      "groupId": "3118",
+      "name": "Wurmple",
+      "set": "SWSH11: Lost Origin",
+      "number": "006/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283870.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283871",
+      "groupId": "3118",
+      "name": "Silcoon",
+      "set": "SWSH11: Lost Origin",
+      "number": "007/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283871.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283872",
+      "groupId": "3118",
+      "name": "Beautifly",
+      "set": "SWSH11: Lost Origin",
+      "number": "008/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283872.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283873",
+      "groupId": "3118",
+      "name": "Cascoon",
+      "set": "SWSH11: Lost Origin",
+      "number": "009/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283873.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283874",
+      "groupId": "3118",
+      "name": "Dustox",
+      "set": "SWSH11: Lost Origin",
+      "number": "010/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283874.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283875",
+      "groupId": "3118",
+      "name": "Seedot",
+      "set": "SWSH11: Lost Origin",
+      "number": "011/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283875.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283877",
+      "groupId": "3118",
+      "name": "Nuzleaf",
+      "set": "SWSH11: Lost Origin",
+      "number": "012/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283877.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283879",
+      "groupId": "3118",
+      "name": "Shiftry",
+      "set": "SWSH11: Lost Origin",
+      "number": "013/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283879.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283881",
+      "groupId": "3118",
+      "name": "Roselia",
+      "set": "SWSH11: Lost Origin",
+      "number": "014/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283881.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283882",
+      "groupId": "3118",
+      "name": "Roserade",
+      "set": "SWSH11: Lost Origin",
+      "number": "015/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283882.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283883",
+      "groupId": "3118",
+      "name": "Phantump",
+      "set": "SWSH11: Lost Origin",
+      "number": "016/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283883.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283884",
+      "groupId": "3118",
+      "name": "Trevenant",
+      "set": "SWSH11: Lost Origin",
+      "number": "017/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283884.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283885",
+      "groupId": "3118",
+      "name": "Blipbug",
+      "set": "SWSH11: Lost Origin",
+      "number": "018/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283885.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283887",
+      "groupId": "3118",
+      "name": "Dottler",
+      "set": "SWSH11: Lost Origin",
+      "number": "019/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283887.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283890",
+      "groupId": "3118",
+      "name": "Orbeetle",
+      "set": "SWSH11: Lost Origin",
+      "number": "020/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283890.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283892",
+      "groupId": "3118",
+      "name": "Slugma",
+      "set": "SWSH11: Lost Origin",
+      "number": "021/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283892.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283893",
+      "groupId": "3118",
+      "name": "Magcargo",
+      "set": "SWSH11: Lost Origin",
+      "number": "022/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283893.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283894",
+      "groupId": "3118",
+      "name": "Torkoal",
+      "set": "SWSH11: Lost Origin",
+      "number": "023/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283894.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283895",
+      "groupId": "3118",
+      "name": "Litwick",
+      "set": "SWSH11: Lost Origin",
+      "number": "024/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283895.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283896",
+      "groupId": "3118",
+      "name": "Lampent",
+      "set": "SWSH11: Lost Origin",
+      "number": "025/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283896.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283897",
+      "groupId": "3118",
+      "name": "Chandelure",
+      "set": "SWSH11: Lost Origin",
+      "number": "026/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283897.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283898",
+      "groupId": "3118",
+      "name": "Delphox V",
+      "set": "SWSH11: Lost Origin",
+      "number": "027/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283898.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283899",
+      "groupId": "3118",
+      "name": "Litleo",
+      "set": "SWSH11: Lost Origin",
+      "number": "028/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283899.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283901",
+      "groupId": "3118",
+      "name": "Pyroar",
+      "set": "SWSH11: Lost Origin",
+      "number": "029/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283901.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283903",
+      "groupId": "3118",
+      "name": "Poliwag",
+      "set": "SWSH11: Lost Origin",
+      "number": "030/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283903.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283904",
+      "groupId": "3118",
+      "name": "Poliwhirl",
+      "set": "SWSH11: Lost Origin",
+      "number": "031/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283904.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283905",
+      "groupId": "3118",
+      "name": "Politoed",
+      "set": "SWSH11: Lost Origin",
+      "number": "032/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283905.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283906",
+      "groupId": "3118",
+      "name": "Seel",
+      "set": "SWSH11: Lost Origin",
+      "number": "033/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283906.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283908",
+      "groupId": "3118",
+      "name": "Dewgong",
+      "set": "SWSH11: Lost Origin",
+      "number": "034/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283908.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283909",
+      "groupId": "3118",
+      "name": "Horsea",
+      "set": "SWSH11: Lost Origin",
+      "number": "035/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283909.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283910",
+      "groupId": "3118",
+      "name": "Seadra",
+      "set": "SWSH11: Lost Origin",
+      "number": "036/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283910.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283911",
+      "groupId": "3118",
+      "name": "Kingdra",
+      "set": "SWSH11: Lost Origin",
+      "number": "037/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283911.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283912",
+      "groupId": "3118",
+      "name": "Luvdisc",
+      "set": "SWSH11: Lost Origin",
+      "number": "038/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283912.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283913",
+      "groupId": "3118",
+      "name": "Shellos",
+      "set": "SWSH11: Lost Origin",
+      "number": "039/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283913.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283914",
+      "groupId": "3118",
+      "name": "Finneon",
+      "set": "SWSH11: Lost Origin",
+      "number": "040/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283914.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283915",
+      "groupId": "3118",
+      "name": "Lumineon",
+      "set": "SWSH11: Lost Origin",
+      "number": "041/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283915.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283916",
+      "groupId": "3118",
+      "name": "Snover",
+      "set": "SWSH11: Lost Origin",
+      "number": "042/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283916.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283917",
+      "groupId": "3118",
+      "name": "Abomasnow",
+      "set": "SWSH11: Lost Origin",
+      "number": "043/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283917.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283918",
+      "groupId": "3118",
+      "name": "Hisuian Basculin",
+      "set": "SWSH11: Lost Origin",
+      "number": "044/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283918.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283919",
+      "groupId": "3118",
+      "name": "Hisuian Basculegion",
+      "set": "SWSH11: Lost Origin",
+      "number": "045/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283919.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283920",
+      "groupId": "3118",
+      "name": "Ducklett",
+      "set": "SWSH11: Lost Origin",
+      "number": "046/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283920.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283921",
+      "groupId": "3118",
+      "name": "Swanna",
+      "set": "SWSH11: Lost Origin",
+      "number": "047/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283921.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283922",
+      "groupId": "3118",
+      "name": "Kyurem V",
+      "set": "SWSH11: Lost Origin",
+      "number": "048/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283922.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283923",
+      "groupId": "3118",
+      "name": "Kyurem VMAX",
+      "set": "SWSH11: Lost Origin",
+      "number": "049/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283923.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283924",
+      "groupId": "3118",
+      "name": "Cramorant",
+      "set": "SWSH11: Lost Origin",
+      "number": "050/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283924.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283925",
+      "groupId": "3118",
+      "name": "Glastrier",
+      "set": "SWSH11: Lost Origin",
+      "number": "051/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283925.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283926",
+      "groupId": "3118",
+      "name": "Pikachu",
+      "set": "SWSH11: Lost Origin",
+      "number": "052/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283926.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283927",
+      "groupId": "3118",
+      "name": "Raichu",
+      "set": "SWSH11: Lost Origin",
+      "number": "053/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283927.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283928",
+      "groupId": "3118",
+      "name": "Electrike",
+      "set": "SWSH11: Lost Origin",
+      "number": "054/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283928.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283929",
+      "groupId": "3118",
+      "name": "Manectric",
+      "set": "SWSH11: Lost Origin",
+      "number": "055/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283929.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283930",
+      "groupId": "3118",
+      "name": "Magnezone V",
+      "set": "SWSH11: Lost Origin",
+      "number": "056/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283930.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283931",
+      "groupId": "3118",
+      "name": "Magnezone VSTAR",
+      "set": "SWSH11: Lost Origin",
+      "number": "057/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283931.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283932",
+      "groupId": "3118",
+      "name": "Rotom V",
+      "set": "SWSH11: Lost Origin",
+      "number": "058/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283932.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.58,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283933",
+      "groupId": "3118",
+      "name": "Tynamo",
+      "set": "SWSH11: Lost Origin",
+      "number": "059/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283933.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283934",
+      "groupId": "3118",
+      "name": "Eelektrik",
+      "set": "SWSH11: Lost Origin",
+      "number": "060/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283934.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283935",
+      "groupId": "3118",
+      "name": "Eelektross",
+      "set": "SWSH11: Lost Origin",
+      "number": "061/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283935.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283936",
+      "groupId": "3118",
+      "name": "Clefairy",
+      "set": "SWSH11: Lost Origin",
+      "number": "062/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283936.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283937",
+      "groupId": "3118",
+      "name": "Clefable",
+      "set": "SWSH11: Lost Origin",
+      "number": "063/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283937.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283938",
+      "groupId": "3118",
+      "name": "Gastly",
+      "set": "SWSH11: Lost Origin",
+      "number": "064/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283938.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283939",
+      "groupId": "3118",
+      "name": "Haunter",
+      "set": "SWSH11: Lost Origin",
+      "number": "065/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283939.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283941",
+      "groupId": "3118",
+      "name": "Gengar",
+      "set": "SWSH11: Lost Origin",
+      "number": "066/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283941.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.0,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283942",
+      "groupId": "3118",
+      "name": "Mr. Mime",
+      "set": "SWSH11: Lost Origin",
+      "number": "067/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283942.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283943",
+      "groupId": "3118",
+      "name": "Jynx",
+      "set": "SWSH11: Lost Origin",
+      "number": "068/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283943.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283945",
+      "groupId": "3118",
+      "name": "Radiant Gardevoir",
+      "set": "SWSH11: Lost Origin",
+      "number": "069/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283945.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283946",
+      "groupId": "3118",
+      "name": "Sableye",
+      "set": "SWSH11: Lost Origin",
+      "number": "070/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283946.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.46,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283948",
+      "groupId": "3118",
+      "name": "Mawile",
+      "set": "SWSH11: Lost Origin",
+      "number": "071/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283948.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283949",
+      "groupId": "3118",
+      "name": "Shuppet",
+      "set": "SWSH11: Lost Origin",
+      "number": "072/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283949.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283951",
+      "groupId": "3118",
+      "name": "Banette",
+      "set": "SWSH11: Lost Origin",
+      "number": "073/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283951.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283953",
+      "groupId": "3118",
+      "name": "Cresselia",
+      "set": "SWSH11: Lost Origin",
+      "number": "074/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283953.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283954",
+      "groupId": "3118",
+      "name": "Hisuian Zorua",
+      "set": "SWSH11: Lost Origin",
+      "number": "075/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283954.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283957",
+      "groupId": "3118",
+      "name": "Hisuian Zoroark",
+      "set": "SWSH11: Lost Origin",
+      "number": "076/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283957.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283958",
+      "groupId": "3118",
+      "name": "Inkay (077)",
+      "set": "SWSH11: Lost Origin",
+      "number": "077/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283958.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283959",
+      "groupId": "3118",
+      "name": "Malamar",
+      "set": "SWSH11: Lost Origin",
+      "number": "078/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283959.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283960",
+      "groupId": "3118",
+      "name": "Comfey",
+      "set": "SWSH11: Lost Origin",
+      "number": "079/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283960.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.31,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283961",
+      "groupId": "3118",
+      "name": "Mimikyu",
+      "set": "SWSH11: Lost Origin",
+      "number": "080/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283961.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283963",
+      "groupId": "3118",
+      "name": "Spectrier",
+      "set": "SWSH11: Lost Origin",
+      "number": "081/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283963.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283964",
+      "groupId": "3118",
+      "name": "Enamorus V",
+      "set": "SWSH11: Lost Origin",
+      "number": "082/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283964.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283967",
+      "groupId": "3118",
+      "name": "Hisuian Growlithe",
+      "set": "SWSH11: Lost Origin",
+      "number": "083/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283967.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283968",
+      "groupId": "3118",
+      "name": "Hisuian Arcanine",
+      "set": "SWSH11: Lost Origin",
+      "number": "084/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283968.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283970",
+      "groupId": "3118",
+      "name": "Poliwrath",
+      "set": "SWSH11: Lost Origin",
+      "number": "085/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283970.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283971",
+      "groupId": "3118",
+      "name": "Machop",
+      "set": "SWSH11: Lost Origin",
+      "number": "086/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283971.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283973",
+      "groupId": "3118",
+      "name": "Machoke",
+      "set": "SWSH11: Lost Origin",
+      "number": "087/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283973.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283974",
+      "groupId": "3118",
+      "name": "Machamp",
+      "set": "SWSH11: Lost Origin",
+      "number": "088/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283974.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283976",
+      "groupId": "3118",
+      "name": "Rhyhorn",
+      "set": "SWSH11: Lost Origin",
+      "number": "089/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283976.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283978",
+      "groupId": "3118",
+      "name": "Rhydon",
+      "set": "SWSH11: Lost Origin",
+      "number": "090/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283978.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283979",
+      "groupId": "3118",
+      "name": "Rhyperior",
+      "set": "SWSH11: Lost Origin",
+      "number": "091/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283979.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283980",
+      "groupId": "3118",
+      "name": "Aerodactyl V",
+      "set": "SWSH11: Lost Origin",
+      "number": "092/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/283980.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "282255",
+      "groupId": "3118",
+      "name": "Aerodactyl VSTAR",
+      "set": "SWSH11: Lost Origin",
+      "number": "093/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/282255.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283982",
+      "groupId": "3118",
+      "name": "Sudowoodo",
+      "set": "SWSH11: Lost Origin",
+      "number": "094/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283982.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283983",
+      "groupId": "3118",
+      "name": "Gligar",
+      "set": "SWSH11: Lost Origin",
+      "number": "095/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283983.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283985",
+      "groupId": "3118",
+      "name": "Gliscor",
+      "set": "SWSH11: Lost Origin",
+      "number": "096/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283985.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283987",
+      "groupId": "3118",
+      "name": "Makuhita",
+      "set": "SWSH11: Lost Origin",
+      "number": "097/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283987.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283988",
+      "groupId": "3118",
+      "name": "Hariyama",
+      "set": "SWSH11: Lost Origin",
+      "number": "098/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283988.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283992",
+      "groupId": "3118",
+      "name": "Meditite",
+      "set": "SWSH11: Lost Origin",
+      "number": "099/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283992.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283993",
+      "groupId": "3118",
+      "name": "Medicham",
+      "set": "SWSH11: Lost Origin",
+      "number": "100/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283993.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283994",
+      "groupId": "3118",
+      "name": "Relicanth",
+      "set": "SWSH11: Lost Origin",
+      "number": "101/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283994.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283995",
+      "groupId": "3118",
+      "name": "Gastrodon",
+      "set": "SWSH11: Lost Origin",
+      "number": "102/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283995.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283997",
+      "groupId": "3118",
+      "name": "Mienfoo",
+      "set": "SWSH11: Lost Origin",
+      "number": "103/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283997.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283998",
+      "groupId": "3118",
+      "name": "Mienshao",
+      "set": "SWSH11: Lost Origin",
+      "number": "104/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283998.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "283999",
+      "groupId": "3118",
+      "name": "Landorus",
+      "set": "SWSH11: Lost Origin",
+      "number": "105/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/283999.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284001",
+      "groupId": "3118",
+      "name": "Binacle",
+      "set": "SWSH11: Lost Origin",
+      "number": "106/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284001.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284002",
+      "groupId": "3118",
+      "name": "Barbaracle",
+      "set": "SWSH11: Lost Origin",
+      "number": "107/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284002.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284003",
+      "groupId": "3118",
+      "name": "Carbink",
+      "set": "SWSH11: Lost Origin",
+      "number": "108/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284003.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284004",
+      "groupId": "3118",
+      "name": "Rockruff",
+      "set": "SWSH11: Lost Origin",
+      "number": "109/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284004.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284005",
+      "groupId": "3118",
+      "name": "Falinks",
+      "set": "SWSH11: Lost Origin",
+      "number": "110/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284005.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284006",
+      "groupId": "3118",
+      "name": "Stonjourner",
+      "set": "SWSH11: Lost Origin",
+      "number": "111/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284006.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284007",
+      "groupId": "3118",
+      "name": "Spinarak",
+      "set": "SWSH11: Lost Origin",
+      "number": "112/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284007.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284009",
+      "groupId": "3118",
+      "name": "Ariados",
+      "set": "SWSH11: Lost Origin",
+      "number": "113/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284009.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284011",
+      "groupId": "3118",
+      "name": "Murkrow",
+      "set": "SWSH11: Lost Origin",
+      "number": "114/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284011.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284013",
+      "groupId": "3118",
+      "name": "Honchkrow",
+      "set": "SWSH11: Lost Origin",
+      "number": "115/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284013.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284015",
+      "groupId": "3118",
+      "name": "Seviper",
+      "set": "SWSH11: Lost Origin",
+      "number": "116/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284015.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284017",
+      "groupId": "3118",
+      "name": "Spiritomb",
+      "set": "SWSH11: Lost Origin",
+      "number": "117/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284017.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284018",
+      "groupId": "3118",
+      "name": "Drapion V",
+      "set": "SWSH11: Lost Origin",
+      "number": "118/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284018.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284021",
+      "groupId": "3118",
+      "name": "Drapion VSTAR",
+      "set": "SWSH11: Lost Origin",
+      "number": "119/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284021.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284025",
+      "groupId": "3118",
+      "name": "Darkrai",
+      "set": "SWSH11: Lost Origin",
+      "number": "120/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284025.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284029",
+      "groupId": "3118",
+      "name": "Inkay (121)",
+      "set": "SWSH11: Lost Origin",
+      "number": "121/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284029.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284030",
+      "groupId": "3118",
+      "name": "Hoopa",
+      "set": "SWSH11: Lost Origin",
+      "number": "122/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284030.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284031",
+      "groupId": "3118",
+      "name": "Radiant Hisuian Sneasler",
+      "set": "SWSH11: Lost Origin",
+      "number": "123/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284031.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284032",
+      "groupId": "3118",
+      "name": "Radiant Steelix",
+      "set": "SWSH11: Lost Origin",
+      "number": "124/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284032.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284041",
+      "groupId": "3118",
+      "name": "Bronzor",
+      "set": "SWSH11: Lost Origin",
+      "number": "125/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284041.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284042",
+      "groupId": "3118",
+      "name": "Bronzong",
+      "set": "SWSH11: Lost Origin",
+      "number": "126/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284042.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284044",
+      "groupId": "3118",
+      "name": "Galarian Stunfisk",
+      "set": "SWSH11: Lost Origin",
+      "number": "127/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284044.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284045",
+      "groupId": "3118",
+      "name": "Magearna",
+      "set": "SWSH11: Lost Origin",
+      "number": "128/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284045.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284047",
+      "groupId": "3118",
+      "name": "Galarian Perrserker V",
+      "set": "SWSH11: Lost Origin",
+      "number": "129/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284047.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.6,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284050",
+      "groupId": "3118",
+      "name": "Giratina V",
+      "set": "SWSH11: Lost Origin",
+      "number": "130/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284050.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.03,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284051",
+      "groupId": "3118",
+      "name": "Giratina VSTAR",
+      "set": "SWSH11: Lost Origin",
+      "number": "131/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284051.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284053",
+      "groupId": "3118",
+      "name": "Goomy",
+      "set": "SWSH11: Lost Origin",
+      "number": "132/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284053.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284054",
+      "groupId": "3118",
+      "name": "Hisuian Sliggoo",
+      "set": "SWSH11: Lost Origin",
+      "number": "133/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284054.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284055",
+      "groupId": "3118",
+      "name": "Hisuian Goodra",
+      "set": "SWSH11: Lost Origin",
+      "number": "134/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284055.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284058",
+      "groupId": "3118",
+      "name": "Hisuian Goodra V",
+      "set": "SWSH11: Lost Origin",
+      "number": "135/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284058.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284059",
+      "groupId": "3118",
+      "name": "Hisuian Goodra VSTAR",
+      "set": "SWSH11: Lost Origin",
+      "number": "136/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284059.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284060",
+      "groupId": "3118",
+      "name": "Pidgeot V",
+      "set": "SWSH11: Lost Origin",
+      "number": "137/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284060.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284061",
+      "groupId": "3118",
+      "name": "Lickitung",
+      "set": "SWSH11: Lost Origin",
+      "number": "138/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284061.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284062",
+      "groupId": "3118",
+      "name": "Lickilicky",
+      "set": "SWSH11: Lost Origin",
+      "number": "139/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284062.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284063",
+      "groupId": "3118",
+      "name": "Porygon",
+      "set": "SWSH11: Lost Origin",
+      "number": "140/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284063.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284064",
+      "groupId": "3118",
+      "name": "Porygon2",
+      "set": "SWSH11: Lost Origin",
+      "number": "141/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284064.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284066",
+      "groupId": "3118",
+      "name": "Porygon-Z",
+      "set": "SWSH11: Lost Origin",
+      "number": "142/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284066.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284068",
+      "groupId": "3118",
+      "name": "Snorlax",
+      "set": "SWSH11: Lost Origin",
+      "number": "143/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284068.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.9,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284070",
+      "groupId": "3118",
+      "name": "Aipom",
+      "set": "SWSH11: Lost Origin",
+      "number": "144/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284070.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284071",
+      "groupId": "3118",
+      "name": "Ambipom",
+      "set": "SWSH11: Lost Origin",
+      "number": "145/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284071.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284074",
+      "groupId": "3118",
+      "name": "Hisuian Zoroark V",
+      "set": "SWSH11: Lost Origin",
+      "number": "146/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284074.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.86,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "282256",
+      "groupId": "3118",
+      "name": "Hisuian Zoroark VSTAR",
+      "set": "SWSH11: Lost Origin",
+      "number": "147/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/282256.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284075",
+      "groupId": "3118",
+      "name": "Bouffalant",
+      "set": "SWSH11: Lost Origin",
+      "number": "148/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284075.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284077",
+      "groupId": "3118",
+      "name": "Komala",
+      "set": "SWSH11: Lost Origin",
+      "number": "149/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284077.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284078",
+      "groupId": "3118",
+      "name": "Skwovet",
+      "set": "SWSH11: Lost Origin",
+      "number": "150/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284078.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284079",
+      "groupId": "3118",
+      "name": "Greedent",
+      "set": "SWSH11: Lost Origin",
+      "number": "151/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284079.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284082",
+      "groupId": "3118",
+      "name": "Arc Phone",
+      "set": "SWSH11: Lost Origin",
+      "number": "152/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284082.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284083",
+      "groupId": "3118",
+      "name": "Arezu",
+      "set": "SWSH11: Lost Origin",
+      "number": "153/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284083.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284084",
+      "groupId": "3118",
+      "name": "Box of Disaster",
+      "set": "SWSH11: Lost Origin",
+      "number": "154/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284084.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284085",
+      "groupId": "3118",
+      "name": "Colress's Experiment",
+      "set": "SWSH11: Lost Origin",
+      "number": "155/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284085.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284087",
+      "groupId": "3118",
+      "name": "Damage Pump",
+      "set": "SWSH11: Lost Origin",
+      "number": "156/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284087.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284088",
+      "groupId": "3118",
+      "name": "Fantina",
+      "set": "SWSH11: Lost Origin",
+      "number": "157/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284088.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284089",
+      "groupId": "3118",
+      "name": "Iscan",
+      "set": "SWSH11: Lost Origin",
+      "number": "158/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284089.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284090",
+      "groupId": "3118",
+      "name": "Lady",
+      "set": "SWSH11: Lost Origin",
+      "number": "159/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284090.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284092",
+      "groupId": "3118",
+      "name": "Lake Acuity",
+      "set": "SWSH11: Lost Origin",
+      "number": "160/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284092.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284093",
+      "groupId": "3118",
+      "name": "Lost City",
+      "set": "SWSH11: Lost Origin",
+      "number": "161/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284093.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284094",
+      "groupId": "3118",
+      "name": "Lost Vacuum",
+      "set": "SWSH11: Lost Origin",
+      "number": "162/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284094.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "282257",
+      "groupId": "3118",
+      "name": "Mirage Gate",
+      "set": "SWSH11: Lost Origin",
+      "number": "163/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/282257.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284096",
+      "groupId": "3118",
+      "name": "Miss Fortune Sisters",
+      "set": "SWSH11: Lost Origin",
+      "number": "164/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284096.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284097",
+      "groupId": "3118",
+      "name": "Panic Mask",
+      "set": "SWSH11: Lost Origin",
+      "number": "165/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284097.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284099",
+      "groupId": "3118",
+      "name": "Riley",
+      "set": "SWSH11: Lost Origin",
+      "number": "166/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284099.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284100",
+      "groupId": "3118",
+      "name": "Thorton",
+      "set": "SWSH11: Lost Origin",
+      "number": "167/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284100.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284101",
+      "groupId": "3118",
+      "name": "Tool Box",
+      "set": "SWSH11: Lost Origin",
+      "number": "168/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284101.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284104",
+      "groupId": "3118",
+      "name": "Volo",
+      "set": "SWSH11: Lost Origin",
+      "number": "169/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284104.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284106",
+      "groupId": "3118",
+      "name": "Windup Arm",
+      "set": "SWSH11: Lost Origin",
+      "number": "170/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284106.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284108",
+      "groupId": "3118",
+      "name": "Gift Energy",
+      "set": "SWSH11: Lost Origin",
+      "number": "171/196",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/lost-origin/284108.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284110",
+      "groupId": "3118",
+      "name": "Hisuian Electrode V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "172/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284110.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284115",
+      "groupId": "3118",
+      "name": "Delphox V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "173/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284115.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284116",
+      "groupId": "3118",
+      "name": "Kyurem V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "174/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284116.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.81,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284117",
+      "groupId": "3118",
+      "name": "Magnezone V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "175/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284117.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284120",
+      "groupId": "3118",
+      "name": "Rotom V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "176/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284120.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284119",
+      "groupId": "3118",
+      "name": "Rotom V (Alternate Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "177/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284119.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 25.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284131",
+      "groupId": "3118",
+      "name": "Enamorus V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "178/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284131.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284123",
+      "groupId": "3118",
+      "name": "Aerodactyl V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "179/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284123.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284122",
+      "groupId": "3118",
+      "name": "Aerodactyl V (Alternate Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "180/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284122.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 193.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284124",
+      "groupId": "3118",
+      "name": "Gallade V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "181/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284124.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284127",
+      "groupId": "3118",
+      "name": "Drapion V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "182/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284127.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.59,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284134",
+      "groupId": "3118",
+      "name": "Galarian Perrserker V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "183/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284134.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284135",
+      "groupId": "3118",
+      "name": "Galarian Perrserker V (Alternate Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "184/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284135.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 19.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284136",
+      "groupId": "3118",
+      "name": "Giratina V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "185/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284136.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 19.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284137",
+      "groupId": "3118",
+      "name": "Giratina V (Alternate Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "186/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284137.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 764.91,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284138",
+      "groupId": "3118",
+      "name": "Hisuian Goodra V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "187/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284138.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.92,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284139",
+      "groupId": "3118",
+      "name": "Pidgeot V (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "188/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284139.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.8,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284141",
+      "groupId": "3118",
+      "name": "Arezu (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "189/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284141.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.46,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284142",
+      "groupId": "3118",
+      "name": "Colress's Experiment (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "190/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284142.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284144",
+      "groupId": "3118",
+      "name": "Fantina (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "191/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284144.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284145",
+      "groupId": "3118",
+      "name": "Iscan (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "192/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284145.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284146",
+      "groupId": "3118",
+      "name": "Lady (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "193/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284146.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284147",
+      "groupId": "3118",
+      "name": "Miss Fortune Sisters (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "194/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284147.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.98,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284148",
+      "groupId": "3118",
+      "name": "Thorton (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "195/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284148.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284150",
+      "groupId": "3118",
+      "name": "Volo (Full Art)",
+      "set": "SWSH11: Lost Origin",
+      "number": "196/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284150.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284152",
+      "groupId": "3118",
+      "name": "Kyurem VMAX (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "197/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284152.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284153",
+      "groupId": "3118",
+      "name": "Magnezone VSTAR (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "198/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284153.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.75,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284154",
+      "groupId": "3118",
+      "name": "Aerodactyl VSTAR (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "199/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284154.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 14.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284155",
+      "groupId": "3118",
+      "name": "Drapion VSTAR (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "200/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284155.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284156",
+      "groupId": "3118",
+      "name": "Giratina VSTAR (201) (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "201/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284156.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 28.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284157",
+      "groupId": "3118",
+      "name": "Hisuian Goodra VSTAR (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "202/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284157.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 10.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284158",
+      "groupId": "3118",
+      "name": "Hisuian Zoroark VSTAR (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "203/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284158.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284159",
+      "groupId": "3118",
+      "name": "Arezu (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "204/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284159.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284160",
+      "groupId": "3118",
+      "name": "Colress's Experiment (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "205/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284160.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.44,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284161",
+      "groupId": "3118",
+      "name": "Fantina (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "206/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284161.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284162",
+      "groupId": "3118",
+      "name": "Iscan (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "207/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284162.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284163",
+      "groupId": "3118",
+      "name": "Lady (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "208/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284163.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284164",
+      "groupId": "3118",
+      "name": "Miss Fortune Sisters (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "209/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284164.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.0,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284165",
+      "groupId": "3118",
+      "name": "Thorton (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "210/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284165.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.03,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284166",
+      "groupId": "3118",
+      "name": "Volo (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "211/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284166.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284167",
+      "groupId": "3118",
+      "name": "Giratina VSTAR (212) (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "212/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284167.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 17.97,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284168",
+      "groupId": "3118",
+      "name": "Hisuian Zoroark VSTAR (213) (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "213/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284168.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.0,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284169",
+      "groupId": "3118",
+      "name": "Box of Disaster (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "214/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284169.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.71,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284170",
+      "groupId": "3118",
+      "name": "Collapsed Stadium (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "215/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284170.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284171",
+      "groupId": "3118",
+      "name": "Dark Patch (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "216/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284171.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284172",
+      "groupId": "3118",
+      "name": "Lost Vacuum (Secret)",
+      "set": "SWSH11: Lost Origin",
+      "number": "217/196",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284172.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.87,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3118/prices",
+          "sourceSha256": "b366e74249e1d47e37e7869f8808a732d86060d12038f00cef8d271735cdef20"
+        }
+      ]
+    },
+    {
+      "productId": "284253",
+      "groupId": "3172",
+      "name": "Parasect",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG01/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284253.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.57,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284254",
+      "groupId": "3172",
+      "name": "Roserade",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG02/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284254.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284251",
+      "groupId": "3172",
+      "name": "Charizard",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG03/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284251.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 27.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284255",
+      "groupId": "3172",
+      "name": "Chandelure",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG04/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284255.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284258",
+      "groupId": "3172",
+      "name": "Pikachu",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG05/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284258.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 40.92,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284266",
+      "groupId": "3172",
+      "name": "Gengar",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG06/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284266.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 47.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284267",
+      "groupId": "3172",
+      "name": "Banette",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG07/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284267.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284268",
+      "groupId": "3172",
+      "name": "Hisuian Arcanine",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG08/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284268.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284269",
+      "groupId": "3172",
+      "name": "Spiritomb",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG09/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284269.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.45,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284270",
+      "groupId": "3172",
+      "name": "Snorlax",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG10/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284270.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 27.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284271",
+      "groupId": "3172",
+      "name": "Castform",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG11/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284271.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.9,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284272",
+      "groupId": "3172",
+      "name": "Orbeetle V",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG12/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284272.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284273",
+      "groupId": "3172",
+      "name": "Orbeetle VMAX",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG13/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284273.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284275",
+      "groupId": "3172",
+      "name": "Centiskorch V",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG14/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284275.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284276",
+      "groupId": "3172",
+      "name": "Centiskorch VMAX",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG15/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284276.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284278",
+      "groupId": "3172",
+      "name": "Pikachu V",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG16/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284278.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 104.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284283",
+      "groupId": "3172",
+      "name": "Pikachu VMAX",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG17/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284283.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 83.33,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284284",
+      "groupId": "3172",
+      "name": "Enamorus V",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG18/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284284.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 12.71,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284286",
+      "groupId": "3172",
+      "name": "Gallade V",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG19/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284286.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.86,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284290",
+      "groupId": "3172",
+      "name": "Crobat V",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG20/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284290.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 12.54,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284294",
+      "groupId": "3172",
+      "name": "Eternatus V",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG21/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284294.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284295",
+      "groupId": "3172",
+      "name": "Eternatus VMAX",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG22/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284295.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 14.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284296",
+      "groupId": "3172",
+      "name": "Adventurer's Discovery",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG23/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284296.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284297",
+      "groupId": "3172",
+      "name": "Boss's Orders",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG24/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284297.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284298",
+      "groupId": "3172",
+      "name": "Cook",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG25/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284298.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.74,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284299",
+      "groupId": "3172",
+      "name": "Kabu",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG26/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284299.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.48,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284300",
+      "groupId": "3172",
+      "name": "Nessa",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG27/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284300.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.97,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284301",
+      "groupId": "3172",
+      "name": "Opal",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG28/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284301.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.83,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284302",
+      "groupId": "3172",
+      "name": "Pikachu VMAX (Secret)",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG29/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284302.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 21.86,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    },
+    {
+      "productId": "284303",
+      "groupId": "3172",
+      "name": "Mew VMAX (Secret)",
+      "set": "SWSH11: Lost Origin Trainer Gallery",
+      "number": "TG30/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/lost-origin/284303.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 33.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3172/prices",
+          "sourceSha256": "c60ee228d4babd0af0d0bdae6d63e3d3384d41857ab946e008404c3b9daacf04"
+        }
+      ]
+    }
+  ]
+}
