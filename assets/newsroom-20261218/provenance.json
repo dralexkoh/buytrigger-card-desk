@@ -1,0 +1,175 @@
+{
+  "reviewer": "Vault Newsroom",
+  "review_date": "2026-12-18",
+  "rights_basis": "Official pokemon.com images from the 17 Dec 2026 article 'Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store' (key art and card carousel), used editorially with credit, following the 19 Nov 2026 Play! Pokémon prize story precedent (assets/newsroom-20261119a). Composed on the owner-locked BuyTrigger.Cards brand canvas. No generated or redrawn franchise characters.",
+  "credit_line": "Images: The Pokémon Company / pokemon.com. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "full-size 1600x900",
+    "390px phone width",
+    "72x64 rail thumbnail",
+    "48x40 rail thumbnail"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (/workspace/sprint-20261218-news-drops/work/compose.py, helpers /workspace/nr1118b-work/compose_heroes.py)",
+  "reference_files": [],
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261218/prize-pack-series-ten-lands-at-leagues-in-january-2026-12-18-hero.webp",
+      "sha256": "6eb68caa6a07c43c0269c04a2cee924901812065cfd892cb9b9fa0fb93e5398c",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "src/play-pokemon-169-en.png",
+          "source_url": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/play-pokemon/tiles/2027/tcg/prize-packs/10/play-pokemon-169-en.png",
+          "sha256": "678ee0878a0e11e4ca494b1f81a313984cb1285fae6add99bbcb719f2ff5ea27",
+          "class": "permitted-media (official pokemon.com key art, credited)"
+        },
+        {
+          "path": "src/ME01_EN_56.png",
+          "source_url": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_png/v1/live/pcom-cms/static-assets/cms3/us/img/play-pokemon/tiles/2027/tcg/prize-packs/10/inline/cards/full/ME01_EN_56.png",
+          "sha256": "dab7932b6934684fbccc292bd4dcab622f325cd9239dcc5f0b6b233c5e988c72",
+          "class": "permitted-media (official pokemon.com card image, credited)"
+        },
+        {
+          "path": "src/ME04_EN_22.png",
+          "source_url": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_png/v1/live/pcom-cms/static-assets/cms3/us/img/play-pokemon/tiles/2027/tcg/prize-packs/10/inline/cards/full/ME04_EN_22.png",
+          "sha256": "afb41b47ccb24321c5e06dbd339d3e3f387b65c23ccab04399d3e159b3eda8e0",
+          "class": "permitted-media (official pokemon.com card image, credited)"
+        },
+        {
+          "path": "src/ME05_EN_48.png",
+          "source_url": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_png/v1/live/pcom-cms/static-assets/cms3/us/img/play-pokemon/tiles/2027/tcg/prize-packs/10/inline/cards/full/ME05_EN_48.png",
+          "sha256": "13e94f49b11b01e2c352ce22146f28af2b7ca776d4a29c21fa3b773e6a168301",
+          "class": "permitted-media (official pokemon.com card image, credited)"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-web.png",
+          "source_url": "owner brand asset",
+          "class": "brand-asset"
+        },
+        {
+          "path": "assets/publisher-logo-600x60.png",
+          "source_url": "repo brand asset (wordmark)",
+          "class": "brand-asset"
+        }
+      ],
+      "credit_line": "Images: The Pokémon Company / pokemon.com  ·  Graphic: BuyTrigger.Cards"
+    },
+    {
+      "path": "assets/newsroom-20261218/prize-pack-10-abra-054-132.webp",
+      "sha256": "2a17fb69d279b2cf389f7b4f308f6bc7cfea570a864941a0732f507ac0008bf7",
+      "size_px": [
+        646,
+        900
+      ],
+      "class": "permitted-media (resized only)",
+      "inputs": [
+        {
+          "path": "src/ME01_EN_54.png",
+          "sha256": "c044cf5d21b74991b82e12c05b277b460d03cd2df87ac5975ad3128b86b682fe",
+          "class": "permitted-media (official pokemon.com card image)"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261218/prize-pack-10-kadabra-055-132.webp",
+      "sha256": "c1d3dfc182e2e0c3918679ce0db69bf17145ef1598c37f6cfbbf96b51745835d",
+      "size_px": [
+        646,
+        900
+      ],
+      "class": "permitted-media (resized only)",
+      "inputs": [
+        {
+          "path": "src/ME01_EN_55.png",
+          "sha256": "6ff2de94333234277e1be6e820f70236010083f6101118904be4183136c8db34",
+          "class": "permitted-media (official pokemon.com card image)"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261218/prize-pack-10-alakazam-056-132.webp",
+      "sha256": "e2b9f23c871312a6a0ad7d91b8e2109bc1d76a0f80f778693e22d9a53afaf0d0",
+      "size_px": [
+        646,
+        900
+      ],
+      "class": "permitted-media (resized only)",
+      "inputs": [
+        {
+          "path": "src/ME01_EN_56.png",
+          "sha256": "dab7932b6934684fbccc292bd4dcab622f325cd9239dcc5f0b6b233c5e988c72",
+          "class": "permitted-media (official pokemon.com card image)"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261218/prize-pack-10-mega-greninja-ex-022-086.webp",
+      "sha256": "2b954e788123b255a04fd22e9f5d234d828fd359a7939195edcbfe881387ce19",
+      "size_px": [
+        646,
+        900
+      ],
+      "class": "permitted-media (resized only)",
+      "inputs": [
+        {
+          "path": "src/ME04_EN_22.png",
+          "sha256": "afb41b47ccb24321c5e06dbd339d3e3f387b65c23ccab04399d3e159b3eda8e0",
+          "class": "permitted-media (official pokemon.com card image)"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261218/prize-pack-10-banette-034-084.webp",
+      "sha256": "79068cb7cece0cd7be7b7a5d31d08696e3f5c93bb5cf3a8b54f371f577721c90",
+      "size_px": [
+        646,
+        900
+      ],
+      "class": "permitted-media (resized only)",
+      "inputs": [
+        {
+          "path": "src/ME05_EN_34.png",
+          "sha256": "79a1be0d1da0b6631588d97eb20c4da46f8a908e84ffc987e7862acc70b4cecc",
+          "class": "permitted-media (official pokemon.com card image)"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261218/prize-pack-10-dhelmise-039-084.webp",
+      "sha256": "afc43ae6ad8b16eb78efb05fdb3194253ca65e16cc1cf000ae1c8810c1bbaa83",
+      "size_px": [
+        646,
+        900
+      ],
+      "class": "permitted-media (resized only)",
+      "inputs": [
+        {
+          "path": "src/ME05_EN_39.png",
+          "sha256": "40eed02e546f4a4bc21143617e08e33991ac012b238768999f6e23b5bdaf3702",
+          "class": "permitted-media (official pokemon.com card image)"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261218/prize-pack-10-mega-darkrai-ex-048-084.webp",
+      "sha256": "ff5dedc728ac2b19b1ed42c162d1af198fc8417af22757b001fd3bbdb913f219",
+      "size_px": [
+        646,
+        900
+      ],
+      "class": "permitted-media (resized only)",
+      "inputs": [
+        {
+          "path": "src/ME05_EN_48.png",
+          "sha256": "13e94f49b11b01e2c352ce22146f28af2b7ca776d4a29c21fa3b773e6a168301",
+          "class": "permitted-media (official pokemon.com card image)"
+        }
+      ]
+    }
+  ]
+}
