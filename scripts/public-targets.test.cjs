@@ -257,10 +257,12 @@ test('English cards keep the UK line and add the 30 Nov reference block',()=>{
 
 test('Japan Shopping Trip List is all Japanese printings with yen and pound figures on every row',()=>{
  const trip=datedConfig.japanShoppingTrip;
- assert.equal(trip.cards.length,38);
+ assert.equal(trip.cards.length,51);
  const original=trip.cards.filter(card=>card.picker==='original'),added=trip.cards.filter(card=>card.picker==='added');
  assert.deepEqual(original.map(card=>card.name),[
   'Mega Gengar ex','Mega Dragonite ex',
+  'Umbreon ex','Pikachu ex','Magikarp','Sylveon ex',"Team Rocket's Mewtwo ex",'Leafeon ex','Glaceon ex',
+  'Espeon ex','Vaporeon ex','Flareon ex','Mega Lucario ex','Eevee ex','Jolteon ex',
   'Mewtwo VSTAR','Yu Nagaba Pikachu',"Hiroshima's Pikachu",'Yu Nagaba Umbreon',"Tohoku's Pikachu",
   "Fukuoka's Pikachu",'Charizard VSTAR','Yu Nagaba Sylveon','Detective Pikachu & Growlithe',"Red's Pikachu"
  ]);
@@ -274,10 +276,10 @@ test('Japan Shopping Trip List is all Japanese printings with yen and pound figu
  assert.match(html,/<h2 id="japan-picks-original-title">Alex&#39;s Picks<\/h2>|<h2 id="japan-picks-original-title">Alex's Picks<\/h2>/);
  assert.match(html,/<h2 id="japan-picks-added-title">Oscar's Picks<\/h2>/);
  assert.ok(html.indexOf('japan-picks-original')<html.indexOf('japan-picks-added'));
- assert.match(html,/11 of 12 rows priced/);
- assert.match(html,/The original ten, plus two added 19 Dec 2026 · 12 printings/);
+ assert.match(html,/24 of 25 rows priced/);
+ assert.match(html,/The original ten, plus 15 added 19 Dec 2026 · 25 printings/);
  assert.match(html,/23 of 26 rows priced/);
- assert.equal((html.match(/JAPANESE · RESEARCH WATCH/g)||[]).length,38);
+ assert.equal((html.match(/JAPANESE · RESEARCH WATCH/g)||[]).length,51);
  assert.doesNotMatch(html,/ENGLISH · RESEARCH WATCH/);
  assert.ok(added.every(card=>card.language==='ja'&&card.raw&&card.raw.currency==='JPY'));
  assert.equal(added.filter(card=>card.enEquivalent).length,19);
@@ -289,11 +291,19 @@ test('Japan Shopping Trip List is all Japanese printings with yen and pound figu
  assert.match(gengar,/CGC Pristine 10<\/dt><dd>\$346 · £265\.89<\/dd>/);
  assert.match(gengar,/Best case<\/dt><dd>£94\.52<\/dd>/);
  assert.match(gengar,/Expected margin<\/dt><dd>£10\.78<\/dd>/);
- const dragonite=html.slice(html.indexOf('id="pick-japan-trip-mega-dragonite'),html.indexOf('id="pick-japan-trip-mewtwo-vstar'));
+ const dragonite=html.slice(html.indexOf('id="pick-japan-trip-mega-dragonite'),html.indexOf('id="pick-japan-trip-umbreon-ex'));
  assert.match(dragonite,/M2a · 246\/193 · MEGA Dream ex · SAR · 2025/);
  assert.match(dragonite,/Raw guide<\/dt><dd>¥15,800 · £75\.32<\/dd>/);
  assert.match(dragonite,/Shop price<\/dt><dd>¥17,800 · £84\.86 · 19 Dec<\/dd>/);
  assert.match(dragonite,/Expected margin<\/dt><dd>£1\.95<\/dd>/);
+ const umbreon=html.slice(html.indexOf('id="pick-japan-trip-umbreon-ex'),html.indexOf('id="pick-japan-trip-pikachu-ex-m2a'));
+ assert.match(umbreon,/SV8a · 217\/187 · Terastal Festival ex · SAR · 2024/);
+ assert.match(umbreon,/Raw guide<\/dt><dd>¥45,800 · £218\.34<\/dd>/);
+ assert.match(umbreon,/Shop price<\/dt><dd>¥49,800 · £237\.41 · 19 Dec<\/dd>/);
+ assert.match(umbreon,/Expected margin<\/dt><dd>-£14\.20<\/dd>/);
+ const lucario=html.slice(html.indexOf('id="pick-japan-trip-mega-lucario'),html.indexOf('id="pick-japan-trip-eevee-ex'));
+ assert.match(lucario,/PSA 10 \(no Pristine sales\)<\/dt><dd>\$109 · £83\.76<\/dd>/);
+ assert.match(lucario,/PSA grading<\/dt><dd>£50<\/dd>/);
  const mewtwo=html.slice(html.indexOf('id="pick-japan-trip-mewtwo-vstar'),html.indexOf('id="pick-japan-trip-yu-nagaba-pikachu'));
  assert.match(mewtwo,/Raw guide<\/dt><dd>¥12,000 · £57\.21<\/dd>/);
  assert.match(mewtwo,/Shop price<\/dt><dd>¥12,800 · £61\.02 · 19 Dec<\/dd>/);
@@ -327,8 +337,8 @@ test('Japan Shopping tallies add only priced rows and match the published mix',(
  const trip=datedConfig.japanShoppingTrip,at=Date.parse('2026-12-19T12:00:00Z');
  const alex=japanTally(trip.cards.filter(card=>card.picker==='original'),trip.fx,at);
  const oscar=japanTally(trip.cards.filter(card=>card.picker==='added'),trip.fx,at);
- assert.deepEqual([alex.priced,alex.total,oscar.priced,oscar.total],[11,12,23,26]);
- assert.deepEqual([alex.raw,alex.best,alex.expected],[81713,78341,20114]);
+ assert.deepEqual([alex.priced,alex.total,oscar.priced,oscar.total],[24,25,23,26]);
+ assert.deepEqual([alex.raw,alex.best,alex.expected],[155102,116086,16003]);
  assert.deepEqual([oscar.raw,oscar.best,oscar.expected],[29742,28643,-2567]);
  assert.equal(alex.top.name,'Yu Nagaba Pikachu');
  assert.equal(oscar.top.name,'Tinkaton ex');
