@@ -1892,8 +1892,8 @@
     ]
   },
   "japanShoppingTrip": {
-    "checkedAt": "2026-12-10",
-    "note": "Two picks lists for the Japan trip, all Japanese printings. Prices are guides, not offers; a real copy's condition decides any deal. Raw from Yuyu-tei, checked 10 Dec 2026; graded sales via Courtyard, checked 10 Dec 2026.",
+    "checkedAt": "2026-12-19",
+    "note": "Two picks lists for the Japan trip, all Japanese printings. Prices are guides, not offers; a real copy's condition decides any deal. Raw from Yuyu-tei, checked 19 Dec 2026; graded sales via Courtyard, checked 10 Dec 2026 (19 Dec 2026 for the two cards added that day).",
     "fx": {
       "source": "ECB reference rate via frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v1/2026-12-10?from=GBP&to=USD,JPY",
@@ -1906,6 +1906,84 @@
       }
     },
     "cards": [
+      {
+        "id": "japan-trip-mega-gengar-ex-m2a-240",
+        "name": "Mega Gengar ex",
+        "number": "240/193",
+        "series": "M2a",
+        "printing": "MEGA Dream ex · SAR",
+        "releaseYear": "2025",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-mega-gengar-ex-m2a-240.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/M2a/050000_P_MGENGAEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/50000",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "32800",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "39800",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/m02a/10476",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "317.50",
+          "sales": 10,
+          "firstSale": "2026-12-14",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m2a-mega-dream-ex/2025-pokemon-japanese-m2a-mega-dream-ex-mega-gengar-ex-special-art-rare-240"
+        },
+        "cgcPristine10": {
+          "medianUsd": "346",
+          "sales": 10,
+          "firstSale": "2026-11-14",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m2a-mega-dream-ex/2025-pokemon-japanese-m2a-mega-dream-ex-mega-gengar-ex-special-art-rare-240"
+        }
+      },
+      {
+        "id": "japan-trip-mega-dragonite-ex-m2a-246",
+        "name": "Mega Dragonite ex",
+        "number": "246/193",
+        "series": "M2a",
+        "printing": "MEGA Dream ex · SAR",
+        "releaseYear": "2025",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-mega-dragonite-ex-m2a-246.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/M2a/050006_P_MKAIRIXYUEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/50006",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "15800",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "17800",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/m02a/10482",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "179",
+          "sales": 10,
+          "firstSale": "2026-12-14",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m2a-mega-dream-ex/2025-pokemon-japanese-m2a-mega-dream-ex-mega-dragonite-ex-special-art-rare-246"
+        },
+        "cgcPristine10": {
+          "medianUsd": "170.50",
+          "sales": 10,
+          "firstSale": "2026-12-07",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m2a-mega-dream-ex/2025-pokemon-japanese-m2a-mega-dream-ex-mega-dragonite-ex-special-art-rare-246"
+        }
+      },
       {
         "id": "japan-trip-mewtwo-vstar-s12a-221",
         "name": "Mewtwo VSTAR",
@@ -1925,7 +2003,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "12800",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/s12a/10310",
           "inStock": true
@@ -1964,7 +2042,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "19800",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/spromo-300/10008",
           "inStock": true
@@ -2003,7 +2081,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "12800",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-300/10061",
           "inStock": true
@@ -2042,7 +2120,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "19800",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-100/10067",
           "inStock": false
@@ -2081,7 +2159,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "12800",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-300/10060",
           "inStock": false
@@ -2120,7 +2198,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "12800",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-300/10089",
           "inStock": true
@@ -2159,7 +2237,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "12800",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/s12a/10301",
           "inStock": false
@@ -2198,7 +2276,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "9980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-100/10070",
           "inStock": false
@@ -2237,7 +2315,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "29800",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/svpromo-100/10098",
           "inStock": true
@@ -2276,10 +2354,10 @@
         "raw": {
           "currency": "JPY",
           "amount": "99800",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/smpromo-300/10070",
-          "inStock": false
+          "inStock": true
         },
         "psa10": {
           "medianUsd": "885",
@@ -2314,8 +2392,8 @@
         "benchmarkNote": null,
         "raw": {
           "currency": "JPY",
-          "amount": "1480",
-          "observedOn": "2026-12-10",
+          "amount": "1280",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10452",
           "inStock": true
@@ -2354,7 +2432,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "2480",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10463",
           "inStock": true
@@ -2392,8 +2470,8 @@
         "benchmarkNote": null,
         "raw": {
           "currency": "JPY",
-          "amount": "680",
-          "observedOn": "2026-12-10",
+          "amount": "580",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10480",
           "inStock": true
@@ -2432,7 +2510,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "3980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08/10133",
           "inStock": true
@@ -2459,7 +2537,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "2980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv07a/10089",
           "inStock": true
@@ -2486,7 +2564,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "2980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv07/10127",
           "inStock": true
@@ -2525,10 +2603,10 @@
         "raw": {
           "currency": "JPY",
           "amount": "2980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv07/10130",
-          "inStock": true
+          "inStock": false
         },
         "psa10": {
           "medianUsd": "58.50",
@@ -2564,7 +2642,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "780",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv06/10112",
           "inStock": true
@@ -2603,7 +2681,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "3980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv05a/10078",
           "inStock": true
@@ -2642,7 +2720,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "680",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv04m/10076",
           "inStock": true
@@ -2669,7 +2747,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "2980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv02a/10481",
           "inStock": true
@@ -2708,7 +2786,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "1480",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv02a/10482",
           "inStock": true
@@ -2747,7 +2825,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "1480",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv03/10113",
           "inStock": true
@@ -2786,7 +2864,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "500",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv01a/10081",
           "inStock": true
@@ -2825,10 +2903,10 @@
         "raw": {
           "currency": "JPY",
           "amount": "2980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv01a/10098",
-          "inStock": true
+          "inStock": false
         },
         "psa10": {
           "medianUsd": "50",
@@ -2858,7 +2936,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "4980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv02d/10093",
           "inStock": true
@@ -2897,7 +2975,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "780",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/s12a/10286",
           "inStock": true
@@ -2936,7 +3014,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "4480",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/s12a/10304",
           "inStock": false
@@ -2975,7 +3053,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "880",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/s12a/10320",
           "inStock": true
@@ -3014,7 +3092,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "2980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/s10b/10011",
           "inStock": true
@@ -3053,7 +3131,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "1780",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/s08b/10299",
           "inStock": true
@@ -3092,7 +3170,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "1980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/m02a/10474",
           "inStock": true
@@ -3131,7 +3209,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "3480",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv02a/10489",
           "inStock": true
@@ -3170,7 +3248,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "1780",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/s09/10105",
           "inStock": true
@@ -3209,7 +3287,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "10800",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08/10131",
           "inStock": true
@@ -3248,7 +3326,7 @@
         "raw": {
           "currency": "JPY",
           "amount": "3980",
-          "observedOn": "2026-12-10",
+          "observedOn": "2026-12-19",
           "source": "Yuyu-tei",
           "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv05k/10095",
           "inStock": true
