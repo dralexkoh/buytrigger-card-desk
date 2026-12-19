@@ -117,6 +117,36 @@ class IndexCacheTests(unittest.TestCase):
             next(card for card in sv['cards'] if card['productId'] == '517045')['image'],
             'assets/tcg-modern/517045.jpg',
         )
+        shared_modern = {
+            'black-bolt': ('642546', '642623'),
+            'white-flare': ('642289', '644350'),
+            'paldea-evolved': ('497606',),
+            'twilight-masquerade': ('550258',),
+            'evolving-skies': ('246696', '246704', '246719', '246723', '246728', '246733', '246758'),
+            'lost-origin': ('284137',),
+            'silver-tempest': ('451834',),
+        }
+        modern_cache = {str(card['productId']): card for card in published['cards']}
+        modern_roster = {
+            str(card['productId']): card
+            for card in json.loads((SITE / 'data/market-rosters/tcg-modern.json').read_text())['cards']
+        }
+        for index, product_ids in shared_modern.items():
+            set_cache = {
+                str(card['productId']): card
+                for card in json.loads((SITE / f'data/market-cache/{index}-current.json').read_text())['cards']
+            }
+            set_roster = {
+                str(card['productId']): card
+                for card in json.loads((SITE / f'data/market-rosters/{index}.json').read_text())['cards']
+            }
+            for product_id in product_ids:
+                expected = f'assets/tcg-modern/{product_id}.jpg'
+                self.assertEqual(set_cache[product_id]['image'], expected)
+                self.assertEqual(set_roster[product_id]['image'], expected)
+                self.assertEqual(modern_cache[product_id]['image'], expected)
+                self.assertEqual(modern_roster[product_id]['image'], expected)
+                self.assertTrue((SITE / expected).is_file())
         seen = {}
         for path in (SITE / 'data/market-cache').glob('*-current.json'):
             document = json.loads(path.read_text())
