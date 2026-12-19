@@ -356,7 +356,7 @@ function textRow(label,value,profit,extraClass){
  const cls=[profit?'target-profit':'',extraClass||''].filter(Boolean).join(' ');
  return `<div${cls?` class="${cls}"`:''}><dt>${label}</dt><dd>${value}</dd></div>`;
 }
-const JAPAN_PICKERS=[['original',"Alex's Picks",'The original ten'],['added',"Oscar's Picks",'Added 10 Dec 2026']];
+const JAPAN_PICKERS=[['original',"Alex's Picks",'The original ten, plus two added 19 Dec 2026'],['added',"Oscar's Picks",'Added 10 Dec 2026']];
 const JAPAN_PRISTINE_WINDOW_NOTE='CGC Pristine 10 and PSA 10 medians use completed sales in the 90 days to the check date.';
 function validTripFx(fx,now){
  if(!exactKeys(fx,['source','sourceUrl','usdSourceUrl','observedOn','pairs']))return false;
