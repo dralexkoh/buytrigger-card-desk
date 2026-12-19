@@ -1,0 +1,1757 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "white-flare",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-white-flare-642116-normal",
+      "name": "Sewaddle",
+      "set": "SV: White Flare",
+      "number": "001/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642116.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642117-normal",
+      "name": "Swadloon",
+      "set": "SV: White Flare",
+      "number": "002/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642117.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642118-normal",
+      "name": "Leavanny",
+      "set": "SV: White Flare",
+      "number": "003/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642118.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642119-normal",
+      "name": "Cottonee",
+      "set": "SV: White Flare",
+      "number": "004/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642119.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642120-holofoil",
+      "name": "Whimsicott ex",
+      "set": "SV: White Flare",
+      "number": "005/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642120.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-white-flare-642121-normal",
+      "name": "Deerling",
+      "set": "SV: White Flare",
+      "number": "006/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642121.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642122-normal",
+      "name": "Sawsbuck",
+      "set": "SV: White Flare",
+      "number": "007/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642122.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642123-normal",
+      "name": "Shelmet",
+      "set": "SV: White Flare",
+      "number": "008/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642123.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642124-normal",
+      "name": "Accelgor",
+      "set": "SV: White Flare",
+      "number": "009/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642124.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642125-holofoil",
+      "name": "Virizion",
+      "set": "SV: White Flare",
+      "number": "010/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642125.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-white-flare-642126-holofoil",
+      "name": "Tepig",
+      "set": "SV: White Flare",
+      "number": "011/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642126.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642127-normal",
+      "name": "Pignite",
+      "set": "SV: White Flare",
+      "number": "012/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642127.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642128-holofoil",
+      "name": "Emboar",
+      "set": "SV: White Flare",
+      "number": "013/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642128.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-white-flare-642129-normal",
+      "name": "Pansear",
+      "set": "SV: White Flare",
+      "number": "014/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642129.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642130-normal",
+      "name": "Simisear",
+      "set": "SV: White Flare",
+      "number": "015/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642130.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642464-normal",
+      "name": "Litwick",
+      "set": "SV: White Flare",
+      "number": "016/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642464.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642465-normal",
+      "name": "Lampent",
+      "set": "SV: White Flare",
+      "number": "017/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642465.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642466-holofoil",
+      "name": "Chandelure",
+      "set": "SV: White Flare",
+      "number": "018/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642466.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-white-flare-642131-normal",
+      "name": "Heatmor",
+      "set": "SV: White Flare",
+      "number": "019/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642131.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642132-holofoil",
+      "name": "Reshiram ex",
+      "set": "SV: White Flare",
+      "number": "020/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642132.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-white-flare-642133-holofoil",
+      "name": "Oshawott",
+      "set": "SV: White Flare",
+      "number": "021/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642133.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642134-normal",
+      "name": "Dewott",
+      "set": "SV: White Flare",
+      "number": "022/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642134.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642135-holofoil",
+      "name": "Samurott",
+      "set": "SV: White Flare",
+      "number": "023/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642135.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-white-flare-642136-normal",
+      "name": "Basculin",
+      "set": "SV: White Flare",
+      "number": "024/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642136.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642137-normal",
+      "name": "Ducklett",
+      "set": "SV: White Flare",
+      "number": "025/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642137.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642138-normal",
+      "name": "Swanna",
+      "set": "SV: White Flare",
+      "number": "026/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642138.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642139-normal",
+      "name": "Vanillite",
+      "set": "SV: White Flare",
+      "number": "027/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642139.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642140-normal",
+      "name": "Vanillish",
+      "set": "SV: White Flare",
+      "number": "028/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642140.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642141-normal",
+      "name": "Vanilluxe",
+      "set": "SV: White Flare",
+      "number": "029/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642141.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642142-holofoil",
+      "name": "Keldeo ex",
+      "set": "SV: White Flare",
+      "number": "030/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642142.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-white-flare-642143-normal",
+      "name": "Blitzle",
+      "set": "SV: White Flare",
+      "number": "031/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642143.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642144-normal",
+      "name": "Zebstrika",
+      "set": "SV: White Flare",
+      "number": "032/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642144.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642145-normal",
+      "name": "Joltik",
+      "set": "SV: White Flare",
+      "number": "033/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642145.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642146-normal",
+      "name": "Galvantula",
+      "set": "SV: White Flare",
+      "number": "034/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642146.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642147-normal",
+      "name": "Stunfisk",
+      "set": "SV: White Flare",
+      "number": "035/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642147.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642148-normal",
+      "name": "Woobat",
+      "set": "SV: White Flare",
+      "number": "036/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642148.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642149-normal",
+      "name": "Swoobat",
+      "set": "SV: White Flare",
+      "number": "037/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642149.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642150-normal",
+      "name": "Sigilyph",
+      "set": "SV: White Flare",
+      "number": "038/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642150.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642151-normal",
+      "name": "Yamask",
+      "set": "SV: White Flare",
+      "number": "039/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642151.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642152-holofoil",
+      "name": "Cofagrigus",
+      "set": "SV: White Flare",
+      "number": "040/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642152.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-white-flare-642153-normal",
+      "name": "Gothita",
+      "set": "SV: White Flare",
+      "number": "041/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642153.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642154-normal",
+      "name": "Gothorita",
+      "set": "SV: White Flare",
+      "number": "042/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642154.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642155-holofoil",
+      "name": "Gothitelle",
+      "set": "SV: White Flare",
+      "number": "043/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642155.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-white-flare-642156-normal",
+      "name": "Frillish",
+      "set": "SV: White Flare",
+      "number": "044/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642156.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642157-holofoil",
+      "name": "Jellicent ex",
+      "set": "SV: White Flare",
+      "number": "045/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642157.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-white-flare-642158-normal",
+      "name": "Roggenrola",
+      "set": "SV: White Flare",
+      "number": "046/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642158.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642159-normal",
+      "name": "Boldore",
+      "set": "SV: White Flare",
+      "number": "047/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642159.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642160-normal",
+      "name": "Gigalith",
+      "set": "SV: White Flare",
+      "number": "048/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642160.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642161-normal",
+      "name": "Sawk",
+      "set": "SV: White Flare",
+      "number": "049/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642161.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642162-normal",
+      "name": "Archen",
+      "set": "SV: White Flare",
+      "number": "050/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642162.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642163-holofoil",
+      "name": "Archeops",
+      "set": "SV: White Flare",
+      "number": "051/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642163.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-white-flare-642164-normal",
+      "name": "Mienfoo",
+      "set": "SV: White Flare",
+      "number": "052/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642164.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642165-normal",
+      "name": "Mienshao",
+      "set": "SV: White Flare",
+      "number": "053/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642165.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642166-holofoil",
+      "name": "Terrakion",
+      "set": "SV: White Flare",
+      "number": "054/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642166.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-white-flare-642167-normal",
+      "name": "Purrloin",
+      "set": "SV: White Flare",
+      "number": "055/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642167.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642168-normal",
+      "name": "Liepard",
+      "set": "SV: White Flare",
+      "number": "056/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642168.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642169-normal",
+      "name": "Scraggy",
+      "set": "SV: White Flare",
+      "number": "057/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642169.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642170-normal",
+      "name": "Scrafty",
+      "set": "SV: White Flare",
+      "number": "058/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642170.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642171-normal",
+      "name": "Trubbish",
+      "set": "SV: White Flare",
+      "number": "059/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642171.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642172-normal",
+      "name": "Garbodor",
+      "set": "SV: White Flare",
+      "number": "060/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642172.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642173-normal",
+      "name": "Zorua",
+      "set": "SV: White Flare",
+      "number": "061/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642173.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642174-holofoil",
+      "name": "Zoroark",
+      "set": "SV: White Flare",
+      "number": "062/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642174.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-white-flare-642512-normal",
+      "name": "Vullaby",
+      "set": "SV: White Flare",
+      "number": "063/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642512.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642513-normal",
+      "name": "Mandibuzz",
+      "set": "SV: White Flare",
+      "number": "064/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642513.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642175-normal",
+      "name": "Deino",
+      "set": "SV: White Flare",
+      "number": "065/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642175.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642176-normal",
+      "name": "Zweilous",
+      "set": "SV: White Flare",
+      "number": "066/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642176.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642177-holofoil",
+      "name": "Hydreigon ex",
+      "set": "SV: White Flare",
+      "number": "067/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642177.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-white-flare-642178-normal",
+      "name": "Ferroseed",
+      "set": "SV: White Flare",
+      "number": "068/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642178.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642179-normal",
+      "name": "Ferrothorn",
+      "set": "SV: White Flare",
+      "number": "069/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642179.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642183-normal",
+      "name": "Durant",
+      "set": "SV: White Flare",
+      "number": "070/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642183.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642184-normal",
+      "name": "Druddigon",
+      "set": "SV: White Flare",
+      "number": "071/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642184.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642185-normal",
+      "name": "Patrat",
+      "set": "SV: White Flare",
+      "number": "072/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642185.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642186-normal",
+      "name": "Watchog",
+      "set": "SV: White Flare",
+      "number": "073/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642186.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642187-normal",
+      "name": "Lillipup",
+      "set": "SV: White Flare",
+      "number": "074/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642187.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642188-normal",
+      "name": "Herdier",
+      "set": "SV: White Flare",
+      "number": "075/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642188.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642189-normal",
+      "name": "Stoutland",
+      "set": "SV: White Flare",
+      "number": "076/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642189.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642190-holofoil",
+      "name": "Bouffalant ex",
+      "set": "SV: White Flare",
+      "number": "077/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642190.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-white-flare-642193-holofoil",
+      "name": "Tornadus",
+      "set": "SV: White Flare",
+      "number": "078/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642193.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-white-flare-642196-normal",
+      "name": "Antique Plume Fossil",
+      "set": "SV: White Flare",
+      "number": "079/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642196.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-white-flare-642197-normal",
+      "name": "Brave Bangle",
+      "set": "SV: White Flare",
+      "number": "080/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642197.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642199-normal",
+      "name": "Cheren",
+      "set": "SV: White Flare",
+      "number": "081/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642199.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642194-normal",
+      "name": "Energy Retrieval",
+      "set": "SV: White Flare",
+      "number": "082/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642194.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642198-normal",
+      "name": "Harlequin",
+      "set": "SV: White Flare",
+      "number": "083/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642198.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642200-normal",
+      "name": "Hilda",
+      "set": "SV: White Flare",
+      "number": "084/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642200.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642195-normal",
+      "name": "Tool Scrapper",
+      "set": "SV: White Flare",
+      "number": "085/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642195.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642201-normal",
+      "name": "Ignition Energy",
+      "set": "SV: White Flare",
+      "number": "086/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642201.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-white-flare-642202-holofoil",
+      "name": "Sewaddle - 087/086",
+      "set": "SV: White Flare",
+      "number": "087/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642202.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642203-holofoil",
+      "name": "Swadloon - 088/086",
+      "set": "SV: White Flare",
+      "number": "088/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642203.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642204-holofoil",
+      "name": "Leavanny - 089/086",
+      "set": "SV: White Flare",
+      "number": "089/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642204.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642205-holofoil",
+      "name": "Cottonee - 090/086",
+      "set": "SV: White Flare",
+      "number": "090/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642205.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642206-holofoil",
+      "name": "Deerling - 091/086",
+      "set": "SV: White Flare",
+      "number": "091/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642206.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642207-holofoil",
+      "name": "Sawsbuck - 092/086",
+      "set": "SV: White Flare",
+      "number": "092/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642207.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642208-holofoil",
+      "name": "Shelmet - 093/086",
+      "set": "SV: White Flare",
+      "number": "093/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642208.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642209-holofoil",
+      "name": "Accelgor - 094/086",
+      "set": "SV: White Flare",
+      "number": "094/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642209.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642210-holofoil",
+      "name": "Virizion - 095/086",
+      "set": "SV: White Flare",
+      "number": "095/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642210.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642211-holofoil",
+      "name": "Tepig - 096/086",
+      "set": "SV: White Flare",
+      "number": "096/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642211.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642212-holofoil",
+      "name": "Pignite - 097/086",
+      "set": "SV: White Flare",
+      "number": "097/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642212.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642213-holofoil",
+      "name": "Emboar - 098/086",
+      "set": "SV: White Flare",
+      "number": "098/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642213.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642214-holofoil",
+      "name": "Pansear - 099/086",
+      "set": "SV: White Flare",
+      "number": "099/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642214.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642215-holofoil",
+      "name": "Simisear - 100/086",
+      "set": "SV: White Flare",
+      "number": "100/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642215.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642549-holofoil",
+      "name": "Litwick - 101/086",
+      "set": "SV: White Flare",
+      "number": "101/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642549.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642550-holofoil",
+      "name": "Lampent - 102/086",
+      "set": "SV: White Flare",
+      "number": "102/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642550.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642551-holofoil",
+      "name": "Chandelure - 103/086",
+      "set": "SV: White Flare",
+      "number": "103/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642551.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642216-holofoil",
+      "name": "Heatmor - 104/086",
+      "set": "SV: White Flare",
+      "number": "104/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642216.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642217-holofoil",
+      "name": "Oshawott - 105/086",
+      "set": "SV: White Flare",
+      "number": "105/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642217.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642218-holofoil",
+      "name": "Dewott - 106/086",
+      "set": "SV: White Flare",
+      "number": "106/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642218.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642219-holofoil",
+      "name": "Samurott - 107/086",
+      "set": "SV: White Flare",
+      "number": "107/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642219.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642220-holofoil",
+      "name": "Basculin - 108/086",
+      "set": "SV: White Flare",
+      "number": "108/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642220.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642221-holofoil",
+      "name": "Ducklett - 109/086",
+      "set": "SV: White Flare",
+      "number": "109/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642221.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642222-holofoil",
+      "name": "Swanna - 110/086",
+      "set": "SV: White Flare",
+      "number": "110/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642222.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642223-holofoil",
+      "name": "Vanillite - 111/086",
+      "set": "SV: White Flare",
+      "number": "111/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642223.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642224-holofoil",
+      "name": "Vanillish - 112/086",
+      "set": "SV: White Flare",
+      "number": "112/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642224.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642225-holofoil",
+      "name": "Vanilluxe - 113/086",
+      "set": "SV: White Flare",
+      "number": "113/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642225.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642226-holofoil",
+      "name": "Blitzle - 114/086",
+      "set": "SV: White Flare",
+      "number": "114/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642226.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642227-holofoil",
+      "name": "Zebstrika - 115/086",
+      "set": "SV: White Flare",
+      "number": "115/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642227.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642228-holofoil",
+      "name": "Joltik - 116/086",
+      "set": "SV: White Flare",
+      "number": "116/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642228.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642229-holofoil",
+      "name": "Galvantula - 117/086",
+      "set": "SV: White Flare",
+      "number": "117/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642229.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642230-holofoil",
+      "name": "Stunfisk - 118/086",
+      "set": "SV: White Flare",
+      "number": "118/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642230.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642231-holofoil",
+      "name": "Woobat - 119/086",
+      "set": "SV: White Flare",
+      "number": "119/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642231.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642232-holofoil",
+      "name": "Swoobat - 120/086",
+      "set": "SV: White Flare",
+      "number": "120/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642232.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642233-holofoil",
+      "name": "Sigilyph - 121/086",
+      "set": "SV: White Flare",
+      "number": "121/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642233.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642234-holofoil",
+      "name": "Yamask - 122/086",
+      "set": "SV: White Flare",
+      "number": "122/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642234.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642235-holofoil",
+      "name": "Cofagrigus - 123/086",
+      "set": "SV: White Flare",
+      "number": "123/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642235.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642236-holofoil",
+      "name": "Gothita - 124/086",
+      "set": "SV: White Flare",
+      "number": "124/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642236.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642237-holofoil",
+      "name": "Gothorita - 125/086",
+      "set": "SV: White Flare",
+      "number": "125/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642237.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642239-holofoil",
+      "name": "Frillish - 126/086",
+      "set": "SV: White Flare",
+      "number": "126/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642239.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642240-holofoil",
+      "name": "Roggenrola - 127/086",
+      "set": "SV: White Flare",
+      "number": "127/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642240.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642241-holofoil",
+      "name": "Boldore - 128/086",
+      "set": "SV: White Flare",
+      "number": "128/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642241.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642242-holofoil",
+      "name": "Gigalith - 129/086",
+      "set": "SV: White Flare",
+      "number": "129/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642242.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642243-holofoil",
+      "name": "Sawk - 130/086",
+      "set": "SV: White Flare",
+      "number": "130/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642243.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642244-holofoil",
+      "name": "Archen - 131/086",
+      "set": "SV: White Flare",
+      "number": "131/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642244.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642245-holofoil",
+      "name": "Archeops - 132/086",
+      "set": "SV: White Flare",
+      "number": "132/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642245.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642246-holofoil",
+      "name": "Mienfoo - 133/086",
+      "set": "SV: White Flare",
+      "number": "133/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642246.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642247-holofoil",
+      "name": "Mienshao - 134/086",
+      "set": "SV: White Flare",
+      "number": "134/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642247.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642248-holofoil",
+      "name": "Terrakion - 135/086",
+      "set": "SV: White Flare",
+      "number": "135/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642248.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642249-holofoil",
+      "name": "Purrloin - 136/086",
+      "set": "SV: White Flare",
+      "number": "136/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642249.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642250-holofoil",
+      "name": "Liepard - 137/086",
+      "set": "SV: White Flare",
+      "number": "137/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642250.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642251-holofoil",
+      "name": "Scraggy - 138/086",
+      "set": "SV: White Flare",
+      "number": "138/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642251.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642252-holofoil",
+      "name": "Scrafty - 139/086",
+      "set": "SV: White Flare",
+      "number": "139/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642252.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642253-holofoil",
+      "name": "Trubbish - 140/086",
+      "set": "SV: White Flare",
+      "number": "140/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642253.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642254-holofoil",
+      "name": "Garbodor - 141/086",
+      "set": "SV: White Flare",
+      "number": "141/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642254.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642255-holofoil",
+      "name": "Zorua - 142/086",
+      "set": "SV: White Flare",
+      "number": "142/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642255.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642256-holofoil",
+      "name": "Zoroark - 143/086",
+      "set": "SV: White Flare",
+      "number": "143/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642256.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642593-holofoil",
+      "name": "Vullaby - 144/086",
+      "set": "SV: White Flare",
+      "number": "144/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642593.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642594-holofoil",
+      "name": "Mandibuzz - 145/086",
+      "set": "SV: White Flare",
+      "number": "145/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642594.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642257-holofoil",
+      "name": "Deino - 146/086",
+      "set": "SV: White Flare",
+      "number": "146/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642257.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642258-holofoil",
+      "name": "Zweilous - 147/086",
+      "set": "SV: White Flare",
+      "number": "147/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642258.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642259-holofoil",
+      "name": "Ferroseed - 148/086",
+      "set": "SV: White Flare",
+      "number": "148/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642259.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642260-holofoil",
+      "name": "Ferrothorn - 149/086",
+      "set": "SV: White Flare",
+      "number": "149/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642260.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642264-holofoil",
+      "name": "Durant - 150/086",
+      "set": "SV: White Flare",
+      "number": "150/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642264.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642265-holofoil",
+      "name": "Druddigon - 151/086",
+      "set": "SV: White Flare",
+      "number": "151/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642265.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642266-holofoil",
+      "name": "Patrat - 152/086",
+      "set": "SV: White Flare",
+      "number": "152/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642266.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642267-holofoil",
+      "name": "Watchog - 153/086",
+      "set": "SV: White Flare",
+      "number": "153/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642267.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642268-holofoil",
+      "name": "Lillipup - 154/086",
+      "set": "SV: White Flare",
+      "number": "154/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642268.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642269-holofoil",
+      "name": "Herdier - 155/086",
+      "set": "SV: White Flare",
+      "number": "155/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642269.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642270-holofoil",
+      "name": "Stoutland - 156/086",
+      "set": "SV: White Flare",
+      "number": "156/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642270.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642274-holofoil",
+      "name": "Whimsicott ex - 157/086",
+      "set": "SV: White Flare",
+      "number": "157/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642274.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-white-flare-642275-holofoil",
+      "name": "Reshiram ex - 158/086",
+      "set": "SV: White Flare",
+      "number": "158/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642275.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-white-flare-642276-holofoil",
+      "name": "Keldeo ex - 159/086",
+      "set": "SV: White Flare",
+      "number": "159/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642276.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-white-flare-642277-holofoil",
+      "name": "Jellicent ex - 160/086",
+      "set": "SV: White Flare",
+      "number": "160/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642277.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-white-flare-642278-holofoil",
+      "name": "Hydreigon ex - 161/086",
+      "set": "SV: White Flare",
+      "number": "161/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642278.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-white-flare-642279-holofoil",
+      "name": "Bouffalant ex - 162/086",
+      "set": "SV: White Flare",
+      "number": "162/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642279.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-white-flare-642280-holofoil",
+      "name": "Harlequin - 163/086",
+      "set": "SV: White Flare",
+      "number": "163/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642280.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-white-flare-642281-holofoil",
+      "name": "Hilda - 164/086",
+      "set": "SV: White Flare",
+      "number": "164/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642281.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-white-flare-642282-holofoil",
+      "name": "Whimsicott ex - 165/086",
+      "set": "SV: White Flare",
+      "number": "165/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642282.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642283-holofoil",
+      "name": "Reshiram ex - 166/086",
+      "set": "SV: White Flare",
+      "number": "166/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642283.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642284-holofoil",
+      "name": "Keldeo ex - 167/086",
+      "set": "SV: White Flare",
+      "number": "167/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642284.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642285-holofoil",
+      "name": "Jellicent ex - 168/086",
+      "set": "SV: White Flare",
+      "number": "168/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642285.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642286-holofoil",
+      "name": "Hydreigon ex - 169/086",
+      "set": "SV: White Flare",
+      "number": "169/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642286.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642287-holofoil",
+      "name": "Bouffalant ex - 170/086",
+      "set": "SV: White Flare",
+      "number": "170/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642287.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-642288-holofoil",
+      "name": "Hilda - 171/086",
+      "set": "SV: White Flare",
+      "number": "171/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642288.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-white-flare-644350-holofoil",
+      "name": "Victini - 172/086",
+      "set": "SV: White Flare",
+      "number": "172/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/644350.jpg",
+      "rarity": "Black White Rare"
+    },
+    {
+      "key": "en-white-flare-642289-holofoil",
+      "name": "Reshiram ex - 173/086",
+      "set": "SV: White Flare",
+      "number": "173/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642289.jpg",
+      "rarity": "Black White Rare"
+    }
+  ],
+  "sourceDate": "2026-12-17",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-17",
+      "url": "https://tcgcsv.com/tcgplayer/3/24326/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2025-07-18",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-17. The index start date is 18 July 2025. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "2b818b8f7f0432f52a68d0f0c1c5037f7398e8b9d60e104dc1efee4c77c8704e"
+}

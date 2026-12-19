@@ -1,0 +1,2808 @@
+{
+  "schemaVersion": 1,
+  "index": "paldea-evolved",
+  "chase_source": "17 Dec 2026 Raw market guide, highest first.",
+  "sourceList": "TCGCSV 23120 SV02: Paldea Evolved. English base printing only (Holofoil, or Normal where that card has no Holofoil). Reverse Holofoil and 36 sealed products with no collector number are left out. Guides are the 17 Dec 2026 TCGCSV prices file (live group file, Last-Modified 2026-12-17T20:02:37Z). No launch-day archive was backfilled.",
+  "cards": [
+    {
+      "productId": "497412",
+      "groupId": "23120",
+      "name": "Hoppip",
+      "set": "SV02: Paldea Evolved",
+      "number": "001/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497412.jpg"
+    },
+    {
+      "productId": "497413",
+      "groupId": "23120",
+      "name": "Skiploom",
+      "set": "SV02: Paldea Evolved",
+      "number": "002/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497413.jpg"
+    },
+    {
+      "productId": "497414",
+      "groupId": "23120",
+      "name": "Jumpluff",
+      "set": "SV02: Paldea Evolved",
+      "number": "003/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497414.jpg"
+    },
+    {
+      "productId": "497415",
+      "groupId": "23120",
+      "name": "Pineco",
+      "set": "SV02: Paldea Evolved",
+      "number": "004/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497415.jpg"
+    },
+    {
+      "productId": "497416",
+      "groupId": "23120",
+      "name": "Forretress ex - 005/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "005/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497416.jpg"
+    },
+    {
+      "productId": "497417",
+      "groupId": "23120",
+      "name": "Heracross - 006/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "006/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497417.jpg"
+    },
+    {
+      "productId": "497418",
+      "groupId": "23120",
+      "name": "Tropius - 007/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "007/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497418.jpg"
+    },
+    {
+      "productId": "497419",
+      "groupId": "23120",
+      "name": "Combee",
+      "set": "SV02: Paldea Evolved",
+      "number": "008/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497419.jpg"
+    },
+    {
+      "productId": "497420",
+      "groupId": "23120",
+      "name": "Vespiquen",
+      "set": "SV02: Paldea Evolved",
+      "number": "009/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497420.jpg"
+    },
+    {
+      "productId": "497421",
+      "groupId": "23120",
+      "name": "Snover",
+      "set": "SV02: Paldea Evolved",
+      "number": "010/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497421.jpg"
+    },
+    {
+      "productId": "497422",
+      "groupId": "23120",
+      "name": "Abomasnow",
+      "set": "SV02: Paldea Evolved",
+      "number": "011/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497422.jpg"
+    },
+    {
+      "productId": "497423",
+      "groupId": "23120",
+      "name": "Sprigatito - 012/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "012/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497423.jpg"
+    },
+    {
+      "productId": "497424",
+      "groupId": "23120",
+      "name": "Sprigatito - 013/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "013/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497424.jpg"
+    },
+    {
+      "productId": "497425",
+      "groupId": "23120",
+      "name": "Floragato - 014/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "014/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497425.jpg"
+    },
+    {
+      "productId": "497426",
+      "groupId": "23120",
+      "name": "Meowscarada ex - 015/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "015/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497426.jpg"
+    },
+    {
+      "productId": "497427",
+      "groupId": "23120",
+      "name": "Tarountula - 016/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "016/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497427.jpg"
+    },
+    {
+      "productId": "497428",
+      "groupId": "23120",
+      "name": "Tarountula - 017/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "017/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497428.jpg"
+    },
+    {
+      "productId": "497429",
+      "groupId": "23120",
+      "name": "Spidops",
+      "set": "SV02: Paldea Evolved",
+      "number": "018/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497429.jpg"
+    },
+    {
+      "productId": "497430",
+      "groupId": "23120",
+      "name": "Nymble - 019/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "019/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497430.jpg"
+    },
+    {
+      "productId": "497431",
+      "groupId": "23120",
+      "name": "Nymble - 020/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "020/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497431.jpg"
+    },
+    {
+      "productId": "497432",
+      "groupId": "23120",
+      "name": "Lokix",
+      "set": "SV02: Paldea Evolved",
+      "number": "021/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497432.jpg"
+    },
+    {
+      "productId": "497433",
+      "groupId": "23120",
+      "name": "Bramblin - 022/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "022/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497433.jpg"
+    },
+    {
+      "productId": "497434",
+      "groupId": "23120",
+      "name": "Bramblin - 023/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "023/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497434.jpg"
+    },
+    {
+      "productId": "497435",
+      "groupId": "23120",
+      "name": "Brambleghast",
+      "set": "SV02: Paldea Evolved",
+      "number": "024/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497435.jpg"
+    },
+    {
+      "productId": "497436",
+      "groupId": "23120",
+      "name": "Rellor - 025/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "025/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497436.jpg"
+    },
+    {
+      "productId": "497437",
+      "groupId": "23120",
+      "name": "Rellor - 026/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "026/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497437.jpg"
+    },
+    {
+      "productId": "497438",
+      "groupId": "23120",
+      "name": "Wo-Chien ex - 027/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "027/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497438.jpg"
+    },
+    {
+      "productId": "497439",
+      "groupId": "23120",
+      "name": "Paldean Tauros - 028/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "028/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497439.jpg"
+    },
+    {
+      "productId": "497440",
+      "groupId": "23120",
+      "name": "Fletchinder - 029/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "029/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497440.jpg"
+    },
+    {
+      "productId": "497442",
+      "groupId": "23120",
+      "name": "Talonflame",
+      "set": "SV02: Paldea Evolved",
+      "number": "030/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497442.jpg"
+    },
+    {
+      "productId": "498857",
+      "groupId": "23120",
+      "name": "Litleo",
+      "set": "SV02: Paldea Evolved",
+      "number": "031/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/498857.jpg"
+    },
+    {
+      "productId": "497443",
+      "groupId": "23120",
+      "name": "Pyroar - 032/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "032/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497443.jpg"
+    },
+    {
+      "productId": "497444",
+      "groupId": "23120",
+      "name": "Oricorio",
+      "set": "SV02: Paldea Evolved",
+      "number": "033/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497444.jpg"
+    },
+    {
+      "productId": "497445",
+      "groupId": "23120",
+      "name": "Fuecoco - 034/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "034/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497445.jpg"
+    },
+    {
+      "productId": "497446",
+      "groupId": "23120",
+      "name": "Fuecoco - 035/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "035/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497446.jpg"
+    },
+    {
+      "productId": "497447",
+      "groupId": "23120",
+      "name": "Crocalor - 036/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "036/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497447.jpg"
+    },
+    {
+      "productId": "497448",
+      "groupId": "23120",
+      "name": "Skeledirge ex - 037/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "037/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497448.jpg"
+    },
+    {
+      "productId": "497449",
+      "groupId": "23120",
+      "name": "Charcadet - 038/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "038/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497449.jpg"
+    },
+    {
+      "productId": "497450",
+      "groupId": "23120",
+      "name": "Charcadet - 039/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "039/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497450.jpg"
+    },
+    {
+      "productId": "497451",
+      "groupId": "23120",
+      "name": "Chi-Yu ex - 040/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "040/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497451.jpg"
+    },
+    {
+      "productId": "497452",
+      "groupId": "23120",
+      "name": "Paldean Tauros - 041/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "041/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497452.jpg"
+    },
+    {
+      "productId": "497453",
+      "groupId": "23120",
+      "name": "Magikarp - 042/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "042/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497453.jpg"
+    },
+    {
+      "productId": "497454",
+      "groupId": "23120",
+      "name": "Gyarados",
+      "set": "SV02: Paldea Evolved",
+      "number": "043/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497454.jpg"
+    },
+    {
+      "productId": "497455",
+      "groupId": "23120",
+      "name": "Marill - 044/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "044/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497455.jpg"
+    },
+    {
+      "productId": "497456",
+      "groupId": "23120",
+      "name": "Azumarill",
+      "set": "SV02: Paldea Evolved",
+      "number": "045/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497456.jpg"
+    },
+    {
+      "productId": "497457",
+      "groupId": "23120",
+      "name": "Delibird",
+      "set": "SV02: Paldea Evolved",
+      "number": "046/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497457.jpg"
+    },
+    {
+      "productId": "497458",
+      "groupId": "23120",
+      "name": "Luvdisc",
+      "set": "SV02: Paldea Evolved",
+      "number": "047/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497458.jpg"
+    },
+    {
+      "productId": "497459",
+      "groupId": "23120",
+      "name": "Eiscue - 048/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "048/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497459.jpg"
+    },
+    {
+      "productId": "497460",
+      "groupId": "23120",
+      "name": "Quaxly - 049/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "049/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497460.jpg"
+    },
+    {
+      "productId": "497461",
+      "groupId": "23120",
+      "name": "Quaxly - 050/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "050/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497461.jpg"
+    },
+    {
+      "productId": "497462",
+      "groupId": "23120",
+      "name": "Quaxwell - 051/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "051/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497462.jpg"
+    },
+    {
+      "productId": "497463",
+      "groupId": "23120",
+      "name": "Quaquaval ex - 052/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "052/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497463.jpg"
+    },
+    {
+      "productId": "497464",
+      "groupId": "23120",
+      "name": "Cetoddle - 053/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "053/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497464.jpg"
+    },
+    {
+      "productId": "497465",
+      "groupId": "23120",
+      "name": "Cetoddle - 054/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "054/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497465.jpg"
+    },
+    {
+      "productId": "497466",
+      "groupId": "23120",
+      "name": "Cetitan - 055/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "055/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497466.jpg"
+    },
+    {
+      "productId": "497467",
+      "groupId": "23120",
+      "name": "Veluza - 056/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "056/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497467.jpg"
+    },
+    {
+      "productId": "497468",
+      "groupId": "23120",
+      "name": "Frigibax - 057/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "057/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497468.jpg"
+    },
+    {
+      "productId": "497469",
+      "groupId": "23120",
+      "name": "Frigibax - 058/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "058/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497469.jpg"
+    },
+    {
+      "productId": "497470",
+      "groupId": "23120",
+      "name": "Arctibax - 059/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "059/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497470.jpg"
+    },
+    {
+      "productId": "497471",
+      "groupId": "23120",
+      "name": "Baxcalibur - 060/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "060/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497471.jpg"
+    },
+    {
+      "productId": "497472",
+      "groupId": "23120",
+      "name": "Chien-Pao ex - 061/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "061/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497472.jpg"
+    },
+    {
+      "productId": "497473",
+      "groupId": "23120",
+      "name": "Pikachu",
+      "set": "SV02: Paldea Evolved",
+      "number": "062/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497473.jpg"
+    },
+    {
+      "productId": "497474",
+      "groupId": "23120",
+      "name": "Pikachu ex",
+      "set": "SV02: Paldea Evolved",
+      "number": "063/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497474.jpg"
+    },
+    {
+      "productId": "497475",
+      "groupId": "23120",
+      "name": "Raichu - 064/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "064/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497475.jpg"
+    },
+    {
+      "productId": "497476",
+      "groupId": "23120",
+      "name": "Magnemite",
+      "set": "SV02: Paldea Evolved",
+      "number": "065/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497476.jpg"
+    },
+    {
+      "productId": "497477",
+      "groupId": "23120",
+      "name": "Voltorb",
+      "set": "SV02: Paldea Evolved",
+      "number": "066/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497477.jpg"
+    },
+    {
+      "productId": "497478",
+      "groupId": "23120",
+      "name": "Electrode",
+      "set": "SV02: Paldea Evolved",
+      "number": "067/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497478.jpg"
+    },
+    {
+      "productId": "497479",
+      "groupId": "23120",
+      "name": "Shinx - 068/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "068/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497479.jpg"
+    },
+    {
+      "productId": "497480",
+      "groupId": "23120",
+      "name": "Shinx - 069/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "069/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497480.jpg"
+    },
+    {
+      "productId": "497481",
+      "groupId": "23120",
+      "name": "Luxio",
+      "set": "SV02: Paldea Evolved",
+      "number": "070/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497481.jpg"
+    },
+    {
+      "productId": "497482",
+      "groupId": "23120",
+      "name": "Luxray",
+      "set": "SV02: Paldea Evolved",
+      "number": "071/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497482.jpg"
+    },
+    {
+      "productId": "497483",
+      "groupId": "23120",
+      "name": "Pincurchin - 072/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "072/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497483.jpg"
+    },
+    {
+      "productId": "497484",
+      "groupId": "23120",
+      "name": "Pincurchin - 073/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "073/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497484.jpg"
+    },
+    {
+      "productId": "497485",
+      "groupId": "23120",
+      "name": "Pawmi",
+      "set": "SV02: Paldea Evolved",
+      "number": "074/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497485.jpg"
+    },
+    {
+      "productId": "497486",
+      "groupId": "23120",
+      "name": "Pawmo",
+      "set": "SV02: Paldea Evolved",
+      "number": "075/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497486.jpg"
+    },
+    {
+      "productId": "497487",
+      "groupId": "23120",
+      "name": "Pawmot",
+      "set": "SV02: Paldea Evolved",
+      "number": "076/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497487.jpg"
+    },
+    {
+      "productId": "497488",
+      "groupId": "23120",
+      "name": "Tadbulb - 077/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "077/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497488.jpg"
+    },
+    {
+      "productId": "497489",
+      "groupId": "23120",
+      "name": "Tadbulb - 078/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "078/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497489.jpg"
+    },
+    {
+      "productId": "497490",
+      "groupId": "23120",
+      "name": "Bellibolt ex - 079/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "079/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497490.jpg"
+    },
+    {
+      "productId": "497491",
+      "groupId": "23120",
+      "name": "Wattrel - 080/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "080/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497491.jpg"
+    },
+    {
+      "productId": "497492",
+      "groupId": "23120",
+      "name": "Wattrel - 081/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "081/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497492.jpg"
+    },
+    {
+      "productId": "497493",
+      "groupId": "23120",
+      "name": "Kilowattrel",
+      "set": "SV02: Paldea Evolved",
+      "number": "082/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497493.jpg"
+    },
+    {
+      "productId": "497496",
+      "groupId": "23120",
+      "name": "Jigglypuff",
+      "set": "SV02: Paldea Evolved",
+      "number": "083/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497496.jpg"
+    },
+    {
+      "productId": "497498",
+      "groupId": "23120",
+      "name": "Wigglytuff",
+      "set": "SV02: Paldea Evolved",
+      "number": "084/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497498.jpg"
+    },
+    {
+      "productId": "497499",
+      "groupId": "23120",
+      "name": "Slowpoke",
+      "set": "SV02: Paldea Evolved",
+      "number": "085/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497499.jpg"
+    },
+    {
+      "productId": "497500",
+      "groupId": "23120",
+      "name": "Slowking ex - 086/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "086/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497500.jpg"
+    },
+    {
+      "productId": "497501",
+      "groupId": "23120",
+      "name": "Misdreavus",
+      "set": "SV02: Paldea Evolved",
+      "number": "087/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497501.jpg"
+    },
+    {
+      "productId": "497502",
+      "groupId": "23120",
+      "name": "Mismagius - 088/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "088/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497502.jpg"
+    },
+    {
+      "productId": "497504",
+      "groupId": "23120",
+      "name": "Spiritomb",
+      "set": "SV02: Paldea Evolved",
+      "number": "089/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497504.jpg"
+    },
+    {
+      "productId": "497505",
+      "groupId": "23120",
+      "name": "Gothita",
+      "set": "SV02: Paldea Evolved",
+      "number": "090/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497505.jpg"
+    },
+    {
+      "productId": "497506",
+      "groupId": "23120",
+      "name": "Gothorita - 091/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "091/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497506.jpg"
+    },
+    {
+      "productId": "497507",
+      "groupId": "23120",
+      "name": "Gothitelle",
+      "set": "SV02: Paldea Evolved",
+      "number": "092/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497507.jpg"
+    },
+    {
+      "productId": "497508",
+      "groupId": "23120",
+      "name": "Dedenne ex - 093/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "093/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497508.jpg"
+    },
+    {
+      "productId": "497509",
+      "groupId": "23120",
+      "name": "Oranguru",
+      "set": "SV02: Paldea Evolved",
+      "number": "094/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497509.jpg"
+    },
+    {
+      "productId": "497510",
+      "groupId": "23120",
+      "name": "Sandygast - 095/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "095/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497510.jpg"
+    },
+    {
+      "productId": "497511",
+      "groupId": "23120",
+      "name": "Palossand",
+      "set": "SV02: Paldea Evolved",
+      "number": "096/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497511.jpg"
+    },
+    {
+      "productId": "497512",
+      "groupId": "23120",
+      "name": "Mimikyu",
+      "set": "SV02: Paldea Evolved",
+      "number": "097/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497512.jpg"
+    },
+    {
+      "productId": "497513",
+      "groupId": "23120",
+      "name": "Ceruledge",
+      "set": "SV02: Paldea Evolved",
+      "number": "098/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497513.jpg"
+    },
+    {
+      "productId": "497514",
+      "groupId": "23120",
+      "name": "Rabsca - 099/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "099/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497514.jpg"
+    },
+    {
+      "productId": "497515",
+      "groupId": "23120",
+      "name": "Tinkatink - 100/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "100/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497515.jpg"
+    },
+    {
+      "productId": "497516",
+      "groupId": "23120",
+      "name": "Tinkatink - 101/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "101/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497516.jpg"
+    },
+    {
+      "productId": "497517",
+      "groupId": "23120",
+      "name": "Tinkatink - 102/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "102/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497517.jpg"
+    },
+    {
+      "productId": "497518",
+      "groupId": "23120",
+      "name": "Tinkatuff - 103/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "103/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497518.jpg"
+    },
+    {
+      "productId": "497519",
+      "groupId": "23120",
+      "name": "Tinkatuff - 104/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "104/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497519.jpg"
+    },
+    {
+      "productId": "497520",
+      "groupId": "23120",
+      "name": "Tinkaton",
+      "set": "SV02: Paldea Evolved",
+      "number": "105/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497520.jpg"
+    },
+    {
+      "productId": "497521",
+      "groupId": "23120",
+      "name": "Mankey",
+      "set": "SV02: Paldea Evolved",
+      "number": "106/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497521.jpg"
+    },
+    {
+      "productId": "497522",
+      "groupId": "23120",
+      "name": "Primeape",
+      "set": "SV02: Paldea Evolved",
+      "number": "107/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497522.jpg"
+    },
+    {
+      "productId": "497523",
+      "groupId": "23120",
+      "name": "Paldean Tauros - 108/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "108/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497523.jpg"
+    },
+    {
+      "productId": "497524",
+      "groupId": "23120",
+      "name": "Sudowoodo",
+      "set": "SV02: Paldea Evolved",
+      "number": "109/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497524.jpg"
+    },
+    {
+      "productId": "497525",
+      "groupId": "23120",
+      "name": "Larvitar",
+      "set": "SV02: Paldea Evolved",
+      "number": "110/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497525.jpg"
+    },
+    {
+      "productId": "497526",
+      "groupId": "23120",
+      "name": "Pupitar",
+      "set": "SV02: Paldea Evolved",
+      "number": "111/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497526.jpg"
+    },
+    {
+      "productId": "497527",
+      "groupId": "23120",
+      "name": "Makuhita",
+      "set": "SV02: Paldea Evolved",
+      "number": "112/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497527.jpg"
+    },
+    {
+      "productId": "497528",
+      "groupId": "23120",
+      "name": "Hariyama",
+      "set": "SV02: Paldea Evolved",
+      "number": "113/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497528.jpg"
+    },
+    {
+      "productId": "497529",
+      "groupId": "23120",
+      "name": "Croagunk",
+      "set": "SV02: Paldea Evolved",
+      "number": "114/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497529.jpg"
+    },
+    {
+      "productId": "497530",
+      "groupId": "23120",
+      "name": "Toxicroak",
+      "set": "SV02: Paldea Evolved",
+      "number": "115/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497530.jpg"
+    },
+    {
+      "productId": "497531",
+      "groupId": "23120",
+      "name": "Rockruff",
+      "set": "SV02: Paldea Evolved",
+      "number": "116/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497531.jpg"
+    },
+    {
+      "productId": "497532",
+      "groupId": "23120",
+      "name": "Lycanroc ex",
+      "set": "SV02: Paldea Evolved",
+      "number": "117/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497532.jpg"
+    },
+    {
+      "productId": "497533",
+      "groupId": "23120",
+      "name": "Passimian",
+      "set": "SV02: Paldea Evolved",
+      "number": "118/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497533.jpg"
+    },
+    {
+      "productId": "497534",
+      "groupId": "23120",
+      "name": "Falinks",
+      "set": "SV02: Paldea Evolved",
+      "number": "119/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497534.jpg"
+    },
+    {
+      "productId": "497535",
+      "groupId": "23120",
+      "name": "Nacli - 120/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "120/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497535.jpg"
+    },
+    {
+      "productId": "497536",
+      "groupId": "23120",
+      "name": "Nacli - 121/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "121/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497536.jpg"
+    },
+    {
+      "productId": "497537",
+      "groupId": "23120",
+      "name": "Naclstack",
+      "set": "SV02: Paldea Evolved",
+      "number": "122/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497537.jpg"
+    },
+    {
+      "productId": "497538",
+      "groupId": "23120",
+      "name": "Garganacl",
+      "set": "SV02: Paldea Evolved",
+      "number": "123/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497538.jpg"
+    },
+    {
+      "productId": "497539",
+      "groupId": "23120",
+      "name": "Glimmet - 124/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "124/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497539.jpg"
+    },
+    {
+      "productId": "497540",
+      "groupId": "23120",
+      "name": "Glimmet - 125/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "125/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497540.jpg"
+    },
+    {
+      "productId": "497542",
+      "groupId": "23120",
+      "name": "Glimmora",
+      "set": "SV02: Paldea Evolved",
+      "number": "126/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497542.jpg"
+    },
+    {
+      "productId": "497543",
+      "groupId": "23120",
+      "name": "Ting-Lu ex",
+      "set": "SV02: Paldea Evolved",
+      "number": "127/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497543.jpg"
+    },
+    {
+      "productId": "497581",
+      "groupId": "23120",
+      "name": "Paldean Wooper - 128/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "128/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497581.jpg"
+    },
+    {
+      "productId": "497586",
+      "groupId": "23120",
+      "name": "Paldean Wooper - 129/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "129/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497586.jpg"
+    },
+    {
+      "productId": "497589",
+      "groupId": "23120",
+      "name": "Paldean Clodsire ex",
+      "set": "SV02: Paldea Evolved",
+      "number": "130/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497589.jpg"
+    },
+    {
+      "productId": "497592",
+      "groupId": "23120",
+      "name": "Murkrow",
+      "set": "SV02: Paldea Evolved",
+      "number": "131/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497592.jpg"
+    },
+    {
+      "productId": "497593",
+      "groupId": "23120",
+      "name": "Honchkrow",
+      "set": "SV02: Paldea Evolved",
+      "number": "132/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497593.jpg"
+    },
+    {
+      "productId": "497594",
+      "groupId": "23120",
+      "name": "Sneasel",
+      "set": "SV02: Paldea Evolved",
+      "number": "133/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497594.jpg"
+    },
+    {
+      "productId": "497595",
+      "groupId": "23120",
+      "name": "Weavile",
+      "set": "SV02: Paldea Evolved",
+      "number": "134/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497595.jpg"
+    },
+    {
+      "productId": "497596",
+      "groupId": "23120",
+      "name": "Tyranitar - 135/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "135/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497596.jpg"
+    },
+    {
+      "productId": "497632",
+      "groupId": "23120",
+      "name": "Sableye",
+      "set": "SV02: Paldea Evolved",
+      "number": "136/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497632.jpg"
+    },
+    {
+      "productId": "497635",
+      "groupId": "23120",
+      "name": "Seviper",
+      "set": "SV02: Paldea Evolved",
+      "number": "137/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497635.jpg"
+    },
+    {
+      "productId": "497638",
+      "groupId": "23120",
+      "name": "Deino",
+      "set": "SV02: Paldea Evolved",
+      "number": "138/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497638.jpg"
+    },
+    {
+      "productId": "497643",
+      "groupId": "23120",
+      "name": "Zweilous",
+      "set": "SV02: Paldea Evolved",
+      "number": "139/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497643.jpg"
+    },
+    {
+      "productId": "497645",
+      "groupId": "23120",
+      "name": "Hydreigon",
+      "set": "SV02: Paldea Evolved",
+      "number": "140/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497645.jpg"
+    },
+    {
+      "productId": "497648",
+      "groupId": "23120",
+      "name": "Maschiff - 141/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "141/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497648.jpg"
+    },
+    {
+      "productId": "497650",
+      "groupId": "23120",
+      "name": "Maschiff - 142/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "142/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497650.jpg"
+    },
+    {
+      "productId": "497656",
+      "groupId": "23120",
+      "name": "Mabosstiff",
+      "set": "SV02: Paldea Evolved",
+      "number": "143/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497656.jpg"
+    },
+    {
+      "productId": "497659",
+      "groupId": "23120",
+      "name": "Shroodle - 144/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "144/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497659.jpg"
+    },
+    {
+      "productId": "497660",
+      "groupId": "23120",
+      "name": "Shroodle - 145/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "145/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497660.jpg"
+    },
+    {
+      "productId": "497661",
+      "groupId": "23120",
+      "name": "Grafaiai",
+      "set": "SV02: Paldea Evolved",
+      "number": "146/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497661.jpg"
+    },
+    {
+      "productId": "497662",
+      "groupId": "23120",
+      "name": "Bombirdier",
+      "set": "SV02: Paldea Evolved",
+      "number": "147/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497662.jpg"
+    },
+    {
+      "productId": "497561",
+      "groupId": "23120",
+      "name": "Corviknight",
+      "set": "SV02: Paldea Evolved",
+      "number": "148/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497561.jpg"
+    },
+    {
+      "productId": "497566",
+      "groupId": "23120",
+      "name": "Cufant",
+      "set": "SV02: Paldea Evolved",
+      "number": "149/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497566.jpg"
+    },
+    {
+      "productId": "497568",
+      "groupId": "23120",
+      "name": "Copperajah ex",
+      "set": "SV02: Paldea Evolved",
+      "number": "150/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497568.jpg"
+    },
+    {
+      "productId": "497569",
+      "groupId": "23120",
+      "name": "Orthworm",
+      "set": "SV02: Paldea Evolved",
+      "number": "151/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497569.jpg"
+    },
+    {
+      "productId": "497570",
+      "groupId": "23120",
+      "name": "Noibat",
+      "set": "SV02: Paldea Evolved",
+      "number": "152/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497570.jpg"
+    },
+    {
+      "productId": "497571",
+      "groupId": "23120",
+      "name": "Noivern ex",
+      "set": "SV02: Paldea Evolved",
+      "number": "153/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497571.jpg"
+    },
+    {
+      "productId": "497572",
+      "groupId": "23120",
+      "name": "Girafarig",
+      "set": "SV02: Paldea Evolved",
+      "number": "154/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497572.jpg"
+    },
+    {
+      "productId": "497573",
+      "groupId": "23120",
+      "name": "Farigiraf",
+      "set": "SV02: Paldea Evolved",
+      "number": "155/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497573.jpg"
+    },
+    {
+      "productId": "497574",
+      "groupId": "23120",
+      "name": "Dunsparce",
+      "set": "SV02: Paldea Evolved",
+      "number": "156/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497574.jpg"
+    },
+    {
+      "productId": "497575",
+      "groupId": "23120",
+      "name": "Dudunsparce",
+      "set": "SV02: Paldea Evolved",
+      "number": "157/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497575.jpg"
+    },
+    {
+      "productId": "497576",
+      "groupId": "23120",
+      "name": "Wingull",
+      "set": "SV02: Paldea Evolved",
+      "number": "158/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497576.jpg"
+    },
+    {
+      "productId": "497577",
+      "groupId": "23120",
+      "name": "Pelipper",
+      "set": "SV02: Paldea Evolved",
+      "number": "159/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497577.jpg"
+    },
+    {
+      "productId": "497578",
+      "groupId": "23120",
+      "name": "Slakoth",
+      "set": "SV02: Paldea Evolved",
+      "number": "160/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497578.jpg"
+    },
+    {
+      "productId": "497579",
+      "groupId": "23120",
+      "name": "Vigoroth",
+      "set": "SV02: Paldea Evolved",
+      "number": "161/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497579.jpg"
+    },
+    {
+      "productId": "497580",
+      "groupId": "23120",
+      "name": "Slaking",
+      "set": "SV02: Paldea Evolved",
+      "number": "162/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497580.jpg"
+    },
+    {
+      "productId": "497582",
+      "groupId": "23120",
+      "name": "Fletchling",
+      "set": "SV02: Paldea Evolved",
+      "number": "163/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497582.jpg"
+    },
+    {
+      "productId": "497583",
+      "groupId": "23120",
+      "name": "Rookidee",
+      "set": "SV02: Paldea Evolved",
+      "number": "164/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497583.jpg"
+    },
+    {
+      "productId": "497584",
+      "groupId": "23120",
+      "name": "Corvisquire",
+      "set": "SV02: Paldea Evolved",
+      "number": "165/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497584.jpg"
+    },
+    {
+      "productId": "497585",
+      "groupId": "23120",
+      "name": "Tandemaus - 166/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "166/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497585.jpg"
+    },
+    {
+      "productId": "497587",
+      "groupId": "23120",
+      "name": "Tandemaus - 167/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "167/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497587.jpg"
+    },
+    {
+      "productId": "497588",
+      "groupId": "23120",
+      "name": "Maushold",
+      "set": "SV02: Paldea Evolved",
+      "number": "168/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497588.jpg"
+    },
+    {
+      "productId": "497590",
+      "groupId": "23120",
+      "name": "Squawkabilly ex",
+      "set": "SV02: Paldea Evolved",
+      "number": "169/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497590.jpg"
+    },
+    {
+      "productId": "497591",
+      "groupId": "23120",
+      "name": "Flamigo",
+      "set": "SV02: Paldea Evolved",
+      "number": "170/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497591.jpg"
+    },
+    {
+      "productId": "497541",
+      "groupId": "23120",
+      "name": "Artazon",
+      "set": "SV02: Paldea Evolved",
+      "number": "171/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497541.jpg"
+    },
+    {
+      "productId": "497544",
+      "groupId": "23120",
+      "name": "Boss's Orders - 172/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "172/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497544.jpg"
+    },
+    {
+      "productId": "497545",
+      "groupId": "23120",
+      "name": "Bravery Charm",
+      "set": "SV02: Paldea Evolved",
+      "number": "173/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497545.jpg"
+    },
+    {
+      "productId": "497546",
+      "groupId": "23120",
+      "name": "Calamitous Snowy Mountain",
+      "set": "SV02: Paldea Evolved",
+      "number": "174/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497546.jpg"
+    },
+    {
+      "productId": "497547",
+      "groupId": "23120",
+      "name": "Calamitous Wasteland",
+      "set": "SV02: Paldea Evolved",
+      "number": "175/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497547.jpg"
+    },
+    {
+      "productId": "497548",
+      "groupId": "23120",
+      "name": "Choice Belt",
+      "set": "SV02: Paldea Evolved",
+      "number": "176/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497548.jpg"
+    },
+    {
+      "productId": "497549",
+      "groupId": "23120",
+      "name": "Clavell",
+      "set": "SV02: Paldea Evolved",
+      "number": "177/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497549.jpg"
+    },
+    {
+      "productId": "497550",
+      "groupId": "23120",
+      "name": "Delivery Drone",
+      "set": "SV02: Paldea Evolved",
+      "number": "178/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497550.jpg"
+    },
+    {
+      "productId": "497551",
+      "groupId": "23120",
+      "name": "Dendra - 179/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "179/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497551.jpg"
+    },
+    {
+      "productId": "497552",
+      "groupId": "23120",
+      "name": "Falkner - 180/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "180/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497552.jpg"
+    },
+    {
+      "productId": "497553",
+      "groupId": "23120",
+      "name": "Fighting Au Lait",
+      "set": "SV02: Paldea Evolved",
+      "number": "181/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497553.jpg"
+    },
+    {
+      "productId": "497554",
+      "groupId": "23120",
+      "name": "Giacomo",
+      "set": "SV02: Paldea Evolved",
+      "number": "182/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497554.jpg"
+    },
+    {
+      "productId": "497555",
+      "groupId": "23120",
+      "name": "Great Ball",
+      "set": "SV02: Paldea Evolved",
+      "number": "183/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497555.jpg"
+    },
+    {
+      "productId": "497556",
+      "groupId": "23120",
+      "name": "Grusha - 184/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "184/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497556.jpg"
+    },
+    {
+      "productId": "497557",
+      "groupId": "23120",
+      "name": "Iono - 185/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "185/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497557.jpg"
+    },
+    {
+      "productId": "497558",
+      "groupId": "23120",
+      "name": "Practice Studio",
+      "set": "SV02: Paldea Evolved",
+      "number": "186/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497558.jpg"
+    },
+    {
+      "productId": "497559",
+      "groupId": "23120",
+      "name": "Saguaro",
+      "set": "SV02: Paldea Evolved",
+      "number": "187/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497559.jpg"
+    },
+    {
+      "productId": "497560",
+      "groupId": "23120",
+      "name": "Super Rod - 188/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "188/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497560.jpg"
+    },
+    {
+      "productId": "497562",
+      "groupId": "23120",
+      "name": "Superior Energy Retrieval - 189/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "189/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497562.jpg"
+    },
+    {
+      "productId": "497563",
+      "groupId": "23120",
+      "name": "Jet Energy",
+      "set": "SV02: Paldea Evolved",
+      "number": "190/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497563.jpg"
+    },
+    {
+      "productId": "497564",
+      "groupId": "23120",
+      "name": "Luminous Energy",
+      "set": "SV02: Paldea Evolved",
+      "number": "191/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497564.jpg"
+    },
+    {
+      "productId": "497565",
+      "groupId": "23120",
+      "name": "Reversal Energy",
+      "set": "SV02: Paldea Evolved",
+      "number": "192/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497565.jpg"
+    },
+    {
+      "productId": "497567",
+      "groupId": "23120",
+      "name": "Therapeutic Energy",
+      "set": "SV02: Paldea Evolved",
+      "number": "193/193",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paldea-evolved/497567.jpg"
+    },
+    {
+      "productId": "497597",
+      "groupId": "23120",
+      "name": "Heracross - 194/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "194/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497597.jpg"
+    },
+    {
+      "productId": "497598",
+      "groupId": "23120",
+      "name": "Tropius - 195/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "195/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497598.jpg"
+    },
+    {
+      "productId": "497599",
+      "groupId": "23120",
+      "name": "Sprigatito - 196/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "196/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497599.jpg",
+      "chase_rank": 6
+    },
+    {
+      "productId": "497600",
+      "groupId": "23120",
+      "name": "Floragato - 197/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "197/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497600.jpg"
+    },
+    {
+      "productId": "497601",
+      "groupId": "23120",
+      "name": "Bramblin - 198/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "198/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497601.jpg"
+    },
+    {
+      "productId": "497602",
+      "groupId": "23120",
+      "name": "Fletchinder - 199/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "199/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497602.jpg"
+    },
+    {
+      "productId": "497603",
+      "groupId": "23120",
+      "name": "Pyroar - 200/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "200/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497603.jpg"
+    },
+    {
+      "productId": "497604",
+      "groupId": "23120",
+      "name": "Fuecoco - 201/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "201/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497604.jpg",
+      "chase_rank": 9
+    },
+    {
+      "productId": "497605",
+      "groupId": "23120",
+      "name": "Crocalor - 202/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "202/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497605.jpg"
+    },
+    {
+      "productId": "497606",
+      "groupId": "23120",
+      "name": "Magikarp - 203/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "203/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497606.jpg",
+      "chase_rank": 1
+    },
+    {
+      "productId": "497607",
+      "groupId": "23120",
+      "name": "Marill - 204/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "204/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497607.jpg",
+      "chase_rank": 10
+    },
+    {
+      "productId": "497608",
+      "groupId": "23120",
+      "name": "Eiscue - 205/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "205/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497608.jpg"
+    },
+    {
+      "productId": "497609",
+      "groupId": "23120",
+      "name": "Quaxly - 206/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "206/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497609.jpg"
+    },
+    {
+      "productId": "497610",
+      "groupId": "23120",
+      "name": "Quaxwell - 207/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "207/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497610.jpg"
+    },
+    {
+      "productId": "497611",
+      "groupId": "23120",
+      "name": "Frigibax - 208/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "208/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497611.jpg"
+    },
+    {
+      "productId": "497612",
+      "groupId": "23120",
+      "name": "Arctibax - 209/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "209/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497612.jpg"
+    },
+    {
+      "productId": "497613",
+      "groupId": "23120",
+      "name": "Baxcalibur - 210/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "210/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497613.jpg"
+    },
+    {
+      "productId": "497614",
+      "groupId": "23120",
+      "name": "Raichu - 211/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "211/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497614.jpg",
+      "chase_rank": 3
+    },
+    {
+      "productId": "497615",
+      "groupId": "23120",
+      "name": "Mismagius - 212/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "212/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497615.jpg"
+    },
+    {
+      "productId": "497616",
+      "groupId": "23120",
+      "name": "Gothorita - 213/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "213/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497616.jpg"
+    },
+    {
+      "productId": "497617",
+      "groupId": "23120",
+      "name": "Sandygast - 214/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "214/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497617.jpg"
+    },
+    {
+      "productId": "497618",
+      "groupId": "23120",
+      "name": "Rabsca - 215/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "215/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497618.jpg"
+    },
+    {
+      "productId": "497619",
+      "groupId": "23120",
+      "name": "Tinkatink - 216/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "216/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497619.jpg"
+    },
+    {
+      "productId": "497620",
+      "groupId": "23120",
+      "name": "Tinkatuff - 217/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "217/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497620.jpg"
+    },
+    {
+      "productId": "497621",
+      "groupId": "23120",
+      "name": "Paldean Tauros - 218/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "218/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497621.jpg"
+    },
+    {
+      "productId": "497622",
+      "groupId": "23120",
+      "name": "Sudowoodo - 219/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "219/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497622.jpg"
+    },
+    {
+      "productId": "497623",
+      "groupId": "23120",
+      "name": "Nacli - 220/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "220/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497623.jpg"
+    },
+    {
+      "productId": "497624",
+      "groupId": "23120",
+      "name": "Paldean Wooper - 221/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "221/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497624.jpg"
+    },
+    {
+      "productId": "497625",
+      "groupId": "23120",
+      "name": "Tyranitar - 222/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "222/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497625.jpg",
+      "chase_rank": 4
+    },
+    {
+      "productId": "497626",
+      "groupId": "23120",
+      "name": "Grafaiai - 223/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "223/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497626.jpg"
+    },
+    {
+      "productId": "497627",
+      "groupId": "23120",
+      "name": "Orthworm - 224/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "224/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497627.jpg"
+    },
+    {
+      "productId": "497628",
+      "groupId": "23120",
+      "name": "Rookidee - 225/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "225/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497628.jpg"
+    },
+    {
+      "productId": "497629",
+      "groupId": "23120",
+      "name": "Maushold - 226/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "226/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497629.jpg",
+      "chase_rank": 2
+    },
+    {
+      "productId": "497630",
+      "groupId": "23120",
+      "name": "Flamigo - 227/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "227/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497630.jpg"
+    },
+    {
+      "productId": "497631",
+      "groupId": "23120",
+      "name": "Farigiraf - 228/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "228/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497631.jpg"
+    },
+    {
+      "productId": "497633",
+      "groupId": "23120",
+      "name": "Dudunsparce - 229/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "229/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497633.jpg"
+    },
+    {
+      "productId": "497634",
+      "groupId": "23120",
+      "name": "Forretress ex - 230/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "230/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497634.jpg"
+    },
+    {
+      "productId": "497636",
+      "groupId": "23120",
+      "name": "Meowscarada ex - 231/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "231/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497636.jpg"
+    },
+    {
+      "productId": "497637",
+      "groupId": "23120",
+      "name": "Wo-Chien ex - 232/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "232/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497637.jpg"
+    },
+    {
+      "productId": "497639",
+      "groupId": "23120",
+      "name": "Skeledirge ex - 233/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "233/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497639.jpg"
+    },
+    {
+      "productId": "497640",
+      "groupId": "23120",
+      "name": "Chi-Yu ex - 234/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "234/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497640.jpg"
+    },
+    {
+      "productId": "497641",
+      "groupId": "23120",
+      "name": "Quaquaval ex - 235/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "235/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497641.jpg"
+    },
+    {
+      "productId": "497642",
+      "groupId": "23120",
+      "name": "Chien-Pao ex - 236/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "236/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497642.jpg"
+    },
+    {
+      "productId": "497644",
+      "groupId": "23120",
+      "name": "Bellibolt ex - 237/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "237/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497644.jpg"
+    },
+    {
+      "productId": "497646",
+      "groupId": "23120",
+      "name": "Slowking ex - 238/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "238/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497646.jpg"
+    },
+    {
+      "productId": "497647",
+      "groupId": "23120",
+      "name": "Dedenne ex - 239/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "239/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497647.jpg"
+    },
+    {
+      "productId": "497649",
+      "groupId": "23120",
+      "name": "Tinkaton ex - 240/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "240/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497649.jpg"
+    },
+    {
+      "productId": "497651",
+      "groupId": "23120",
+      "name": "Lycanroc ex - 241/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "241/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497651.jpg"
+    },
+    {
+      "productId": "497652",
+      "groupId": "23120",
+      "name": "Annihilape ex - 242/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "242/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497652.jpg"
+    },
+    {
+      "productId": "497653",
+      "groupId": "23120",
+      "name": "Ting-Lu ex - 243/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "243/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497653.jpg"
+    },
+    {
+      "productId": "497654",
+      "groupId": "23120",
+      "name": "Paldean Clodsire ex - 244/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "244/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497654.jpg"
+    },
+    {
+      "productId": "497655",
+      "groupId": "23120",
+      "name": "Copperajah ex - 245/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "245/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497655.jpg"
+    },
+    {
+      "productId": "497657",
+      "groupId": "23120",
+      "name": "Noivern ex - 246/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "246/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497657.jpg"
+    },
+    {
+      "productId": "497658",
+      "groupId": "23120",
+      "name": "Squawkabilly ex - 247/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "247/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497658.jpg"
+    },
+    {
+      "productId": "497663",
+      "groupId": "23120",
+      "name": "Boss's Orders - 248/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "248/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497663.jpg"
+    },
+    {
+      "productId": "497664",
+      "groupId": "23120",
+      "name": "Clavell - 249/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "249/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497664.jpg"
+    },
+    {
+      "productId": "497665",
+      "groupId": "23120",
+      "name": "Dendra - 250/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "250/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497665.jpg"
+    },
+    {
+      "productId": "497666",
+      "groupId": "23120",
+      "name": "Falkner - 251/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "251/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497666.jpg"
+    },
+    {
+      "productId": "497667",
+      "groupId": "23120",
+      "name": "Giacomo - 252/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "252/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497667.jpg"
+    },
+    {
+      "productId": "497668",
+      "groupId": "23120",
+      "name": "Grusha - 253/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "253/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497668.jpg"
+    },
+    {
+      "productId": "497669",
+      "groupId": "23120",
+      "name": "Iono - 254/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "254/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497669.jpg"
+    },
+    {
+      "productId": "497670",
+      "groupId": "23120",
+      "name": "Saguaro - 255/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "255/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497670.jpg"
+    },
+    {
+      "productId": "497675",
+      "groupId": "23120",
+      "name": "Meowscarada ex - 256/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "256/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497675.jpg"
+    },
+    {
+      "productId": "497676",
+      "groupId": "23120",
+      "name": "Wo-Chien ex - 257/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "257/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497676.jpg"
+    },
+    {
+      "productId": "497677",
+      "groupId": "23120",
+      "name": "Skeledirge ex - 258/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "258/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497677.jpg"
+    },
+    {
+      "productId": "497678",
+      "groupId": "23120",
+      "name": "Chi-Yu ex - 259/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "259/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497678.jpg",
+      "chase_rank": 7
+    },
+    {
+      "productId": "497679",
+      "groupId": "23120",
+      "name": "Quaquaval ex - 260/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "260/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497679.jpg"
+    },
+    {
+      "productId": "497680",
+      "groupId": "23120",
+      "name": "Chien-Pao ex - 261/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "261/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497680.jpg"
+    },
+    {
+      "productId": "497681",
+      "groupId": "23120",
+      "name": "Tinkaton ex - 262/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "262/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497681.jpg",
+      "chase_rank": 5
+    },
+    {
+      "productId": "497682",
+      "groupId": "23120",
+      "name": "Ting-Lu ex - 263/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "263/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497682.jpg"
+    },
+    {
+      "productId": "497684",
+      "groupId": "23120",
+      "name": "Squawkabilly ex - 264/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "264/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497684.jpg"
+    },
+    {
+      "productId": "497685",
+      "groupId": "23120",
+      "name": "Boss's Orders - 265/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "265/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497685.jpg"
+    },
+    {
+      "productId": "497686",
+      "groupId": "23120",
+      "name": "Dendra - 266/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "266/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497686.jpg"
+    },
+    {
+      "productId": "497687",
+      "groupId": "23120",
+      "name": "Giacomo - 267/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "267/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497687.jpg"
+    },
+    {
+      "productId": "497688",
+      "groupId": "23120",
+      "name": "Grusha - 268/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "268/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497688.jpg"
+    },
+    {
+      "productId": "497689",
+      "groupId": "23120",
+      "name": "Iono - 269/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "269/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497689.jpg",
+      "chase_rank": 8
+    },
+    {
+      "productId": "497691",
+      "groupId": "23120",
+      "name": "Saguaro - 270/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "270/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497691.jpg"
+    },
+    {
+      "productId": "497692",
+      "groupId": "23120",
+      "name": "Meowscarada ex - 271/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "271/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497692.jpg"
+    },
+    {
+      "productId": "497693",
+      "groupId": "23120",
+      "name": "Skeledirge ex - 272/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "272/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497693.jpg"
+    },
+    {
+      "productId": "497694",
+      "groupId": "23120",
+      "name": "Quaquaval ex - 273/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "273/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497694.jpg"
+    },
+    {
+      "productId": "497695",
+      "groupId": "23120",
+      "name": "Chien-Pao ex - 274/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "274/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497695.jpg"
+    },
+    {
+      "productId": "497696",
+      "groupId": "23120",
+      "name": "Ting-Lu ex - 275/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "275/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497696.jpg"
+    },
+    {
+      "productId": "497697",
+      "groupId": "23120",
+      "name": "Super Rod - 276/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "276/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497697.jpg"
+    },
+    {
+      "productId": "497699",
+      "groupId": "23120",
+      "name": "Superior Energy Retrieval - 277/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "277/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497699.jpg"
+    },
+    {
+      "productId": "497700",
+      "groupId": "23120",
+      "name": "Basic Grass Energy - 278/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "278/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497700.jpg"
+    },
+    {
+      "productId": "497701",
+      "groupId": "23120",
+      "name": "Basic Water Energy - 279/193",
+      "set": "SV02: Paldea Evolved",
+      "number": "279/193",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paldea-evolved/497701.jpg"
+    }
+  ]
+}

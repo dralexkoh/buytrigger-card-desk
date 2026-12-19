@@ -27,6 +27,14 @@ CACHES = (
     'prismatic-evolutions',
     'surging-sparks',
     'sv-151',
+    'paldea-evolved',
+    'obsidian-flames',
+    'twilight-masquerade',
+    'black-bolt',
+    'white-flare',
+    'evolving-skies',
+    'silver-tempest',
+    'lost-origin',
 )
 CHECKED = re.compile(r'data-reference-checked="(\d{4}-\d{2}-\d{2})"')
 

@@ -1,0 +1,2477 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "silver-tempest",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-silver-tempest-451620-normal",
+      "name": "Venonat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "001/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451620.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451621-normal",
+      "name": "Venomoth",
+      "set": "SWSH12: Silver Tempest",
+      "number": "002/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451621.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451622-normal",
+      "name": "Spinarak",
+      "set": "SWSH12: Silver Tempest",
+      "number": "003/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451622.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451624-holofoil",
+      "name": "Ariados",
+      "set": "SWSH12: Silver Tempest",
+      "number": "004/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451624.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451625-normal",
+      "name": "Sunkern",
+      "set": "SWSH12: Silver Tempest",
+      "number": "005/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451625.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451626-normal",
+      "name": "Sunflora",
+      "set": "SWSH12: Silver Tempest",
+      "number": "006/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451626.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451628-holofoil",
+      "name": "Serperior V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "007/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451628.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-450290-holofoil",
+      "name": "Serperior VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "008/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450290.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451629-normal",
+      "name": "Petilil",
+      "set": "SWSH12: Silver Tempest",
+      "number": "009/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451629.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451630-normal",
+      "name": "Hisuian Lilligant",
+      "set": "SWSH12: Silver Tempest",
+      "number": "010/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451630.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451632-normal",
+      "name": "Foongus",
+      "set": "SWSH12: Silver Tempest",
+      "number": "011/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451632.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451633-normal",
+      "name": "Amoonguss",
+      "set": "SWSH12: Silver Tempest",
+      "number": "012/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451633.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451641-normal",
+      "name": "Durant",
+      "set": "SWSH12: Silver Tempest",
+      "number": "013/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451641.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451642-normal",
+      "name": "Virizion",
+      "set": "SWSH12: Silver Tempest",
+      "number": "014/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451642.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451643-holofoil",
+      "name": "Chesnaught V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "015/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451643.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451645-holofoil",
+      "name": "Radiant Tsareena",
+      "set": "SWSH12: Silver Tempest",
+      "number": "016/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451645.jpg",
+      "rarity": "Radiant Rare"
+    },
+    {
+      "key": "en-silver-tempest-451646-normal",
+      "name": "Vulpix",
+      "set": "SWSH12: Silver Tempest",
+      "number": "017/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451646.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451647-normal",
+      "name": "Ninetales",
+      "set": "SWSH12: Silver Tempest",
+      "number": "018/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451647.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451650-normal",
+      "name": "Growlithe",
+      "set": "SWSH12: Silver Tempest",
+      "number": "019/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451650.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451651-normal",
+      "name": "Arcanine",
+      "set": "SWSH12: Silver Tempest",
+      "number": "020/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451651.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451652-normal",
+      "name": "Ponyta",
+      "set": "SWSH12: Silver Tempest",
+      "number": "021/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451652.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451653-holofoil",
+      "name": "Rapidash",
+      "set": "SWSH12: Silver Tempest",
+      "number": "022/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451653.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451654-normal",
+      "name": "Victini",
+      "set": "SWSH12: Silver Tempest",
+      "number": "023/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451654.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451655-holofoil",
+      "name": "Reshiram V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "024/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451655.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451656-normal",
+      "name": "Fennekin",
+      "set": "SWSH12: Silver Tempest",
+      "number": "025/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451656.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451657-normal",
+      "name": "Braixen",
+      "set": "SWSH12: Silver Tempest",
+      "number": "026/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451657.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451658-normal",
+      "name": "Delphox",
+      "set": "SWSH12: Silver Tempest",
+      "number": "027/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451658.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451659-normal",
+      "name": "Fletchinder",
+      "set": "SWSH12: Silver Tempest",
+      "number": "028/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451659.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451660-normal",
+      "name": "Talonflame",
+      "set": "SWSH12: Silver Tempest",
+      "number": "029/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451660.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451661-normal",
+      "name": "Litten",
+      "set": "SWSH12: Silver Tempest",
+      "number": "030/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451661.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451662-normal",
+      "name": "Torracat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "031/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451662.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451663-normal",
+      "name": "Incineroar",
+      "set": "SWSH12: Silver Tempest",
+      "number": "032/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451663.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451665-holofoil",
+      "name": "Alolan Vulpix V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "033/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451665.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451667-holofoil",
+      "name": "Alolan Vulpix VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "034/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451667.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451668-holofoil",
+      "name": "Omastar V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "035/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451668.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451669-holofoil",
+      "name": "Articuno",
+      "set": "SWSH12: Silver Tempest",
+      "number": "036/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451669.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451671-normal",
+      "name": "Wailmer",
+      "set": "SWSH12: Silver Tempest",
+      "number": "037/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451671.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451673-normal",
+      "name": "Wailord",
+      "set": "SWSH12: Silver Tempest",
+      "number": "038/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451673.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451674-normal",
+      "name": "Feebas",
+      "set": "SWSH12: Silver Tempest",
+      "number": "039/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451674.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451675-normal",
+      "name": "Milotic",
+      "set": "SWSH12: Silver Tempest",
+      "number": "040/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451675.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451677-normal",
+      "name": "Snorunt",
+      "set": "SWSH12: Silver Tempest",
+      "number": "041/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451677.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451679-normal",
+      "name": "Glalie",
+      "set": "SWSH12: Silver Tempest",
+      "number": "042/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451679.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451683-normal",
+      "name": "Froslass",
+      "set": "SWSH12: Silver Tempest",
+      "number": "043/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451683.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451684-normal",
+      "name": "Relicanth",
+      "set": "SWSH12: Silver Tempest",
+      "number": "044/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451684.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451687-normal",
+      "name": "Phione",
+      "set": "SWSH12: Silver Tempest",
+      "number": "045/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451687.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451690-normal",
+      "name": "Keldeo",
+      "set": "SWSH12: Silver Tempest",
+      "number": "046/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451690.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451694-normal",
+      "name": "Dewpider",
+      "set": "SWSH12: Silver Tempest",
+      "number": "047/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451694.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451696-normal",
+      "name": "Araquanid",
+      "set": "SWSH12: Silver Tempest",
+      "number": "048/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451696.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451703-normal",
+      "name": "Pikachu",
+      "set": "SWSH12: Silver Tempest",
+      "number": "049/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451703.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451704-normal",
+      "name": "Raichu",
+      "set": "SWSH12: Silver Tempest",
+      "number": "050/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451704.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451705-normal",
+      "name": "Chinchou",
+      "set": "SWSH12: Silver Tempest",
+      "number": "051/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451705.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451707-normal",
+      "name": "Lanturn",
+      "set": "SWSH12: Silver Tempest",
+      "number": "052/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451707.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451709-normal",
+      "name": "Rotom",
+      "set": "SWSH12: Silver Tempest",
+      "number": "053/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451709.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451710-normal",
+      "name": "Emolga",
+      "set": "SWSH12: Silver Tempest",
+      "number": "054/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451710.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451711-normal",
+      "name": "Stunfisk",
+      "set": "SWSH12: Silver Tempest",
+      "number": "055/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451711.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451712-normal",
+      "name": "Zeraora",
+      "set": "SWSH12: Silver Tempest",
+      "number": "056/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451712.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451713-holofoil",
+      "name": "Regieleki V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "057/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451713.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-450293-holofoil",
+      "name": "Regieleki VMAX",
+      "set": "SWSH12: Silver Tempest",
+      "number": "058/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450293.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451394-holofoil",
+      "name": "Radiant Alakazam",
+      "set": "SWSH12: Silver Tempest",
+      "number": "059/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451394.jpg",
+      "rarity": "Radiant Rare"
+    },
+    {
+      "key": "en-silver-tempest-451714-normal",
+      "name": "Drowzee",
+      "set": "SWSH12: Silver Tempest",
+      "number": "060/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451714.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451715-normal",
+      "name": "Hypno",
+      "set": "SWSH12: Silver Tempest",
+      "number": "061/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451715.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451716-normal",
+      "name": "Jynx",
+      "set": "SWSH12: Silver Tempest",
+      "number": "062/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451716.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451717-normal",
+      "name": "Misdreavus",
+      "set": "SWSH12: Silver Tempest",
+      "number": "063/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451717.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451718-normal",
+      "name": "Mismagius",
+      "set": "SWSH12: Silver Tempest",
+      "number": "064/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451718.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451719-holofoil",
+      "name": "Unown V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "065/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451719.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451720-holofoil",
+      "name": "Unown VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "066/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451720.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451721-normal",
+      "name": "Ralts",
+      "set": "SWSH12: Silver Tempest",
+      "number": "067/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451721.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451722-normal",
+      "name": "Kirlia",
+      "set": "SWSH12: Silver Tempest",
+      "number": "068/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451722.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451723-normal",
+      "name": "Gardevoir",
+      "set": "SWSH12: Silver Tempest",
+      "number": "069/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451723.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451724-holofoil",
+      "name": "Mawile V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "070/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451724.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451725-holofoil",
+      "name": "Mawile VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "071/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451725.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451726-normal",
+      "name": "Meditite",
+      "set": "SWSH12: Silver Tempest",
+      "number": "072/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451726.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451727-holofoil",
+      "name": "Medicham",
+      "set": "SWSH12: Silver Tempest",
+      "number": "073/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451727.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451728-normal",
+      "name": "Chimecho",
+      "set": "SWSH12: Silver Tempest",
+      "number": "074/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451728.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451729-normal",
+      "name": "Sigilyph",
+      "set": "SWSH12: Silver Tempest",
+      "number": "075/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451729.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451730-normal",
+      "name": "Solosis",
+      "set": "SWSH12: Silver Tempest",
+      "number": "076/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451730.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451731-normal",
+      "name": "Duosion",
+      "set": "SWSH12: Silver Tempest",
+      "number": "077/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451731.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451732-holofoil",
+      "name": "Reuniclus",
+      "set": "SWSH12: Silver Tempest",
+      "number": "078/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451732.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451733-normal",
+      "name": "Elgyem",
+      "set": "SWSH12: Silver Tempest",
+      "number": "079/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451733.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451734-normal",
+      "name": "Beheeyem",
+      "set": "SWSH12: Silver Tempest",
+      "number": "080/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451734.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451735-normal",
+      "name": "Espurr",
+      "set": "SWSH12: Silver Tempest",
+      "number": "081/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451735.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451736-normal",
+      "name": "Meowstic",
+      "set": "SWSH12: Silver Tempest",
+      "number": "082/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451736.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451737-normal",
+      "name": "Swirlix",
+      "set": "SWSH12: Silver Tempest",
+      "number": "083/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451737.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451738-normal",
+      "name": "Slurpuff",
+      "set": "SWSH12: Silver Tempest",
+      "number": "084/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451738.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451739-normal",
+      "name": "Dedenne",
+      "set": "SWSH12: Silver Tempest",
+      "number": "085/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451739.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451740-normal",
+      "name": "Indeedee",
+      "set": "SWSH12: Silver Tempest",
+      "number": "086/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451740.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451741-normal",
+      "name": "Dreepy",
+      "set": "SWSH12: Silver Tempest",
+      "number": "087/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451741.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451742-normal",
+      "name": "Drakloak",
+      "set": "SWSH12: Silver Tempest",
+      "number": "088/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451742.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451743-holofoil",
+      "name": "Dragapult",
+      "set": "SWSH12: Silver Tempest",
+      "number": "089/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451743.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451744-holofoil",
+      "name": "Hisuian Arcanine V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "090/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451744.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451745-normal",
+      "name": "Phanpy",
+      "set": "SWSH12: Silver Tempest",
+      "number": "091/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451745.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451746-normal",
+      "name": "Donphan",
+      "set": "SWSH12: Silver Tempest",
+      "number": "092/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451746.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451747-normal",
+      "name": "Baltoy",
+      "set": "SWSH12: Silver Tempest",
+      "number": "093/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451747.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451748-normal",
+      "name": "Claydol",
+      "set": "SWSH12: Silver Tempest",
+      "number": "094/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451748.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451749-normal",
+      "name": "Anorith",
+      "set": "SWSH12: Silver Tempest",
+      "number": "095/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451749.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451750-normal",
+      "name": "Armaldo",
+      "set": "SWSH12: Silver Tempest",
+      "number": "096/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451750.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451751-holofoil",
+      "name": "Terrakion",
+      "set": "SWSH12: Silver Tempest",
+      "number": "097/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451751.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451752-normal",
+      "name": "Hawlucha",
+      "set": "SWSH12: Silver Tempest",
+      "number": "098/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451752.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451753-normal",
+      "name": "Sandygast",
+      "set": "SWSH12: Silver Tempest",
+      "number": "099/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451753.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451754-normal",
+      "name": "Palossand",
+      "set": "SWSH12: Silver Tempest",
+      "number": "100/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451754.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451755-normal",
+      "name": "Stonjourner",
+      "set": "SWSH12: Silver Tempest",
+      "number": "101/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451755.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451756-holofoil",
+      "name": "Ursaluna V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "102/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451756.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451757-normal",
+      "name": "Zubat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "103/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451757.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451758-normal",
+      "name": "Golbat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "104/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451758.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451759-holofoil",
+      "name": "Crobat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "105/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451759.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451760-normal",
+      "name": "Murkrow",
+      "set": "SWSH12: Silver Tempest",
+      "number": "106/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451760.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451761-normal",
+      "name": "Honchkrow",
+      "set": "SWSH12: Silver Tempest",
+      "number": "107/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451761.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451762-holofoil",
+      "name": "Skuntank V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "108/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451762.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451763-normal",
+      "name": "Croagunk",
+      "set": "SWSH12: Silver Tempest",
+      "number": "109/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451763.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451764-normal",
+      "name": "Toxicroak",
+      "set": "SWSH12: Silver Tempest",
+      "number": "110/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451764.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451765-normal",
+      "name": "Sandile",
+      "set": "SWSH12: Silver Tempest",
+      "number": "111/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451765.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451766-normal",
+      "name": "Krokorok",
+      "set": "SWSH12: Silver Tempest",
+      "number": "112/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451766.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451767-holofoil",
+      "name": "Krookodile",
+      "set": "SWSH12: Silver Tempest",
+      "number": "113/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451767.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451768-normal",
+      "name": "Mareanie",
+      "set": "SWSH12: Silver Tempest",
+      "number": "114/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451768.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451769-normal",
+      "name": "Toxapex",
+      "set": "SWSH12: Silver Tempest",
+      "number": "115/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451769.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451770-normal",
+      "name": "Morpeko",
+      "set": "SWSH12: Silver Tempest",
+      "number": "116/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451770.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451771-normal",
+      "name": "Beldum",
+      "set": "SWSH12: Silver Tempest",
+      "number": "117/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451771.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451772-normal",
+      "name": "Metang",
+      "set": "SWSH12: Silver Tempest",
+      "number": "118/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451772.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451773-holofoil",
+      "name": "Metagross",
+      "set": "SWSH12: Silver Tempest",
+      "number": "119/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451773.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-450292-holofoil",
+      "name": "Radiant Jirachi",
+      "set": "SWSH12: Silver Tempest",
+      "number": "120/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450292.jpg",
+      "rarity": "Radiant Rare"
+    },
+    {
+      "key": "en-silver-tempest-451774-normal",
+      "name": "Ferroseed",
+      "set": "SWSH12: Silver Tempest",
+      "number": "121/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451774.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451775-normal",
+      "name": "Ferrothorn",
+      "set": "SWSH12: Silver Tempest",
+      "number": "122/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451775.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451776-normal",
+      "name": "Klink",
+      "set": "SWSH12: Silver Tempest",
+      "number": "123/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451776.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451777-normal",
+      "name": "Klang",
+      "set": "SWSH12: Silver Tempest",
+      "number": "124/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451777.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451778-normal",
+      "name": "Klinklang",
+      "set": "SWSH12: Silver Tempest",
+      "number": "125/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451778.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451779-normal",
+      "name": "Cobalion",
+      "set": "SWSH12: Silver Tempest",
+      "number": "126/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451779.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451780-normal",
+      "name": "Togedemaru",
+      "set": "SWSH12: Silver Tempest",
+      "number": "127/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451780.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451781-holofoil",
+      "name": "Magearna V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "128/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451781.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451782-normal",
+      "name": "Dratini",
+      "set": "SWSH12: Silver Tempest",
+      "number": "129/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451782.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451783-normal",
+      "name": "Dragonair",
+      "set": "SWSH12: Silver Tempest",
+      "number": "130/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451783.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451784-holofoil",
+      "name": "Dragonite",
+      "set": "SWSH12: Silver Tempest",
+      "number": "131/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451784.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451785-normal",
+      "name": "Noibat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "132/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451785.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451786-normal",
+      "name": "Noivern",
+      "set": "SWSH12: Silver Tempest",
+      "number": "133/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451786.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451787-normal",
+      "name": "Zygarde",
+      "set": "SWSH12: Silver Tempest",
+      "number": "134/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451787.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451788-holofoil",
+      "name": "Regidrago V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "135/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451788.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451395-holofoil",
+      "name": "Regidrago VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "136/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451395.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451789-normal",
+      "name": "Smeargle",
+      "set": "SWSH12: Silver Tempest",
+      "number": "137/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451789.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-450289-holofoil",
+      "name": "Lugia V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "138/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450289.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451396-holofoil",
+      "name": "Lugia VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "139/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451396.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451790-holofoil",
+      "name": "Ho-Oh V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "140/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451790.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451791-normal",
+      "name": "Spinda",
+      "set": "SWSH12: Silver Tempest",
+      "number": "141/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451791.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451792-normal",
+      "name": "Swablu",
+      "set": "SWSH12: Silver Tempest",
+      "number": "142/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451792.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451793-normal",
+      "name": "Altaria",
+      "set": "SWSH12: Silver Tempest",
+      "number": "143/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451793.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451794-normal",
+      "name": "Buneary",
+      "set": "SWSH12: Silver Tempest",
+      "number": "144/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451794.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451795-normal",
+      "name": "Lopunny",
+      "set": "SWSH12: Silver Tempest",
+      "number": "145/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451795.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451796-normal",
+      "name": "Archen",
+      "set": "SWSH12: Silver Tempest",
+      "number": "146/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451796.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-450294-holofoil",
+      "name": "Archeops",
+      "set": "SWSH12: Silver Tempest",
+      "number": "147/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450294.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451797-normal",
+      "name": "Rufflet",
+      "set": "SWSH12: Silver Tempest",
+      "number": "148/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451797.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451798-normal",
+      "name": "Hisuian Braviary",
+      "set": "SWSH12: Silver Tempest",
+      "number": "149/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451798.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-silver-tempest-451799-normal",
+      "name": "Fletchling",
+      "set": "SWSH12: Silver Tempest",
+      "number": "150/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451799.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-silver-tempest-451800-normal",
+      "name": "Brandon",
+      "set": "SWSH12: Silver Tempest",
+      "number": "151/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451800.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451397-normal",
+      "name": "Candice",
+      "set": "SWSH12: Silver Tempest",
+      "number": "152/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451397.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451801-normal",
+      "name": "Capturing Aroma",
+      "set": "SWSH12: Silver Tempest",
+      "number": "153/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451801.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451802-holofoil",
+      "name": "Earthen Seal Stone",
+      "set": "SWSH12: Silver Tempest",
+      "number": "154/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451802.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451803-normal",
+      "name": "Emergency Jelly",
+      "set": "SWSH12: Silver Tempest",
+      "number": "155/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451803.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451804-holofoil",
+      "name": "Forest Seal Stone",
+      "set": "SWSH12: Silver Tempest",
+      "number": "156/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451804.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-silver-tempest-451805-normal",
+      "name": "Furisode Girl",
+      "set": "SWSH12: Silver Tempest",
+      "number": "157/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451805.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451806-normal",
+      "name": "Gym Trainer",
+      "set": "SWSH12: Silver Tempest",
+      "number": "158/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451806.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451807-normal",
+      "name": "Lance",
+      "set": "SWSH12: Silver Tempest",
+      "number": "159/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451807.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451808-normal",
+      "name": "Leafy Camo Poncho",
+      "set": "SWSH12: Silver Tempest",
+      "number": "160/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451808.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451809-normal",
+      "name": "Primordial Altar",
+      "set": "SWSH12: Silver Tempest",
+      "number": "161/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451809.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451810-normal",
+      "name": "Professor Laventon",
+      "set": "SWSH12: Silver Tempest",
+      "number": "162/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451810.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451811-normal",
+      "name": "Quad Stone",
+      "set": "SWSH12: Silver Tempest",
+      "number": "163/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451811.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451812-normal",
+      "name": "Serena",
+      "set": "SWSH12: Silver Tempest",
+      "number": "164/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451812.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451813-normal",
+      "name": "Unidentified Fossil",
+      "set": "SWSH12: Silver Tempest",
+      "number": "165/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451813.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451814-normal",
+      "name": "Wallace",
+      "set": "SWSH12: Silver Tempest",
+      "number": "166/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451814.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451815-normal",
+      "name": "Worker",
+      "set": "SWSH12: Silver Tempest",
+      "number": "167/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451815.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451816-normal",
+      "name": "Regenerative Energy",
+      "set": "SWSH12: Silver Tempest",
+      "number": "168/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451816.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451817-normal",
+      "name": "V Guard Energy",
+      "set": "SWSH12: Silver Tempest",
+      "number": "169/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451817.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-silver-tempest-451818-holofoil",
+      "name": "Serperior V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "170/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451818.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451819-holofoil",
+      "name": "Chesnaught V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "171/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451819.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451820-holofoil",
+      "name": "Reshiram V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "172/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451820.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451821-holofoil",
+      "name": "Alolan Vulpix V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "173/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451821.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451822-holofoil",
+      "name": "Omastar V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "174/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451822.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451823-holofoil",
+      "name": "Regieleki V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "175/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451823.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451824-holofoil",
+      "name": "Unown V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "176/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451824.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451825-holofoil",
+      "name": "Unown V (Alternate Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "177/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451825.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451826-holofoil",
+      "name": "Mawile V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "178/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451826.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451827-holofoil",
+      "name": "Hisuian Arcanine V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "179/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451827.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451828-holofoil",
+      "name": "Skuntank V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "180/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451828.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451829-holofoil",
+      "name": "Skuntank V (Alternate Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "181/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451829.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451830-holofoil",
+      "name": "Magearna V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "182/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451830.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451831-holofoil",
+      "name": "Regidrago V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "183/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451831.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451832-holofoil",
+      "name": "Regidrago V (Alternate Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "184/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451832.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451833-holofoil",
+      "name": "Lugia V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "185/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451833.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451834-holofoil",
+      "name": "Lugia V (Alternate Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "186/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451834.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451835-holofoil",
+      "name": "Ho-Oh V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "187/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451835.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451836-holofoil",
+      "name": "Brandon (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "188/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451836.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451837-holofoil",
+      "name": "Candice (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "189/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451837.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451838-holofoil",
+      "name": "Furisode Girl (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "190/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451838.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451839-holofoil",
+      "name": "Gym Trainer (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "191/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451839.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451840-holofoil",
+      "name": "Lance (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "192/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451840.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451841-holofoil",
+      "name": "Serena (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "193/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451841.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451842-holofoil",
+      "name": "Wallace (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "194/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451842.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451843-holofoil",
+      "name": "Worker (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "195/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451843.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451986-holofoil",
+      "name": "Serperior VSTAR (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "196/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451986.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-451987-holofoil",
+      "name": "Alolan Vulpix VSTAR (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "197/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451987.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-451988-holofoil",
+      "name": "Regieleki VMAX (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "198/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451988.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-451989-holofoil",
+      "name": "Unown VSTAR (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "199/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451989.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-451991-holofoil",
+      "name": "Mawile VSTAR (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "200/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451991.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-451994-holofoil",
+      "name": "Regidrago VSTAR (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "201/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451994.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-451995-holofoil",
+      "name": "Lugia VSTAR (Secret) (202)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "202/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451995.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-451997-holofoil",
+      "name": "Brandon (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "203/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451997.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-451999-holofoil",
+      "name": "Candice (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "204/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451999.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452000-holofoil",
+      "name": "Furisode Girl (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "205/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452000.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452002-holofoil",
+      "name": "Lance (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "206/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452002.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452004-holofoil",
+      "name": "Serena (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "207/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452004.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452005-holofoil",
+      "name": "Wallace (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "208/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452005.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452007-holofoil",
+      "name": "Worker (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "209/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452007.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452008-holofoil",
+      "name": "Serperior VSTAR (Secret) (210)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "210/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452008.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452009-holofoil",
+      "name": "Lugia VSTAR (Secret) (211)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "211/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452009.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452010-holofoil",
+      "name": "Energy Switch (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "212/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452010.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452011-holofoil",
+      "name": "Gapejaw Bog",
+      "set": "SWSH12: Silver Tempest",
+      "number": "213/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452011.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452012-holofoil",
+      "name": "Leafy Camo Poncho (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "214/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452012.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452013-holofoil",
+      "name": "V Guard Energy (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "215/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452013.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452015-holofoil",
+      "name": "Braixen",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG01/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452015.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452016-holofoil",
+      "name": "Milotic",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG02/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452016.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452017-holofoil",
+      "name": "Flaaffy",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG03/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452017.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452018-holofoil",
+      "name": "Jynx",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG04/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452018.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452019-holofoil",
+      "name": "Gardevoir",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG05/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452019.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452020-holofoil",
+      "name": "Malamar",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG06/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452020.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452021-holofoil",
+      "name": "Rockruff",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG07/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452021.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452022-holofoil",
+      "name": "Passimian",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG08/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452022.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452023-holofoil",
+      "name": "Druddigon",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG09/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452023.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452025-holofoil",
+      "name": "Smeargle",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG10/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452025.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452027-holofoil",
+      "name": "Altaria",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG11/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452027.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452028-holofoil",
+      "name": "Kricketune V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG12/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452028.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452029-holofoil",
+      "name": "Serperior V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG13/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452029.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452030-holofoil",
+      "name": "Blaziken V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG14/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452030.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452031-holofoil",
+      "name": "Blaziken VMAX",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG15/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452031.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-451398-holofoil",
+      "name": "Zeraora V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG16/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451398.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-450295-holofoil",
+      "name": "Mawile V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG17/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450295.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452032-holofoil",
+      "name": "Corviknight V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG18/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452032.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452033-holofoil",
+      "name": "Corviknight VMAX",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG19/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452033.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452034-holofoil",
+      "name": "Rayquaza VMAX",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG20/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452034.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452035-holofoil",
+      "name": "Duraludon VMAX",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG21/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452035.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452037-holofoil",
+      "name": "Blissey V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG22/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452037.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452039-holofoil",
+      "name": "Friends in Galar",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG23/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452039.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452040-holofoil",
+      "name": "Gordie",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG24/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452040.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452042-holofoil",
+      "name": "Judge",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG25/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452042.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452044-holofoil",
+      "name": "Professor Burnet",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG26/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452044.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452045-holofoil",
+      "name": "Raihan",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG27/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452045.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452047-holofoil",
+      "name": "Sordward & Shielbert",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG28/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452047.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-silver-tempest-452048-holofoil",
+      "name": "Rayquaza VMAX (Secret)",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG29/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452048.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-silver-tempest-452049-holofoil",
+      "name": "Duraludon VMAX (Secret)",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG30/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452049.jpg",
+      "rarity": "Secret Rare"
+    }
+  ],
+  "sourceDate": "2026-12-17",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-17",
+      "url": "https://tcgcsv.com/tcgplayer/3/3170/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2022-11-11",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-17. The index start date is 11 November 2022. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "75c255c55f15da0f46860735031fe9b9d33f95ec5523f471b95ce223f6dac540"
+}

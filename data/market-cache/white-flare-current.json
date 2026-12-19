@@ -1,0 +1,3300 @@
+{
+  "schemaVersion": 1,
+  "index": "white-flare",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-17",
+  "sourceBuildAt": "2026-12-17T20:04:39+00:00",
+  "expiresAt": "2026-12-19T20:04:39+00:00",
+  "cards": [
+    {
+      "productId": "642116",
+      "groupId": "24326",
+      "name": "Sewaddle",
+      "set": "SV: White Flare",
+      "number": "001/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642116.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642117",
+      "groupId": "24326",
+      "name": "Swadloon",
+      "set": "SV: White Flare",
+      "number": "002/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642117.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642118",
+      "groupId": "24326",
+      "name": "Leavanny",
+      "set": "SV: White Flare",
+      "number": "003/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642118.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642119",
+      "groupId": "24326",
+      "name": "Cottonee",
+      "set": "SV: White Flare",
+      "number": "004/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642119.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642120",
+      "groupId": "24326",
+      "name": "Whimsicott ex",
+      "set": "SV: White Flare",
+      "number": "005/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642120.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642121",
+      "groupId": "24326",
+      "name": "Deerling",
+      "set": "SV: White Flare",
+      "number": "006/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642121.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642122",
+      "groupId": "24326",
+      "name": "Sawsbuck",
+      "set": "SV: White Flare",
+      "number": "007/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642122.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642123",
+      "groupId": "24326",
+      "name": "Shelmet",
+      "set": "SV: White Flare",
+      "number": "008/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642123.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642124",
+      "groupId": "24326",
+      "name": "Accelgor",
+      "set": "SV: White Flare",
+      "number": "009/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642124.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642125",
+      "groupId": "24326",
+      "name": "Virizion",
+      "set": "SV: White Flare",
+      "number": "010/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642125.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642126",
+      "groupId": "24326",
+      "name": "Tepig",
+      "set": "SV: White Flare",
+      "number": "011/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642126.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642127",
+      "groupId": "24326",
+      "name": "Pignite",
+      "set": "SV: White Flare",
+      "number": "012/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642127.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642128",
+      "groupId": "24326",
+      "name": "Emboar",
+      "set": "SV: White Flare",
+      "number": "013/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642128.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642129",
+      "groupId": "24326",
+      "name": "Pansear",
+      "set": "SV: White Flare",
+      "number": "014/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642129.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642130",
+      "groupId": "24326",
+      "name": "Simisear",
+      "set": "SV: White Flare",
+      "number": "015/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642130.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642464",
+      "groupId": "24326",
+      "name": "Litwick",
+      "set": "SV: White Flare",
+      "number": "016/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642464.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642465",
+      "groupId": "24326",
+      "name": "Lampent",
+      "set": "SV: White Flare",
+      "number": "017/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642465.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642466",
+      "groupId": "24326",
+      "name": "Chandelure",
+      "set": "SV: White Flare",
+      "number": "018/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642466.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642131",
+      "groupId": "24326",
+      "name": "Heatmor",
+      "set": "SV: White Flare",
+      "number": "019/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642131.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642132",
+      "groupId": "24326",
+      "name": "Reshiram ex",
+      "set": "SV: White Flare",
+      "number": "020/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642132.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.6,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642133",
+      "groupId": "24326",
+      "name": "Oshawott",
+      "set": "SV: White Flare",
+      "number": "021/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642133.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642134",
+      "groupId": "24326",
+      "name": "Dewott",
+      "set": "SV: White Flare",
+      "number": "022/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642134.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642135",
+      "groupId": "24326",
+      "name": "Samurott",
+      "set": "SV: White Flare",
+      "number": "023/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642135.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642136",
+      "groupId": "24326",
+      "name": "Basculin",
+      "set": "SV: White Flare",
+      "number": "024/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642136.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642137",
+      "groupId": "24326",
+      "name": "Ducklett",
+      "set": "SV: White Flare",
+      "number": "025/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642137.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642138",
+      "groupId": "24326",
+      "name": "Swanna",
+      "set": "SV: White Flare",
+      "number": "026/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642138.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642139",
+      "groupId": "24326",
+      "name": "Vanillite",
+      "set": "SV: White Flare",
+      "number": "027/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642139.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642140",
+      "groupId": "24326",
+      "name": "Vanillish",
+      "set": "SV: White Flare",
+      "number": "028/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642140.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642141",
+      "groupId": "24326",
+      "name": "Vanilluxe",
+      "set": "SV: White Flare",
+      "number": "029/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642141.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642142",
+      "groupId": "24326",
+      "name": "Keldeo ex",
+      "set": "SV: White Flare",
+      "number": "030/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642142.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642143",
+      "groupId": "24326",
+      "name": "Blitzle",
+      "set": "SV: White Flare",
+      "number": "031/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642143.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642144",
+      "groupId": "24326",
+      "name": "Zebstrika",
+      "set": "SV: White Flare",
+      "number": "032/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642144.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642145",
+      "groupId": "24326",
+      "name": "Joltik",
+      "set": "SV: White Flare",
+      "number": "033/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642145.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642146",
+      "groupId": "24326",
+      "name": "Galvantula",
+      "set": "SV: White Flare",
+      "number": "034/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642146.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642147",
+      "groupId": "24326",
+      "name": "Stunfisk",
+      "set": "SV: White Flare",
+      "number": "035/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642147.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642148",
+      "groupId": "24326",
+      "name": "Woobat",
+      "set": "SV: White Flare",
+      "number": "036/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642148.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642149",
+      "groupId": "24326",
+      "name": "Swoobat",
+      "set": "SV: White Flare",
+      "number": "037/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642149.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642150",
+      "groupId": "24326",
+      "name": "Sigilyph",
+      "set": "SV: White Flare",
+      "number": "038/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642150.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642151",
+      "groupId": "24326",
+      "name": "Yamask",
+      "set": "SV: White Flare",
+      "number": "039/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642151.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642152",
+      "groupId": "24326",
+      "name": "Cofagrigus",
+      "set": "SV: White Flare",
+      "number": "040/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642152.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642153",
+      "groupId": "24326",
+      "name": "Gothita",
+      "set": "SV: White Flare",
+      "number": "041/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642153.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642154",
+      "groupId": "24326",
+      "name": "Gothorita",
+      "set": "SV: White Flare",
+      "number": "042/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642154.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642155",
+      "groupId": "24326",
+      "name": "Gothitelle",
+      "set": "SV: White Flare",
+      "number": "043/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642155.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642156",
+      "groupId": "24326",
+      "name": "Frillish",
+      "set": "SV: White Flare",
+      "number": "044/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642156.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642157",
+      "groupId": "24326",
+      "name": "Jellicent ex",
+      "set": "SV: White Flare",
+      "number": "045/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642157.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642158",
+      "groupId": "24326",
+      "name": "Roggenrola",
+      "set": "SV: White Flare",
+      "number": "046/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642158.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642159",
+      "groupId": "24326",
+      "name": "Boldore",
+      "set": "SV: White Flare",
+      "number": "047/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642159.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642160",
+      "groupId": "24326",
+      "name": "Gigalith",
+      "set": "SV: White Flare",
+      "number": "048/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642160.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642161",
+      "groupId": "24326",
+      "name": "Sawk",
+      "set": "SV: White Flare",
+      "number": "049/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642161.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642162",
+      "groupId": "24326",
+      "name": "Archen",
+      "set": "SV: White Flare",
+      "number": "050/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642162.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642163",
+      "groupId": "24326",
+      "name": "Archeops",
+      "set": "SV: White Flare",
+      "number": "051/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642163.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642164",
+      "groupId": "24326",
+      "name": "Mienfoo",
+      "set": "SV: White Flare",
+      "number": "052/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642164.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642165",
+      "groupId": "24326",
+      "name": "Mienshao",
+      "set": "SV: White Flare",
+      "number": "053/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642165.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642166",
+      "groupId": "24326",
+      "name": "Terrakion",
+      "set": "SV: White Flare",
+      "number": "054/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642166.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642167",
+      "groupId": "24326",
+      "name": "Purrloin",
+      "set": "SV: White Flare",
+      "number": "055/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642167.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642168",
+      "groupId": "24326",
+      "name": "Liepard",
+      "set": "SV: White Flare",
+      "number": "056/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642168.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642169",
+      "groupId": "24326",
+      "name": "Scraggy",
+      "set": "SV: White Flare",
+      "number": "057/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642169.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642170",
+      "groupId": "24326",
+      "name": "Scrafty",
+      "set": "SV: White Flare",
+      "number": "058/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642170.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642171",
+      "groupId": "24326",
+      "name": "Trubbish",
+      "set": "SV: White Flare",
+      "number": "059/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642171.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642172",
+      "groupId": "24326",
+      "name": "Garbodor",
+      "set": "SV: White Flare",
+      "number": "060/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642172.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642173",
+      "groupId": "24326",
+      "name": "Zorua",
+      "set": "SV: White Flare",
+      "number": "061/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642173.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642174",
+      "groupId": "24326",
+      "name": "Zoroark",
+      "set": "SV: White Flare",
+      "number": "062/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642174.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642512",
+      "groupId": "24326",
+      "name": "Vullaby",
+      "set": "SV: White Flare",
+      "number": "063/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642512.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642513",
+      "groupId": "24326",
+      "name": "Mandibuzz",
+      "set": "SV: White Flare",
+      "number": "064/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642513.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642175",
+      "groupId": "24326",
+      "name": "Deino",
+      "set": "SV: White Flare",
+      "number": "065/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642175.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642176",
+      "groupId": "24326",
+      "name": "Zweilous",
+      "set": "SV: White Flare",
+      "number": "066/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642176.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642177",
+      "groupId": "24326",
+      "name": "Hydreigon ex",
+      "set": "SV: White Flare",
+      "number": "067/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642177.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642178",
+      "groupId": "24326",
+      "name": "Ferroseed",
+      "set": "SV: White Flare",
+      "number": "068/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642178.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642179",
+      "groupId": "24326",
+      "name": "Ferrothorn",
+      "set": "SV: White Flare",
+      "number": "069/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642179.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642183",
+      "groupId": "24326",
+      "name": "Durant",
+      "set": "SV: White Flare",
+      "number": "070/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642183.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642184",
+      "groupId": "24326",
+      "name": "Druddigon",
+      "set": "SV: White Flare",
+      "number": "071/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642184.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642185",
+      "groupId": "24326",
+      "name": "Patrat",
+      "set": "SV: White Flare",
+      "number": "072/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642185.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642186",
+      "groupId": "24326",
+      "name": "Watchog",
+      "set": "SV: White Flare",
+      "number": "073/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642186.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642187",
+      "groupId": "24326",
+      "name": "Lillipup",
+      "set": "SV: White Flare",
+      "number": "074/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642187.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642188",
+      "groupId": "24326",
+      "name": "Herdier",
+      "set": "SV: White Flare",
+      "number": "075/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642188.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642189",
+      "groupId": "24326",
+      "name": "Stoutland",
+      "set": "SV: White Flare",
+      "number": "076/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642189.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642190",
+      "groupId": "24326",
+      "name": "Bouffalant ex",
+      "set": "SV: White Flare",
+      "number": "077/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642190.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642193",
+      "groupId": "24326",
+      "name": "Tornadus",
+      "set": "SV: White Flare",
+      "number": "078/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642193.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642196",
+      "groupId": "24326",
+      "name": "Antique Plume Fossil",
+      "set": "SV: White Flare",
+      "number": "079/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642196.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642197",
+      "groupId": "24326",
+      "name": "Brave Bangle",
+      "set": "SV: White Flare",
+      "number": "080/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642197.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642199",
+      "groupId": "24326",
+      "name": "Cheren",
+      "set": "SV: White Flare",
+      "number": "081/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642199.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642194",
+      "groupId": "24326",
+      "name": "Energy Retrieval",
+      "set": "SV: White Flare",
+      "number": "082/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642194.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642198",
+      "groupId": "24326",
+      "name": "Harlequin",
+      "set": "SV: White Flare",
+      "number": "083/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642198.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642200",
+      "groupId": "24326",
+      "name": "Hilda",
+      "set": "SV: White Flare",
+      "number": "084/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642200.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.44,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642195",
+      "groupId": "24326",
+      "name": "Tool Scrapper",
+      "set": "SV: White Flare",
+      "number": "085/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642195.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642201",
+      "groupId": "24326",
+      "name": "Ignition Energy",
+      "set": "SV: White Flare",
+      "number": "086/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642201.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642202",
+      "groupId": "24326",
+      "name": "Sewaddle - 087/086",
+      "set": "SV: White Flare",
+      "number": "087/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642202.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 14.0,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642203",
+      "groupId": "24326",
+      "name": "Swadloon - 088/086",
+      "set": "SV: White Flare",
+      "number": "088/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642203.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.98,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642204",
+      "groupId": "24326",
+      "name": "Leavanny - 089/086",
+      "set": "SV: White Flare",
+      "number": "089/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642204.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 26.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642205",
+      "groupId": "24326",
+      "name": "Cottonee - 090/086",
+      "set": "SV: White Flare",
+      "number": "090/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642205.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642206",
+      "groupId": "24326",
+      "name": "Deerling - 091/086",
+      "set": "SV: White Flare",
+      "number": "091/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642206.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 16.71,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642207",
+      "groupId": "24326",
+      "name": "Sawsbuck - 092/086",
+      "set": "SV: White Flare",
+      "number": "092/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642207.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 24.54,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642208",
+      "groupId": "24326",
+      "name": "Shelmet - 093/086",
+      "set": "SV: White Flare",
+      "number": "093/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642208.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.8,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642209",
+      "groupId": "24326",
+      "name": "Accelgor - 094/086",
+      "set": "SV: White Flare",
+      "number": "094/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642209.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 12.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642210",
+      "groupId": "24326",
+      "name": "Virizion - 095/086",
+      "set": "SV: White Flare",
+      "number": "095/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642210.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 27.0,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642211",
+      "groupId": "24326",
+      "name": "Tepig - 096/086",
+      "set": "SV: White Flare",
+      "number": "096/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642211.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 22.83,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642212",
+      "groupId": "24326",
+      "name": "Pignite - 097/086",
+      "set": "SV: White Flare",
+      "number": "097/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642212.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642213",
+      "groupId": "24326",
+      "name": "Emboar - 098/086",
+      "set": "SV: White Flare",
+      "number": "098/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642213.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 32.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642214",
+      "groupId": "24326",
+      "name": "Pansear - 099/086",
+      "set": "SV: White Flare",
+      "number": "099/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642214.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642215",
+      "groupId": "24326",
+      "name": "Simisear - 100/086",
+      "set": "SV: White Flare",
+      "number": "100/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642215.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642549",
+      "groupId": "24326",
+      "name": "Litwick - 101/086",
+      "set": "SV: White Flare",
+      "number": "101/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642549.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 19.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642550",
+      "groupId": "24326",
+      "name": "Lampent - 102/086",
+      "set": "SV: White Flare",
+      "number": "102/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642550.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 12.02,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642551",
+      "groupId": "24326",
+      "name": "Chandelure - 103/086",
+      "set": "SV: White Flare",
+      "number": "103/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642551.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 58.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642216",
+      "groupId": "24326",
+      "name": "Heatmor - 104/086",
+      "set": "SV: White Flare",
+      "number": "104/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642216.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642217",
+      "groupId": "24326",
+      "name": "Oshawott - 105/086",
+      "set": "SV: White Flare",
+      "number": "105/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642217.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 67.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642218",
+      "groupId": "24326",
+      "name": "Dewott - 106/086",
+      "set": "SV: White Flare",
+      "number": "106/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642218.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 15.69,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642219",
+      "groupId": "24326",
+      "name": "Samurott - 107/086",
+      "set": "SV: White Flare",
+      "number": "107/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642219.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 39.97,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642220",
+      "groupId": "24326",
+      "name": "Basculin - 108/086",
+      "set": "SV: White Flare",
+      "number": "108/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642220.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642221",
+      "groupId": "24326",
+      "name": "Ducklett - 109/086",
+      "set": "SV: White Flare",
+      "number": "109/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642221.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 18.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642222",
+      "groupId": "24326",
+      "name": "Swanna - 110/086",
+      "set": "SV: White Flare",
+      "number": "110/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642222.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642223",
+      "groupId": "24326",
+      "name": "Vanillite - 111/086",
+      "set": "SV: White Flare",
+      "number": "111/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642223.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642224",
+      "groupId": "24326",
+      "name": "Vanillish - 112/086",
+      "set": "SV: White Flare",
+      "number": "112/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642224.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.58,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642225",
+      "groupId": "24326",
+      "name": "Vanilluxe - 113/086",
+      "set": "SV: White Flare",
+      "number": "113/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642225.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 28.69,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642226",
+      "groupId": "24326",
+      "name": "Blitzle - 114/086",
+      "set": "SV: White Flare",
+      "number": "114/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642226.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.97,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642227",
+      "groupId": "24326",
+      "name": "Zebstrika - 115/086",
+      "set": "SV: White Flare",
+      "number": "115/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642227.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 18.96,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642228",
+      "groupId": "24326",
+      "name": "Joltik - 116/086",
+      "set": "SV: White Flare",
+      "number": "116/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642228.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 25.45,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642229",
+      "groupId": "24326",
+      "name": "Galvantula - 117/086",
+      "set": "SV: White Flare",
+      "number": "117/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642229.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 16.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642230",
+      "groupId": "24326",
+      "name": "Stunfisk - 118/086",
+      "set": "SV: White Flare",
+      "number": "118/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642230.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.44,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642231",
+      "groupId": "24326",
+      "name": "Woobat - 119/086",
+      "set": "SV: White Flare",
+      "number": "119/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642231.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642232",
+      "groupId": "24326",
+      "name": "Swoobat - 120/086",
+      "set": "SV: White Flare",
+      "number": "120/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642232.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 10.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642233",
+      "groupId": "24326",
+      "name": "Sigilyph - 121/086",
+      "set": "SV: White Flare",
+      "number": "121/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642233.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.92,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642234",
+      "groupId": "24326",
+      "name": "Yamask - 122/086",
+      "set": "SV: White Flare",
+      "number": "122/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642234.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642235",
+      "groupId": "24326",
+      "name": "Cofagrigus - 123/086",
+      "set": "SV: White Flare",
+      "number": "123/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642235.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 18.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642236",
+      "groupId": "24326",
+      "name": "Gothita - 124/086",
+      "set": "SV: White Flare",
+      "number": "124/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642236.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 20.54,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642237",
+      "groupId": "24326",
+      "name": "Gothorita - 125/086",
+      "set": "SV: White Flare",
+      "number": "125/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642237.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 13.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642239",
+      "groupId": "24326",
+      "name": "Frillish - 126/086",
+      "set": "SV: White Flare",
+      "number": "126/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642239.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642240",
+      "groupId": "24326",
+      "name": "Roggenrola - 127/086",
+      "set": "SV: White Flare",
+      "number": "127/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642240.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.96,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642241",
+      "groupId": "24326",
+      "name": "Boldore - 128/086",
+      "set": "SV: White Flare",
+      "number": "128/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642241.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642242",
+      "groupId": "24326",
+      "name": "Gigalith - 129/086",
+      "set": "SV: White Flare",
+      "number": "129/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642242.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 15.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642243",
+      "groupId": "24326",
+      "name": "Sawk - 130/086",
+      "set": "SV: White Flare",
+      "number": "130/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642243.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642244",
+      "groupId": "24326",
+      "name": "Archen - 131/086",
+      "set": "SV: White Flare",
+      "number": "131/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642244.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642245",
+      "groupId": "24326",
+      "name": "Archeops - 132/086",
+      "set": "SV: White Flare",
+      "number": "132/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642245.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642246",
+      "groupId": "24326",
+      "name": "Mienfoo - 133/086",
+      "set": "SV: White Flare",
+      "number": "133/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642246.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642247",
+      "groupId": "24326",
+      "name": "Mienshao - 134/086",
+      "set": "SV: White Flare",
+      "number": "134/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642247.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642248",
+      "groupId": "24326",
+      "name": "Terrakion - 135/086",
+      "set": "SV: White Flare",
+      "number": "135/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642248.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 17.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642249",
+      "groupId": "24326",
+      "name": "Purrloin - 136/086",
+      "set": "SV: White Flare",
+      "number": "136/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642249.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 16.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642250",
+      "groupId": "24326",
+      "name": "Liepard - 137/086",
+      "set": "SV: White Flare",
+      "number": "137/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642250.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 37.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642251",
+      "groupId": "24326",
+      "name": "Scraggy - 138/086",
+      "set": "SV: White Flare",
+      "number": "138/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642251.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 12.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642252",
+      "groupId": "24326",
+      "name": "Scrafty - 139/086",
+      "set": "SV: White Flare",
+      "number": "139/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642252.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 18.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642253",
+      "groupId": "24326",
+      "name": "Trubbish - 140/086",
+      "set": "SV: White Flare",
+      "number": "140/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642253.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 14.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642254",
+      "groupId": "24326",
+      "name": "Garbodor - 141/086",
+      "set": "SV: White Flare",
+      "number": "141/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642254.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 17.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642255",
+      "groupId": "24326",
+      "name": "Zorua - 142/086",
+      "set": "SV: White Flare",
+      "number": "142/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642255.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 25.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642256",
+      "groupId": "24326",
+      "name": "Zoroark - 143/086",
+      "set": "SV: White Flare",
+      "number": "143/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642256.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 47.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642593",
+      "groupId": "24326",
+      "name": "Vullaby - 144/086",
+      "set": "SV: White Flare",
+      "number": "144/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642593.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642594",
+      "groupId": "24326",
+      "name": "Mandibuzz - 145/086",
+      "set": "SV: White Flare",
+      "number": "145/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642594.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642257",
+      "groupId": "24326",
+      "name": "Deino - 146/086",
+      "set": "SV: White Flare",
+      "number": "146/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642257.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642258",
+      "groupId": "24326",
+      "name": "Zweilous - 147/086",
+      "set": "SV: White Flare",
+      "number": "147/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642258.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642259",
+      "groupId": "24326",
+      "name": "Ferroseed - 148/086",
+      "set": "SV: White Flare",
+      "number": "148/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642259.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642260",
+      "groupId": "24326",
+      "name": "Ferrothorn - 149/086",
+      "set": "SV: White Flare",
+      "number": "149/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642260.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 13.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642264",
+      "groupId": "24326",
+      "name": "Durant - 150/086",
+      "set": "SV: White Flare",
+      "number": "150/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642264.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642265",
+      "groupId": "24326",
+      "name": "Druddigon - 151/086",
+      "set": "SV: White Flare",
+      "number": "151/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642265.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 14.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642266",
+      "groupId": "24326",
+      "name": "Patrat - 152/086",
+      "set": "SV: White Flare",
+      "number": "152/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642266.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.44,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642267",
+      "groupId": "24326",
+      "name": "Watchog - 153/086",
+      "set": "SV: White Flare",
+      "number": "153/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642267.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642268",
+      "groupId": "24326",
+      "name": "Lillipup - 154/086",
+      "set": "SV: White Flare",
+      "number": "154/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642268.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 24.97,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642269",
+      "groupId": "24326",
+      "name": "Herdier - 155/086",
+      "set": "SV: White Flare",
+      "number": "155/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642269.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 13.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642270",
+      "groupId": "24326",
+      "name": "Stoutland - 156/086",
+      "set": "SV: White Flare",
+      "number": "156/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642270.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 20.44,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642274",
+      "groupId": "24326",
+      "name": "Whimsicott ex - 157/086",
+      "set": "SV: White Flare",
+      "number": "157/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642274.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642275",
+      "groupId": "24326",
+      "name": "Reshiram ex - 158/086",
+      "set": "SV: White Flare",
+      "number": "158/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642275.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642276",
+      "groupId": "24326",
+      "name": "Keldeo ex - 159/086",
+      "set": "SV: White Flare",
+      "number": "159/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642276.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.97,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642277",
+      "groupId": "24326",
+      "name": "Jellicent ex - 160/086",
+      "set": "SV: White Flare",
+      "number": "160/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642277.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642278",
+      "groupId": "24326",
+      "name": "Hydreigon ex - 161/086",
+      "set": "SV: White Flare",
+      "number": "161/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642278.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642279",
+      "groupId": "24326",
+      "name": "Bouffalant ex - 162/086",
+      "set": "SV: White Flare",
+      "number": "162/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642279.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642280",
+      "groupId": "24326",
+      "name": "Harlequin - 163/086",
+      "set": "SV: White Flare",
+      "number": "163/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642280.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642281",
+      "groupId": "24326",
+      "name": "Hilda - 164/086",
+      "set": "SV: White Flare",
+      "number": "164/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642281.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.58,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642282",
+      "groupId": "24326",
+      "name": "Whimsicott ex - 165/086",
+      "set": "SV: White Flare",
+      "number": "165/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642282.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 21.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642283",
+      "groupId": "24326",
+      "name": "Reshiram ex - 166/086",
+      "set": "SV: White Flare",
+      "number": "166/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642283.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 139.94,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642284",
+      "groupId": "24326",
+      "name": "Keldeo ex - 167/086",
+      "set": "SV: White Flare",
+      "number": "167/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642284.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 50.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642285",
+      "groupId": "24326",
+      "name": "Jellicent ex - 168/086",
+      "set": "SV: White Flare",
+      "number": "168/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642285.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 20.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642286",
+      "groupId": "24326",
+      "name": "Hydreigon ex - 169/086",
+      "set": "SV: White Flare",
+      "number": "169/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642286.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 61.02,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642287",
+      "groupId": "24326",
+      "name": "Bouffalant ex - 170/086",
+      "set": "SV: White Flare",
+      "number": "170/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642287.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 12.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642288",
+      "groupId": "24326",
+      "name": "Hilda - 171/086",
+      "set": "SV: White Flare",
+      "number": "171/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642288.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 34.92,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "644350",
+      "groupId": "24326",
+      "name": "Victini - 172/086",
+      "set": "SV: White Flare",
+      "number": "172/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/644350.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 489.73,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    },
+    {
+      "productId": "642289",
+      "groupId": "24326",
+      "name": "Reshiram ex - 173/086",
+      "set": "SV: White Flare",
+      "number": "173/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642289.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 388.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/24326/prices",
+          "sourceSha256": "0029ffb8a7a189392056849f2d080197725e805c8bd45d74ce622e12dc94bdce"
+        }
+      ]
+    }
+  ]
+}

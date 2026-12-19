@@ -262,7 +262,7 @@ from price_release import assert_price_as_of, release_date, visible_as_of_dates
 from check_cross_surface_prices import assert_same_release
 NAV_HREFS=(
  '/index.html#home','/market.html','/index.html#desk','/index.html#journal','/index.html#targets','/drops.html',
- '/index.html#about','/prices/thirtieth-anniversary/','/prices/tcg-modern/','/prices/delta-reign/','/prices/sv-151/','/prices/prismatic-evolutions/','/prices/paldean-fates/','/prices/crown-zenith/','/prices/fusion-strike/','/prices/surging-sparks/','/prices/destined-rivals/','/prices/ascended-heroes/','/prices/pitch-black/','/prices/mega-evolution/','/prices/chaos-rising/','/prices/phantasmal-flames/','/prices/perfect-order/','/advertise/',
+ '/index.html#about','/prices/thirtieth-anniversary/','/prices/tcg-modern/','/prices/delta-reign/','/prices/sv-151/','/prices/prismatic-evolutions/','/prices/paldean-fates/','/prices/crown-zenith/','/prices/fusion-strike/','/prices/surging-sparks/','/prices/destined-rivals/','/prices/ascended-heroes/','/prices/pitch-black/','/prices/mega-evolution/','/prices/chaos-rising/','/prices/phantasmal-flames/','/prices/perfect-order/','/prices/paldea-evolved/','/prices/obsidian-flames/','/prices/twilight-masquerade/','/prices/black-bolt/','/prices/white-flare/','/prices/evolving-skies/','/prices/silver-tempest/','/prices/lost-origin/','/advertise/',
  '/index.html#method','/index.html#privacy','/rss.xml',
 )
 def assert_root_nav(page, label):
@@ -354,6 +354,14 @@ assert_price_guide('mega-evolution', 'Raw (ungraded) market guide prices, source
 assert_price_guide('chaos-rising', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
 assert_price_guide('phantasmal-flames', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
 assert_price_guide('perfect-order', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('paldea-evolved', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('obsidian-flames', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('twilight-masquerade', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('black-bolt', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('white-flare', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('evolving-skies', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('silver-tempest', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('lost-origin', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
 assert_same_release(p)
 market_config=json.loads((d/'market-config.json').read_text())
 assert market_config=={'schemaVersion':1,'enabled':True,'endpoint':APPROVED_MARKET}
@@ -377,6 +385,14 @@ assert home.select_one('footer a[href="prices/mega-evolution/"]')
 assert home.select_one('footer a[href="prices/chaos-rising/"]')
 assert home.select_one('footer a[href="prices/phantasmal-flames/"]')
 assert home.select_one('footer a[href="prices/perfect-order/"]')
+assert home.select_one('footer a[href="prices/paldea-evolved/"]')
+assert home.select_one('footer a[href="prices/obsidian-flames/"]')
+assert home.select_one('footer a[href="prices/twilight-masquerade/"]')
+assert home.select_one('footer a[href="prices/black-bolt/"]')
+assert home.select_one('footer a[href="prices/white-flare/"]')
+assert home.select_one('footer a[href="prices/evolving-skies/"]')
+assert home.select_one('footer a[href="prices/silver-tempest/"]')
+assert home.select_one('footer a[href="prices/lost-origin/"]')
 assert home.select_one('#site-nav a[href="#journal"]')
 assert home.select_one('#site-nav a[href="drops.html"]')
 for link in home.select('header a[href], footer a[href]'):

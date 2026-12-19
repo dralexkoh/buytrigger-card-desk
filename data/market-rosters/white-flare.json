@@ -1,0 +1,1748 @@
+{
+  "schemaVersion": 1,
+  "index": "white-flare",
+  "chase_source": "17 Dec 2026 Raw market guide, highest first. Poké Ball and Master Ball pattern versions are left out.",
+  "sourceList": "TCGCSV 24326 SV: White Flare. English base printing only (Holofoil, or Normal where that card has no Holofoil). Reverse Holofoil and 17 sealed products with no collector number are left out. Poké Ball and Master Ball pattern versions are left out. Guides are the 17 Dec 2026 TCGCSV prices file (live group file, Last-Modified 2026-12-17T20:02:36Z). No launch-day archive was backfilled.",
+  "cards": [
+    {
+      "productId": "642116",
+      "groupId": "24326",
+      "name": "Sewaddle",
+      "set": "SV: White Flare",
+      "number": "001/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642116.jpg"
+    },
+    {
+      "productId": "642117",
+      "groupId": "24326",
+      "name": "Swadloon",
+      "set": "SV: White Flare",
+      "number": "002/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642117.jpg"
+    },
+    {
+      "productId": "642118",
+      "groupId": "24326",
+      "name": "Leavanny",
+      "set": "SV: White Flare",
+      "number": "003/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642118.jpg"
+    },
+    {
+      "productId": "642119",
+      "groupId": "24326",
+      "name": "Cottonee",
+      "set": "SV: White Flare",
+      "number": "004/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642119.jpg"
+    },
+    {
+      "productId": "642120",
+      "groupId": "24326",
+      "name": "Whimsicott ex",
+      "set": "SV: White Flare",
+      "number": "005/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642120.jpg"
+    },
+    {
+      "productId": "642121",
+      "groupId": "24326",
+      "name": "Deerling",
+      "set": "SV: White Flare",
+      "number": "006/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642121.jpg"
+    },
+    {
+      "productId": "642122",
+      "groupId": "24326",
+      "name": "Sawsbuck",
+      "set": "SV: White Flare",
+      "number": "007/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642122.jpg"
+    },
+    {
+      "productId": "642123",
+      "groupId": "24326",
+      "name": "Shelmet",
+      "set": "SV: White Flare",
+      "number": "008/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642123.jpg"
+    },
+    {
+      "productId": "642124",
+      "groupId": "24326",
+      "name": "Accelgor",
+      "set": "SV: White Flare",
+      "number": "009/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642124.jpg"
+    },
+    {
+      "productId": "642125",
+      "groupId": "24326",
+      "name": "Virizion",
+      "set": "SV: White Flare",
+      "number": "010/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642125.jpg"
+    },
+    {
+      "productId": "642126",
+      "groupId": "24326",
+      "name": "Tepig",
+      "set": "SV: White Flare",
+      "number": "011/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642126.jpg"
+    },
+    {
+      "productId": "642127",
+      "groupId": "24326",
+      "name": "Pignite",
+      "set": "SV: White Flare",
+      "number": "012/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642127.jpg"
+    },
+    {
+      "productId": "642128",
+      "groupId": "24326",
+      "name": "Emboar",
+      "set": "SV: White Flare",
+      "number": "013/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642128.jpg"
+    },
+    {
+      "productId": "642129",
+      "groupId": "24326",
+      "name": "Pansear",
+      "set": "SV: White Flare",
+      "number": "014/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642129.jpg"
+    },
+    {
+      "productId": "642130",
+      "groupId": "24326",
+      "name": "Simisear",
+      "set": "SV: White Flare",
+      "number": "015/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642130.jpg"
+    },
+    {
+      "productId": "642464",
+      "groupId": "24326",
+      "name": "Litwick",
+      "set": "SV: White Flare",
+      "number": "016/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642464.jpg"
+    },
+    {
+      "productId": "642465",
+      "groupId": "24326",
+      "name": "Lampent",
+      "set": "SV: White Flare",
+      "number": "017/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642465.jpg"
+    },
+    {
+      "productId": "642466",
+      "groupId": "24326",
+      "name": "Chandelure",
+      "set": "SV: White Flare",
+      "number": "018/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642466.jpg"
+    },
+    {
+      "productId": "642131",
+      "groupId": "24326",
+      "name": "Heatmor",
+      "set": "SV: White Flare",
+      "number": "019/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642131.jpg"
+    },
+    {
+      "productId": "642132",
+      "groupId": "24326",
+      "name": "Reshiram ex",
+      "set": "SV: White Flare",
+      "number": "020/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642132.jpg"
+    },
+    {
+      "productId": "642133",
+      "groupId": "24326",
+      "name": "Oshawott",
+      "set": "SV: White Flare",
+      "number": "021/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642133.jpg"
+    },
+    {
+      "productId": "642134",
+      "groupId": "24326",
+      "name": "Dewott",
+      "set": "SV: White Flare",
+      "number": "022/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642134.jpg"
+    },
+    {
+      "productId": "642135",
+      "groupId": "24326",
+      "name": "Samurott",
+      "set": "SV: White Flare",
+      "number": "023/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642135.jpg"
+    },
+    {
+      "productId": "642136",
+      "groupId": "24326",
+      "name": "Basculin",
+      "set": "SV: White Flare",
+      "number": "024/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642136.jpg"
+    },
+    {
+      "productId": "642137",
+      "groupId": "24326",
+      "name": "Ducklett",
+      "set": "SV: White Flare",
+      "number": "025/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642137.jpg"
+    },
+    {
+      "productId": "642138",
+      "groupId": "24326",
+      "name": "Swanna",
+      "set": "SV: White Flare",
+      "number": "026/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642138.jpg"
+    },
+    {
+      "productId": "642139",
+      "groupId": "24326",
+      "name": "Vanillite",
+      "set": "SV: White Flare",
+      "number": "027/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642139.jpg"
+    },
+    {
+      "productId": "642140",
+      "groupId": "24326",
+      "name": "Vanillish",
+      "set": "SV: White Flare",
+      "number": "028/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642140.jpg"
+    },
+    {
+      "productId": "642141",
+      "groupId": "24326",
+      "name": "Vanilluxe",
+      "set": "SV: White Flare",
+      "number": "029/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642141.jpg"
+    },
+    {
+      "productId": "642142",
+      "groupId": "24326",
+      "name": "Keldeo ex",
+      "set": "SV: White Flare",
+      "number": "030/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642142.jpg"
+    },
+    {
+      "productId": "642143",
+      "groupId": "24326",
+      "name": "Blitzle",
+      "set": "SV: White Flare",
+      "number": "031/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642143.jpg"
+    },
+    {
+      "productId": "642144",
+      "groupId": "24326",
+      "name": "Zebstrika",
+      "set": "SV: White Flare",
+      "number": "032/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642144.jpg"
+    },
+    {
+      "productId": "642145",
+      "groupId": "24326",
+      "name": "Joltik",
+      "set": "SV: White Flare",
+      "number": "033/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642145.jpg"
+    },
+    {
+      "productId": "642146",
+      "groupId": "24326",
+      "name": "Galvantula",
+      "set": "SV: White Flare",
+      "number": "034/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642146.jpg"
+    },
+    {
+      "productId": "642147",
+      "groupId": "24326",
+      "name": "Stunfisk",
+      "set": "SV: White Flare",
+      "number": "035/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642147.jpg"
+    },
+    {
+      "productId": "642148",
+      "groupId": "24326",
+      "name": "Woobat",
+      "set": "SV: White Flare",
+      "number": "036/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642148.jpg"
+    },
+    {
+      "productId": "642149",
+      "groupId": "24326",
+      "name": "Swoobat",
+      "set": "SV: White Flare",
+      "number": "037/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642149.jpg"
+    },
+    {
+      "productId": "642150",
+      "groupId": "24326",
+      "name": "Sigilyph",
+      "set": "SV: White Flare",
+      "number": "038/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642150.jpg"
+    },
+    {
+      "productId": "642151",
+      "groupId": "24326",
+      "name": "Yamask",
+      "set": "SV: White Flare",
+      "number": "039/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642151.jpg"
+    },
+    {
+      "productId": "642152",
+      "groupId": "24326",
+      "name": "Cofagrigus",
+      "set": "SV: White Flare",
+      "number": "040/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642152.jpg"
+    },
+    {
+      "productId": "642153",
+      "groupId": "24326",
+      "name": "Gothita",
+      "set": "SV: White Flare",
+      "number": "041/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642153.jpg"
+    },
+    {
+      "productId": "642154",
+      "groupId": "24326",
+      "name": "Gothorita",
+      "set": "SV: White Flare",
+      "number": "042/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642154.jpg"
+    },
+    {
+      "productId": "642155",
+      "groupId": "24326",
+      "name": "Gothitelle",
+      "set": "SV: White Flare",
+      "number": "043/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642155.jpg"
+    },
+    {
+      "productId": "642156",
+      "groupId": "24326",
+      "name": "Frillish",
+      "set": "SV: White Flare",
+      "number": "044/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642156.jpg"
+    },
+    {
+      "productId": "642157",
+      "groupId": "24326",
+      "name": "Jellicent ex",
+      "set": "SV: White Flare",
+      "number": "045/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642157.jpg"
+    },
+    {
+      "productId": "642158",
+      "groupId": "24326",
+      "name": "Roggenrola",
+      "set": "SV: White Flare",
+      "number": "046/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642158.jpg"
+    },
+    {
+      "productId": "642159",
+      "groupId": "24326",
+      "name": "Boldore",
+      "set": "SV: White Flare",
+      "number": "047/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642159.jpg"
+    },
+    {
+      "productId": "642160",
+      "groupId": "24326",
+      "name": "Gigalith",
+      "set": "SV: White Flare",
+      "number": "048/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642160.jpg"
+    },
+    {
+      "productId": "642161",
+      "groupId": "24326",
+      "name": "Sawk",
+      "set": "SV: White Flare",
+      "number": "049/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642161.jpg"
+    },
+    {
+      "productId": "642162",
+      "groupId": "24326",
+      "name": "Archen",
+      "set": "SV: White Flare",
+      "number": "050/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642162.jpg"
+    },
+    {
+      "productId": "642163",
+      "groupId": "24326",
+      "name": "Archeops",
+      "set": "SV: White Flare",
+      "number": "051/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642163.jpg"
+    },
+    {
+      "productId": "642164",
+      "groupId": "24326",
+      "name": "Mienfoo",
+      "set": "SV: White Flare",
+      "number": "052/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642164.jpg"
+    },
+    {
+      "productId": "642165",
+      "groupId": "24326",
+      "name": "Mienshao",
+      "set": "SV: White Flare",
+      "number": "053/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642165.jpg"
+    },
+    {
+      "productId": "642166",
+      "groupId": "24326",
+      "name": "Terrakion",
+      "set": "SV: White Flare",
+      "number": "054/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642166.jpg"
+    },
+    {
+      "productId": "642167",
+      "groupId": "24326",
+      "name": "Purrloin",
+      "set": "SV: White Flare",
+      "number": "055/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642167.jpg"
+    },
+    {
+      "productId": "642168",
+      "groupId": "24326",
+      "name": "Liepard",
+      "set": "SV: White Flare",
+      "number": "056/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642168.jpg"
+    },
+    {
+      "productId": "642169",
+      "groupId": "24326",
+      "name": "Scraggy",
+      "set": "SV: White Flare",
+      "number": "057/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642169.jpg"
+    },
+    {
+      "productId": "642170",
+      "groupId": "24326",
+      "name": "Scrafty",
+      "set": "SV: White Flare",
+      "number": "058/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642170.jpg"
+    },
+    {
+      "productId": "642171",
+      "groupId": "24326",
+      "name": "Trubbish",
+      "set": "SV: White Flare",
+      "number": "059/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642171.jpg"
+    },
+    {
+      "productId": "642172",
+      "groupId": "24326",
+      "name": "Garbodor",
+      "set": "SV: White Flare",
+      "number": "060/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642172.jpg"
+    },
+    {
+      "productId": "642173",
+      "groupId": "24326",
+      "name": "Zorua",
+      "set": "SV: White Flare",
+      "number": "061/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642173.jpg"
+    },
+    {
+      "productId": "642174",
+      "groupId": "24326",
+      "name": "Zoroark",
+      "set": "SV: White Flare",
+      "number": "062/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642174.jpg"
+    },
+    {
+      "productId": "642512",
+      "groupId": "24326",
+      "name": "Vullaby",
+      "set": "SV: White Flare",
+      "number": "063/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642512.jpg"
+    },
+    {
+      "productId": "642513",
+      "groupId": "24326",
+      "name": "Mandibuzz",
+      "set": "SV: White Flare",
+      "number": "064/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642513.jpg"
+    },
+    {
+      "productId": "642175",
+      "groupId": "24326",
+      "name": "Deino",
+      "set": "SV: White Flare",
+      "number": "065/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642175.jpg"
+    },
+    {
+      "productId": "642176",
+      "groupId": "24326",
+      "name": "Zweilous",
+      "set": "SV: White Flare",
+      "number": "066/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642176.jpg"
+    },
+    {
+      "productId": "642177",
+      "groupId": "24326",
+      "name": "Hydreigon ex",
+      "set": "SV: White Flare",
+      "number": "067/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642177.jpg"
+    },
+    {
+      "productId": "642178",
+      "groupId": "24326",
+      "name": "Ferroseed",
+      "set": "SV: White Flare",
+      "number": "068/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642178.jpg"
+    },
+    {
+      "productId": "642179",
+      "groupId": "24326",
+      "name": "Ferrothorn",
+      "set": "SV: White Flare",
+      "number": "069/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642179.jpg"
+    },
+    {
+      "productId": "642183",
+      "groupId": "24326",
+      "name": "Durant",
+      "set": "SV: White Flare",
+      "number": "070/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642183.jpg"
+    },
+    {
+      "productId": "642184",
+      "groupId": "24326",
+      "name": "Druddigon",
+      "set": "SV: White Flare",
+      "number": "071/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642184.jpg"
+    },
+    {
+      "productId": "642185",
+      "groupId": "24326",
+      "name": "Patrat",
+      "set": "SV: White Flare",
+      "number": "072/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642185.jpg"
+    },
+    {
+      "productId": "642186",
+      "groupId": "24326",
+      "name": "Watchog",
+      "set": "SV: White Flare",
+      "number": "073/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642186.jpg"
+    },
+    {
+      "productId": "642187",
+      "groupId": "24326",
+      "name": "Lillipup",
+      "set": "SV: White Flare",
+      "number": "074/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642187.jpg"
+    },
+    {
+      "productId": "642188",
+      "groupId": "24326",
+      "name": "Herdier",
+      "set": "SV: White Flare",
+      "number": "075/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642188.jpg"
+    },
+    {
+      "productId": "642189",
+      "groupId": "24326",
+      "name": "Stoutland",
+      "set": "SV: White Flare",
+      "number": "076/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642189.jpg"
+    },
+    {
+      "productId": "642190",
+      "groupId": "24326",
+      "name": "Bouffalant ex",
+      "set": "SV: White Flare",
+      "number": "077/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642190.jpg"
+    },
+    {
+      "productId": "642193",
+      "groupId": "24326",
+      "name": "Tornadus",
+      "set": "SV: White Flare",
+      "number": "078/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642193.jpg"
+    },
+    {
+      "productId": "642196",
+      "groupId": "24326",
+      "name": "Antique Plume Fossil",
+      "set": "SV: White Flare",
+      "number": "079/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642196.jpg"
+    },
+    {
+      "productId": "642197",
+      "groupId": "24326",
+      "name": "Brave Bangle",
+      "set": "SV: White Flare",
+      "number": "080/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642197.jpg"
+    },
+    {
+      "productId": "642199",
+      "groupId": "24326",
+      "name": "Cheren",
+      "set": "SV: White Flare",
+      "number": "081/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642199.jpg"
+    },
+    {
+      "productId": "642194",
+      "groupId": "24326",
+      "name": "Energy Retrieval",
+      "set": "SV: White Flare",
+      "number": "082/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642194.jpg"
+    },
+    {
+      "productId": "642198",
+      "groupId": "24326",
+      "name": "Harlequin",
+      "set": "SV: White Flare",
+      "number": "083/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642198.jpg"
+    },
+    {
+      "productId": "642200",
+      "groupId": "24326",
+      "name": "Hilda",
+      "set": "SV: White Flare",
+      "number": "084/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642200.jpg"
+    },
+    {
+      "productId": "642195",
+      "groupId": "24326",
+      "name": "Tool Scrapper",
+      "set": "SV: White Flare",
+      "number": "085/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642195.jpg"
+    },
+    {
+      "productId": "642201",
+      "groupId": "24326",
+      "name": "Ignition Energy",
+      "set": "SV: White Flare",
+      "number": "086/086",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/white-flare/642201.jpg"
+    },
+    {
+      "productId": "642202",
+      "groupId": "24326",
+      "name": "Sewaddle - 087/086",
+      "set": "SV: White Flare",
+      "number": "087/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642202.jpg"
+    },
+    {
+      "productId": "642203",
+      "groupId": "24326",
+      "name": "Swadloon - 088/086",
+      "set": "SV: White Flare",
+      "number": "088/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642203.jpg"
+    },
+    {
+      "productId": "642204",
+      "groupId": "24326",
+      "name": "Leavanny - 089/086",
+      "set": "SV: White Flare",
+      "number": "089/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642204.jpg"
+    },
+    {
+      "productId": "642205",
+      "groupId": "24326",
+      "name": "Cottonee - 090/086",
+      "set": "SV: White Flare",
+      "number": "090/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642205.jpg"
+    },
+    {
+      "productId": "642206",
+      "groupId": "24326",
+      "name": "Deerling - 091/086",
+      "set": "SV: White Flare",
+      "number": "091/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642206.jpg"
+    },
+    {
+      "productId": "642207",
+      "groupId": "24326",
+      "name": "Sawsbuck - 092/086",
+      "set": "SV: White Flare",
+      "number": "092/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642207.jpg"
+    },
+    {
+      "productId": "642208",
+      "groupId": "24326",
+      "name": "Shelmet - 093/086",
+      "set": "SV: White Flare",
+      "number": "093/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642208.jpg"
+    },
+    {
+      "productId": "642209",
+      "groupId": "24326",
+      "name": "Accelgor - 094/086",
+      "set": "SV: White Flare",
+      "number": "094/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642209.jpg"
+    },
+    {
+      "productId": "642210",
+      "groupId": "24326",
+      "name": "Virizion - 095/086",
+      "set": "SV: White Flare",
+      "number": "095/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642210.jpg"
+    },
+    {
+      "productId": "642211",
+      "groupId": "24326",
+      "name": "Tepig - 096/086",
+      "set": "SV: White Flare",
+      "number": "096/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642211.jpg"
+    },
+    {
+      "productId": "642212",
+      "groupId": "24326",
+      "name": "Pignite - 097/086",
+      "set": "SV: White Flare",
+      "number": "097/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642212.jpg"
+    },
+    {
+      "productId": "642213",
+      "groupId": "24326",
+      "name": "Emboar - 098/086",
+      "set": "SV: White Flare",
+      "number": "098/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642213.jpg"
+    },
+    {
+      "productId": "642214",
+      "groupId": "24326",
+      "name": "Pansear - 099/086",
+      "set": "SV: White Flare",
+      "number": "099/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642214.jpg"
+    },
+    {
+      "productId": "642215",
+      "groupId": "24326",
+      "name": "Simisear - 100/086",
+      "set": "SV: White Flare",
+      "number": "100/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642215.jpg"
+    },
+    {
+      "productId": "642549",
+      "groupId": "24326",
+      "name": "Litwick - 101/086",
+      "set": "SV: White Flare",
+      "number": "101/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642549.jpg"
+    },
+    {
+      "productId": "642550",
+      "groupId": "24326",
+      "name": "Lampent - 102/086",
+      "set": "SV: White Flare",
+      "number": "102/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642550.jpg"
+    },
+    {
+      "productId": "642551",
+      "groupId": "24326",
+      "name": "Chandelure - 103/086",
+      "set": "SV: White Flare",
+      "number": "103/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642551.jpg",
+      "chase_rank": 6
+    },
+    {
+      "productId": "642216",
+      "groupId": "24326",
+      "name": "Heatmor - 104/086",
+      "set": "SV: White Flare",
+      "number": "104/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642216.jpg"
+    },
+    {
+      "productId": "642217",
+      "groupId": "24326",
+      "name": "Oshawott - 105/086",
+      "set": "SV: White Flare",
+      "number": "105/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642217.jpg",
+      "chase_rank": 4
+    },
+    {
+      "productId": "642218",
+      "groupId": "24326",
+      "name": "Dewott - 106/086",
+      "set": "SV: White Flare",
+      "number": "106/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642218.jpg"
+    },
+    {
+      "productId": "642219",
+      "groupId": "24326",
+      "name": "Samurott - 107/086",
+      "set": "SV: White Flare",
+      "number": "107/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642219.jpg",
+      "chase_rank": 9
+    },
+    {
+      "productId": "642220",
+      "groupId": "24326",
+      "name": "Basculin - 108/086",
+      "set": "SV: White Flare",
+      "number": "108/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642220.jpg"
+    },
+    {
+      "productId": "642221",
+      "groupId": "24326",
+      "name": "Ducklett - 109/086",
+      "set": "SV: White Flare",
+      "number": "109/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642221.jpg"
+    },
+    {
+      "productId": "642222",
+      "groupId": "24326",
+      "name": "Swanna - 110/086",
+      "set": "SV: White Flare",
+      "number": "110/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642222.jpg"
+    },
+    {
+      "productId": "642223",
+      "groupId": "24326",
+      "name": "Vanillite - 111/086",
+      "set": "SV: White Flare",
+      "number": "111/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642223.jpg"
+    },
+    {
+      "productId": "642224",
+      "groupId": "24326",
+      "name": "Vanillish - 112/086",
+      "set": "SV: White Flare",
+      "number": "112/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642224.jpg"
+    },
+    {
+      "productId": "642225",
+      "groupId": "24326",
+      "name": "Vanilluxe - 113/086",
+      "set": "SV: White Flare",
+      "number": "113/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642225.jpg"
+    },
+    {
+      "productId": "642226",
+      "groupId": "24326",
+      "name": "Blitzle - 114/086",
+      "set": "SV: White Flare",
+      "number": "114/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642226.jpg"
+    },
+    {
+      "productId": "642227",
+      "groupId": "24326",
+      "name": "Zebstrika - 115/086",
+      "set": "SV: White Flare",
+      "number": "115/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642227.jpg"
+    },
+    {
+      "productId": "642228",
+      "groupId": "24326",
+      "name": "Joltik - 116/086",
+      "set": "SV: White Flare",
+      "number": "116/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642228.jpg"
+    },
+    {
+      "productId": "642229",
+      "groupId": "24326",
+      "name": "Galvantula - 117/086",
+      "set": "SV: White Flare",
+      "number": "117/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642229.jpg"
+    },
+    {
+      "productId": "642230",
+      "groupId": "24326",
+      "name": "Stunfisk - 118/086",
+      "set": "SV: White Flare",
+      "number": "118/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642230.jpg"
+    },
+    {
+      "productId": "642231",
+      "groupId": "24326",
+      "name": "Woobat - 119/086",
+      "set": "SV: White Flare",
+      "number": "119/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642231.jpg"
+    },
+    {
+      "productId": "642232",
+      "groupId": "24326",
+      "name": "Swoobat - 120/086",
+      "set": "SV: White Flare",
+      "number": "120/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642232.jpg"
+    },
+    {
+      "productId": "642233",
+      "groupId": "24326",
+      "name": "Sigilyph - 121/086",
+      "set": "SV: White Flare",
+      "number": "121/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642233.jpg"
+    },
+    {
+      "productId": "642234",
+      "groupId": "24326",
+      "name": "Yamask - 122/086",
+      "set": "SV: White Flare",
+      "number": "122/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642234.jpg"
+    },
+    {
+      "productId": "642235",
+      "groupId": "24326",
+      "name": "Cofagrigus - 123/086",
+      "set": "SV: White Flare",
+      "number": "123/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642235.jpg"
+    },
+    {
+      "productId": "642236",
+      "groupId": "24326",
+      "name": "Gothita - 124/086",
+      "set": "SV: White Flare",
+      "number": "124/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642236.jpg"
+    },
+    {
+      "productId": "642237",
+      "groupId": "24326",
+      "name": "Gothorita - 125/086",
+      "set": "SV: White Flare",
+      "number": "125/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642237.jpg"
+    },
+    {
+      "productId": "642239",
+      "groupId": "24326",
+      "name": "Frillish - 126/086",
+      "set": "SV: White Flare",
+      "number": "126/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642239.jpg"
+    },
+    {
+      "productId": "642240",
+      "groupId": "24326",
+      "name": "Roggenrola - 127/086",
+      "set": "SV: White Flare",
+      "number": "127/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642240.jpg"
+    },
+    {
+      "productId": "642241",
+      "groupId": "24326",
+      "name": "Boldore - 128/086",
+      "set": "SV: White Flare",
+      "number": "128/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642241.jpg"
+    },
+    {
+      "productId": "642242",
+      "groupId": "24326",
+      "name": "Gigalith - 129/086",
+      "set": "SV: White Flare",
+      "number": "129/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642242.jpg"
+    },
+    {
+      "productId": "642243",
+      "groupId": "24326",
+      "name": "Sawk - 130/086",
+      "set": "SV: White Flare",
+      "number": "130/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642243.jpg"
+    },
+    {
+      "productId": "642244",
+      "groupId": "24326",
+      "name": "Archen - 131/086",
+      "set": "SV: White Flare",
+      "number": "131/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642244.jpg"
+    },
+    {
+      "productId": "642245",
+      "groupId": "24326",
+      "name": "Archeops - 132/086",
+      "set": "SV: White Flare",
+      "number": "132/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642245.jpg"
+    },
+    {
+      "productId": "642246",
+      "groupId": "24326",
+      "name": "Mienfoo - 133/086",
+      "set": "SV: White Flare",
+      "number": "133/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642246.jpg"
+    },
+    {
+      "productId": "642247",
+      "groupId": "24326",
+      "name": "Mienshao - 134/086",
+      "set": "SV: White Flare",
+      "number": "134/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642247.jpg"
+    },
+    {
+      "productId": "642248",
+      "groupId": "24326",
+      "name": "Terrakion - 135/086",
+      "set": "SV: White Flare",
+      "number": "135/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642248.jpg"
+    },
+    {
+      "productId": "642249",
+      "groupId": "24326",
+      "name": "Purrloin - 136/086",
+      "set": "SV: White Flare",
+      "number": "136/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642249.jpg"
+    },
+    {
+      "productId": "642250",
+      "groupId": "24326",
+      "name": "Liepard - 137/086",
+      "set": "SV: White Flare",
+      "number": "137/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642250.jpg",
+      "chase_rank": 10
+    },
+    {
+      "productId": "642251",
+      "groupId": "24326",
+      "name": "Scraggy - 138/086",
+      "set": "SV: White Flare",
+      "number": "138/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642251.jpg"
+    },
+    {
+      "productId": "642252",
+      "groupId": "24326",
+      "name": "Scrafty - 139/086",
+      "set": "SV: White Flare",
+      "number": "139/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642252.jpg"
+    },
+    {
+      "productId": "642253",
+      "groupId": "24326",
+      "name": "Trubbish - 140/086",
+      "set": "SV: White Flare",
+      "number": "140/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642253.jpg"
+    },
+    {
+      "productId": "642254",
+      "groupId": "24326",
+      "name": "Garbodor - 141/086",
+      "set": "SV: White Flare",
+      "number": "141/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642254.jpg"
+    },
+    {
+      "productId": "642255",
+      "groupId": "24326",
+      "name": "Zorua - 142/086",
+      "set": "SV: White Flare",
+      "number": "142/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642255.jpg"
+    },
+    {
+      "productId": "642256",
+      "groupId": "24326",
+      "name": "Zoroark - 143/086",
+      "set": "SV: White Flare",
+      "number": "143/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642256.jpg",
+      "chase_rank": 8
+    },
+    {
+      "productId": "642593",
+      "groupId": "24326",
+      "name": "Vullaby - 144/086",
+      "set": "SV: White Flare",
+      "number": "144/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642593.jpg"
+    },
+    {
+      "productId": "642594",
+      "groupId": "24326",
+      "name": "Mandibuzz - 145/086",
+      "set": "SV: White Flare",
+      "number": "145/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642594.jpg"
+    },
+    {
+      "productId": "642257",
+      "groupId": "24326",
+      "name": "Deino - 146/086",
+      "set": "SV: White Flare",
+      "number": "146/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642257.jpg"
+    },
+    {
+      "productId": "642258",
+      "groupId": "24326",
+      "name": "Zweilous - 147/086",
+      "set": "SV: White Flare",
+      "number": "147/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642258.jpg"
+    },
+    {
+      "productId": "642259",
+      "groupId": "24326",
+      "name": "Ferroseed - 148/086",
+      "set": "SV: White Flare",
+      "number": "148/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642259.jpg"
+    },
+    {
+      "productId": "642260",
+      "groupId": "24326",
+      "name": "Ferrothorn - 149/086",
+      "set": "SV: White Flare",
+      "number": "149/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642260.jpg"
+    },
+    {
+      "productId": "642264",
+      "groupId": "24326",
+      "name": "Durant - 150/086",
+      "set": "SV: White Flare",
+      "number": "150/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642264.jpg"
+    },
+    {
+      "productId": "642265",
+      "groupId": "24326",
+      "name": "Druddigon - 151/086",
+      "set": "SV: White Flare",
+      "number": "151/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642265.jpg"
+    },
+    {
+      "productId": "642266",
+      "groupId": "24326",
+      "name": "Patrat - 152/086",
+      "set": "SV: White Flare",
+      "number": "152/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642266.jpg"
+    },
+    {
+      "productId": "642267",
+      "groupId": "24326",
+      "name": "Watchog - 153/086",
+      "set": "SV: White Flare",
+      "number": "153/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642267.jpg"
+    },
+    {
+      "productId": "642268",
+      "groupId": "24326",
+      "name": "Lillipup - 154/086",
+      "set": "SV: White Flare",
+      "number": "154/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642268.jpg"
+    },
+    {
+      "productId": "642269",
+      "groupId": "24326",
+      "name": "Herdier - 155/086",
+      "set": "SV: White Flare",
+      "number": "155/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642269.jpg"
+    },
+    {
+      "productId": "642270",
+      "groupId": "24326",
+      "name": "Stoutland - 156/086",
+      "set": "SV: White Flare",
+      "number": "156/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642270.jpg"
+    },
+    {
+      "productId": "642274",
+      "groupId": "24326",
+      "name": "Whimsicott ex - 157/086",
+      "set": "SV: White Flare",
+      "number": "157/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642274.jpg"
+    },
+    {
+      "productId": "642275",
+      "groupId": "24326",
+      "name": "Reshiram ex - 158/086",
+      "set": "SV: White Flare",
+      "number": "158/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642275.jpg"
+    },
+    {
+      "productId": "642276",
+      "groupId": "24326",
+      "name": "Keldeo ex - 159/086",
+      "set": "SV: White Flare",
+      "number": "159/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642276.jpg"
+    },
+    {
+      "productId": "642277",
+      "groupId": "24326",
+      "name": "Jellicent ex - 160/086",
+      "set": "SV: White Flare",
+      "number": "160/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642277.jpg"
+    },
+    {
+      "productId": "642278",
+      "groupId": "24326",
+      "name": "Hydreigon ex - 161/086",
+      "set": "SV: White Flare",
+      "number": "161/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642278.jpg"
+    },
+    {
+      "productId": "642279",
+      "groupId": "24326",
+      "name": "Bouffalant ex - 162/086",
+      "set": "SV: White Flare",
+      "number": "162/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642279.jpg"
+    },
+    {
+      "productId": "642280",
+      "groupId": "24326",
+      "name": "Harlequin - 163/086",
+      "set": "SV: White Flare",
+      "number": "163/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642280.jpg"
+    },
+    {
+      "productId": "642281",
+      "groupId": "24326",
+      "name": "Hilda - 164/086",
+      "set": "SV: White Flare",
+      "number": "164/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642281.jpg"
+    },
+    {
+      "productId": "642282",
+      "groupId": "24326",
+      "name": "Whimsicott ex - 165/086",
+      "set": "SV: White Flare",
+      "number": "165/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642282.jpg"
+    },
+    {
+      "productId": "642283",
+      "groupId": "24326",
+      "name": "Reshiram ex - 166/086",
+      "set": "SV: White Flare",
+      "number": "166/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642283.jpg",
+      "chase_rank": 3
+    },
+    {
+      "productId": "642284",
+      "groupId": "24326",
+      "name": "Keldeo ex - 167/086",
+      "set": "SV: White Flare",
+      "number": "167/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642284.jpg",
+      "chase_rank": 7
+    },
+    {
+      "productId": "642285",
+      "groupId": "24326",
+      "name": "Jellicent ex - 168/086",
+      "set": "SV: White Flare",
+      "number": "168/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642285.jpg"
+    },
+    {
+      "productId": "642286",
+      "groupId": "24326",
+      "name": "Hydreigon ex - 169/086",
+      "set": "SV: White Flare",
+      "number": "169/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642286.jpg",
+      "chase_rank": 5
+    },
+    {
+      "productId": "642287",
+      "groupId": "24326",
+      "name": "Bouffalant ex - 170/086",
+      "set": "SV: White Flare",
+      "number": "170/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642287.jpg"
+    },
+    {
+      "productId": "642288",
+      "groupId": "24326",
+      "name": "Hilda - 171/086",
+      "set": "SV: White Flare",
+      "number": "171/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642288.jpg"
+    },
+    {
+      "productId": "644350",
+      "groupId": "24326",
+      "name": "Victini - 172/086",
+      "set": "SV: White Flare",
+      "number": "172/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/644350.jpg",
+      "chase_rank": 1
+    },
+    {
+      "productId": "642289",
+      "groupId": "24326",
+      "name": "Reshiram ex - 173/086",
+      "set": "SV: White Flare",
+      "number": "173/086",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/white-flare/642289.jpg",
+      "chase_rank": 2
+    }
+  ]
+}

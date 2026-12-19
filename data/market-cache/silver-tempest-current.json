@@ -1,0 +1,4668 @@
+{
+  "schemaVersion": 1,
+  "index": "silver-tempest",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-17",
+  "sourceBuildAt": "2026-12-17T20:04:39+00:00",
+  "expiresAt": "2026-12-19T20:04:39+00:00",
+  "cards": [
+    {
+      "productId": "451620",
+      "groupId": "3170",
+      "name": "Venonat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "001/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451620.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451621",
+      "groupId": "3170",
+      "name": "Venomoth",
+      "set": "SWSH12: Silver Tempest",
+      "number": "002/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451621.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451622",
+      "groupId": "3170",
+      "name": "Spinarak",
+      "set": "SWSH12: Silver Tempest",
+      "number": "003/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451622.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451624",
+      "groupId": "3170",
+      "name": "Ariados",
+      "set": "SWSH12: Silver Tempest",
+      "number": "004/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451624.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451625",
+      "groupId": "3170",
+      "name": "Sunkern",
+      "set": "SWSH12: Silver Tempest",
+      "number": "005/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451625.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451626",
+      "groupId": "3170",
+      "name": "Sunflora",
+      "set": "SWSH12: Silver Tempest",
+      "number": "006/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451626.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451628",
+      "groupId": "3170",
+      "name": "Serperior V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "007/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451628.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "450290",
+      "groupId": "3170",
+      "name": "Serperior VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "008/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450290.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451629",
+      "groupId": "3170",
+      "name": "Petilil",
+      "set": "SWSH12: Silver Tempest",
+      "number": "009/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451629.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451630",
+      "groupId": "3170",
+      "name": "Hisuian Lilligant",
+      "set": "SWSH12: Silver Tempest",
+      "number": "010/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451630.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451632",
+      "groupId": "3170",
+      "name": "Foongus",
+      "set": "SWSH12: Silver Tempest",
+      "number": "011/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451632.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451633",
+      "groupId": "3170",
+      "name": "Amoonguss",
+      "set": "SWSH12: Silver Tempest",
+      "number": "012/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451633.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451641",
+      "groupId": "3170",
+      "name": "Durant",
+      "set": "SWSH12: Silver Tempest",
+      "number": "013/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451641.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451642",
+      "groupId": "3170",
+      "name": "Virizion",
+      "set": "SWSH12: Silver Tempest",
+      "number": "014/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451642.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451643",
+      "groupId": "3170",
+      "name": "Chesnaught V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "015/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451643.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.54,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451645",
+      "groupId": "3170",
+      "name": "Radiant Tsareena",
+      "set": "SWSH12: Silver Tempest",
+      "number": "016/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451645.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451646",
+      "groupId": "3170",
+      "name": "Vulpix",
+      "set": "SWSH12: Silver Tempest",
+      "number": "017/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451646.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451647",
+      "groupId": "3170",
+      "name": "Ninetales",
+      "set": "SWSH12: Silver Tempest",
+      "number": "018/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451647.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451650",
+      "groupId": "3170",
+      "name": "Growlithe",
+      "set": "SWSH12: Silver Tempest",
+      "number": "019/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451650.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451651",
+      "groupId": "3170",
+      "name": "Arcanine",
+      "set": "SWSH12: Silver Tempest",
+      "number": "020/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451651.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451652",
+      "groupId": "3170",
+      "name": "Ponyta",
+      "set": "SWSH12: Silver Tempest",
+      "number": "021/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451652.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451653",
+      "groupId": "3170",
+      "name": "Rapidash",
+      "set": "SWSH12: Silver Tempest",
+      "number": "022/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451653.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451654",
+      "groupId": "3170",
+      "name": "Victini",
+      "set": "SWSH12: Silver Tempest",
+      "number": "023/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451654.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451655",
+      "groupId": "3170",
+      "name": "Reshiram V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "024/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451655.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451656",
+      "groupId": "3170",
+      "name": "Fennekin",
+      "set": "SWSH12: Silver Tempest",
+      "number": "025/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451656.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451657",
+      "groupId": "3170",
+      "name": "Braixen",
+      "set": "SWSH12: Silver Tempest",
+      "number": "026/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451657.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451658",
+      "groupId": "3170",
+      "name": "Delphox",
+      "set": "SWSH12: Silver Tempest",
+      "number": "027/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451658.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451659",
+      "groupId": "3170",
+      "name": "Fletchinder",
+      "set": "SWSH12: Silver Tempest",
+      "number": "028/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451659.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451660",
+      "groupId": "3170",
+      "name": "Talonflame",
+      "set": "SWSH12: Silver Tempest",
+      "number": "029/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451660.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451661",
+      "groupId": "3170",
+      "name": "Litten",
+      "set": "SWSH12: Silver Tempest",
+      "number": "030/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451661.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451662",
+      "groupId": "3170",
+      "name": "Torracat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "031/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451662.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451663",
+      "groupId": "3170",
+      "name": "Incineroar",
+      "set": "SWSH12: Silver Tempest",
+      "number": "032/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451663.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451665",
+      "groupId": "3170",
+      "name": "Alolan Vulpix V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "033/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451665.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451667",
+      "groupId": "3170",
+      "name": "Alolan Vulpix VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "034/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451667.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.46,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451668",
+      "groupId": "3170",
+      "name": "Omastar V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "035/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451668.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451669",
+      "groupId": "3170",
+      "name": "Articuno",
+      "set": "SWSH12: Silver Tempest",
+      "number": "036/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451669.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451671",
+      "groupId": "3170",
+      "name": "Wailmer",
+      "set": "SWSH12: Silver Tempest",
+      "number": "037/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451671.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451673",
+      "groupId": "3170",
+      "name": "Wailord",
+      "set": "SWSH12: Silver Tempest",
+      "number": "038/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451673.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451674",
+      "groupId": "3170",
+      "name": "Feebas",
+      "set": "SWSH12: Silver Tempest",
+      "number": "039/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451674.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451675",
+      "groupId": "3170",
+      "name": "Milotic",
+      "set": "SWSH12: Silver Tempest",
+      "number": "040/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451675.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451677",
+      "groupId": "3170",
+      "name": "Snorunt",
+      "set": "SWSH12: Silver Tempest",
+      "number": "041/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451677.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451679",
+      "groupId": "3170",
+      "name": "Glalie",
+      "set": "SWSH12: Silver Tempest",
+      "number": "042/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451679.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451683",
+      "groupId": "3170",
+      "name": "Froslass",
+      "set": "SWSH12: Silver Tempest",
+      "number": "043/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451683.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451684",
+      "groupId": "3170",
+      "name": "Relicanth",
+      "set": "SWSH12: Silver Tempest",
+      "number": "044/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451684.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451687",
+      "groupId": "3170",
+      "name": "Phione",
+      "set": "SWSH12: Silver Tempest",
+      "number": "045/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451687.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451690",
+      "groupId": "3170",
+      "name": "Keldeo",
+      "set": "SWSH12: Silver Tempest",
+      "number": "046/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451690.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451694",
+      "groupId": "3170",
+      "name": "Dewpider",
+      "set": "SWSH12: Silver Tempest",
+      "number": "047/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451694.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451696",
+      "groupId": "3170",
+      "name": "Araquanid",
+      "set": "SWSH12: Silver Tempest",
+      "number": "048/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451696.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451703",
+      "groupId": "3170",
+      "name": "Pikachu",
+      "set": "SWSH12: Silver Tempest",
+      "number": "049/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451703.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451704",
+      "groupId": "3170",
+      "name": "Raichu",
+      "set": "SWSH12: Silver Tempest",
+      "number": "050/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451704.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451705",
+      "groupId": "3170",
+      "name": "Chinchou",
+      "set": "SWSH12: Silver Tempest",
+      "number": "051/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451705.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451707",
+      "groupId": "3170",
+      "name": "Lanturn",
+      "set": "SWSH12: Silver Tempest",
+      "number": "052/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451707.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451709",
+      "groupId": "3170",
+      "name": "Rotom",
+      "set": "SWSH12: Silver Tempest",
+      "number": "053/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451709.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451710",
+      "groupId": "3170",
+      "name": "Emolga",
+      "set": "SWSH12: Silver Tempest",
+      "number": "054/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451710.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451711",
+      "groupId": "3170",
+      "name": "Stunfisk",
+      "set": "SWSH12: Silver Tempest",
+      "number": "055/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451711.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451712",
+      "groupId": "3170",
+      "name": "Zeraora",
+      "set": "SWSH12: Silver Tempest",
+      "number": "056/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451712.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451713",
+      "groupId": "3170",
+      "name": "Regieleki V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "057/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451713.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "450293",
+      "groupId": "3170",
+      "name": "Regieleki VMAX",
+      "set": "SWSH12: Silver Tempest",
+      "number": "058/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450293.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.56,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451394",
+      "groupId": "3170",
+      "name": "Radiant Alakazam",
+      "set": "SWSH12: Silver Tempest",
+      "number": "059/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451394.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451714",
+      "groupId": "3170",
+      "name": "Drowzee",
+      "set": "SWSH12: Silver Tempest",
+      "number": "060/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451714.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451715",
+      "groupId": "3170",
+      "name": "Hypno",
+      "set": "SWSH12: Silver Tempest",
+      "number": "061/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451715.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451716",
+      "groupId": "3170",
+      "name": "Jynx",
+      "set": "SWSH12: Silver Tempest",
+      "number": "062/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451716.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451717",
+      "groupId": "3170",
+      "name": "Misdreavus",
+      "set": "SWSH12: Silver Tempest",
+      "number": "063/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451717.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451718",
+      "groupId": "3170",
+      "name": "Mismagius",
+      "set": "SWSH12: Silver Tempest",
+      "number": "064/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451718.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451719",
+      "groupId": "3170",
+      "name": "Unown V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "065/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451719.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.81,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451720",
+      "groupId": "3170",
+      "name": "Unown VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "066/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451720.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451721",
+      "groupId": "3170",
+      "name": "Ralts",
+      "set": "SWSH12: Silver Tempest",
+      "number": "067/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451721.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451722",
+      "groupId": "3170",
+      "name": "Kirlia",
+      "set": "SWSH12: Silver Tempest",
+      "number": "068/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451722.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451723",
+      "groupId": "3170",
+      "name": "Gardevoir",
+      "set": "SWSH12: Silver Tempest",
+      "number": "069/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451723.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451724",
+      "groupId": "3170",
+      "name": "Mawile V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "070/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451724.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451725",
+      "groupId": "3170",
+      "name": "Mawile VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "071/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451725.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451726",
+      "groupId": "3170",
+      "name": "Meditite",
+      "set": "SWSH12: Silver Tempest",
+      "number": "072/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451726.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451727",
+      "groupId": "3170",
+      "name": "Medicham",
+      "set": "SWSH12: Silver Tempest",
+      "number": "073/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451727.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451728",
+      "groupId": "3170",
+      "name": "Chimecho",
+      "set": "SWSH12: Silver Tempest",
+      "number": "074/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451728.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451729",
+      "groupId": "3170",
+      "name": "Sigilyph",
+      "set": "SWSH12: Silver Tempest",
+      "number": "075/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451729.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451730",
+      "groupId": "3170",
+      "name": "Solosis",
+      "set": "SWSH12: Silver Tempest",
+      "number": "076/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451730.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451731",
+      "groupId": "3170",
+      "name": "Duosion",
+      "set": "SWSH12: Silver Tempest",
+      "number": "077/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451731.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451732",
+      "groupId": "3170",
+      "name": "Reuniclus",
+      "set": "SWSH12: Silver Tempest",
+      "number": "078/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451732.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451733",
+      "groupId": "3170",
+      "name": "Elgyem",
+      "set": "SWSH12: Silver Tempest",
+      "number": "079/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451733.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451734",
+      "groupId": "3170",
+      "name": "Beheeyem",
+      "set": "SWSH12: Silver Tempest",
+      "number": "080/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451734.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451735",
+      "groupId": "3170",
+      "name": "Espurr",
+      "set": "SWSH12: Silver Tempest",
+      "number": "081/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451735.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451736",
+      "groupId": "3170",
+      "name": "Meowstic",
+      "set": "SWSH12: Silver Tempest",
+      "number": "082/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451736.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451737",
+      "groupId": "3170",
+      "name": "Swirlix",
+      "set": "SWSH12: Silver Tempest",
+      "number": "083/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451737.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451738",
+      "groupId": "3170",
+      "name": "Slurpuff",
+      "set": "SWSH12: Silver Tempest",
+      "number": "084/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451738.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451739",
+      "groupId": "3170",
+      "name": "Dedenne",
+      "set": "SWSH12: Silver Tempest",
+      "number": "085/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451739.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451740",
+      "groupId": "3170",
+      "name": "Indeedee",
+      "set": "SWSH12: Silver Tempest",
+      "number": "086/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451740.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451741",
+      "groupId": "3170",
+      "name": "Dreepy",
+      "set": "SWSH12: Silver Tempest",
+      "number": "087/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451741.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451742",
+      "groupId": "3170",
+      "name": "Drakloak",
+      "set": "SWSH12: Silver Tempest",
+      "number": "088/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451742.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451743",
+      "groupId": "3170",
+      "name": "Dragapult",
+      "set": "SWSH12: Silver Tempest",
+      "number": "089/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451743.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451744",
+      "groupId": "3170",
+      "name": "Hisuian Arcanine V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "090/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451744.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.9,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451745",
+      "groupId": "3170",
+      "name": "Phanpy",
+      "set": "SWSH12: Silver Tempest",
+      "number": "091/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451745.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451746",
+      "groupId": "3170",
+      "name": "Donphan",
+      "set": "SWSH12: Silver Tempest",
+      "number": "092/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451746.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451747",
+      "groupId": "3170",
+      "name": "Baltoy",
+      "set": "SWSH12: Silver Tempest",
+      "number": "093/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451747.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451748",
+      "groupId": "3170",
+      "name": "Claydol",
+      "set": "SWSH12: Silver Tempest",
+      "number": "094/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451748.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451749",
+      "groupId": "3170",
+      "name": "Anorith",
+      "set": "SWSH12: Silver Tempest",
+      "number": "095/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451749.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451750",
+      "groupId": "3170",
+      "name": "Armaldo",
+      "set": "SWSH12: Silver Tempest",
+      "number": "096/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451750.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.31,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451751",
+      "groupId": "3170",
+      "name": "Terrakion",
+      "set": "SWSH12: Silver Tempest",
+      "number": "097/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451751.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451752",
+      "groupId": "3170",
+      "name": "Hawlucha",
+      "set": "SWSH12: Silver Tempest",
+      "number": "098/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451752.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451753",
+      "groupId": "3170",
+      "name": "Sandygast",
+      "set": "SWSH12: Silver Tempest",
+      "number": "099/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451753.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451754",
+      "groupId": "3170",
+      "name": "Palossand",
+      "set": "SWSH12: Silver Tempest",
+      "number": "100/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451754.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451755",
+      "groupId": "3170",
+      "name": "Stonjourner",
+      "set": "SWSH12: Silver Tempest",
+      "number": "101/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451755.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451756",
+      "groupId": "3170",
+      "name": "Ursaluna V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "102/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451756.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451757",
+      "groupId": "3170",
+      "name": "Zubat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "103/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451757.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451758",
+      "groupId": "3170",
+      "name": "Golbat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "104/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451758.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451759",
+      "groupId": "3170",
+      "name": "Crobat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "105/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451759.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451760",
+      "groupId": "3170",
+      "name": "Murkrow",
+      "set": "SWSH12: Silver Tempest",
+      "number": "106/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451760.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451761",
+      "groupId": "3170",
+      "name": "Honchkrow",
+      "set": "SWSH12: Silver Tempest",
+      "number": "107/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451761.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451762",
+      "groupId": "3170",
+      "name": "Skuntank V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "108/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451762.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.56,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451763",
+      "groupId": "3170",
+      "name": "Croagunk",
+      "set": "SWSH12: Silver Tempest",
+      "number": "109/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451763.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451764",
+      "groupId": "3170",
+      "name": "Toxicroak",
+      "set": "SWSH12: Silver Tempest",
+      "number": "110/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451764.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451765",
+      "groupId": "3170",
+      "name": "Sandile",
+      "set": "SWSH12: Silver Tempest",
+      "number": "111/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451765.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451766",
+      "groupId": "3170",
+      "name": "Krokorok",
+      "set": "SWSH12: Silver Tempest",
+      "number": "112/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451766.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451767",
+      "groupId": "3170",
+      "name": "Krookodile",
+      "set": "SWSH12: Silver Tempest",
+      "number": "113/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451767.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451768",
+      "groupId": "3170",
+      "name": "Mareanie",
+      "set": "SWSH12: Silver Tempest",
+      "number": "114/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451768.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451769",
+      "groupId": "3170",
+      "name": "Toxapex",
+      "set": "SWSH12: Silver Tempest",
+      "number": "115/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451769.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451770",
+      "groupId": "3170",
+      "name": "Morpeko",
+      "set": "SWSH12: Silver Tempest",
+      "number": "116/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451770.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451771",
+      "groupId": "3170",
+      "name": "Beldum",
+      "set": "SWSH12: Silver Tempest",
+      "number": "117/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451771.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451772",
+      "groupId": "3170",
+      "name": "Metang",
+      "set": "SWSH12: Silver Tempest",
+      "number": "118/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451772.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451773",
+      "groupId": "3170",
+      "name": "Metagross",
+      "set": "SWSH12: Silver Tempest",
+      "number": "119/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451773.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "450292",
+      "groupId": "3170",
+      "name": "Radiant Jirachi",
+      "set": "SWSH12: Silver Tempest",
+      "number": "120/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450292.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451774",
+      "groupId": "3170",
+      "name": "Ferroseed",
+      "set": "SWSH12: Silver Tempest",
+      "number": "121/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451774.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451775",
+      "groupId": "3170",
+      "name": "Ferrothorn",
+      "set": "SWSH12: Silver Tempest",
+      "number": "122/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451775.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451776",
+      "groupId": "3170",
+      "name": "Klink",
+      "set": "SWSH12: Silver Tempest",
+      "number": "123/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451776.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451777",
+      "groupId": "3170",
+      "name": "Klang",
+      "set": "SWSH12: Silver Tempest",
+      "number": "124/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451777.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451778",
+      "groupId": "3170",
+      "name": "Klinklang",
+      "set": "SWSH12: Silver Tempest",
+      "number": "125/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451778.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451779",
+      "groupId": "3170",
+      "name": "Cobalion",
+      "set": "SWSH12: Silver Tempest",
+      "number": "126/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451779.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451780",
+      "groupId": "3170",
+      "name": "Togedemaru",
+      "set": "SWSH12: Silver Tempest",
+      "number": "127/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451780.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451781",
+      "groupId": "3170",
+      "name": "Magearna V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "128/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451781.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.73,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451782",
+      "groupId": "3170",
+      "name": "Dratini",
+      "set": "SWSH12: Silver Tempest",
+      "number": "129/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451782.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451783",
+      "groupId": "3170",
+      "name": "Dragonair",
+      "set": "SWSH12: Silver Tempest",
+      "number": "130/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451783.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451784",
+      "groupId": "3170",
+      "name": "Dragonite",
+      "set": "SWSH12: Silver Tempest",
+      "number": "131/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451784.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451785",
+      "groupId": "3170",
+      "name": "Noibat",
+      "set": "SWSH12: Silver Tempest",
+      "number": "132/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451785.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451786",
+      "groupId": "3170",
+      "name": "Noivern",
+      "set": "SWSH12: Silver Tempest",
+      "number": "133/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451786.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451787",
+      "groupId": "3170",
+      "name": "Zygarde",
+      "set": "SWSH12: Silver Tempest",
+      "number": "134/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451787.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451788",
+      "groupId": "3170",
+      "name": "Regidrago V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "135/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451788.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.75,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451395",
+      "groupId": "3170",
+      "name": "Regidrago VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "136/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451395.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451789",
+      "groupId": "3170",
+      "name": "Smeargle",
+      "set": "SWSH12: Silver Tempest",
+      "number": "137/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451789.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "450289",
+      "groupId": "3170",
+      "name": "Lugia V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "138/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450289.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 15.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451396",
+      "groupId": "3170",
+      "name": "Lugia VSTAR",
+      "set": "SWSH12: Silver Tempest",
+      "number": "139/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451396.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451790",
+      "groupId": "3170",
+      "name": "Ho-Oh V",
+      "set": "SWSH12: Silver Tempest",
+      "number": "140/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451790.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451791",
+      "groupId": "3170",
+      "name": "Spinda",
+      "set": "SWSH12: Silver Tempest",
+      "number": "141/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451791.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451792",
+      "groupId": "3170",
+      "name": "Swablu",
+      "set": "SWSH12: Silver Tempest",
+      "number": "142/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451792.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451793",
+      "groupId": "3170",
+      "name": "Altaria",
+      "set": "SWSH12: Silver Tempest",
+      "number": "143/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451793.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451794",
+      "groupId": "3170",
+      "name": "Buneary",
+      "set": "SWSH12: Silver Tempest",
+      "number": "144/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451794.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451795",
+      "groupId": "3170",
+      "name": "Lopunny",
+      "set": "SWSH12: Silver Tempest",
+      "number": "145/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451795.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451796",
+      "groupId": "3170",
+      "name": "Archen",
+      "set": "SWSH12: Silver Tempest",
+      "number": "146/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451796.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "450294",
+      "groupId": "3170",
+      "name": "Archeops",
+      "set": "SWSH12: Silver Tempest",
+      "number": "147/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450294.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451797",
+      "groupId": "3170",
+      "name": "Rufflet",
+      "set": "SWSH12: Silver Tempest",
+      "number": "148/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451797.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451798",
+      "groupId": "3170",
+      "name": "Hisuian Braviary",
+      "set": "SWSH12: Silver Tempest",
+      "number": "149/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451798.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451799",
+      "groupId": "3170",
+      "name": "Fletchling",
+      "set": "SWSH12: Silver Tempest",
+      "number": "150/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451799.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451800",
+      "groupId": "3170",
+      "name": "Brandon",
+      "set": "SWSH12: Silver Tempest",
+      "number": "151/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451800.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451397",
+      "groupId": "3170",
+      "name": "Candice",
+      "set": "SWSH12: Silver Tempest",
+      "number": "152/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451397.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451801",
+      "groupId": "3170",
+      "name": "Capturing Aroma",
+      "set": "SWSH12: Silver Tempest",
+      "number": "153/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451801.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451802",
+      "groupId": "3170",
+      "name": "Earthen Seal Stone",
+      "set": "SWSH12: Silver Tempest",
+      "number": "154/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451802.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451803",
+      "groupId": "3170",
+      "name": "Emergency Jelly",
+      "set": "SWSH12: Silver Tempest",
+      "number": "155/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451803.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451804",
+      "groupId": "3170",
+      "name": "Forest Seal Stone",
+      "set": "SWSH12: Silver Tempest",
+      "number": "156/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451804.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.6,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451805",
+      "groupId": "3170",
+      "name": "Furisode Girl",
+      "set": "SWSH12: Silver Tempest",
+      "number": "157/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451805.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451806",
+      "groupId": "3170",
+      "name": "Gym Trainer",
+      "set": "SWSH12: Silver Tempest",
+      "number": "158/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451806.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451807",
+      "groupId": "3170",
+      "name": "Lance",
+      "set": "SWSH12: Silver Tempest",
+      "number": "159/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451807.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451808",
+      "groupId": "3170",
+      "name": "Leafy Camo Poncho",
+      "set": "SWSH12: Silver Tempest",
+      "number": "160/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451808.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451809",
+      "groupId": "3170",
+      "name": "Primordial Altar",
+      "set": "SWSH12: Silver Tempest",
+      "number": "161/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451809.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451810",
+      "groupId": "3170",
+      "name": "Professor Laventon",
+      "set": "SWSH12: Silver Tempest",
+      "number": "162/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451810.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451811",
+      "groupId": "3170",
+      "name": "Quad Stone",
+      "set": "SWSH12: Silver Tempest",
+      "number": "163/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451811.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451812",
+      "groupId": "3170",
+      "name": "Serena",
+      "set": "SWSH12: Silver Tempest",
+      "number": "164/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451812.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451813",
+      "groupId": "3170",
+      "name": "Unidentified Fossil",
+      "set": "SWSH12: Silver Tempest",
+      "number": "165/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451813.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451814",
+      "groupId": "3170",
+      "name": "Wallace",
+      "set": "SWSH12: Silver Tempest",
+      "number": "166/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451814.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451815",
+      "groupId": "3170",
+      "name": "Worker",
+      "set": "SWSH12: Silver Tempest",
+      "number": "167/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451815.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451816",
+      "groupId": "3170",
+      "name": "Regenerative Energy",
+      "set": "SWSH12: Silver Tempest",
+      "number": "168/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451816.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451817",
+      "groupId": "3170",
+      "name": "V Guard Energy",
+      "set": "SWSH12: Silver Tempest",
+      "number": "169/195",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/silver-tempest/451817.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451818",
+      "groupId": "3170",
+      "name": "Serperior V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "170/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451818.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451819",
+      "groupId": "3170",
+      "name": "Chesnaught V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "171/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451819.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451820",
+      "groupId": "3170",
+      "name": "Reshiram V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "172/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451820.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.9,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451821",
+      "groupId": "3170",
+      "name": "Alolan Vulpix V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "173/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451821.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 14.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451822",
+      "groupId": "3170",
+      "name": "Omastar V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "174/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451822.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451823",
+      "groupId": "3170",
+      "name": "Regieleki V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "175/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451823.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451824",
+      "groupId": "3170",
+      "name": "Unown V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "176/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451824.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451825",
+      "groupId": "3170",
+      "name": "Unown V (Alternate Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "177/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451825.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 27.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451826",
+      "groupId": "3170",
+      "name": "Mawile V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "178/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451826.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451827",
+      "groupId": "3170",
+      "name": "Hisuian Arcanine V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "179/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451827.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451828",
+      "groupId": "3170",
+      "name": "Skuntank V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "180/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451828.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.33,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451829",
+      "groupId": "3170",
+      "name": "Skuntank V (Alternate Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "181/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451829.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451830",
+      "groupId": "3170",
+      "name": "Magearna V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "182/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451830.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.45,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451831",
+      "groupId": "3170",
+      "name": "Regidrago V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "183/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451831.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451832",
+      "groupId": "3170",
+      "name": "Regidrago V (Alternate Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "184/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451832.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 18.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451833",
+      "groupId": "3170",
+      "name": "Lugia V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "185/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451833.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 23.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451834",
+      "groupId": "3170",
+      "name": "Lugia V (Alternate Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "186/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451834.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 422.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451835",
+      "groupId": "3170",
+      "name": "Ho-Oh V (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "187/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451835.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 12.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451836",
+      "groupId": "3170",
+      "name": "Brandon (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "188/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451836.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.03,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451837",
+      "groupId": "3170",
+      "name": "Candice (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "189/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451837.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451838",
+      "groupId": "3170",
+      "name": "Furisode Girl (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "190/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451838.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451839",
+      "groupId": "3170",
+      "name": "Gym Trainer (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "191/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451839.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451840",
+      "groupId": "3170",
+      "name": "Lance (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "192/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451840.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.75,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451841",
+      "groupId": "3170",
+      "name": "Serena (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "193/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451841.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451842",
+      "groupId": "3170",
+      "name": "Wallace (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "194/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451842.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.91,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451843",
+      "groupId": "3170",
+      "name": "Worker (Full Art)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "195/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451843.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.54,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451986",
+      "groupId": "3170",
+      "name": "Serperior VSTAR (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "196/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451986.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451987",
+      "groupId": "3170",
+      "name": "Alolan Vulpix VSTAR (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "197/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451987.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 23.87,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451988",
+      "groupId": "3170",
+      "name": "Regieleki VMAX (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "198/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451988.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.03,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451989",
+      "groupId": "3170",
+      "name": "Unown VSTAR (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "199/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451989.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451991",
+      "groupId": "3170",
+      "name": "Mawile VSTAR (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "200/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451991.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451994",
+      "groupId": "3170",
+      "name": "Regidrago VSTAR (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "201/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451994.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 8.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451995",
+      "groupId": "3170",
+      "name": "Lugia VSTAR (Secret) (202)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "202/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451995.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 44.74,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451997",
+      "groupId": "3170",
+      "name": "Brandon (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "203/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451997.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "451999",
+      "groupId": "3170",
+      "name": "Candice (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "204/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451999.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.31,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452000",
+      "groupId": "3170",
+      "name": "Furisode Girl (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "205/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452000.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.96,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452002",
+      "groupId": "3170",
+      "name": "Lance (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "206/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452002.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452004",
+      "groupId": "3170",
+      "name": "Serena (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "207/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452004.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 13.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452005",
+      "groupId": "3170",
+      "name": "Wallace (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "208/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452005.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452007",
+      "groupId": "3170",
+      "name": "Worker (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "209/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452007.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452008",
+      "groupId": "3170",
+      "name": "Serperior VSTAR (Secret) (210)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "210/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452008.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452009",
+      "groupId": "3170",
+      "name": "Lugia VSTAR (Secret) (211)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "211/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452009.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 29.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452010",
+      "groupId": "3170",
+      "name": "Energy Switch (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "212/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452010.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452011",
+      "groupId": "3170",
+      "name": "Gapejaw Bog",
+      "set": "SWSH12: Silver Tempest",
+      "number": "213/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452011.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.41,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452012",
+      "groupId": "3170",
+      "name": "Leafy Camo Poncho (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "214/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452012.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452013",
+      "groupId": "3170",
+      "name": "V Guard Energy (Secret)",
+      "set": "SWSH12: Silver Tempest",
+      "number": "215/195",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452013.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3170/prices",
+          "sourceSha256": "001c8b20be29b88eaa21768467d8d741527591f3621ee911e5ca497ffa60a594"
+        }
+      ]
+    },
+    {
+      "productId": "452015",
+      "groupId": "17674",
+      "name": "Braixen",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG01/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452015.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452016",
+      "groupId": "17674",
+      "name": "Milotic",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG02/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452016.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.8,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452017",
+      "groupId": "17674",
+      "name": "Flaaffy",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG03/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452017.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452018",
+      "groupId": "17674",
+      "name": "Jynx",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG04/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452018.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452019",
+      "groupId": "17674",
+      "name": "Gardevoir",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG05/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452019.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 6.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452020",
+      "groupId": "17674",
+      "name": "Malamar",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG06/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452020.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452021",
+      "groupId": "17674",
+      "name": "Rockruff",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG07/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452021.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452022",
+      "groupId": "17674",
+      "name": "Passimian",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG08/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452022.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452023",
+      "groupId": "17674",
+      "name": "Druddigon",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG09/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452023.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452025",
+      "groupId": "17674",
+      "name": "Smeargle",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG10/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452025.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452027",
+      "groupId": "17674",
+      "name": "Altaria",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG11/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452027.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 5.41,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452028",
+      "groupId": "17674",
+      "name": "Kricketune V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG12/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452028.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.97,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452029",
+      "groupId": "17674",
+      "name": "Serperior V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG13/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452029.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 19.86,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452030",
+      "groupId": "17674",
+      "name": "Blaziken V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG14/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452030.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 28.53,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452031",
+      "groupId": "17674",
+      "name": "Blaziken VMAX",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG15/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452031.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 26.73,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "451398",
+      "groupId": "17674",
+      "name": "Zeraora V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG16/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/451398.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 13.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "450295",
+      "groupId": "17674",
+      "name": "Mawile V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG17/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/450295.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452032",
+      "groupId": "17674",
+      "name": "Corviknight V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG18/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452032.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 12.94,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452033",
+      "groupId": "17674",
+      "name": "Corviknight VMAX",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG19/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452033.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452034",
+      "groupId": "17674",
+      "name": "Rayquaza VMAX",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG20/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452034.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 136.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452035",
+      "groupId": "17674",
+      "name": "Duraludon VMAX",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG21/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452035.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 11.31,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452037",
+      "groupId": "17674",
+      "name": "Blissey V",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG22/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452037.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 21.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452039",
+      "groupId": "17674",
+      "name": "Friends in Galar",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG23/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452039.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 7.81,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452040",
+      "groupId": "17674",
+      "name": "Gordie",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG24/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452040.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452042",
+      "groupId": "17674",
+      "name": "Judge",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG25/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452042.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 9.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452044",
+      "groupId": "17674",
+      "name": "Professor Burnet",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG26/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452044.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 4.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452045",
+      "groupId": "17674",
+      "name": "Raihan",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG27/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452045.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 2.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452047",
+      "groupId": "17674",
+      "name": "Sordward & Shielbert",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG28/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452047.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 1.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452048",
+      "groupId": "17674",
+      "name": "Rayquaza VMAX (Secret)",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG29/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452048.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 27.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    },
+    {
+      "productId": "452049",
+      "groupId": "17674",
+      "name": "Duraludon VMAX (Secret)",
+      "set": "SWSH12: Silver Tempest Trainer Gallery",
+      "number": "TG30/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/silver-tempest/452049.jpg",
+      "points": [
+        {
+          "day": "2026-12-17",
+          "usd": 3.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/17674/prices",
+          "sourceSha256": "2fc87173333963d0c27ef621b44d3014a109a71050d56fd1c039b0c23abe0fac"
+        }
+      ]
+    }
+  ]
+}
