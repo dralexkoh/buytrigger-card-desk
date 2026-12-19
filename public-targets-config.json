@@ -1893,7 +1893,7 @@
   },
   "japanShoppingTrip": {
     "checkedAt": "2026-12-19",
-    "note": "Two picks lists for the Japan trip, all Japanese printings. Prices are guides, not offers; a real copy's condition decides any deal. Raw from Yuyu-tei, checked 19 Dec 2026; graded sales via Courtyard, checked 10 Dec 2026 (19 Dec 2026 for the 15 cards added that day).",
+    "note": "Two picks lists for the Japan trip, all Japanese printings. Prices are guides, not offers; a real copy's condition decides any deal. Raw from Yuyu-tei, checked 19 Dec 2026; graded sales via Courtyard, checked 10 Dec 2026 (19 Dec 2026 for the 22 cards added that day).",
     "fx": {
       "source": "ECB reference rate via frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v1/2026-12-10?from=GBP&to=USD,JPY",
@@ -1906,6 +1906,254 @@
       }
     },
     "cards": [
+      {
+        "id": "japan-trip-kanazawa-pikachu-sp-147",
+        "name": "Kanazawa's Pikachu",
+        "number": "147/S-P",
+        "series": "S-P",
+        "printing": "Pokémon Center Kanazawa · box promo, no mark",
+        "releaseYear": "2020",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-kanazawa-pikachu-sp-147.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/038844_P_KANAZAWANOPIKACHUU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/38844",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "stretch",
+        "rawGuideJpy": "82800",
+        "benchmarkNote": "Clean copies were ¥82,800 at Card Rush on 19 Dec 2026 (sealed ¥94,800, PSA 9 ¥70,800). Sold only inside the paid opening box. PSA has graded 3,866 copies, 2,815 of them 10s (PokeInvest, Dec 2026).",
+        "raw": {
+          "currency": "JPY",
+          "amount": "89800",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/spromo-200/10047",
+          "inStock": false
+        },
+        "psa10": {
+          "medianUsd": "755",
+          "sales": 10,
+          "firstSale": "2026-10-29",
+          "lastSale": "2026-12-13",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2020-pokemon-japanese-s-promo/kanazawa-s-pikachu-pokemon-center-kanazawa-opening-147"
+        },
+        "cgcPristine10": {
+          "medianUsd": "513.50",
+          "sales": 2,
+          "firstSale": "2026-11-15",
+          "lastSale": "2026-12-13",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2020-pokemon-japanese-s-promo/kanazawa-s-pikachu-pokemon-center-kanazawa-opening-147"
+        }
+      },
+      {
+        "id": "japan-trip-shibuya-pikachu-sp-002",
+        "name": "Shibuya's Pikachu",
+        "number": "002/S-P",
+        "series": "S-P",
+        "printing": "Pokémon Center Shibuya · opening promo",
+        "releaseYear": "2019",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-shibuya-pikachu-sp-002.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/037602_P_SHIBUYANOPIKACHUU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/37602",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "49800",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "49800",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/spromo-100/10002",
+          "inStock": false
+        },
+        "psa10": {
+          "medianUsd": "676",
+          "sales": 10,
+          "firstSale": "2026-11-30",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2019-pokemon-japanese-s-promo/shibuya-s-pikachu-pokemon-center-shibuya-opening-002"
+        },
+        "cgcPristine10": null
+      },
+      {
+        "id": "japan-trip-comedian-pikachu-smp-407",
+        "name": "Pretend Comedian Pikachu",
+        "number": "407/SM-P",
+        "series": "SM-P",
+        "printing": "Pokémon Center Osaka DX · opening promo",
+        "releaseYear": "2019",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-comedian-pikachu-smp-407.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/037204_P_MANZAIGOKKOPIKACHUU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/37204",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "stretch",
+        "rawGuideJpy": "52800",
+        "benchmarkNote": "Card Rush on 19 Dec 2026: clean copy ¥59,800 and A- ¥52,800, both sold out; B ¥34,800; PSA 9 ¥42,800. PSA has graded 14,440 copies, 8,175 of them 10s (PokeInvest, Dec 2026).",
+        "raw": {
+          "currency": "JPY",
+          "amount": "59800",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/smpromo-500/10007",
+          "inStock": false
+        },
+        "psa10": {
+          "medianUsd": "726",
+          "sales": 10,
+          "firstSale": "2026-11-26",
+          "lastSale": "2026-12-14",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2019-pokemon-japanese-sm-promo/pretend-comedian-pikachu-holo-pokemon-center-osaka-dx-opening-407"
+        },
+        "cgcPristine10": {
+          "medianUsd": "552",
+          "sales": 3,
+          "firstSale": "2026-10-15",
+          "lastSale": "2026-11-29",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2019-pokemon-japanese-sm-promo/pretend-comedian-pikachu-holo-pokemon-center-osaka-dx-opening-407"
+        }
+      },
+      {
+        "id": "japan-trip-armored-mewtwo-smp-365",
+        "name": "Armored Mewtwo",
+        "number": "365/SM-P",
+        "series": "SM-P",
+        "printing": "Mewtwo Strikes Back Evolution · film promo, sealed copy",
+        "releaseYear": "2019",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-armored-mewtwo-smp-365.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/036987_P_AMADOMYUUTSU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/36987",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "17800",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "3980",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/smpromo-400/10065",
+          "inStock": false
+        },
+        "psa10": {
+          "medianUsd": "608",
+          "sales": 10,
+          "firstSale": "2026-12-09",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2019-pokemon-japanese-sm-promo/full-art-armored-mewtwo-mewtwo-strikes-back-evolution-365"
+        },
+        "cgcPristine10": {
+          "medianUsd": "760",
+          "sales": 1,
+          "firstSale": "2026-11-24",
+          "lastSale": "2026-11-24",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2019-pokemon-japanese-sm-promo/full-art-armored-mewtwo-mewtwo-strikes-back-evolution-365"
+        }
+      },
+      {
+        "id": "japan-trip-charizard-ex-xyp-030",
+        "name": "Charizard EX",
+        "number": "030/XY-P",
+        "series": "XY-P",
+        "printing": "CoroCoro Comic · magazine promo",
+        "releaseYear": "2014",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-charizard-ex-xyp-030.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/XYP/030352_P_RIZADONEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/30352",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "19800",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "14800",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/xypromo-100/10036",
+          "inStock": false
+        },
+        "psa10": {
+          "medianUsd": "694",
+          "sales": 10,
+          "firstSale": "2026-10-19",
+          "lastSale": "2026-12-10",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2014-pokemon-japanese-xy-promo/charizard-ex-corocoro-magazine-30"
+        },
+        "cgcPristine10": null
+      },
+      {
+        "id": "japan-trip-umbreon-bwp-115",
+        "name": "Umbreon",
+        "number": "115/BW-P",
+        "series": "BW-P",
+        "printing": "Dark Rush · Pokémon Center purchase promo",
+        "releaseYear": "2011",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-umbreon-bwp-115.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/BWP/027830_P_BURAKKI.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/27830",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "13800",
+        "benchmarkNote": null,
+        "raw": null,
+        "psa10": {
+          "medianUsd": "750",
+          "sales": 9,
+          "firstSale": "2026-09-20",
+          "lastSale": "2026-12-01",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2011-pokemon-japanese-black-white-promo/2011-pokemon-japanese-bw-p-promo-umbreon-dark-rush-pack-115"
+        },
+        "cgcPristine10": null
+      },
+      {
+        "id": "japan-trip-pikachu-smp-214",
+        "name": "Pikachu",
+        "number": "214/SM-P",
+        "series": "SM-P",
+        "printing": "Pokémon Card Gym · prize promo",
+        "releaseYear": "2018",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-pikachu-smp-214.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034786_P_PIKACHUU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/34786",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "4480",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "3980",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/smpromo-300/10014",
+          "inStock": false
+        },
+        "psa10": {
+          "medianUsd": "459",
+          "sales": 3,
+          "firstSale": "2026-09-24",
+          "lastSale": "2026-11-18",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2018-pokemon-japanese-sm-promo/pikachu-pokemon-card-gym-214"
+        },
+        "cgcPristine10": {
+          "medianUsd": "60",
+          "sales": 1,
+          "firstSale": "2026-10-06",
+          "lastSale": "2026-10-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2018-pokemon-japanese-sm-promo/pikachu-pokemon-card-gym-214"
+        }
+      },
       {
         "id": "japan-trip-mega-gengar-ex-m2a-240",
         "name": "Mega Gengar ex",
