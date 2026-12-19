@@ -1,0 +1,91 @@
+{
+  "reviewer": "Vault Newsroom (Ino)",
+  "review_date": "2026-12-19",
+  "rights_basis": "Official auction house lot photographs published by Alt (@altxyzofficial on X and alt.xyz), credited, composed with approved BuyTrigger.Cards brand assets unchanged.",
+  "credit_line": "Image: Alt (@altxyzofficial). Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "1600x900 website hero full size",
+    "~393px phone width",
+    "72x64 desktop and 48x40 phone rail thumbnails",
+    "1080x1350 Mobile Bold social graphic (X/Threads/IG/FB)",
+    "Instagram 3:4 centre crop (34px each side)"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (Python), WebP quality 90 / PNG",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261219/a-reverse-holo-gengar-just-hit-1-41m-2026-12-19-hero.webp",
+      "sha256": "5f231089460fadcefd541c12dacb1098d1a49d4f7d86c7af01befbce7f3b10cb",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "https://pbs.twimg.com/media/HZ2FWDMWIAEEbkg.jpg",
+          "sha256": "0ad494815f13cbba3a4f87606db5bff2467474d1b56dc887e4a536fe48954453",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261219/alt-lc-gengar-rev-holo-psa10-139599770.webp",
+      "sha256": "65860c7407ac62cf153bab67a555947a1a7c24a2429bf442ba5775c11654291a",
+      "size_px": [
+        599,
+        1000
+      ],
+      "class": "permitted-media",
+      "inputs": [
+        {
+          "path": "https://pbs.twimg.com/media/HZ2FWDMWIAEEbkg.jpg",
+          "sha256": "0ad494815f13cbba3a4f87606db5bff2467474d1b56dc887e4a536fe48954453",
+          "class": "permitted-media"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261219/alt-lc-gengar-rev-holo-psa10-26858846.webp",
+      "sha256": "26065cfd059dabbdf122f065f7daa9874f385a192e885aaaad5488c2cac4a214",
+      "size_px": [
+        605,
+        1000
+      ],
+      "class": "permitted-media",
+      "inputs": [
+        {
+          "path": "https://onlyalt.imgix.net/6e04e0e8-c20f-4ad4-97e7-e0613d8355d8_1787174702250_1787239895940_front.png?fit=max&fm=jpg&q=90&w=1200",
+          "sha256": "58d5c960bd3549084dcc534447dc492f7aff780116815f3d41903034781d491c",
+          "class": "permitted-media"
+        }
+      ]
+    },
+    {
+      "path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-19-01-legendary-collection-gengar-1-41m.png",
+      "sha256": "4fe5de3d9816adbeb3a87c5f653eb211a3d43f7bae426207cb334df1321fe3d2",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "https://pbs.twimg.com/media/HZ2FWDMWIAEEbkg.jpg",
+          "sha256": "0ad494815f13cbba3a4f87606db5bff2467474d1b56dc887e4a536fe48954453",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ]
+    }
+  ]
+}
