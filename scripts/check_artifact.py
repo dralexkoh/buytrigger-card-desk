@@ -33,8 +33,8 @@ banned=re.compile(r'ceiling|budget|\boscar\b|school|buy up to|holdings|receipt|u
 assert not banned.search(json.dumps(trip))
 original=[card for card in trip['cards'] if card['picker']=='original']
 added=[card for card in trip['cards'] if card['picker']=='added']
-assert len(original)==25 and len(added)==26 and len(trip['cards'])==51
-assert [card['kind'] for card in original].count('watch')==1 and original[24]['kind']=='watch' and original[23]['kind']=='stretch'
+assert len(original)==32 and len(added)==26 and len(trip['cards'])==58
+assert [card['kind'] for card in original].count('watch')==1 and original[31]['kind']=='watch' and original[30]['kind']=='stretch'
 assert all(card['kind']=='shop' and card['rawGuideJpy'] is None for card in added)
 assert all(card['language']=='ja' and card['number'] and card['officialCardUrl'].startswith('https://www.pokemon-card.com/card-search/details.php/card/') for card in trip['cards'])
 assert all(card['raw'] is None or (card['raw']['currency']=='JPY' and card['raw']['source']=='Yuyu-tei') for card in trip['cards'])
