@@ -21,9 +21,14 @@ assets/<slug>/<its own product id>.jpg.
 The seed guide is the live 17 Dec 2026 TCGCSV prices file (the public release
 in refresh-status.json). Nothing here reads an eBay URL or an affiliate link.
 No launch-day price is invented. The daily pipeline adds later days.
+
+Fifteen cards already belong to TCG Modern, so their roster and cache image
+fields use assets/tcg-modern/, the same rule as #70 and #74. The set originals
+stay in place. Obsidian Flames has no shared TCG Modern card.
 """
 from __future__ import annotations
 
+import shutil
 import sys
 import time
 from pathlib import Path
@@ -47,6 +52,37 @@ base.WINDOWS = {
 
 # Official Pokémon TCG image-host set ids (images.pokemontcg.io).
 # Black Bolt is zsv10pt5. White Flare is rsv10pt5.
+SHARED_MODERN = {
+    'black-bolt': {
+        '642546',  # Victini 171/086
+        '642623',  # Zekrom ex 172/086
+    },
+    'white-flare': {
+        '642289',  # Reshiram ex 173/086
+        '644350',  # Victini 172/086
+    },
+    'paldea-evolved': {
+        '497606',  # Magikarp 203/193
+    },
+    'twilight-masquerade': {
+        '550258',  # Greninja ex 214/167
+    },
+    'evolving-skies': {
+        '246696',  # Leafeon VMAX
+        '246704',  # Sylveon VMAX
+        '246719',  # Umbreon V
+        '246723',  # Umbreon VMAX 215/203
+        '246728',  # Rayquaza V
+        '246733',  # Rayquaza VMAX 218/203
+        '246758',  # Dragonite V
+    },
+    'lost-origin': {
+        '284137',  # Giratina V 186/196
+    },
+    'silver-tempest': {
+        '451834',  # Lugia V 186/195
+    },
+}
 PATTERN_COUNTS = {}
 LAST_MODIFIED = {
     23120: '2026-12-17T20:02:37Z',
@@ -572,12 +608,18 @@ def _fix_source_lists():
         if spec['_sealed'] != spec['sealed_note']:
             raise SystemExit(f"{spec['index']} sealed {spec['_sealed']} != {spec['sealed_note']}")
         base.write_json(path, payload)
+        shared = SHARED_MODERN.get(spec['index'], set())
         for card in payload['cards']:
-            expected = f"assets/{spec['index']}/{card['productId']}.jpg"
-            if card['image'] != expected:
+            expected = (
+                f"assets/tcg-modern/{card['productId']}.jpg"
+                if card['productId'] in shared
+                else f"assets/{spec['index']}/{card['productId']}.jpg"
+            )
+            set_image = f"assets/{spec['index']}/{card['productId']}.jpg"
+            if card['image'] not in {expected, set_image}:
                 raise SystemExit(f"{spec['index']} {card['productId']} image {card['image']} != {expected}")
-            if not (base.ROOT / expected).is_file():
-                raise SystemExit(f'missing {expected}')
+            if not (base.ROOT / set_image).is_file():
+                raise SystemExit(f'missing {set_image}')
 
 
 def _check_chase_and_membership():
@@ -603,10 +645,16 @@ def _check_chase_and_membership():
         numbers = [card['number'] for card in roster['cards']]
         if len(numbers) != len(set(numbers)):
             raise SystemExit(f'{index} reused a collector number')
+        shared = SHARED_MODERN.get(index, set())
         for card in cache['cards']:
             if card.get('inIndex') is False:
                 raise SystemExit(f'{index} cache marks a card out of the index')
-            if card['image'] != f"assets/{index}/{card['productId']}.jpg":
+            expected = (
+                f"assets/tcg-modern/{card['productId']}.jpg"
+                if card['productId'] in shared
+                else f"assets/{index}/{card['productId']}.jpg"
+            )
+            if card['image'] != expected:
                 raise SystemExit(f'{index} cache image {card["image"]}')
             point = card['points'][0]
             if point['day'] != base.RELEASE or point['status'] != 'ok' or not point['usd'] or point['usd'] <= 0:
@@ -615,10 +663,51 @@ def _check_chase_and_membership():
                 raise SystemExit(f'{index} {card["productId"]} source group drifted')
 
 
+def _write_preserving(path, payload, original):
+    if original.startswith('{\n "'):
+        path.write_text(base.json.dumps(payload, indent=1, ensure_ascii=False) + '\n')
+    elif original.startswith('{\n'):
+        base.write_json(path, payload)
+    else:
+        path.write_text(base.json.dumps(payload, separators=(',', ':'), sort_keys=True, ensure_ascii=False) + '\n')
+
+
+def _point_shared_modern_images():
+    root = base.ROOT
+    for index, product_ids in SHARED_MODERN.items():
+        for product_id in sorted(product_ids):
+            src = root / 'assets' / index / f'{product_id}.jpg'
+            dest = root / 'assets' / 'tcg-modern' / f'{product_id}.jpg'
+            if not src.is_file():
+                raise SystemExit(f'missing {index} image {src}')
+            if not dest.exists():
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(src, dest)
+            modern_path = f'assets/tcg-modern/{product_id}.jpg'
+            for rel in (
+                f'data/market-rosters/{index}.json',
+                f'data/market-cache/{index}-current.json',
+                'data/market-rosters/tcg-modern.json',
+                'data/market-cache/tcg-modern-current.json',
+            ):
+                path = root / rel
+                if not path.is_file():
+                    continue
+                original = path.read_text()
+                payload = base.json.loads(original)
+                hits = [card for card in payload['cards'] if str(card['productId']) == product_id]
+                if len(hits) != 1:
+                    raise SystemExit(f'{rel}: expected one {product_id}')
+                hits[0]['image'] = modern_path
+                _write_preserving(path, payload, original)
+    print('shared TCG Modern images pointed at assets/tcg-modern/', flush=True)
+
+
 def main():
     base.build_thirtieth_files = lambda: None
     base.main()
     _fix_source_lists()
+    _point_shared_modern_images()
     _check_chase_and_membership()
     print('eight English set trackers written', flush=True)
 
