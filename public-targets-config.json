@@ -1893,7 +1893,7 @@
   },
   "japanShoppingTrip": {
     "checkedAt": "2026-12-19",
-    "note": "Two picks lists for the Japan trip, all Japanese printings. Prices are guides, not offers; a real copy's condition decides any deal. Raw from Yuyu-tei, checked 19 Dec 2026; graded sales via Courtyard, checked 10 Dec 2026 (19 Dec 2026 for the two cards added that day).",
+    "note": "Two picks lists for the Japan trip, all Japanese printings. Prices are guides, not offers; a real copy's condition decides any deal. Raw from Yuyu-tei, checked 19 Dec 2026; graded sales via Courtyard, checked 10 Dec 2026 (19 Dec 2026 for the 15 cards added that day).",
     "fx": {
       "source": "ECB reference rate via frankfurter",
       "sourceUrl": "https://api.frankfurter.dev/v1/2026-12-10?from=GBP&to=USD,JPY",
@@ -1982,6 +1982,507 @@
           "firstSale": "2026-12-07",
           "lastSale": "2026-12-16",
           "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m2a-mega-dream-ex/2025-pokemon-japanese-m2a-mega-dream-ex-mega-dragonite-ex-special-art-rare-246"
+        }
+      },
+      {
+        "id": "japan-trip-umbreon-ex-sv8a-217",
+        "name": "Umbreon ex",
+        "number": "217/187",
+        "series": "SV8a",
+        "printing": "Terastal Festival ex · SAR",
+        "releaseYear": "2024",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-umbreon-ex-sv8a-217.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV8a/047138_P_BURAKKIEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47138",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "45800",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "49800",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10462",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "398",
+          "sales": 10,
+          "firstSale": "2026-12-14",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-umbreon-ex-special-art-rare-8e3bc968"
+        },
+        "cgcPristine10": {
+          "medianUsd": "397.50",
+          "sales": 10,
+          "firstSale": "2026-11-25",
+          "lastSale": "2026-12-15",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-umbreon-ex-special-art-rare-8e3bc968"
+        }
+      },
+      {
+        "id": "japan-trip-pikachu-ex-m2a-234",
+        "name": "Pikachu ex",
+        "number": "234/193",
+        "series": "M2a",
+        "printing": "MEGA Dream ex · SAR",
+        "releaseYear": "2025",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-pikachu-ex-m2a-234.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/M2a/049994_P_PIKACHIXYUUEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/49994",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "19800",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "22800",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/m02a/10470",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "169.50",
+          "sales": 10,
+          "firstSale": "2026-12-13",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m2a-mega-dream-ex/2025-pokemon-japanese-m2a-mega-dream-ex-pikachu-ex-special-art-rare-234"
+        },
+        "cgcPristine10": {
+          "medianUsd": "195.50",
+          "sales": 10,
+          "firstSale": "2026-10-15",
+          "lastSale": "2026-12-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m2a-mega-dream-ex/2025-pokemon-japanese-m2a-mega-dream-ex-pikachu-ex-special-art-rare-234"
+        }
+      },
+      {
+        "id": "japan-trip-magikarp-sv1a-080",
+        "name": "Magikarp",
+        "number": "080/073",
+        "series": "SV1a",
+        "printing": "Triplet Beat · AR",
+        "releaseYear": "2023",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-magikarp-sv1a-080.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV1a/043285_P_KOIKINGU.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/43285",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "15800",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "17800",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv01a/10080",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "155.50",
+          "sales": 10,
+          "firstSale": "2026-12-13",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv1a-triplet-beat/2023-pokemon-japanese-sv1a-triplet-beat-magikarp-art-rare-080"
+        },
+        "cgcPristine10": {
+          "medianUsd": "204.50",
+          "sales": 10,
+          "firstSale": "2026-11-09",
+          "lastSale": "2026-12-06",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2023-pokemon-japanese-sv1a-triplet-beat/2023-pokemon-japanese-sv1a-triplet-beat-magikarp-art-rare-080"
+        }
+      },
+      {
+        "id": "japan-trip-sylveon-ex-sv8a-212",
+        "name": "Sylveon ex",
+        "number": "212/187",
+        "series": "SV8a",
+        "printing": "Terastal Festival ex · SAR",
+        "releaseYear": "2024",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-sylveon-ex-sv8a-212.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV8a/047133_P_NINFUIAEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47133",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "14800",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "14800",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10457",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "142",
+          "sales": 10,
+          "firstSale": "2026-12-12",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-sylveon-ex-special-art-rare-212"
+        },
+        "cgcPristine10": {
+          "medianUsd": "122",
+          "sales": 10,
+          "firstSale": "2026-11-15",
+          "lastSale": "2026-12-13",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-sylveon-ex-special-art-rare-212"
+        }
+      },
+      {
+        "id": "japan-trip-team-rockets-mewtwo-ex-m2a-237",
+        "name": "Team Rocket's Mewtwo ex",
+        "number": "237/193",
+        "series": "M2a",
+        "printing": "MEGA Dream ex · SAR",
+        "releaseYear": "2025",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-team-rockets-mewtwo-ex-m2a-237.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/M2a/049997_P_ROKETTODANNOMIXYUUTSUEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/49997",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "10800",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "10800",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/m02a/10473",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "119",
+          "sales": 10,
+          "firstSale": "2026-12-13",
+          "lastSale": "2026-12-15",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m2a-mega-dream-ex/2025-pokemon-japanese-m2a-mega-dream-ex-team-rocket-s-mewtwo-ex-special-art"
+        },
+        "cgcPristine10": {
+          "medianUsd": "114.50",
+          "sales": 10,
+          "firstSale": "2026-11-16",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m2a-mega-dream-ex/2025-pokemon-japanese-m2a-mega-dream-ex-team-rocket-s-mewtwo-ex-special-art"
+        }
+      },
+      {
+        "id": "japan-trip-leafeon-ex-sv8a-200",
+        "name": "Leafeon ex",
+        "number": "200/187",
+        "series": "SV8a",
+        "printing": "Terastal Festival ex · SAR",
+        "releaseYear": "2024",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-leafeon-ex-sv8a-200.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV8a/047121_P_RIFUIAEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47121",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "6980",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "6980",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10445",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "110",
+          "sales": 10,
+          "firstSale": "2026-12-11",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-leafeon-ex-special-art-rare-200"
+        },
+        "cgcPristine10": {
+          "medianUsd": "114",
+          "sales": 10,
+          "firstSale": "2026-10-27",
+          "lastSale": "2026-12-13",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-leafeon-ex-special-art-rare-200"
+        }
+      },
+      {
+        "id": "japan-trip-glaceon-ex-sv8a-206",
+        "name": "Glaceon ex",
+        "number": "206/187",
+        "series": "SV8a",
+        "printing": "Terastal Festival ex · SAR",
+        "releaseYear": "2024",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-glaceon-ex-sv8a-206.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV8a/047127_P_GUREISHIAEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47127",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "6980",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "7980",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10451",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "91.50",
+          "sales": 10,
+          "firstSale": "2026-12-09",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-glaceon-ex-special-art-rare-206"
+        },
+        "cgcPristine10": {
+          "medianUsd": "80.10",
+          "sales": 10,
+          "firstSale": "2026-11-09",
+          "lastSale": "2026-12-01",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-glaceon-ex-special-art-rare-206"
+        }
+      },
+      {
+        "id": "japan-trip-espeon-ex-sv8a-211",
+        "name": "Espeon ex",
+        "number": "211/187",
+        "series": "SV8a",
+        "printing": "Terastal Festival ex · SAR",
+        "releaseYear": "2024",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-espeon-ex-sv8a-211.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV8a/047132_P_EFUIEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47132",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "6480",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "7980",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10456",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "97.50",
+          "sales": 10,
+          "firstSale": "2026-12-13",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-espeon-ex-special-art-rare-211"
+        },
+        "cgcPristine10": {
+          "medianUsd": "106.50",
+          "sales": 10,
+          "firstSale": "2026-11-14",
+          "lastSale": "2026-12-13",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-espeon-ex-special-art-rare-211"
+        }
+      },
+      {
+        "id": "japan-trip-vaporeon-ex-sv8a-205",
+        "name": "Vaporeon ex",
+        "number": "205/187",
+        "series": "SV8a",
+        "printing": "Terastal Festival ex · SAR",
+        "releaseYear": "2024",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-vaporeon-ex-sv8a-205.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV8a/047126_P_SHIXYAWAZUEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47126",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "5980",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "5980",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10450",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "87.09",
+          "sales": 10,
+          "firstSale": "2026-12-13",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-vaporeon-ex-special-art-rare-205"
+        },
+        "cgcPristine10": {
+          "medianUsd": "85",
+          "sales": 10,
+          "firstSale": "2026-11-01",
+          "lastSale": "2026-12-12",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-vaporeon-ex-special-art-rare-205"
+        }
+      },
+      {
+        "id": "japan-trip-flareon-ex-sv8a-202",
+        "name": "Flareon ex",
+        "number": "202/187",
+        "series": "SV8a",
+        "printing": "Terastal Festival ex · SAR",
+        "releaseYear": "2024",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-flareon-ex-sv8a-202.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV8a/047123_P_BUSUTAEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47123",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "5980",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "5980",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10447",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "80",
+          "sales": 10,
+          "firstSale": "2026-12-10",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-flareon-ex-special-art-rare-202"
+        },
+        "cgcPristine10": {
+          "medianUsd": "77.50",
+          "sales": 10,
+          "firstSale": "2026-11-12",
+          "lastSale": "2026-12-13",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-flareon-ex-special-art-rare-202"
+        }
+      },
+      {
+        "id": "japan-trip-mega-lucario-ex-m1l-088",
+        "name": "Mega Lucario ex",
+        "number": "088/063",
+        "series": "M1L",
+        "printing": "Mega Brave · SAR",
+        "releaseYear": "2025",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-mega-lucario-ex-m1l-088.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/M1L/048445_P_MRUKARIOEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/48445",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "5280",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "6980",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/m01l/10088",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "109",
+          "sales": 10,
+          "firstSale": "2026-12-10",
+          "lastSale": "2026-12-15",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2025-pokemon-japanese-m1l-mega-brave/2025-pokemon-japanese-m1l-mega-brave-mega-lucario-ex-special-art-rare-088"
+        },
+        "cgcPristine10": null
+      },
+      {
+        "id": "japan-trip-eevee-ex-sv8a-223",
+        "name": "Eevee ex",
+        "number": "223/187",
+        "series": "SV8a",
+        "printing": "Terastal Festival ex · SAR",
+        "releaseYear": "2024",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-eevee-ex-sv8a-223.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV8a/047144_P_IBUIEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47144",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "4780",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "3980",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10468",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "69.50",
+          "sales": 10,
+          "firstSale": "2026-12-10",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-eevee-ex-special-art-rare-223"
+        },
+        "cgcPristine10": {
+          "medianUsd": "56.90",
+          "sales": 10,
+          "firstSale": "2026-10-30",
+          "lastSale": "2026-12-15",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-eevee-ex-special-art-rare-223"
+        }
+      },
+      {
+        "id": "japan-trip-jolteon-ex-sv8a-209",
+        "name": "Jolteon ex",
+        "number": "209/187",
+        "series": "SV8a",
+        "printing": "Terastal Festival ex · SAR",
+        "releaseYear": "2024",
+        "language": "ja",
+        "image": "assets/public-targets/japan-trip-jolteon-ex-sv8a-209.webp",
+        "imageSourceUrl": "https://www.pokemon-card.com/assets/images/card_images/large/SV8a/047130_P_SANDASUEX.jpg",
+        "officialCardUrl": "https://www.pokemon-card.com/card-search/details.php/card/47130",
+        "enEquivalent": null,
+        "picker": "original",
+        "kind": "guide",
+        "rawGuideJpy": "4480",
+        "benchmarkNote": null,
+        "raw": {
+          "currency": "JPY",
+          "amount": "4980",
+          "observedOn": "2026-12-19",
+          "source": "Yuyu-tei",
+          "sourceUrl": "https://yuyu-tei.jp/sell/poc/card/sv08a/10454",
+          "inStock": true
+        },
+        "psa10": {
+          "medianUsd": "72",
+          "sales": 10,
+          "firstSale": "2026-12-12",
+          "lastSale": "2026-12-16",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-jolteon-ex-special-art-rare-209"
+        },
+        "cgcPristine10": {
+          "medianUsd": "82.50",
+          "sales": 10,
+          "firstSale": "2026-11-14",
+          "lastSale": "2026-12-13",
+          "sourceUrl": "https://courtyard.io/prices/pokemon/2024-pokemon-japanese-sv8a-terastal-fest-ex/2024-pokemon-japanese-sv8a-terastal-fest-ex-jolteon-ex-special-art-rare-209"
         }
       },
       {
