@@ -1,0 +1,32 @@
+{
+  "reviewer": "Vault Captain executor (Crash or Crease ep8 run)",
+  "review_date": "2026-12-20",
+  "rights_basis": "Brand assets used unchanged. Card scan is the official printing image, credited. No sold-copy photos used (eBay UK returned HTTP 403 to this box).",
+  "credit_line": "Card pictures: official Mew ex 232/091 scan (TCGdex), not the sold copies. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "1080x1350 full size",
+    "~393px phone width",
+    "Instagram 3:4 centre crop (34px each side)",
+    "72x90 and 48x60 rail thumbnails"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (episode folder build_card.py), WebP conversion quality 90",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261220/mew-ex-crash-or-crease-ep8-2026-12-20-hero.webp",
+      "sha256": "0e0b7708bd2e7ad10f38e94b193de2d29424eb47dcae626e952ffe2fc8d380b5",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/social/series/crash-or-crease/episodes/ep8-mew-ex/card-1080x1350.png",
+          "sha256": "eef47e674910807da2dae7c8bcb515eba6cf42a4894a7cc18f5c7156a6daa693",
+          "class": "episode card (official card scan + brand assets)"
+        }
+      ]
+    }
+  ]
+}
