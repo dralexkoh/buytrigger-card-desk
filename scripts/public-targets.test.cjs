@@ -101,7 +101,7 @@ function withoutReference(html){
  return html.replace(/<div class="target-reference">[\s\S]*?<\/div>/,'');
 }
 test('widened config keeps the 25 legacy cards and renders 15 watch cards from saved figures',()=>{
- withClock(Date.parse('2026-12-19T12:00:00Z'),()=>{
+ withClock(Date.parse('2026-12-20T12:00:00Z'),()=>{
   assert.equal(validateConfig(datedConfig).review.psaUpside.length,40);
  });
  const watch=datedConfig.review.psaUpside.filter(entry=>entry.kind==='watch');
@@ -250,16 +250,17 @@ test('English cards keep the UK line and add the 30 Nov reference block',()=>{
  assert.match(referenceBlock(english.find(card=>card.id==='wailord-sv09-162-en')),/The old raw listing link is gone \(404\)\./);
  assert.match(referenceBlock(english.find(card=>card.id==='suicune-v-swsh12pt5gg-gg38-en')),/The old raw listing is out of stock\./);
  const broken={...english[0],reference:{...english[0].reference,rawGuide:{...english[0].reference.rawGuide,sourceUrl:'https://www.ebay.co.uk/itm/123456789012'}}};
- withClock(Date.parse('2026-12-19T12:00:00Z'),()=>{
+ withClock(Date.parse('2026-12-20T12:00:00Z'),()=>{
   assert.throws(()=>validateConfig({...datedConfig,review:{...datedConfig.review,psaUpside:datedConfig.review.psaUpside.map(card=>card.id===broken.id?broken:card)}}));
  });
 });
 
 test('Japan Shopping Trip List is all Japanese printings with yen and pound figures on every row',()=>{
  const trip=datedConfig.japanShoppingTrip;
- assert.equal(trip.cards.length,58);
+ assert.equal(trip.cards.length,64);
  const original=trip.cards.filter(card=>card.picker==='original'),added=trip.cards.filter(card=>card.picker==='added');
  assert.deepEqual(original.map(card=>card.name),[
+  'Pikachu','Charizard EX','Pikachu','Jirachi','Charizard','M Gengar EX',
   "Kanazawa's Pikachu","Shibuya's Pikachu",'Pretend Comedian Pikachu','Armored Mewtwo','Charizard EX','Umbreon','Pikachu',
   'Mega Gengar ex','Mega Dragonite ex',
   'Umbreon ex','Pikachu ex','Magikarp','Sylveon ex',"Team Rocket's Mewtwo ex",'Leafeon ex','Glaceon ex',
@@ -268,24 +269,50 @@ test('Japan Shopping Trip List is all Japanese printings with yen and pound figu
   "Fukuoka's Pikachu",'Charizard VSTAR','Yu Nagaba Sylveon','Detective Pikachu & Growlithe',"Red's Pikachu"
  ]);
  assert.equal(added.length,26);
- const at=Date.parse('2026-12-19T12:00:00Z');
+ const at=Date.parse('2026-12-20T12:00:00Z');
  const html=japanSection(trip,trip.fx,at);
  assert.match(html,/<h2 id="japan-trip-title">Japan Shopping Trip List<\/h2>/);
  assert.equal(JAPAN_SHOPPING_TRIP_HEADING,'Japan Shopping Trip List');
- assert.match(html,/data-reference-checked="2026-12-19"/);
+ assert.match(html,/data-reference-checked="2026-12-20"/);
  assert.match(html,/<h2 id="japan-h2h-title">Alex vs Oscar<\/h2>/);
  assert.match(html,/<h2 id="japan-picks-original-title">Alex&#39;s Picks<\/h2>|<h2 id="japan-picks-original-title">Alex's Picks<\/h2>/);
  assert.match(html,/<h2 id="japan-picks-added-title">Oscar's Picks<\/h2>/);
  assert.ok(html.indexOf('japan-picks-original')<html.indexOf('japan-picks-added'));
- assert.match(html,/30 of 32 rows priced/);
- assert.match(html,/The original ten, plus 22 added 19 Dec 2026 · 32 printings/);
+ assert.match(html,/36 of 38 rows priced/);
+ assert.match(html,/The original ten, plus 22 added 19 Dec 2026 and 6 added 20 Dec 2026 · 38 printings/);
  assert.match(html,/23 of 26 rows priced/);
- assert.equal((html.match(/JAPANESE · RESEARCH WATCH/g)||[]).length,58);
+ assert.equal((html.match(/JAPANESE · RESEARCH WATCH/g)||[]).length,64);
  assert.doesNotMatch(html,/ENGLISH · RESEARCH WATCH/);
  assert.ok(added.every(card=>card.language==='ja'&&card.raw&&card.raw.currency==='JPY'));
  assert.equal(added.filter(card=>card.enEquivalent).length,19);
  assert.match(html,/Pound figures use one rate, £1 = ¥209\.76 = \$1\.3013 \(\$1 = ¥161\.20\), the ECB reference rate via frankfurter of 10 Dec 2026\./);
  assert.match(html,/Japanese printing of the same art as English Surging Sparks 242\/191/);
+ assert.ok(html.indexOf('id="pick-japan-trip-pikachu-smp-200"')<html.indexOf('id="pick-japan-trip-kanazawa-pikachu'));
+ const friendly=html.slice(html.indexOf('id="pick-japan-trip-pikachu-smp-200"'),html.indexOf('id="pick-japan-trip-charizard-ex-xyp-213"'));
+ assert.match(friendly,/SM-P · 200\/SM-P · Pokémon Card Friendly Shop · purchase promo · 2018/);
+ assert.match(friendly,/Raw guide<\/dt><dd>¥29,800 · £142\.07<\/dd>/);
+ assert.match(friendly,/Shop price<\/dt><dd>¥19,800 · £94\.39 · 20 Dec<\/dd>/);
+ assert.match(friendly,/PSA 10 \(no Pristine sales\)<\/dt><dd>\$692\.50 · £532\.16<\/dd>/);
+ assert.match(friendly,/Expected margin<\/dt><dd>£138\.86<\/dd>/);
+ const uniqlo=html.slice(html.indexOf('id="pick-japan-trip-charizard-ex-xyp-213"'),html.indexOf('id="pick-japan-trip-pikachu-smp-114"'));
+ assert.match(uniqlo,/XY-P · 213\/XY-P · Uniqlo · T-shirt campaign promo · 2016/);
+ assert.match(uniqlo,/Stretch alert<\/dt><dd>¥59,800 · £285\.09<\/dd>/);
+ assert.match(uniqlo,/Card Rush on 20 Dec 2026, all sold out: clean copy ¥59,800, A- ¥29,800, B ¥9,990, PSA 9 ¥19,800\./);
+ assert.match(uniqlo,/PSA 10 now: \$1,000 median, 1 sale, 8 Nov to 8 Nov 2026\. Thin\./);
+ assert.match(uniqlo,/Best case<\/dt><dd>£418\.37<\/dd>/);
+ const alola=html.slice(html.indexOf('id="pick-japan-trip-pikachu-smp-114"'),html.indexOf('id="pick-japan-trip-jirachi-smp-089"'));
+ assert.match(alola,/PSA 10 now: \$1,032\.50 median, 2 sales, 30 Sept to 1 Oct 2026\. Thin\./);
+ assert.match(alola,/Expected margin<\/dt><dd>£359\.02<\/dd>/);
+ const jirachi=html.slice(html.indexOf('id="pick-japan-trip-jirachi-smp-089"'),html.indexOf('id="pick-japan-trip-charizard-smp-366"'));
+ assert.match(jirachi,/Raw guide<\/dt><dd>¥39,800 · £189\.74<\/dd>/);
+ assert.match(jirachi,/PSA 10 \(no Pristine sales\)<\/dt><dd>\$935 · £718\.51<\/dd>/);
+ const filmCharizard=html.slice(html.indexOf('id="pick-japan-trip-charizard-smp-366"'),html.indexOf('id="pick-japan-trip-m-gengar-ex-xyp-079"'));
+ assert.match(filmCharizard,/PSA grading<\/dt><dd>£50<\/dd>/);
+ assert.match(filmCharizard,/Best case<\/dt><dd>£166\.39<\/dd>/);
+ const oldGengar=html.slice(html.indexOf('id="pick-japan-trip-m-gengar-ex-xyp-079"'),html.indexOf('id="pick-japan-trip-kanazawa-pikachu'));
+ assert.match(oldGengar,/Stretch alert<\/dt><dd>¥79,800 · £380\.43<\/dd>/);
+ assert.match(oldGengar,/CGC Pristine 10 median \$636 from 1 sale, 26 Nov to 26 Nov 2026\. Thin\./);
+ assert.match(oldGengar,/Expected margin<\/dt><dd>-£25\.60<\/dd>/);
  const kanazawa=html.slice(html.indexOf('id="pick-japan-trip-kanazawa-pikachu'),html.indexOf('id="pick-japan-trip-shibuya-pikachu'));
  assert.match(kanazawa,/S-P · 147\/S-P · Pokémon Center Kanazawa · box promo, no mark · 2020/);
  assert.match(kanazawa,/Stretch alert<\/dt><dd>¥82,800 · £394\.74<\/dd>/);
@@ -294,7 +321,7 @@ test('Japan Shopping Trip List is all Japanese printings with yen and pound figu
  const shibuya=html.slice(html.indexOf('id="pick-japan-trip-shibuya-pikachu'),html.indexOf('id="pick-japan-trip-comedian-pikachu'));
  assert.match(shibuya,/PSA 10 \(no Pristine sales\)<\/dt><dd>\$676 · £519\.48<\/dd>/);
  assert.match(shibuya,/PSA grading<\/dt><dd>£65<\/dd>/);
- const armored=html.slice(html.indexOf('id="pick-japan-trip-armored-mewtwo'),html.indexOf('id="pick-japan-trip-charizard-ex-xyp'));
+ const armored=html.slice(html.indexOf('id="pick-japan-trip-armored-mewtwo'),html.indexOf('id="pick-japan-trip-charizard-ex-xyp-030'));
  assert.match(armored,/film promo, sealed copy · 2019/);
  assert.match(armored,/from 1 sale, 24 Nov to 24 Nov 2026\. Thin\./);
  const oldUmbreon=html.slice(html.indexOf('id="pick-japan-trip-umbreon-bwp'),html.indexOf('id="pick-japan-trip-pikachu-smp-214'));
@@ -349,13 +376,14 @@ test('Japan Shopping Trip List is all Japanese printings with yen and pound figu
 });
 
 test('Japan Shopping tallies add only priced rows and match the published mix',()=>{
- const trip=datedConfig.japanShoppingTrip,at=Date.parse('2026-12-19T12:00:00Z');
+ const trip=datedConfig.japanShoppingTrip,at=Date.parse('2026-12-20T12:00:00Z');
  const alex=japanTally(trip.cards.filter(card=>card.picker==='original'),trip.fx,at);
  const oscar=japanTally(trip.cards.filter(card=>card.picker==='added'),trip.fx,at);
- assert.deepEqual([alex.priced,alex.total,oscar.priced,oscar.total],[30,32,23,26]);
- assert.deepEqual([alex.raw,alex.best,alex.expected],[263550,238811,65574]);
+ assert.deepEqual([alex.priced,alex.total,oscar.priced,oscar.total],[36,38,23,26]);
+ assert.deepEqual([alex.raw,alex.best,alex.expected],[376441,451292,156881]);
  assert.deepEqual([oscar.raw,oscar.best,oscar.expected],[29742,28643,-2567]);
- assert.equal(alex.top.name,'Armored Mewtwo');
+ assert.equal(alex.top.name,'Pikachu');
+ assert.equal(alex.top.number,'114/SM-P');
  assert.equal(oscar.top.name,'Tinkaton ex');
  const mewtwo=trip.cards.find(card=>card.id==='japan-trip-mewtwo-vstar-s12a-221');
  const scene=japanScenario(mewtwo,trip.fx,at);
@@ -390,8 +418,8 @@ test('raw prices older than 14 days are hidden on English, Japanese and Japan Sh
  assert.ok(watches.length>0);
  for(const card of watches) assert.equal(isFreshRaw(card,at),false,card.id);
  assert.equal(isFreshShoppingTrip(datedConfig.japanShoppingTrip,at),true);
- assert.equal(isFreshShoppingTrip(datedConfig.japanShoppingTrip,Date.parse('2027-01-02T12:00:00Z')),true);
- assert.equal(isFreshShoppingTrip(datedConfig.japanShoppingTrip,Date.parse('2027-01-03T12:00:00Z')),false);
+ assert.equal(isFreshShoppingTrip(datedConfig.japanShoppingTrip,Date.parse('2027-01-03T12:00:00Z')),true);
+ assert.equal(isFreshShoppingTrip(datedConfig.japanShoppingTrip,Date.parse('2027-01-04T12:00:00Z')),false);
  assert.equal(isFreshShoppingTrip({checkedAt:'2026-11-01'},at),false);
  assert.equal(isFreshShoppingTrip(null,at),false);
 });
