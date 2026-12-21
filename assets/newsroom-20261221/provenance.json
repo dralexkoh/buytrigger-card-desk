@@ -1,0 +1,95 @@
+{
+  "reviewer": "Vault Newsroom (Ino)",
+  "review_date": "2026-12-21",
+  "rights_basis": "Official Pok\u00e9mon card images from pokemon.com (previously shipped in assets/newsroom-20261126/) and official Alt auction house slab photographs (@altxyzofficial on X, 19 & 20 Dec 2026), credited, composed with approved BuyTrigger.Cards brand assets unchanged.",
+  "crops_checked": [
+    "1600x900 website hero full size",
+    "~393px phone width",
+    "72x64 desktop and 48x40 phone rail thumbnails",
+    "1080x1350 Mobile Bold social graphic (X/Threads/IG/FB)"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (Python), WebP quality 90 / PNG",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261221/psa-expands-mega-hyper-rare-grading-ban-2026-12-21-hero.webp",
+      "sha256": "ec4cbd2023c9f2ba0e4059457fc36b283b261896d1f5cb4e6d9ba9d54675c7da",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "credit_line": "Card images: Pok\u00e9mon / TPCi. Graphic: BuyTrigger.Cards",
+      "inputs": [
+        {
+          "path": "assets/newsroom-20261126/me02-130-mega-charizard-x-ex.webp",
+          "sha256": "d32febeb03a165d9a5ca33ecd937a9c11cca6ae794e026b02b6a9dcd93f6cdfd",
+          "class": "permitted-media"
+        },
+        {
+          "path": "assets/newsroom-20261126/me01-188-mega-lucario-ex.webp",
+          "sha256": "6a58d655e86b028275d11932a3074ef20e768c653e342972159237441a957acc",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261221/next-destinies-reshiram-zekrom-psa-10-records-2026-12-21-hero.webp",
+      "sha256": "162c99100873cb5fd28345a6ae7a2303f8845126c62907c8c5db6a3b7804ca8f",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "credit_line": "Images: Alt (@altxyzofficial). Graphic: BuyTrigger.Cards",
+      "inputs": [
+        {
+          "path": "https://pbs.twimg.com/media/HZ6X8ZeXsAAUP2Z.jpg",
+          "sha256": "4b9602718edbf0c65099c764011701f7c7f96da623d35a975d941c7ccb07235a",
+          "class": "permitted-media"
+        },
+        {
+          "path": "https://pbs.twimg.com/media/HZ_hiMIXYAA6fTA.jpg",
+          "sha256": "95bf0f2b8ad190cce115228e38278ff73219b9ff18b639ac29466d2be2b9b29d",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261221/alt-next-destinies-reshiram-ex-95-psa10-76338083.webp",
+      "sha256": "55c079fbeff103f6bbd6a16e763bcebfc8b509e083c8ec8d2ca878f8c381c258",
+      "class": "permitted-media",
+      "credit_line": "Image: Alt (@altxyzofficial)",
+      "inputs": [
+        {
+          "path": "https://pbs.twimg.com/media/HZ6X8ZeXsAAUP2Z.jpg",
+          "sha256": "4b9602718edbf0c65099c764011701f7c7f96da623d35a975d941c7ccb07235a",
+          "class": "permitted-media"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261221/alt-next-destinies-zekrom-ex-97-psa10-70970093.webp",
+      "sha256": "8d61600740a31d30a1077e7aa4243f1e0e6ec2d16c2f1474dd9b4913dc168bf8",
+      "class": "permitted-media",
+      "credit_line": "Image: Alt (@altxyzofficial)",
+      "inputs": [
+        {
+          "path": "https://pbs.twimg.com/media/HZ_hiMIXYAA6fTA.jpg",
+          "sha256": "95bf0f2b8ad190cce115228e38278ff73219b9ff18b639ac29466d2be2b9b29d",
+          "class": "permitted-media"
+        }
+      ]
+    }
+  ]
+}
