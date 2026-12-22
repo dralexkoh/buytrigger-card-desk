@@ -42,6 +42,11 @@ import temporal_forces_prices
 import shrouded_fable_prices
 import stellar_crown_prices
 import journey_together_prices
+import brilliant_stars_prices
+import astral_radiance_prices
+import chilling_reign_prices
+import battle_styles_prices
+import celebrations_prices
 from chase_cards import render_chase_cards, validate_chase_cards
 from editorial_visuals import validate_editorial_visuals
 
@@ -75,6 +80,11 @@ KEEPER = {
     'shrouded-fable': ['560389', '560409', '560377', '560379', '560378', '560405', '560380', '560410', '560381', '560403'],
     'stellar-crown': ['567429', '567418', '567476', '567472', '567478', '567474', '567435', '567484', '567439', '567482'],
     'journey-together': ['623611', '623614', '623612', '623610', '623613', '623588', '623609', '623616', '624677', '623589'],
+    'brilliant-stars': ['263873', '264221', '264206', '264222', '263893', '264207', '264209', '264208', '263885', '263872'],
+    'astral-radiance': ['272422', '272484', '272419', '272413', '272495', '272427', '272425', '272415', '272710', '272492'],
+    'chilling-reign': ['241673', '241768', '241875', '241772', '241872', '241712', '241719', '241747', '241740', '241798'],
+    'battle-styles': ['234060', '234093', '234043', '234045', '234104', '234088', '234080', '234039', '234052', '234056'],
+    'celebrations': ['250320', '250332', '250295', '250327', '250325', '250341', '250338', '250319', '250330', '250337'],
 }
 MODULES = {
     'delta-reign': delta_reign_prices,
@@ -105,6 +115,11 @@ MODULES = {
     'shrouded-fable': shrouded_fable_prices,
     'stellar-crown': stellar_crown_prices,
     'journey-together': journey_together_prices,
+    'brilliant-stars': brilliant_stars_prices,
+    'astral-radiance': astral_radiance_prices,
+    'chilling-reign': chilling_reign_prices,
+    'battle-styles': battle_styles_prices,
+    'celebrations': celebrations_prices,
 }
 
 

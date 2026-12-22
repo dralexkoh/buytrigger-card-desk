@@ -1,0 +1,4117 @@
+{
+  "schemaVersion": 1,
+  "index": "brilliant-stars",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-21",
+  "sourceBuildAt": "2026-12-21T20:06:23+00:00",
+  "expiresAt": "2026-12-23T20:06:23+00:00",
+  "cards": [
+    {
+      "productId": "263578",
+      "groupId": "2948",
+      "name": "Exeggcute",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "001/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263578.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263579",
+      "groupId": "2948",
+      "name": "Exeggutor",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "002/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263579.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263580",
+      "groupId": "2948",
+      "name": "Shroomish",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "003/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263580.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263583",
+      "groupId": "2948",
+      "name": "Breloom",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "004/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263583.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263585",
+      "groupId": "2948",
+      "name": "Tropius",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "005/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263585.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263589",
+      "groupId": "2948",
+      "name": "Turtwig",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "006/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263589.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263592",
+      "groupId": "2948",
+      "name": "Grotle",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "007/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263592.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263597",
+      "groupId": "2948",
+      "name": "Torterra",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "008/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263597.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263595",
+      "groupId": "2948",
+      "name": "Burmy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "009/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263595.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263598",
+      "groupId": "2948",
+      "name": "Wormadam (10)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "010/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263598.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263605",
+      "groupId": "2948",
+      "name": "Mothim",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "011/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263605.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263606",
+      "groupId": "2948",
+      "name": "Cherubi",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "012/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263606.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263608",
+      "groupId": "2948",
+      "name": "Shaymin V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "013/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263608.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263611",
+      "groupId": "2948",
+      "name": "Shaymin VSTAR",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "014/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263611.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263703",
+      "groupId": "2948",
+      "name": "Karrablast",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "015/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263703.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263704",
+      "groupId": "2948",
+      "name": "Zarude V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "016/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263704.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.69,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "257299",
+      "groupId": "2948",
+      "name": "Charizard V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "017/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/257299.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.45,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "257293",
+      "groupId": "2948",
+      "name": "Charizard VSTAR",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "018/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/257293.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 12.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263705",
+      "groupId": "2948",
+      "name": "Magmar",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "019/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263705.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263708",
+      "groupId": "2948",
+      "name": "Magmortar",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "020/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263708.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263711",
+      "groupId": "2948",
+      "name": "Moltres",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "021/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263711.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263715",
+      "groupId": "2948",
+      "name": "Entei V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "022/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263715.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263716",
+      "groupId": "2948",
+      "name": "Torkoal",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "023/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263716.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263723",
+      "groupId": "2948",
+      "name": "Chimchar",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "024/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263723.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263724",
+      "groupId": "2948",
+      "name": "Monferno",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "025/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263724.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263725",
+      "groupId": "2948",
+      "name": "Infernape",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "026/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263725.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263726",
+      "groupId": "2948",
+      "name": "Simisear V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "027/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263726.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.8,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263727",
+      "groupId": "2948",
+      "name": "Kingler V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "028/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263727.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263728",
+      "groupId": "2948",
+      "name": "Kingler VMAX",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "029/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263728.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263729",
+      "groupId": "2948",
+      "name": "Staryu",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "030/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263729.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263730",
+      "groupId": "2948",
+      "name": "Lapras",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "031/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263730.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263731",
+      "groupId": "2948",
+      "name": "Corphish",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "032/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263731.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263732",
+      "groupId": "2948",
+      "name": "Crawdaunt",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "033/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263732.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263733",
+      "groupId": "2948",
+      "name": "Snorunt",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "034/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263733.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263734",
+      "groupId": "2948",
+      "name": "Piplup",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "035/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263734.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263735",
+      "groupId": "2948",
+      "name": "Prinplup",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "036/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263735.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263736",
+      "groupId": "2948",
+      "name": "Empoleon",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "037/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263736.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.38,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263737",
+      "groupId": "2948",
+      "name": "Buizel",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "038/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263737.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263738",
+      "groupId": "2948",
+      "name": "Floatzel",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "039/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263738.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263740",
+      "groupId": "2948",
+      "name": "Lumineon V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "040/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263740.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263741",
+      "groupId": "2948",
+      "name": "Manaphy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "041/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263741.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263742",
+      "groupId": "2948",
+      "name": "Cubchoo",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "042/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263742.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263743",
+      "groupId": "2948",
+      "name": "Beartic",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "043/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263743.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263745",
+      "groupId": "2948",
+      "name": "Eiscue",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "044/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263745.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263747",
+      "groupId": "2948",
+      "name": "Raichu V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "045/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263747.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.96,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263750",
+      "groupId": "2948",
+      "name": "Electabuzz",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "046/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263750.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263751",
+      "groupId": "2948",
+      "name": "Electivire",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "047/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263751.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263754",
+      "groupId": "2948",
+      "name": "Raikou V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "048/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263754.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263755",
+      "groupId": "2948",
+      "name": "Shinx",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "049/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263755.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263756",
+      "groupId": "2948",
+      "name": "Luxio",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "050/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263756.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263757",
+      "groupId": "2948",
+      "name": "Luxray",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "051/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263757.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263758",
+      "groupId": "2948",
+      "name": "Pachirisu",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "052/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263758.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263769",
+      "groupId": "2948",
+      "name": "Clefairy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "053/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263769.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263770",
+      "groupId": "2948",
+      "name": "Clefable",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "054/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263770.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263771",
+      "groupId": "2948",
+      "name": "Starmie",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "055/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263771.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263772",
+      "groupId": "2948",
+      "name": "Mewtwo",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "056/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263772.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263773",
+      "groupId": "2948",
+      "name": "Granbull V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "057/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263773.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263774",
+      "groupId": "2948",
+      "name": "Baltoy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "058/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263774.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263775",
+      "groupId": "2948",
+      "name": "Claydol",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "059/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263775.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263776",
+      "groupId": "2948",
+      "name": "Duskull",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "060/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263776.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263777",
+      "groupId": "2948",
+      "name": "Dusclops",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "061/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263777.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263778",
+      "groupId": "2948",
+      "name": "Dusknoir",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "062/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263778.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263779",
+      "groupId": "2948",
+      "name": "Chimecho",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "063/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263779.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263780",
+      "groupId": "2948",
+      "name": "Whimsicott V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "064/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263780.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263781",
+      "groupId": "2948",
+      "name": "Whimsicott VSTAR",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "065/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263781.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.95,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263782",
+      "groupId": "2948",
+      "name": "Sigilyph",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "066/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263782.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263783",
+      "groupId": "2948",
+      "name": "Dedenne",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "067/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263783.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263784",
+      "groupId": "2948",
+      "name": "Mimikyu V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "068/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263784.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263785",
+      "groupId": "2948",
+      "name": "Mimikyu VMAX",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "069/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263785.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.95,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263786",
+      "groupId": "2948",
+      "name": "Milcery",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "070/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263786.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263787",
+      "groupId": "2948",
+      "name": "Alcremie",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "071/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263787.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263788",
+      "groupId": "2948",
+      "name": "Hitmontop",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "072/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263788.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263789",
+      "groupId": "2948",
+      "name": "Nosepass",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "073/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263789.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263790",
+      "groupId": "2948",
+      "name": "Trapinch",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "074/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263790.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263791",
+      "groupId": "2948",
+      "name": "Vibrava",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "075/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263791.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263792",
+      "groupId": "2948",
+      "name": "Flygon",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "076/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263792.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263793",
+      "groupId": "2948",
+      "name": "Wormadam (77)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "077/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263793.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263794",
+      "groupId": "2948",
+      "name": "Riolu",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "078/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263794.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263795",
+      "groupId": "2948",
+      "name": "Lucario",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "079/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263795.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263796",
+      "groupId": "2948",
+      "name": "Throh",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "080/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263796.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263797",
+      "groupId": "2948",
+      "name": "Sawk",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "081/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263797.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263798",
+      "groupId": "2948",
+      "name": "Golett",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "082/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263798.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263799",
+      "groupId": "2948",
+      "name": "Golurk",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "083/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263799.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263800",
+      "groupId": "2948",
+      "name": "Grimer",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "084/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263800.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263801",
+      "groupId": "2948",
+      "name": "Muk",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "085/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263801.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263802",
+      "groupId": "2948",
+      "name": "Sneasel",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "086/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263802.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263803",
+      "groupId": "2948",
+      "name": "Weavile",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "087/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263803.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263804",
+      "groupId": "2948",
+      "name": "Honchkrow V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "088/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263804.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263806",
+      "groupId": "2948",
+      "name": "Spiritomb",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "089/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263806.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263807",
+      "groupId": "2948",
+      "name": "Purrloin",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "090/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263807.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263809",
+      "groupId": "2948",
+      "name": "Liepard",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "091/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263809.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263810",
+      "groupId": "2948",
+      "name": "Impidimp",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "092/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263810.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263811",
+      "groupId": "2948",
+      "name": "Morgrem",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "093/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263811.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263812",
+      "groupId": "2948",
+      "name": "Grimmsnarl",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "094/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263812.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263813",
+      "groupId": "2948",
+      "name": "Morpeko V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "095/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263813.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.33,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263814",
+      "groupId": "2948",
+      "name": "Aggron V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "096/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263814.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.98,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263815",
+      "groupId": "2948",
+      "name": "Aggron VMAX",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "097/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263815.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263817",
+      "groupId": "2948",
+      "name": "Wormadam (98)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "098/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263817.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263818",
+      "groupId": "2948",
+      "name": "Probopass",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "099/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263818.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263819",
+      "groupId": "2948",
+      "name": "Heatran",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "100/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263819.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263820",
+      "groupId": "2948",
+      "name": "Escavalier",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "101/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263820.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263822",
+      "groupId": "2948",
+      "name": "Klink",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "102/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263822.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263823",
+      "groupId": "2948",
+      "name": "Klang",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "103/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263823.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263824",
+      "groupId": "2948",
+      "name": "Klinklang",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "104/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263824.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263825",
+      "groupId": "2948",
+      "name": "Zamazenta V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "105/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263825.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.8,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263826",
+      "groupId": "2948",
+      "name": "Flygon V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "106/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263826.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.81,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263827",
+      "groupId": "2948",
+      "name": "Gible",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "107/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263827.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263828",
+      "groupId": "2948",
+      "name": "Gabite",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "108/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263828.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263829",
+      "groupId": "2948",
+      "name": "Garchomp",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "109/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263829.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263830",
+      "groupId": "2948",
+      "name": "Axew",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "110/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263830.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263832",
+      "groupId": "2948",
+      "name": "Fraxure",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "111/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263832.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263833",
+      "groupId": "2948",
+      "name": "Haxorus",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "112/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263833.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263834",
+      "groupId": "2948",
+      "name": "Druddigon",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "113/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263834.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263836",
+      "groupId": "2948",
+      "name": "Dracovish V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "114/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263836.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.83,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263838",
+      "groupId": "2948",
+      "name": "Farfetch'd",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "115/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263838.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263839",
+      "groupId": "2948",
+      "name": "Castform",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "116/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263839.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263842",
+      "groupId": "2948",
+      "name": "Starly",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "117/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263842.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263843",
+      "groupId": "2948",
+      "name": "Staravia",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "118/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263843.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263844",
+      "groupId": "2948",
+      "name": "Staraptor",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "119/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263844.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263845",
+      "groupId": "2948",
+      "name": "Bidoof",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "120/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263845.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263846",
+      "groupId": "2948",
+      "name": "Bibarel",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "121/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263846.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "257275",
+      "groupId": "2948",
+      "name": "Arceus V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "122/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/257275.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "257279",
+      "groupId": "2948",
+      "name": "Arceus VSTAR",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "123/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/257279.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263847",
+      "groupId": "2948",
+      "name": "Minccino",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "124/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263847.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263848",
+      "groupId": "2948",
+      "name": "Cinccino",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "125/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263848.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263849",
+      "groupId": "2948",
+      "name": "Tornadus",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "126/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263849.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263850",
+      "groupId": "2948",
+      "name": "Hawlucha",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "127/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263850.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263851",
+      "groupId": "2948",
+      "name": "Drampa V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "128/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263851.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.8,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263852",
+      "groupId": "2948",
+      "name": "Acerola's Premonition",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "129/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263852.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263853",
+      "groupId": "2948",
+      "name": "Barry",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "130/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263853.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263854",
+      "groupId": "2948",
+      "name": "Blunder Policy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "131/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263854.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263855",
+      "groupId": "2948",
+      "name": "Boss's Orders [Cyrus]",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "132/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263855.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263856",
+      "groupId": "2948",
+      "name": "Cafe Master",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "133/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263856.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "257306",
+      "groupId": "2948",
+      "name": "Cheren's Care",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "134/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/257306.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263857",
+      "groupId": "2948",
+      "name": "Choice Belt",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "135/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263857.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263858",
+      "groupId": "2948",
+      "name": "Cleansing Gloves",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "136/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263858.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263859",
+      "groupId": "2948",
+      "name": "Collapsed Stadium",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "137/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263859.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263860",
+      "groupId": "2948",
+      "name": "Cynthia's Ambition",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "138/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263860.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263861",
+      "groupId": "2948",
+      "name": "Fresh Water Set",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "139/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263861.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263862",
+      "groupId": "2948",
+      "name": "Friends in Galar",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "140/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263862.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263863",
+      "groupId": "2948",
+      "name": "Gloria",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "141/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263863.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263864",
+      "groupId": "2948",
+      "name": "Hunting Gloves",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "142/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263864.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "257309",
+      "groupId": "2948",
+      "name": "Kindler",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "143/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/257309.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "257310",
+      "groupId": "2948",
+      "name": "Magma Basin",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "144/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/257310.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263865",
+      "groupId": "2948",
+      "name": "Marnie's Pride",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "145/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263865.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263866",
+      "groupId": "2948",
+      "name": "Pot Helmet",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "146/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263866.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263867",
+      "groupId": "2948",
+      "name": "Professor's Research [Professor Rowan]",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "147/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263867.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263868",
+      "groupId": "2948",
+      "name": "Roseanne's Backup",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "148/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263868.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263869",
+      "groupId": "2948",
+      "name": "Team Yell's Cheer",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "149/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263869.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263870",
+      "groupId": "2948",
+      "name": "Ultra Ball",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "150/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263870.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "257307",
+      "groupId": "2948",
+      "name": "Double Turbo Energy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "151/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/257307.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263871",
+      "groupId": "2948",
+      "name": "Shaymin V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "152/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263871.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263872",
+      "groupId": "2948",
+      "name": "Charizard V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "153/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263872.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 31.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263873",
+      "groupId": "2948",
+      "name": "Charizard V (Alternate Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "154/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263873.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 258.38,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263874",
+      "groupId": "2948",
+      "name": "Lumineon V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "155/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263874.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263875",
+      "groupId": "2948",
+      "name": "Lumineon V (Alternate Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "156/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263875.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.8,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263876",
+      "groupId": "2948",
+      "name": "Pikachu V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "157/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263876.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 23.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263877",
+      "groupId": "2948",
+      "name": "Raichu V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "158/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263877.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263878",
+      "groupId": "2948",
+      "name": "Granbull V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "159/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263878.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.56,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263879",
+      "groupId": "2948",
+      "name": "Whimsicott V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "160/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263879.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.73,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263880",
+      "groupId": "2948",
+      "name": "Honchkrow V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "161/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263880.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263881",
+      "groupId": "2948",
+      "name": "Honchkrow V (Alternate Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "162/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263881.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 12.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263882",
+      "groupId": "2948",
+      "name": "Zamazenta V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "163/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263882.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263883",
+      "groupId": "2948",
+      "name": "Flygon V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "164/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263883.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263884",
+      "groupId": "2948",
+      "name": "Arceus V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "165/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263884.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 10.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263885",
+      "groupId": "2948",
+      "name": "Arceus V (Alternate Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "166/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263885.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 52.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263886",
+      "groupId": "2948",
+      "name": "Barry (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "167/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263886.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.57,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263887",
+      "groupId": "2948",
+      "name": "Cheren's Care (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "168/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263887.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263888",
+      "groupId": "2948",
+      "name": "Cynthia's Ambition (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "169/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263888.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 9.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263889",
+      "groupId": "2948",
+      "name": "Kindler (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "170/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263889.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263890",
+      "groupId": "2948",
+      "name": "Marnie's Pride (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "171/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263890.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 9.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263891",
+      "groupId": "2948",
+      "name": "Roseanne's Backup (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "172/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263891.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.92,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263892",
+      "groupId": "2948",
+      "name": "Shaymin VSTAR (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "173/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263892.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263893",
+      "groupId": "2948",
+      "name": "Charizard VSTAR (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "174/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263893.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 66.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263895",
+      "groupId": "2948",
+      "name": "Whimsicott VSTAR (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "175/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263895.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263896",
+      "groupId": "2948",
+      "name": "Arceus VSTAR (Secret) (176)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "176/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263896.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 15.31,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263897",
+      "groupId": "2948",
+      "name": "Cheren's Care (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "177/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263897.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263898",
+      "groupId": "2948",
+      "name": "Cynthia's Ambition (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "178/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263898.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263899",
+      "groupId": "2948",
+      "name": "Kindler (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "179/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263899.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263900",
+      "groupId": "2948",
+      "name": "Roseanne's Backup (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "180/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263900.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263901",
+      "groupId": "2948",
+      "name": "Galarian Articuno V (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "181/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263901.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 13.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263902",
+      "groupId": "2948",
+      "name": "Galarian Zapdos V (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "182/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263902.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 16.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263903",
+      "groupId": "2948",
+      "name": "Galarian Moltres V (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "183/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263903.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 17.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263904",
+      "groupId": "2948",
+      "name": "Arceus VSTAR (Secret) (184)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "184/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263904.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 17.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263906",
+      "groupId": "2948",
+      "name": "Magma Basin (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "185/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263906.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "263907",
+      "groupId": "2948",
+      "name": "Ultra Ball (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "186/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263907.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.48,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2948/prices",
+          "sourceSha256": "3ca0ba1e10b6affca5500233210ab4a2f53b99d6b6dbf153b4f8924aa879243d"
+        }
+      ]
+    },
+    {
+      "productId": "264210",
+      "groupId": "3020",
+      "name": "Flareon",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG01/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264210.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 20.45,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264211",
+      "groupId": "3020",
+      "name": "Vaporeon",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG02/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264211.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 24.69,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264212",
+      "groupId": "3020",
+      "name": "Octillery",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG03/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264212.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264213",
+      "groupId": "3020",
+      "name": "Jolteon",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG04/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264213.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 19.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264205",
+      "groupId": "3020",
+      "name": "Zekrom",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG05/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264205.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 16.48,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264214",
+      "groupId": "3020",
+      "name": "Dusknoir",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG06/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264214.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264215",
+      "groupId": "3020",
+      "name": "Dedenne",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG07/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264215.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.69,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264216",
+      "groupId": "3020",
+      "name": "Alcremie",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG08/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264216.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264204",
+      "groupId": "3020",
+      "name": "Ariados",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG09/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264204.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264217",
+      "groupId": "3020",
+      "name": "Houndoom",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG10/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264217.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.41,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264218",
+      "groupId": "3020",
+      "name": "Eevee",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG11/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264218.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 21.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264219",
+      "groupId": "3020",
+      "name": "Oranguru",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG12/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264219.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264202",
+      "groupId": "3020",
+      "name": "Boltund V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG13/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264202.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 11.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264209",
+      "groupId": "3020",
+      "name": "Sylveon V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG14/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264209.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 63.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264208",
+      "groupId": "3020",
+      "name": "Sylveon VMAX",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG15/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264208.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 58.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264221",
+      "groupId": "3020",
+      "name": "Mimikyu V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG16/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264221.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 93.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264222",
+      "groupId": "3020",
+      "name": "Mimikyu VMAX",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG17/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264222.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 68.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264224",
+      "groupId": "3020",
+      "name": "Single Strike Urshifu V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG18/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264224.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.73,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264225",
+      "groupId": "3020",
+      "name": "Single Strike Urshifu VMAX",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG19/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264225.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264226",
+      "groupId": "3020",
+      "name": "Rapid Strike Urshifu V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG20/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264226.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264227",
+      "groupId": "3020",
+      "name": "Rapid Strike Urshifu VMAX",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG21/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264227.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 10.98,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264207",
+      "groupId": "3020",
+      "name": "Umbreon V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG22/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264207.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 63.81,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264206",
+      "groupId": "3020",
+      "name": "Umbreon VMAX",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG23/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264206.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 82.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264228",
+      "groupId": "3020",
+      "name": "Acerola's Premonition",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG24/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264228.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.91,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264203",
+      "groupId": "3020",
+      "name": "Cafe Master",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG25/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264203.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264229",
+      "groupId": "3020",
+      "name": "Gloria",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG26/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264229.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264230",
+      "groupId": "3020",
+      "name": "Rapid Strike Style Mustard",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG27/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264230.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264231",
+      "groupId": "3020",
+      "name": "Single Strike Style Mustard",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG28/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264231.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264232",
+      "groupId": "3020",
+      "name": "Single Strike Urshifu VMAX (Secret)",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG29/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264232.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    },
+    {
+      "productId": "264234",
+      "groupId": "3020",
+      "name": "Rapid Strike Urshifu VMAX (Secret)",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG30/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264234.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3020/prices",
+          "sourceSha256": "499582277145e166f6bbbbe3431b6ece180493d0817af0f20749bd2bff1a16ee"
+        }
+      ]
+    }
+  ]
+}

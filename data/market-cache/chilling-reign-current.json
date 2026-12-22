@@ -1,0 +1,4440 @@
+{
+  "schemaVersion": 1,
+  "index": "chilling-reign",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-21",
+  "sourceBuildAt": "2026-12-21T20:06:23+00:00",
+  "expiresAt": "2026-12-23T20:06:23+00:00",
+  "cards": [
+    {
+      "productId": "241648",
+      "groupId": "2807",
+      "name": "Weedle",
+      "set": "SWSH06: Chilling Reign",
+      "number": "001/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241648.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241649",
+      "groupId": "2807",
+      "name": "Kakuna",
+      "set": "SWSH06: Chilling Reign",
+      "number": "002/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241649.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241650",
+      "groupId": "2807",
+      "name": "Beedrill",
+      "set": "SWSH06: Chilling Reign",
+      "number": "003/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241650.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241651",
+      "groupId": "2807",
+      "name": "Ledyba",
+      "set": "SWSH06: Chilling Reign",
+      "number": "004/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241651.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241652",
+      "groupId": "2807",
+      "name": "Ledian",
+      "set": "SWSH06: Chilling Reign",
+      "number": "005/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241652.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241653",
+      "groupId": "2807",
+      "name": "Heracross",
+      "set": "SWSH06: Chilling Reign",
+      "number": "006/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241653.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241654",
+      "groupId": "2807",
+      "name": "Celebi V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "007/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241654.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.59,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241656",
+      "groupId": "2807",
+      "name": "Celebi VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "008/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241656.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.46,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241658",
+      "groupId": "2807",
+      "name": "Snover",
+      "set": "SWSH06: Chilling Reign",
+      "number": "009/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241658.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241659",
+      "groupId": "2807",
+      "name": "Abomasnow",
+      "set": "SWSH06: Chilling Reign",
+      "number": "010/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241659.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241660",
+      "groupId": "2807",
+      "name": "Deerling",
+      "set": "SWSH06: Chilling Reign",
+      "number": "011/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241660.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241661",
+      "groupId": "2807",
+      "name": "Sawsbuck",
+      "set": "SWSH06: Chilling Reign",
+      "number": "012/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241661.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241662",
+      "groupId": "2807",
+      "name": "Bounsweet",
+      "set": "SWSH06: Chilling Reign",
+      "number": "013/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241662.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241663",
+      "groupId": "2807",
+      "name": "Steenee",
+      "set": "SWSH06: Chilling Reign",
+      "number": "014/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241663.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241664",
+      "groupId": "2807",
+      "name": "Tsareena",
+      "set": "SWSH06: Chilling Reign",
+      "number": "015/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241664.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241665",
+      "groupId": "2807",
+      "name": "Grookey",
+      "set": "SWSH06: Chilling Reign",
+      "number": "016/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241665.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241666",
+      "groupId": "2807",
+      "name": "Thwackey",
+      "set": "SWSH06: Chilling Reign",
+      "number": "017/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241666.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241667",
+      "groupId": "2807",
+      "name": "Rillaboom",
+      "set": "SWSH06: Chilling Reign",
+      "number": "018/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241667.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241668",
+      "groupId": "2807",
+      "name": "Zarude",
+      "set": "SWSH06: Chilling Reign",
+      "number": "019/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241668.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241669",
+      "groupId": "2807",
+      "name": "Blaziken V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "020/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241669.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241671",
+      "groupId": "2807",
+      "name": "Blaziken VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "021/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241671.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241674",
+      "groupId": "2807",
+      "name": "Castform Sunny Form",
+      "set": "SWSH06: Chilling Reign",
+      "number": "022/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241674.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241675",
+      "groupId": "2807",
+      "name": "Larvesta",
+      "set": "SWSH06: Chilling Reign",
+      "number": "023/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241675.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241676",
+      "groupId": "2807",
+      "name": "Volcarona",
+      "set": "SWSH06: Chilling Reign",
+      "number": "024/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241676.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241677",
+      "groupId": "2807",
+      "name": "Volcanion V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "025/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241677.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.81,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241679",
+      "groupId": "2807",
+      "name": "Scorbunny",
+      "set": "SWSH06: Chilling Reign",
+      "number": "026/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241679.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241680",
+      "groupId": "2807",
+      "name": "Raboot",
+      "set": "SWSH06: Chilling Reign",
+      "number": "027/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241680.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241681",
+      "groupId": "2807",
+      "name": "Cinderace",
+      "set": "SWSH06: Chilling Reign",
+      "number": "028/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241681.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.33,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241682",
+      "groupId": "2807",
+      "name": "Lapras",
+      "set": "SWSH06: Chilling Reign",
+      "number": "029/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241682.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241683",
+      "groupId": "2807",
+      "name": "Sneasel",
+      "set": "SWSH06: Chilling Reign",
+      "number": "030/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241683.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241684",
+      "groupId": "2807",
+      "name": "Weavile",
+      "set": "SWSH06: Chilling Reign",
+      "number": "031/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241684.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241685",
+      "groupId": "2807",
+      "name": "Delibird",
+      "set": "SWSH06: Chilling Reign",
+      "number": "032/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241685.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241686",
+      "groupId": "2807",
+      "name": "Castform Rainy Form",
+      "set": "SWSH06: Chilling Reign",
+      "number": "033/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241686.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241687",
+      "groupId": "2807",
+      "name": "Castform Snowy Form",
+      "set": "SWSH06: Chilling Reign",
+      "number": "034/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241687.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241688",
+      "groupId": "2807",
+      "name": "Snorunt",
+      "set": "SWSH06: Chilling Reign",
+      "number": "035/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241688.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241689",
+      "groupId": "2807",
+      "name": "Froslass",
+      "set": "SWSH06: Chilling Reign",
+      "number": "036/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241689.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241690",
+      "groupId": "2807",
+      "name": "Spheal",
+      "set": "SWSH06: Chilling Reign",
+      "number": "037/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241690.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241691",
+      "groupId": "2807",
+      "name": "Sealeo",
+      "set": "SWSH06: Chilling Reign",
+      "number": "038/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241691.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241692",
+      "groupId": "2807",
+      "name": "Walrein",
+      "set": "SWSH06: Chilling Reign",
+      "number": "039/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241692.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241693",
+      "groupId": "2807",
+      "name": "Tapu Fini",
+      "set": "SWSH06: Chilling Reign",
+      "number": "040/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241693.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241694",
+      "groupId": "2807",
+      "name": "Sobble",
+      "set": "SWSH06: Chilling Reign",
+      "number": "041/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241694.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241695",
+      "groupId": "2807",
+      "name": "Drizzile",
+      "set": "SWSH06: Chilling Reign",
+      "number": "042/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241695.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241696",
+      "groupId": "2807",
+      "name": "Inteleon",
+      "set": "SWSH06: Chilling Reign",
+      "number": "043/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241696.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241697",
+      "groupId": "2807",
+      "name": "Rapid Strike Urshifu",
+      "set": "SWSH06: Chilling Reign",
+      "number": "044/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241697.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.31,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241698",
+      "groupId": "2807",
+      "name": "Ice Rider Calyrex V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "045/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241698.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241701",
+      "groupId": "2807",
+      "name": "Ice Rider Calyrex VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "046/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241701.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241704",
+      "groupId": "2807",
+      "name": "Mareep",
+      "set": "SWSH06: Chilling Reign",
+      "number": "047/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241704.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241705",
+      "groupId": "2807",
+      "name": "Flaaffy",
+      "set": "SWSH06: Chilling Reign",
+      "number": "048/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241705.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241706",
+      "groupId": "2807",
+      "name": "Ampharos",
+      "set": "SWSH06: Chilling Reign",
+      "number": "049/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241706.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241707",
+      "groupId": "2807",
+      "name": "Blitzle",
+      "set": "SWSH06: Chilling Reign",
+      "number": "050/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241707.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241708",
+      "groupId": "2807",
+      "name": "Zebstrika",
+      "set": "SWSH06: Chilling Reign",
+      "number": "051/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241708.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241709",
+      "groupId": "2807",
+      "name": "Thundurus",
+      "set": "SWSH06: Chilling Reign",
+      "number": "052/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241709.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241710",
+      "groupId": "2807",
+      "name": "Zeraora V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "053/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241710.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241713",
+      "groupId": "2807",
+      "name": "Galarian Slowpoke",
+      "set": "SWSH06: Chilling Reign",
+      "number": "054/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241713.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241714",
+      "groupId": "2807",
+      "name": "Gastly",
+      "set": "SWSH06: Chilling Reign",
+      "number": "055/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241714.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241715",
+      "groupId": "2807",
+      "name": "Haunter",
+      "set": "SWSH06: Chilling Reign",
+      "number": "056/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241715.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241716",
+      "groupId": "2807",
+      "name": "Gengar",
+      "set": "SWSH06: Chilling Reign",
+      "number": "057/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241716.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241717",
+      "groupId": "2807",
+      "name": "Galarian Articuno V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "058/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241717.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241720",
+      "groupId": "2807",
+      "name": "Ralts",
+      "set": "SWSH06: Chilling Reign",
+      "number": "059/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241720.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241721",
+      "groupId": "2807",
+      "name": "Kirlia",
+      "set": "SWSH06: Chilling Reign",
+      "number": "060/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241721.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241722",
+      "groupId": "2807",
+      "name": "Gardevoir",
+      "set": "SWSH06: Chilling Reign",
+      "number": "061/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241722.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.6,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241723",
+      "groupId": "2807",
+      "name": "Shuppet",
+      "set": "SWSH06: Chilling Reign",
+      "number": "062/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241723.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241724",
+      "groupId": "2807",
+      "name": "Banette",
+      "set": "SWSH06: Chilling Reign",
+      "number": "063/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241724.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241725",
+      "groupId": "2807",
+      "name": "Cresselia",
+      "set": "SWSH06: Chilling Reign",
+      "number": "064/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241725.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241726",
+      "groupId": "2807",
+      "name": "Golett",
+      "set": "SWSH06: Chilling Reign",
+      "number": "065/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241726.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241727",
+      "groupId": "2807",
+      "name": "Golurk",
+      "set": "SWSH06: Chilling Reign",
+      "number": "066/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241727.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241728",
+      "groupId": "2807",
+      "name": "Swirlix",
+      "set": "SWSH06: Chilling Reign",
+      "number": "067/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241728.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241729",
+      "groupId": "2807",
+      "name": "Slurpuff",
+      "set": "SWSH06: Chilling Reign",
+      "number": "068/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241729.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241730",
+      "groupId": "2807",
+      "name": "Inkay",
+      "set": "SWSH06: Chilling Reign",
+      "number": "069/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241730.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241731",
+      "groupId": "2807",
+      "name": "Malamar",
+      "set": "SWSH06: Chilling Reign",
+      "number": "070/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241731.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241732",
+      "groupId": "2807",
+      "name": "Hatenna",
+      "set": "SWSH06: Chilling Reign",
+      "number": "071/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241732.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241733",
+      "groupId": "2807",
+      "name": "Hattrem",
+      "set": "SWSH06: Chilling Reign",
+      "number": "072/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241733.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241734",
+      "groupId": "2807",
+      "name": "Hatterene",
+      "set": "SWSH06: Chilling Reign",
+      "number": "073/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241734.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241735",
+      "groupId": "2807",
+      "name": "Shadow Rider Calyrex V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "074/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241735.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241738",
+      "groupId": "2807",
+      "name": "Shadow Rider Calyrex VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "075/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241738.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241741",
+      "groupId": "2807",
+      "name": "Diglett",
+      "set": "SWSH06: Chilling Reign",
+      "number": "076/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241741.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241742",
+      "groupId": "2807",
+      "name": "Dugtrio",
+      "set": "SWSH06: Chilling Reign",
+      "number": "077/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241742.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241743",
+      "groupId": "2807",
+      "name": "Galarian Farfetch'd",
+      "set": "SWSH06: Chilling Reign",
+      "number": "078/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241743.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241744",
+      "groupId": "2807",
+      "name": "Galarian Sirfetch'd",
+      "set": "SWSH06: Chilling Reign",
+      "number": "079/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241744.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241745",
+      "groupId": "2807",
+      "name": "Galarian Zapdos V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "080/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241745.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241748",
+      "groupId": "2807",
+      "name": "Gallade",
+      "set": "SWSH06: Chilling Reign",
+      "number": "081/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241748.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241749",
+      "groupId": "2807",
+      "name": "Galarian Yamask",
+      "set": "SWSH06: Chilling Reign",
+      "number": "082/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241749.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241750",
+      "groupId": "2807",
+      "name": "Galarian Runerigus",
+      "set": "SWSH06: Chilling Reign",
+      "number": "083/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241750.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241751",
+      "groupId": "2807",
+      "name": "Crabrawler",
+      "set": "SWSH06: Chilling Reign",
+      "number": "084/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241751.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241752",
+      "groupId": "2807",
+      "name": "Crabominable",
+      "set": "SWSH06: Chilling Reign",
+      "number": "085/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241752.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241753",
+      "groupId": "2807",
+      "name": "Rockruff",
+      "set": "SWSH06: Chilling Reign",
+      "number": "086/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241753.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241754",
+      "groupId": "2807",
+      "name": "Lycanroc",
+      "set": "SWSH06: Chilling Reign",
+      "number": "087/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241754.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241755",
+      "groupId": "2807",
+      "name": "Passimian",
+      "set": "SWSH06: Chilling Reign",
+      "number": "088/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241755.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241756",
+      "groupId": "2807",
+      "name": "Sandaconda V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "089/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241756.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241758",
+      "groupId": "2807",
+      "name": "Sandaconda VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "090/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241758.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241760",
+      "groupId": "2807",
+      "name": "Clobbopus",
+      "set": "SWSH06: Chilling Reign",
+      "number": "091/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241760.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241761",
+      "groupId": "2807",
+      "name": "Grapploct",
+      "set": "SWSH06: Chilling Reign",
+      "number": "092/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241761.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241762",
+      "groupId": "2807",
+      "name": "Kubfu",
+      "set": "SWSH06: Chilling Reign",
+      "number": "093/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241762.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241763",
+      "groupId": "2807",
+      "name": "Koffing",
+      "set": "SWSH06: Chilling Reign",
+      "number": "094/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241763.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241764",
+      "groupId": "2807",
+      "name": "Weezing",
+      "set": "SWSH06: Chilling Reign",
+      "number": "095/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241764.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241765",
+      "groupId": "2807",
+      "name": "Galarian Weezing",
+      "set": "SWSH06: Chilling Reign",
+      "number": "096/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241765.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.33,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241766",
+      "groupId": "2807",
+      "name": "Galarian Moltres V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "097/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241766.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241769",
+      "groupId": "2807",
+      "name": "Galarian Slowking",
+      "set": "SWSH06: Chilling Reign",
+      "number": "098/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241769.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241770",
+      "groupId": "2807",
+      "name": "Galarian Slowking V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "099/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241770.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241773",
+      "groupId": "2807",
+      "name": "Galarian Slowking VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "100/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241773.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.56,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241775",
+      "groupId": "2807",
+      "name": "Qwilfish",
+      "set": "SWSH06: Chilling Reign",
+      "number": "101/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241775.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241776",
+      "groupId": "2807",
+      "name": "Seviper",
+      "set": "SWSH06: Chilling Reign",
+      "number": "102/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241776.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241777",
+      "groupId": "2807",
+      "name": "Spiritomb",
+      "set": "SWSH06: Chilling Reign",
+      "number": "103/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241777.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241778",
+      "groupId": "2807",
+      "name": "Liepard V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "104/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241778.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.86,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241780",
+      "groupId": "2807",
+      "name": "Venipede",
+      "set": "SWSH06: Chilling Reign",
+      "number": "105/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241780.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241781",
+      "groupId": "2807",
+      "name": "Whirlipede",
+      "set": "SWSH06: Chilling Reign",
+      "number": "106/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241781.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241782",
+      "groupId": "2807",
+      "name": "Scolipede",
+      "set": "SWSH06: Chilling Reign",
+      "number": "107/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241782.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241783",
+      "groupId": "2807",
+      "name": "Single Strike Urshifu",
+      "set": "SWSH06: Chilling Reign",
+      "number": "108/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241783.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241784",
+      "groupId": "2807",
+      "name": "Aron",
+      "set": "SWSH06: Chilling Reign",
+      "number": "109/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241784.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241785",
+      "groupId": "2807",
+      "name": "Lairon",
+      "set": "SWSH06: Chilling Reign",
+      "number": "110/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241785.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241786",
+      "groupId": "2807",
+      "name": "Aggron",
+      "set": "SWSH06: Chilling Reign",
+      "number": "111/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241786.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241787",
+      "groupId": "2807",
+      "name": "Metagross V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "112/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241787.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.97,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241789",
+      "groupId": "2807",
+      "name": "Metagross VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "113/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241789.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241791",
+      "groupId": "2807",
+      "name": "Cobalion",
+      "set": "SWSH06: Chilling Reign",
+      "number": "114/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241791.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241792",
+      "groupId": "2807",
+      "name": "Tauros",
+      "set": "SWSH06: Chilling Reign",
+      "number": "115/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241792.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241793",
+      "groupId": "2807",
+      "name": "Porygon",
+      "set": "SWSH06: Chilling Reign",
+      "number": "116/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241793.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241794",
+      "groupId": "2807",
+      "name": "Porygon2",
+      "set": "SWSH06: Chilling Reign",
+      "number": "117/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241794.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241795",
+      "groupId": "2807",
+      "name": "Porygon-Z",
+      "set": "SWSH06: Chilling Reign",
+      "number": "118/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241795.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.81,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241796",
+      "groupId": "2807",
+      "name": "Blissey V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "119/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241796.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241799",
+      "groupId": "2807",
+      "name": "Zangoose",
+      "set": "SWSH06: Chilling Reign",
+      "number": "120/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241799.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241800",
+      "groupId": "2807",
+      "name": "Castform",
+      "set": "SWSH06: Chilling Reign",
+      "number": "121/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241800.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241801",
+      "groupId": "2807",
+      "name": "Kecleon",
+      "set": "SWSH06: Chilling Reign",
+      "number": "122/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241801.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241802",
+      "groupId": "2807",
+      "name": "Shaymin",
+      "set": "SWSH06: Chilling Reign",
+      "number": "123/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241802.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241803",
+      "groupId": "2807",
+      "name": "Tornadus V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "124/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241803.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241806",
+      "groupId": "2807",
+      "name": "Tornadus VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "125/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241806.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241808",
+      "groupId": "2807",
+      "name": "Furfrou",
+      "set": "SWSH06: Chilling Reign",
+      "number": "126/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241808.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241809",
+      "groupId": "2807",
+      "name": "Skwovet",
+      "set": "SWSH06: Chilling Reign",
+      "number": "127/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241809.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241810",
+      "groupId": "2807",
+      "name": "Greedent",
+      "set": "SWSH06: Chilling Reign",
+      "number": "128/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241810.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241811",
+      "groupId": "2807",
+      "name": "Agatha",
+      "set": "SWSH06: Chilling Reign",
+      "number": "129/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241811.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241814",
+      "groupId": "2807",
+      "name": "Avery",
+      "set": "SWSH06: Chilling Reign",
+      "number": "130/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241814.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241817",
+      "groupId": "2807",
+      "name": "Brawly",
+      "set": "SWSH06: Chilling Reign",
+      "number": "131/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241817.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241820",
+      "groupId": "2807",
+      "name": "Caitlin",
+      "set": "SWSH06: Chilling Reign",
+      "number": "132/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241820.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241823",
+      "groupId": "2807",
+      "name": "Crushing Gloves",
+      "set": "SWSH06: Chilling Reign",
+      "number": "133/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241823.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241824",
+      "groupId": "2807",
+      "name": "Doctor",
+      "set": "SWSH06: Chilling Reign",
+      "number": "134/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241824.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241827",
+      "groupId": "2807",
+      "name": "Dyna Tree Hill",
+      "set": "SWSH06: Chilling Reign",
+      "number": "135/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241827.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241828",
+      "groupId": "2807",
+      "name": "Echoing Horn",
+      "set": "SWSH06: Chilling Reign",
+      "number": "136/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241828.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241830",
+      "groupId": "2807",
+      "name": "Expedition Uniform",
+      "set": "SWSH06: Chilling Reign",
+      "number": "137/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241830.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241831",
+      "groupId": "2807",
+      "name": "Fire-Resistant Gloves",
+      "set": "SWSH06: Chilling Reign",
+      "number": "138/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241831.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241832",
+      "groupId": "2807",
+      "name": "Flannery",
+      "set": "SWSH06: Chilling Reign",
+      "number": "139/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241832.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241835",
+      "groupId": "2807",
+      "name": "Fog Crystal",
+      "set": "SWSH06: Chilling Reign",
+      "number": "140/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241835.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241837",
+      "groupId": "2807",
+      "name": "Galarian Chestplate",
+      "set": "SWSH06: Chilling Reign",
+      "number": "141/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241837.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241838",
+      "groupId": "2807",
+      "name": "Honey",
+      "set": "SWSH06: Chilling Reign",
+      "number": "142/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241838.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241840",
+      "groupId": "2807",
+      "name": "Justified Gloves",
+      "set": "SWSH06: Chilling Reign",
+      "number": "143/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241840.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241841",
+      "groupId": "2807",
+      "name": "Karen's Conviction",
+      "set": "SWSH06: Chilling Reign",
+      "number": "144/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241841.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241844",
+      "groupId": "2807",
+      "name": "Klara",
+      "set": "SWSH06: Chilling Reign",
+      "number": "145/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241844.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241847",
+      "groupId": "2807",
+      "name": "Melony",
+      "set": "SWSH06: Chilling Reign",
+      "number": "146/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241847.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241850",
+      "groupId": "2807",
+      "name": "Old Cemetery",
+      "set": "SWSH06: Chilling Reign",
+      "number": "147/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241850.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241851",
+      "groupId": "2807",
+      "name": "Path to the Peak",
+      "set": "SWSH06: Chilling Reign",
+      "number": "148/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241851.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241852",
+      "groupId": "2807",
+      "name": "Peonia",
+      "set": "SWSH06: Chilling Reign",
+      "number": "149/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241852.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241855",
+      "groupId": "2807",
+      "name": "Peony",
+      "set": "SWSH06: Chilling Reign",
+      "number": "150/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241855.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241858",
+      "groupId": "2807",
+      "name": "Rapid Strike Scroll of the Skies",
+      "set": "SWSH06: Chilling Reign",
+      "number": "151/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241858.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241859",
+      "groupId": "2807",
+      "name": "Rugged Helmet",
+      "set": "SWSH06: Chilling Reign",
+      "number": "152/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241859.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241861",
+      "groupId": "2807",
+      "name": "Siebold",
+      "set": "SWSH06: Chilling Reign",
+      "number": "153/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241861.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241864",
+      "groupId": "2807",
+      "name": "Single Strike Scroll of Piercing",
+      "set": "SWSH06: Chilling Reign",
+      "number": "154/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241864.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241865",
+      "groupId": "2807",
+      "name": "Weeding Gloves",
+      "set": "SWSH06: Chilling Reign",
+      "number": "155/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241865.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241866",
+      "groupId": "2807",
+      "name": "Welcoming Lantern",
+      "set": "SWSH06: Chilling Reign",
+      "number": "156/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241866.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241868",
+      "groupId": "2807",
+      "name": "Impact Energy",
+      "set": "SWSH06: Chilling Reign",
+      "number": "157/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241868.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241869",
+      "groupId": "2807",
+      "name": "Lucky Energy",
+      "set": "SWSH06: Chilling Reign",
+      "number": "158/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241869.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241870",
+      "groupId": "2807",
+      "name": "Spiral Energy",
+      "set": "SWSH06: Chilling Reign",
+      "number": "159/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241870.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241655",
+      "groupId": "2807",
+      "name": "Celebi V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "160/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241655.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 21.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241670",
+      "groupId": "2807",
+      "name": "Blaziken V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "161/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241670.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 13.69,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241678",
+      "groupId": "2807",
+      "name": "Volcanion V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "162/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241678.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241699",
+      "groupId": "2807",
+      "name": "Ice Rider Calyrex V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "163/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241699.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.86,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241700",
+      "groupId": "2807",
+      "name": "Ice Rider Calyrex V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "164/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241700.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 22.86,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241711",
+      "groupId": "2807",
+      "name": "Zeraora V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "165/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241711.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 13.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241712",
+      "groupId": "2807",
+      "name": "Zeraora V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "166/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241712.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 83.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241871",
+      "groupId": "2807",
+      "name": "Galarian Rapidash V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "167/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241871.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 16.53,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241872",
+      "groupId": "2807",
+      "name": "Galarian Rapidash V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "168/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241872.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 84.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241718",
+      "groupId": "2807",
+      "name": "Galarian Articuno V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "169/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241718.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 13.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241719",
+      "groupId": "2807",
+      "name": "Galarian Articuno V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "170/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241719.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 64.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241736",
+      "groupId": "2807",
+      "name": "Shadow Rider Calyrex V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "171/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241736.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241737",
+      "groupId": "2807",
+      "name": "Shadow Rider Calyrex V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "172/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241737.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 24.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241746",
+      "groupId": "2807",
+      "name": "Galarian Zapdos V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "173/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241746.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241747",
+      "groupId": "2807",
+      "name": "Galarian Zapdos V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "174/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241747.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 54.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241757",
+      "groupId": "2807",
+      "name": "Sandaconda V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "175/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241757.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241767",
+      "groupId": "2807",
+      "name": "Galarian Moltres V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "176/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241767.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 17.0,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241768",
+      "groupId": "2807",
+      "name": "Galarian Moltres V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "177/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241768.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 208.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241771",
+      "groupId": "2807",
+      "name": "Galarian Slowking V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "178/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241771.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.71,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241772",
+      "groupId": "2807",
+      "name": "Galarian Slowking V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "179/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241772.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 122.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241779",
+      "groupId": "2807",
+      "name": "Liepard V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "180/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241779.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241788",
+      "groupId": "2807",
+      "name": "Metagross V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "181/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241788.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241797",
+      "groupId": "2807",
+      "name": "Blissey V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "182/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241797.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.94,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241798",
+      "groupId": "2807",
+      "name": "Blissey V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "183/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241798.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 39.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241804",
+      "groupId": "2807",
+      "name": "Tornadus V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "184/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241804.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241805",
+      "groupId": "2807",
+      "name": "Tornadus V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "185/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241805.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 27.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241812",
+      "groupId": "2807",
+      "name": "Agatha (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "186/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241812.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241815",
+      "groupId": "2807",
+      "name": "Avery (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "187/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241815.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.03,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241818",
+      "groupId": "2807",
+      "name": "Brawly (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "188/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241818.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.48,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241821",
+      "groupId": "2807",
+      "name": "Caitlin (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "189/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241821.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 19.57,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241825",
+      "groupId": "2807",
+      "name": "Doctor (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "190/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241825.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241833",
+      "groupId": "2807",
+      "name": "Flannery (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "191/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241833.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 11.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241839",
+      "groupId": "2807",
+      "name": "Honey (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "192/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241839.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241842",
+      "groupId": "2807",
+      "name": "Karen's Conviction (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "193/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241842.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 13.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241845",
+      "groupId": "2807",
+      "name": "Klara (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "194/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241845.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 12.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241848",
+      "groupId": "2807",
+      "name": "Melony (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "195/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241848.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241853",
+      "groupId": "2807",
+      "name": "Peonia (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "196/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241853.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241856",
+      "groupId": "2807",
+      "name": "Peony (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "197/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241856.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241862",
+      "groupId": "2807",
+      "name": "Siebold (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "198/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241862.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.74,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241657",
+      "groupId": "2807",
+      "name": "Celebi VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "199/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241657.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 25.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241672",
+      "groupId": "2807",
+      "name": "Blaziken VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "200/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241672.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 25.59,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241673",
+      "groupId": "2807",
+      "name": "Blaziken VMAX (Alternate Art Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "201/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/tcg-modern/241673.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 349.02,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241702",
+      "groupId": "2807",
+      "name": "Ice Rider Calyrex VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "202/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241702.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 11.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241703",
+      "groupId": "2807",
+      "name": "Ice Rider Calyrex VMAX (Alternate Art Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "203/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241703.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 38.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241739",
+      "groupId": "2807",
+      "name": "Shadow Rider Calyrex VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "204/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241739.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 10.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241740",
+      "groupId": "2807",
+      "name": "Shadow Rider Calyrex VMAX (Alternate Art Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "205/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241740.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 50.92,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241759",
+      "groupId": "2807",
+      "name": "Sandaconda VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "206/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241759.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241774",
+      "groupId": "2807",
+      "name": "Galarian Slowking VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "207/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241774.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 12.52,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241790",
+      "groupId": "2807",
+      "name": "Metagross VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "208/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241790.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 16.69,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241807",
+      "groupId": "2807",
+      "name": "Tornadus VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "209/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241807.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241813",
+      "groupId": "2807",
+      "name": "Agatha (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "210/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241813.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241816",
+      "groupId": "2807",
+      "name": "Avery (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "211/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241816.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241819",
+      "groupId": "2807",
+      "name": "Brawly (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "212/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241819.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.41,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241822",
+      "groupId": "2807",
+      "name": "Caitlin (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "213/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241822.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 13.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241826",
+      "groupId": "2807",
+      "name": "Doctor (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "214/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241826.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241834",
+      "groupId": "2807",
+      "name": "Flannery (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "215/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241834.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241843",
+      "groupId": "2807",
+      "name": "Karen's Conviction (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "216/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241843.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241846",
+      "groupId": "2807",
+      "name": "Klara (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "217/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241846.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241849",
+      "groupId": "2807",
+      "name": "Melony (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "218/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241849.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241854",
+      "groupId": "2807",
+      "name": "Peonia (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "219/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241854.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241857",
+      "groupId": "2807",
+      "name": "Peony (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "220/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241857.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241863",
+      "groupId": "2807",
+      "name": "Siebold (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "221/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241863.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.4,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241873",
+      "groupId": "2807",
+      "name": "Electrode (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "222/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241873.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 15.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241874",
+      "groupId": "2807",
+      "name": "Bronzong (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "223/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241874.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.31,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241875",
+      "groupId": "2807",
+      "name": "Snorlax (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "224/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241875.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 140.44,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241829",
+      "groupId": "2807",
+      "name": "Echoing Horn (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "225/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241829.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241876",
+      "groupId": "2807",
+      "name": "Fan of Waves (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "226/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241876.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241836",
+      "groupId": "2807",
+      "name": "Fog Crystal (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "227/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241836.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.71,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241860",
+      "groupId": "2807",
+      "name": "Rugged Helmet (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "228/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241860.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241877",
+      "groupId": "2807",
+      "name": "Urn of Vitality (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "229/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241877.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241867",
+      "groupId": "2807",
+      "name": "Welcoming Lantern (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "230/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241867.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241878",
+      "groupId": "2807",
+      "name": "Water Energy (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "231/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241878.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241879",
+      "groupId": "2807",
+      "name": "Psychic Energy (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "232/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241879.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 10.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    },
+    {
+      "productId": "241880",
+      "groupId": "2807",
+      "name": "Fighting Energy (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "233/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241880.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.73,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2807/prices",
+          "sourceSha256": "27c2d7df06158db5a25fb8f8236e47d619dd462f60fae60dc5c355c55f4b93d4"
+        }
+      ]
+    }
+  ]
+}

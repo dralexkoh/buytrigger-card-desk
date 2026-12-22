@@ -62,6 +62,8 @@ class PublicHealth(unittest.TestCase):
             'evolving-skies', 'silver-tempest', 'lost-origin',
             'scarlet-violet', 'paradox-rift', 'temporal-forces', 'shrouded-fable',
             'stellar-crown', 'journey-together',
+            'brilliant-stars', 'astral-radiance', 'chilling-reign',
+            'battle-styles', 'celebrations',
         ))
         # The daily publisher tests a copy of the site that omits .github.
         workflow = ROOT / '.github/workflows/health.yml'

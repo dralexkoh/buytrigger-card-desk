@@ -1,0 +1,2357 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "chilling-reign",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-chilling-reign-241648-normal",
+      "name": "Weedle",
+      "set": "SWSH06: Chilling Reign",
+      "number": "001/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241648.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241649-normal",
+      "name": "Kakuna",
+      "set": "SWSH06: Chilling Reign",
+      "number": "002/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241649.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241650-holofoil",
+      "name": "Beedrill",
+      "set": "SWSH06: Chilling Reign",
+      "number": "003/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241650.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241651-normal",
+      "name": "Ledyba",
+      "set": "SWSH06: Chilling Reign",
+      "number": "004/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241651.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241652-normal",
+      "name": "Ledian",
+      "set": "SWSH06: Chilling Reign",
+      "number": "005/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241652.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241653-normal",
+      "name": "Heracross",
+      "set": "SWSH06: Chilling Reign",
+      "number": "006/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241653.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241654-holofoil",
+      "name": "Celebi V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "007/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241654.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241656-holofoil",
+      "name": "Celebi VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "008/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241656.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241658-normal",
+      "name": "Snover",
+      "set": "SWSH06: Chilling Reign",
+      "number": "009/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241658.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241659-normal",
+      "name": "Abomasnow",
+      "set": "SWSH06: Chilling Reign",
+      "number": "010/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241659.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241660-normal",
+      "name": "Deerling",
+      "set": "SWSH06: Chilling Reign",
+      "number": "011/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241660.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241661-normal",
+      "name": "Sawsbuck",
+      "set": "SWSH06: Chilling Reign",
+      "number": "012/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241661.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241662-normal",
+      "name": "Bounsweet",
+      "set": "SWSH06: Chilling Reign",
+      "number": "013/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241662.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241663-normal",
+      "name": "Steenee",
+      "set": "SWSH06: Chilling Reign",
+      "number": "014/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241663.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241664-normal",
+      "name": "Tsareena",
+      "set": "SWSH06: Chilling Reign",
+      "number": "015/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241664.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241665-normal",
+      "name": "Grookey",
+      "set": "SWSH06: Chilling Reign",
+      "number": "016/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241665.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241666-normal",
+      "name": "Thwackey",
+      "set": "SWSH06: Chilling Reign",
+      "number": "017/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241666.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241667-holofoil",
+      "name": "Rillaboom",
+      "set": "SWSH06: Chilling Reign",
+      "number": "018/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241667.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241668-holofoil",
+      "name": "Zarude",
+      "set": "SWSH06: Chilling Reign",
+      "number": "019/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241668.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241669-holofoil",
+      "name": "Blaziken V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "020/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241669.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241671-holofoil",
+      "name": "Blaziken VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "021/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241671.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241674-normal",
+      "name": "Castform Sunny Form",
+      "set": "SWSH06: Chilling Reign",
+      "number": "022/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241674.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241675-normal",
+      "name": "Larvesta",
+      "set": "SWSH06: Chilling Reign",
+      "number": "023/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241675.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241676-normal",
+      "name": "Volcarona",
+      "set": "SWSH06: Chilling Reign",
+      "number": "024/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241676.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241677-holofoil",
+      "name": "Volcanion V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "025/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241677.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241679-normal",
+      "name": "Scorbunny",
+      "set": "SWSH06: Chilling Reign",
+      "number": "026/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241679.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241680-normal",
+      "name": "Raboot",
+      "set": "SWSH06: Chilling Reign",
+      "number": "027/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241680.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241681-holofoil",
+      "name": "Cinderace",
+      "set": "SWSH06: Chilling Reign",
+      "number": "028/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241681.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241682-normal",
+      "name": "Lapras",
+      "set": "SWSH06: Chilling Reign",
+      "number": "029/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241682.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241683-normal",
+      "name": "Sneasel",
+      "set": "SWSH06: Chilling Reign",
+      "number": "030/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241683.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241684-holofoil",
+      "name": "Weavile",
+      "set": "SWSH06: Chilling Reign",
+      "number": "031/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241684.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241685-normal",
+      "name": "Delibird",
+      "set": "SWSH06: Chilling Reign",
+      "number": "032/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241685.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241686-normal",
+      "name": "Castform Rainy Form",
+      "set": "SWSH06: Chilling Reign",
+      "number": "033/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241686.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241687-normal",
+      "name": "Castform Snowy Form",
+      "set": "SWSH06: Chilling Reign",
+      "number": "034/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241687.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241688-normal",
+      "name": "Snorunt",
+      "set": "SWSH06: Chilling Reign",
+      "number": "035/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241688.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241689-holofoil",
+      "name": "Froslass",
+      "set": "SWSH06: Chilling Reign",
+      "number": "036/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241689.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241690-normal",
+      "name": "Spheal",
+      "set": "SWSH06: Chilling Reign",
+      "number": "037/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241690.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241691-normal",
+      "name": "Sealeo",
+      "set": "SWSH06: Chilling Reign",
+      "number": "038/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241691.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241692-normal",
+      "name": "Walrein",
+      "set": "SWSH06: Chilling Reign",
+      "number": "039/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241692.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241693-holofoil",
+      "name": "Tapu Fini",
+      "set": "SWSH06: Chilling Reign",
+      "number": "040/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241693.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241694-normal",
+      "name": "Sobble",
+      "set": "SWSH06: Chilling Reign",
+      "number": "041/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241694.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241695-normal",
+      "name": "Drizzile",
+      "set": "SWSH06: Chilling Reign",
+      "number": "042/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241695.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241696-holofoil",
+      "name": "Inteleon",
+      "set": "SWSH06: Chilling Reign",
+      "number": "043/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241696.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241697-holofoil",
+      "name": "Rapid Strike Urshifu",
+      "set": "SWSH06: Chilling Reign",
+      "number": "044/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241697.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241698-holofoil",
+      "name": "Ice Rider Calyrex V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "045/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241698.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241701-holofoil",
+      "name": "Ice Rider Calyrex VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "046/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241701.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241704-normal",
+      "name": "Mareep",
+      "set": "SWSH06: Chilling Reign",
+      "number": "047/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241704.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241705-normal",
+      "name": "Flaaffy",
+      "set": "SWSH06: Chilling Reign",
+      "number": "048/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241705.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241706-normal",
+      "name": "Ampharos",
+      "set": "SWSH06: Chilling Reign",
+      "number": "049/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241706.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241707-normal",
+      "name": "Blitzle",
+      "set": "SWSH06: Chilling Reign",
+      "number": "050/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241707.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241708-normal",
+      "name": "Zebstrika",
+      "set": "SWSH06: Chilling Reign",
+      "number": "051/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241708.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241709-holofoil",
+      "name": "Thundurus",
+      "set": "SWSH06: Chilling Reign",
+      "number": "052/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241709.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241710-holofoil",
+      "name": "Zeraora V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "053/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241710.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241713-normal",
+      "name": "Galarian Slowpoke",
+      "set": "SWSH06: Chilling Reign",
+      "number": "054/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241713.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241714-normal",
+      "name": "Gastly",
+      "set": "SWSH06: Chilling Reign",
+      "number": "055/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241714.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241715-normal",
+      "name": "Haunter",
+      "set": "SWSH06: Chilling Reign",
+      "number": "056/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241715.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241716-holofoil",
+      "name": "Gengar",
+      "set": "SWSH06: Chilling Reign",
+      "number": "057/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241716.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241717-holofoil",
+      "name": "Galarian Articuno V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "058/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241717.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241720-normal",
+      "name": "Ralts",
+      "set": "SWSH06: Chilling Reign",
+      "number": "059/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241720.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241721-normal",
+      "name": "Kirlia",
+      "set": "SWSH06: Chilling Reign",
+      "number": "060/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241721.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241722-holofoil",
+      "name": "Gardevoir",
+      "set": "SWSH06: Chilling Reign",
+      "number": "061/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241722.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241723-normal",
+      "name": "Shuppet",
+      "set": "SWSH06: Chilling Reign",
+      "number": "062/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241723.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241724-normal",
+      "name": "Banette",
+      "set": "SWSH06: Chilling Reign",
+      "number": "063/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241724.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241725-holofoil",
+      "name": "Cresselia",
+      "set": "SWSH06: Chilling Reign",
+      "number": "064/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241725.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241726-normal",
+      "name": "Golett",
+      "set": "SWSH06: Chilling Reign",
+      "number": "065/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241726.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241727-normal",
+      "name": "Golurk",
+      "set": "SWSH06: Chilling Reign",
+      "number": "066/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241727.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241728-normal",
+      "name": "Swirlix",
+      "set": "SWSH06: Chilling Reign",
+      "number": "067/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241728.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241729-normal",
+      "name": "Slurpuff",
+      "set": "SWSH06: Chilling Reign",
+      "number": "068/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241729.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241730-normal",
+      "name": "Inkay",
+      "set": "SWSH06: Chilling Reign",
+      "number": "069/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241730.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241731-normal",
+      "name": "Malamar",
+      "set": "SWSH06: Chilling Reign",
+      "number": "070/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241731.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241732-normal",
+      "name": "Hatenna",
+      "set": "SWSH06: Chilling Reign",
+      "number": "071/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241732.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241733-normal",
+      "name": "Hattrem",
+      "set": "SWSH06: Chilling Reign",
+      "number": "072/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241733.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241734-holofoil",
+      "name": "Hatterene",
+      "set": "SWSH06: Chilling Reign",
+      "number": "073/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241734.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241735-holofoil",
+      "name": "Shadow Rider Calyrex V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "074/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241735.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241738-holofoil",
+      "name": "Shadow Rider Calyrex VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "075/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241738.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241741-normal",
+      "name": "Diglett",
+      "set": "SWSH06: Chilling Reign",
+      "number": "076/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241741.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241742-normal",
+      "name": "Dugtrio",
+      "set": "SWSH06: Chilling Reign",
+      "number": "077/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241742.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241743-normal",
+      "name": "Galarian Farfetch'd",
+      "set": "SWSH06: Chilling Reign",
+      "number": "078/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241743.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241744-normal",
+      "name": "Galarian Sirfetch'd",
+      "set": "SWSH06: Chilling Reign",
+      "number": "079/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241744.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241745-holofoil",
+      "name": "Galarian Zapdos V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "080/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241745.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241748-normal",
+      "name": "Gallade",
+      "set": "SWSH06: Chilling Reign",
+      "number": "081/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241748.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241749-normal",
+      "name": "Galarian Yamask",
+      "set": "SWSH06: Chilling Reign",
+      "number": "082/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241749.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241750-holofoil",
+      "name": "Galarian Runerigus",
+      "set": "SWSH06: Chilling Reign",
+      "number": "083/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241750.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241751-normal",
+      "name": "Crabrawler",
+      "set": "SWSH06: Chilling Reign",
+      "number": "084/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241751.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241752-normal",
+      "name": "Crabominable",
+      "set": "SWSH06: Chilling Reign",
+      "number": "085/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241752.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241753-normal",
+      "name": "Rockruff",
+      "set": "SWSH06: Chilling Reign",
+      "number": "086/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241753.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241754-holofoil",
+      "name": "Lycanroc",
+      "set": "SWSH06: Chilling Reign",
+      "number": "087/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241754.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241755-normal",
+      "name": "Passimian",
+      "set": "SWSH06: Chilling Reign",
+      "number": "088/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241755.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241756-holofoil",
+      "name": "Sandaconda V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "089/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241756.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241758-holofoil",
+      "name": "Sandaconda VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "090/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241758.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241760-normal",
+      "name": "Clobbopus",
+      "set": "SWSH06: Chilling Reign",
+      "number": "091/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241760.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241761-holofoil",
+      "name": "Grapploct",
+      "set": "SWSH06: Chilling Reign",
+      "number": "092/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241761.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241762-normal",
+      "name": "Kubfu",
+      "set": "SWSH06: Chilling Reign",
+      "number": "093/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241762.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241763-normal",
+      "name": "Koffing",
+      "set": "SWSH06: Chilling Reign",
+      "number": "094/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241763.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241764-normal",
+      "name": "Weezing",
+      "set": "SWSH06: Chilling Reign",
+      "number": "095/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241764.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241765-normal",
+      "name": "Galarian Weezing",
+      "set": "SWSH06: Chilling Reign",
+      "number": "096/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241765.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241766-holofoil",
+      "name": "Galarian Moltres V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "097/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241766.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241769-holofoil",
+      "name": "Galarian Slowking",
+      "set": "SWSH06: Chilling Reign",
+      "number": "098/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241769.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241770-holofoil",
+      "name": "Galarian Slowking V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "099/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241770.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241773-holofoil",
+      "name": "Galarian Slowking VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "100/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241773.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241775-normal",
+      "name": "Qwilfish",
+      "set": "SWSH06: Chilling Reign",
+      "number": "101/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241775.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241776-normal",
+      "name": "Seviper",
+      "set": "SWSH06: Chilling Reign",
+      "number": "102/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241776.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241777-normal",
+      "name": "Spiritomb",
+      "set": "SWSH06: Chilling Reign",
+      "number": "103/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241777.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241778-holofoil",
+      "name": "Liepard V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "104/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241778.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241780-normal",
+      "name": "Venipede",
+      "set": "SWSH06: Chilling Reign",
+      "number": "105/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241780.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241781-normal",
+      "name": "Whirlipede",
+      "set": "SWSH06: Chilling Reign",
+      "number": "106/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241781.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241782-normal",
+      "name": "Scolipede",
+      "set": "SWSH06: Chilling Reign",
+      "number": "107/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241782.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241783-holofoil",
+      "name": "Single Strike Urshifu",
+      "set": "SWSH06: Chilling Reign",
+      "number": "108/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241783.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241784-normal",
+      "name": "Aron",
+      "set": "SWSH06: Chilling Reign",
+      "number": "109/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241784.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241785-normal",
+      "name": "Lairon",
+      "set": "SWSH06: Chilling Reign",
+      "number": "110/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241785.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241786-normal",
+      "name": "Aggron",
+      "set": "SWSH06: Chilling Reign",
+      "number": "111/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241786.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241787-holofoil",
+      "name": "Metagross V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "112/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241787.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241789-holofoil",
+      "name": "Metagross VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "113/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241789.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241791-holofoil",
+      "name": "Cobalion",
+      "set": "SWSH06: Chilling Reign",
+      "number": "114/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241791.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241792-holofoil",
+      "name": "Tauros",
+      "set": "SWSH06: Chilling Reign",
+      "number": "115/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241792.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241793-normal",
+      "name": "Porygon",
+      "set": "SWSH06: Chilling Reign",
+      "number": "116/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241793.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241794-normal",
+      "name": "Porygon2",
+      "set": "SWSH06: Chilling Reign",
+      "number": "117/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241794.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241795-holofoil",
+      "name": "Porygon-Z",
+      "set": "SWSH06: Chilling Reign",
+      "number": "118/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241795.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241796-holofoil",
+      "name": "Blissey V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "119/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241796.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241799-normal",
+      "name": "Zangoose",
+      "set": "SWSH06: Chilling Reign",
+      "number": "120/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241799.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241800-normal",
+      "name": "Castform",
+      "set": "SWSH06: Chilling Reign",
+      "number": "121/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241800.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241801-normal",
+      "name": "Kecleon",
+      "set": "SWSH06: Chilling Reign",
+      "number": "122/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241801.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-chilling-reign-241802-holofoil",
+      "name": "Shaymin",
+      "set": "SWSH06: Chilling Reign",
+      "number": "123/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241802.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241803-holofoil",
+      "name": "Tornadus V",
+      "set": "SWSH06: Chilling Reign",
+      "number": "124/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241803.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241806-holofoil",
+      "name": "Tornadus VMAX",
+      "set": "SWSH06: Chilling Reign",
+      "number": "125/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241806.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241808-normal",
+      "name": "Furfrou",
+      "set": "SWSH06: Chilling Reign",
+      "number": "126/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241808.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241809-normal",
+      "name": "Skwovet",
+      "set": "SWSH06: Chilling Reign",
+      "number": "127/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241809.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-chilling-reign-241810-holofoil",
+      "name": "Greedent",
+      "set": "SWSH06: Chilling Reign",
+      "number": "128/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241810.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-chilling-reign-241811-normal",
+      "name": "Agatha",
+      "set": "SWSH06: Chilling Reign",
+      "number": "129/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241811.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241814-normal",
+      "name": "Avery",
+      "set": "SWSH06: Chilling Reign",
+      "number": "130/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241814.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241817-normal",
+      "name": "Brawly",
+      "set": "SWSH06: Chilling Reign",
+      "number": "131/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241817.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241820-normal",
+      "name": "Caitlin",
+      "set": "SWSH06: Chilling Reign",
+      "number": "132/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241820.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241823-normal",
+      "name": "Crushing Gloves",
+      "set": "SWSH06: Chilling Reign",
+      "number": "133/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241823.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241824-normal",
+      "name": "Doctor",
+      "set": "SWSH06: Chilling Reign",
+      "number": "134/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241824.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241827-normal",
+      "name": "Dyna Tree Hill",
+      "set": "SWSH06: Chilling Reign",
+      "number": "135/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241827.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241828-normal",
+      "name": "Echoing Horn",
+      "set": "SWSH06: Chilling Reign",
+      "number": "136/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241828.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241830-normal",
+      "name": "Expedition Uniform",
+      "set": "SWSH06: Chilling Reign",
+      "number": "137/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241830.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241831-normal",
+      "name": "Fire-Resistant Gloves",
+      "set": "SWSH06: Chilling Reign",
+      "number": "138/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241831.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241832-normal",
+      "name": "Flannery",
+      "set": "SWSH06: Chilling Reign",
+      "number": "139/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241832.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241835-normal",
+      "name": "Fog Crystal",
+      "set": "SWSH06: Chilling Reign",
+      "number": "140/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241835.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241837-normal",
+      "name": "Galarian Chestplate",
+      "set": "SWSH06: Chilling Reign",
+      "number": "141/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241837.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241838-normal",
+      "name": "Honey",
+      "set": "SWSH06: Chilling Reign",
+      "number": "142/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241838.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241840-normal",
+      "name": "Justified Gloves",
+      "set": "SWSH06: Chilling Reign",
+      "number": "143/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241840.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241841-normal",
+      "name": "Karen's Conviction",
+      "set": "SWSH06: Chilling Reign",
+      "number": "144/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241841.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241844-normal",
+      "name": "Klara",
+      "set": "SWSH06: Chilling Reign",
+      "number": "145/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241844.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241847-normal",
+      "name": "Melony",
+      "set": "SWSH06: Chilling Reign",
+      "number": "146/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241847.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241850-normal",
+      "name": "Old Cemetery",
+      "set": "SWSH06: Chilling Reign",
+      "number": "147/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241850.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241851-normal",
+      "name": "Path to the Peak",
+      "set": "SWSH06: Chilling Reign",
+      "number": "148/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241851.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241852-normal",
+      "name": "Peonia",
+      "set": "SWSH06: Chilling Reign",
+      "number": "149/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241852.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241855-normal",
+      "name": "Peony",
+      "set": "SWSH06: Chilling Reign",
+      "number": "150/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241855.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241858-normal",
+      "name": "Rapid Strike Scroll of the Skies",
+      "set": "SWSH06: Chilling Reign",
+      "number": "151/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241858.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241859-normal",
+      "name": "Rugged Helmet",
+      "set": "SWSH06: Chilling Reign",
+      "number": "152/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241859.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241861-normal",
+      "name": "Siebold",
+      "set": "SWSH06: Chilling Reign",
+      "number": "153/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241861.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241864-normal",
+      "name": "Single Strike Scroll of Piercing",
+      "set": "SWSH06: Chilling Reign",
+      "number": "154/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241864.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241865-normal",
+      "name": "Weeding Gloves",
+      "set": "SWSH06: Chilling Reign",
+      "number": "155/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241865.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241866-normal",
+      "name": "Welcoming Lantern",
+      "set": "SWSH06: Chilling Reign",
+      "number": "156/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241866.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241868-normal",
+      "name": "Impact Energy",
+      "set": "SWSH06: Chilling Reign",
+      "number": "157/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241868.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241869-normal",
+      "name": "Lucky Energy",
+      "set": "SWSH06: Chilling Reign",
+      "number": "158/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241869.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241870-normal",
+      "name": "Spiral Energy",
+      "set": "SWSH06: Chilling Reign",
+      "number": "159/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/chilling-reign/241870.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-chilling-reign-241655-holofoil",
+      "name": "Celebi V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "160/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241655.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241670-holofoil",
+      "name": "Blaziken V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "161/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241670.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241678-holofoil",
+      "name": "Volcanion V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "162/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241678.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241699-holofoil",
+      "name": "Ice Rider Calyrex V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "163/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241699.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241700-holofoil",
+      "name": "Ice Rider Calyrex V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "164/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241700.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241711-holofoil",
+      "name": "Zeraora V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "165/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241711.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241712-holofoil",
+      "name": "Zeraora V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "166/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241712.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241871-holofoil",
+      "name": "Galarian Rapidash V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "167/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241871.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241872-holofoil",
+      "name": "Galarian Rapidash V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "168/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241872.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241718-holofoil",
+      "name": "Galarian Articuno V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "169/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241718.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241719-holofoil",
+      "name": "Galarian Articuno V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "170/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241719.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241736-holofoil",
+      "name": "Shadow Rider Calyrex V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "171/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241736.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241737-holofoil",
+      "name": "Shadow Rider Calyrex V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "172/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241737.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241746-holofoil",
+      "name": "Galarian Zapdos V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "173/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241746.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241747-holofoil",
+      "name": "Galarian Zapdos V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "174/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241747.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241757-holofoil",
+      "name": "Sandaconda V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "175/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241757.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241767-holofoil",
+      "name": "Galarian Moltres V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "176/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241767.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241768-holofoil",
+      "name": "Galarian Moltres V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "177/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241768.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241771-holofoil",
+      "name": "Galarian Slowking V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "178/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241771.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241772-holofoil",
+      "name": "Galarian Slowking V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "179/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241772.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241779-holofoil",
+      "name": "Liepard V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "180/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241779.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241788-holofoil",
+      "name": "Metagross V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "181/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241788.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241797-holofoil",
+      "name": "Blissey V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "182/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241797.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241798-holofoil",
+      "name": "Blissey V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "183/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241798.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241804-holofoil",
+      "name": "Tornadus V (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "184/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241804.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241805-holofoil",
+      "name": "Tornadus V (Alternate Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "185/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241805.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241812-holofoil",
+      "name": "Agatha (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "186/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241812.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241815-holofoil",
+      "name": "Avery (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "187/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241815.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241818-holofoil",
+      "name": "Brawly (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "188/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241818.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241821-holofoil",
+      "name": "Caitlin (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "189/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241821.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241825-holofoil",
+      "name": "Doctor (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "190/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241825.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241833-holofoil",
+      "name": "Flannery (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "191/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241833.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241839-holofoil",
+      "name": "Honey (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "192/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241839.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241842-holofoil",
+      "name": "Karen's Conviction (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "193/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241842.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241845-holofoil",
+      "name": "Klara (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "194/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241845.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241848-holofoil",
+      "name": "Melony (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "195/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241848.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241853-holofoil",
+      "name": "Peonia (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "196/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241853.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241856-holofoil",
+      "name": "Peony (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "197/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241856.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241862-holofoil",
+      "name": "Siebold (Full Art)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "198/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241862.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-chilling-reign-241657-holofoil",
+      "name": "Celebi VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "199/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241657.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241672-holofoil",
+      "name": "Blaziken VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "200/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241672.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241673-holofoil",
+      "name": "Blaziken VMAX (Alternate Art Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "201/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241673.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241702-holofoil",
+      "name": "Ice Rider Calyrex VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "202/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241702.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241703-holofoil",
+      "name": "Ice Rider Calyrex VMAX (Alternate Art Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "203/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241703.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241739-holofoil",
+      "name": "Shadow Rider Calyrex VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "204/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241739.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241740-holofoil",
+      "name": "Shadow Rider Calyrex VMAX (Alternate Art Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "205/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241740.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241759-holofoil",
+      "name": "Sandaconda VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "206/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241759.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241774-holofoil",
+      "name": "Galarian Slowking VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "207/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241774.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241790-holofoil",
+      "name": "Metagross VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "208/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241790.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241807-holofoil",
+      "name": "Tornadus VMAX (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "209/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241807.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241813-holofoil",
+      "name": "Agatha (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "210/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241813.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241816-holofoil",
+      "name": "Avery (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "211/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241816.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241819-holofoil",
+      "name": "Brawly (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "212/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241819.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241822-holofoil",
+      "name": "Caitlin (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "213/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241822.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241826-holofoil",
+      "name": "Doctor (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "214/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241826.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241834-holofoil",
+      "name": "Flannery (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "215/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241834.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241843-holofoil",
+      "name": "Karen's Conviction (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "216/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241843.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241846-holofoil",
+      "name": "Klara (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "217/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241846.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241849-holofoil",
+      "name": "Melony (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "218/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241849.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241854-holofoil",
+      "name": "Peonia (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "219/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241854.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241857-holofoil",
+      "name": "Peony (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "220/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241857.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241863-holofoil",
+      "name": "Siebold (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "221/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241863.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241873-holofoil",
+      "name": "Electrode (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "222/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241873.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241874-holofoil",
+      "name": "Bronzong (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "223/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241874.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241875-holofoil",
+      "name": "Snorlax (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "224/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241875.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241829-holofoil",
+      "name": "Echoing Horn (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "225/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241829.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241876-holofoil",
+      "name": "Fan of Waves (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "226/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241876.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241836-holofoil",
+      "name": "Fog Crystal (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "227/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241836.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241860-holofoil",
+      "name": "Rugged Helmet (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "228/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241860.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241877-holofoil",
+      "name": "Urn of Vitality (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "229/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241877.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241867-holofoil",
+      "name": "Welcoming Lantern (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "230/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241867.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241878-holofoil",
+      "name": "Water Energy (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "231/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241878.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241879-holofoil",
+      "name": "Psychic Energy (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "232/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241879.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-chilling-reign-241880-holofoil",
+      "name": "Fighting Energy (Secret)",
+      "set": "SWSH06: Chilling Reign",
+      "number": "233/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/chilling-reign/241880.jpg",
+      "rarity": "Secret Rare"
+    }
+  ],
+  "sourceDate": "2026-12-21",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-21",
+      "url": "https://tcgcsv.com/tcgplayer/3/2807/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2021-06-18",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-21. The index start date is 18 June 2021. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "5f2196e3dadcfb33eceec6d5d7733877954435b5911a5eecc85c580cbeb57df5"
+}

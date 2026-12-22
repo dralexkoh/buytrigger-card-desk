@@ -1,0 +1,2187 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "brilliant-stars",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-brilliant-stars-263578-normal",
+      "name": "Exeggcute",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "001/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263578.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263579-normal",
+      "name": "Exeggutor",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "002/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263579.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263580-normal",
+      "name": "Shroomish",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "003/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263580.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263583-normal",
+      "name": "Breloom",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "004/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263583.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263585-normal",
+      "name": "Tropius",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "005/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263585.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263589-normal",
+      "name": "Turtwig",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "006/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263589.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263592-normal",
+      "name": "Grotle",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "007/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263592.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263597-holofoil",
+      "name": "Torterra",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "008/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263597.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263595-normal",
+      "name": "Burmy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "009/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263595.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263598-normal",
+      "name": "Wormadam (10)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "010/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263598.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263605-normal",
+      "name": "Mothim",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "011/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263605.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263606-normal",
+      "name": "Cherubi",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "012/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263606.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263608-holofoil",
+      "name": "Shaymin V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "013/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263608.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263611-holofoil",
+      "name": "Shaymin VSTAR",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "014/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263611.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263703-normal",
+      "name": "Karrablast",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "015/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263703.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263704-holofoil",
+      "name": "Zarude V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "016/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263704.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-257299-holofoil",
+      "name": "Charizard V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "017/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/257299.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-257293-holofoil",
+      "name": "Charizard VSTAR",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "018/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/257293.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263705-normal",
+      "name": "Magmar",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "019/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263705.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263708-normal",
+      "name": "Magmortar",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "020/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263708.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263711-holofoil",
+      "name": "Moltres",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "021/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263711.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263715-holofoil",
+      "name": "Entei V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "022/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263715.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263716-normal",
+      "name": "Torkoal",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "023/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263716.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263723-normal",
+      "name": "Chimchar",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "024/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263723.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263724-normal",
+      "name": "Monferno",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "025/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263724.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263725-holofoil",
+      "name": "Infernape",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "026/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263725.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263726-holofoil",
+      "name": "Simisear V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "027/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263726.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263727-holofoil",
+      "name": "Kingler V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "028/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263727.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263728-holofoil",
+      "name": "Kingler VMAX",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "029/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263728.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263729-normal",
+      "name": "Staryu",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "030/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263729.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263730-normal",
+      "name": "Lapras",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "031/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263730.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263731-normal",
+      "name": "Corphish",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "032/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263731.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263732-normal",
+      "name": "Crawdaunt",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "033/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263732.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263733-normal",
+      "name": "Snorunt",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "034/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263733.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263734-normal",
+      "name": "Piplup",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "035/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263734.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263735-normal",
+      "name": "Prinplup",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "036/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263735.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263736-holofoil",
+      "name": "Empoleon",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "037/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263736.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263737-normal",
+      "name": "Buizel",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "038/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263737.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263738-normal",
+      "name": "Floatzel",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "039/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263738.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263740-holofoil",
+      "name": "Lumineon V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "040/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263740.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263741-normal",
+      "name": "Manaphy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "041/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263741.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263742-normal",
+      "name": "Cubchoo",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "042/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263742.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263743-normal",
+      "name": "Beartic",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "043/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263743.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263745-normal",
+      "name": "Eiscue",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "044/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263745.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263747-holofoil",
+      "name": "Raichu V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "045/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263747.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263750-normal",
+      "name": "Electabuzz",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "046/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263750.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263751-normal",
+      "name": "Electivire",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "047/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263751.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263754-holofoil",
+      "name": "Raikou V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "048/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263754.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263755-normal",
+      "name": "Shinx",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "049/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263755.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263756-normal",
+      "name": "Luxio",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "050/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263756.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263757-normal",
+      "name": "Luxray",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "051/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263757.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263758-normal",
+      "name": "Pachirisu",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "052/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263758.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263769-normal",
+      "name": "Clefairy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "053/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263769.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263770-normal",
+      "name": "Clefable",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "054/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263770.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263771-normal",
+      "name": "Starmie",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "055/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263771.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263772-normal",
+      "name": "Mewtwo",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "056/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263772.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263773-holofoil",
+      "name": "Granbull V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "057/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263773.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263774-normal",
+      "name": "Baltoy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "058/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263774.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263775-normal",
+      "name": "Claydol",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "059/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263775.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263776-normal",
+      "name": "Duskull",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "060/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263776.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263777-normal",
+      "name": "Dusclops",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "061/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263777.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263778-holofoil",
+      "name": "Dusknoir",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "062/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263778.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263779-normal",
+      "name": "Chimecho",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "063/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263779.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263780-holofoil",
+      "name": "Whimsicott V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "064/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263780.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263781-holofoil",
+      "name": "Whimsicott VSTAR",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "065/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263781.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263782-normal",
+      "name": "Sigilyph",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "066/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263782.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263783-normal",
+      "name": "Dedenne",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "067/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263783.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263784-holofoil",
+      "name": "Mimikyu V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "068/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263784.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263785-holofoil",
+      "name": "Mimikyu VMAX",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "069/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263785.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263786-normal",
+      "name": "Milcery",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "070/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263786.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263787-normal",
+      "name": "Alcremie",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "071/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263787.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263788-normal",
+      "name": "Hitmontop",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "072/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263788.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263789-normal",
+      "name": "Nosepass",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "073/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263789.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263790-normal",
+      "name": "Trapinch",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "074/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263790.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263791-normal",
+      "name": "Vibrava",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "075/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263791.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263792-normal",
+      "name": "Flygon",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "076/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263792.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263793-normal",
+      "name": "Wormadam (77)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "077/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263793.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263794-normal",
+      "name": "Riolu",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "078/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263794.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263795-holofoil",
+      "name": "Lucario",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "079/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263795.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263796-normal",
+      "name": "Throh",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "080/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263796.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263797-normal",
+      "name": "Sawk",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "081/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263797.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263798-normal",
+      "name": "Golett",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "082/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263798.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263799-normal",
+      "name": "Golurk",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "083/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263799.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263800-normal",
+      "name": "Grimer",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "084/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263800.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263801-normal",
+      "name": "Muk",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "085/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263801.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263802-normal",
+      "name": "Sneasel",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "086/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263802.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263803-normal",
+      "name": "Weavile",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "087/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263803.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263804-holofoil",
+      "name": "Honchkrow V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "088/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263804.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263806-normal",
+      "name": "Spiritomb",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "089/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263806.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263807-normal",
+      "name": "Purrloin",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "090/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263807.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263809-normal",
+      "name": "Liepard",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "091/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263809.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263810-normal",
+      "name": "Impidimp",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "092/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263810.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263811-normal",
+      "name": "Morgrem",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "093/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263811.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263812-normal",
+      "name": "Grimmsnarl",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "094/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263812.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263813-holofoil",
+      "name": "Morpeko V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "095/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263813.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263814-holofoil",
+      "name": "Aggron V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "096/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263814.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263815-holofoil",
+      "name": "Aggron VMAX",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "097/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263815.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263817-normal",
+      "name": "Wormadam (98)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "098/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263817.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263818-normal",
+      "name": "Probopass",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "099/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263818.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263819-normal",
+      "name": "Heatran",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "100/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263819.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263820-normal",
+      "name": "Escavalier",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "101/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263820.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263822-normal",
+      "name": "Klink",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "102/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263822.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263823-normal",
+      "name": "Klang",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "103/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263823.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263824-normal",
+      "name": "Klinklang",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "104/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263824.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263825-holofoil",
+      "name": "Zamazenta V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "105/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263825.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263826-holofoil",
+      "name": "Flygon V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "106/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263826.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263827-normal",
+      "name": "Gible",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "107/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263827.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263828-normal",
+      "name": "Gabite",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "108/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263828.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263829-holofoil",
+      "name": "Garchomp",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "109/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263829.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263830-normal",
+      "name": "Axew",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "110/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263830.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263832-normal",
+      "name": "Fraxure",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "111/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263832.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263833-normal",
+      "name": "Haxorus",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "112/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263833.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263834-normal",
+      "name": "Druddigon",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "113/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263834.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263836-holofoil",
+      "name": "Dracovish V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "114/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263836.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263838-normal",
+      "name": "Farfetch'd",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "115/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263838.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263839-normal",
+      "name": "Castform",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "116/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263839.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263842-normal",
+      "name": "Starly",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "117/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263842.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263843-normal",
+      "name": "Staravia",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "118/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263843.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263844-normal",
+      "name": "Staraptor",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "119/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263844.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263845-normal",
+      "name": "Bidoof",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "120/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263845.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263846-holofoil",
+      "name": "Bibarel",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "121/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263846.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-brilliant-stars-257275-holofoil",
+      "name": "Arceus V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "122/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/257275.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-257279-holofoil",
+      "name": "Arceus VSTAR",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "123/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/257279.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263847-normal",
+      "name": "Minccino",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "124/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263847.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263848-normal",
+      "name": "Cinccino",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "125/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263848.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263849-normal",
+      "name": "Tornadus",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "126/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263849.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263850-normal",
+      "name": "Hawlucha",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "127/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263850.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-brilliant-stars-263851-holofoil",
+      "name": "Drampa V",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "128/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263851.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263852-normal",
+      "name": "Acerola's Premonition",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "129/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263852.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263853-normal",
+      "name": "Barry",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "130/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263853.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263854-normal",
+      "name": "Blunder Policy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "131/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263854.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263855-holofoil",
+      "name": "Boss's Orders [Cyrus]",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "132/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263855.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263856-normal",
+      "name": "Cafe Master",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "133/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263856.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-257306-normal",
+      "name": "Cheren's Care",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "134/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/257306.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263857-normal",
+      "name": "Choice Belt",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "135/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263857.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263858-normal",
+      "name": "Cleansing Gloves",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "136/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263858.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263859-normal",
+      "name": "Collapsed Stadium",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "137/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263859.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263860-normal",
+      "name": "Cynthia's Ambition",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "138/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263860.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263861-normal",
+      "name": "Fresh Water Set",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "139/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263861.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263862-normal",
+      "name": "Friends in Galar",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "140/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263862.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263863-normal",
+      "name": "Gloria",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "141/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263863.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263864-normal",
+      "name": "Hunting Gloves",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "142/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263864.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-257309-normal",
+      "name": "Kindler",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "143/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/257309.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-257310-normal",
+      "name": "Magma Basin",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "144/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/257310.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263865-normal",
+      "name": "Marnie's Pride",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "145/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263865.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263866-normal",
+      "name": "Pot Helmet",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "146/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263866.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263867-holofoil",
+      "name": "Professor's Research [Professor Rowan]",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "147/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263867.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263868-normal",
+      "name": "Roseanne's Backup",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "148/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263868.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263869-normal",
+      "name": "Team Yell's Cheer",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "149/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263869.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263870-normal",
+      "name": "Ultra Ball",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "150/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/263870.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-257307-normal",
+      "name": "Double Turbo Energy",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "151/172",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/brilliant-stars/257307.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-brilliant-stars-263871-holofoil",
+      "name": "Shaymin V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "152/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263871.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263872-holofoil",
+      "name": "Charizard V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "153/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263872.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263873-holofoil",
+      "name": "Charizard V (Alternate Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "154/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263873.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263874-holofoil",
+      "name": "Lumineon V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "155/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263874.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263875-holofoil",
+      "name": "Lumineon V (Alternate Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "156/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263875.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263876-holofoil",
+      "name": "Pikachu V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "157/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263876.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263877-holofoil",
+      "name": "Raichu V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "158/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263877.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263878-holofoil",
+      "name": "Granbull V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "159/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263878.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263879-holofoil",
+      "name": "Whimsicott V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "160/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263879.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263880-holofoil",
+      "name": "Honchkrow V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "161/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263880.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263881-holofoil",
+      "name": "Honchkrow V (Alternate Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "162/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263881.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263882-holofoil",
+      "name": "Zamazenta V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "163/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263882.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263883-holofoil",
+      "name": "Flygon V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "164/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263883.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263884-holofoil",
+      "name": "Arceus V (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "165/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263884.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263885-holofoil",
+      "name": "Arceus V (Alternate Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "166/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263885.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263886-holofoil",
+      "name": "Barry (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "167/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263886.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263887-holofoil",
+      "name": "Cheren's Care (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "168/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263887.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263888-holofoil",
+      "name": "Cynthia's Ambition (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "169/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263888.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263889-holofoil",
+      "name": "Kindler (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "170/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263889.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263890-holofoil",
+      "name": "Marnie's Pride (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "171/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263890.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263891-holofoil",
+      "name": "Roseanne's Backup (Full Art)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "172/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263891.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263892-holofoil",
+      "name": "Shaymin VSTAR (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "173/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263892.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263893-holofoil",
+      "name": "Charizard VSTAR (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "174/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263893.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263895-holofoil",
+      "name": "Whimsicott VSTAR (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "175/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263895.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263896-holofoil",
+      "name": "Arceus VSTAR (Secret) (176)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "176/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263896.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263897-holofoil",
+      "name": "Cheren's Care (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "177/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263897.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263898-holofoil",
+      "name": "Cynthia's Ambition (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "178/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263898.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263899-holofoil",
+      "name": "Kindler (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "179/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263899.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263900-holofoil",
+      "name": "Roseanne's Backup (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "180/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263900.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263901-holofoil",
+      "name": "Galarian Articuno V (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "181/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263901.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263902-holofoil",
+      "name": "Galarian Zapdos V (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "182/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263902.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263903-holofoil",
+      "name": "Galarian Moltres V (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "183/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263903.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263904-holofoil",
+      "name": "Arceus VSTAR (Secret) (184)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "184/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263904.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263906-holofoil",
+      "name": "Magma Basin (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "185/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263906.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-263907-holofoil",
+      "name": "Ultra Ball (Secret)",
+      "set": "SWSH09: Brilliant Stars",
+      "number": "186/172",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/263907.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264210-holofoil",
+      "name": "Flareon",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG01/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264210.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264211-holofoil",
+      "name": "Vaporeon",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG02/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264211.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264212-holofoil",
+      "name": "Octillery",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG03/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264212.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264213-holofoil",
+      "name": "Jolteon",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG04/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264213.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264205-holofoil",
+      "name": "Zekrom",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG05/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264205.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264214-holofoil",
+      "name": "Dusknoir",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG06/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264214.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264215-holofoil",
+      "name": "Dedenne",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG07/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264215.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264216-holofoil",
+      "name": "Alcremie",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG08/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264216.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264204-holofoil",
+      "name": "Ariados",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG09/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264204.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264217-holofoil",
+      "name": "Houndoom",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG10/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264217.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264218-holofoil",
+      "name": "Eevee",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG11/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264218.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264219-holofoil",
+      "name": "Oranguru",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG12/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264219.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264202-holofoil",
+      "name": "Boltund V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG13/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264202.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264209-holofoil",
+      "name": "Sylveon V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG14/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264209.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264208-holofoil",
+      "name": "Sylveon VMAX",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG15/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264208.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264221-holofoil",
+      "name": "Mimikyu V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG16/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264221.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264222-holofoil",
+      "name": "Mimikyu VMAX",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG17/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264222.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264224-holofoil",
+      "name": "Single Strike Urshifu V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG18/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264224.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264225-holofoil",
+      "name": "Single Strike Urshifu VMAX",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG19/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264225.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264226-holofoil",
+      "name": "Rapid Strike Urshifu V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG20/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264226.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264227-holofoil",
+      "name": "Rapid Strike Urshifu VMAX",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG21/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264227.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264207-holofoil",
+      "name": "Umbreon V",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG22/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264207.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264206-holofoil",
+      "name": "Umbreon VMAX",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG23/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264206.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264228-holofoil",
+      "name": "Acerola's Premonition",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG24/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264228.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264203-holofoil",
+      "name": "Cafe Master",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG25/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264203.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264229-holofoil",
+      "name": "Gloria",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG26/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264229.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264230-holofoil",
+      "name": "Rapid Strike Style Mustard",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG27/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264230.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264231-holofoil",
+      "name": "Single Strike Style Mustard",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG28/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264231.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264232-holofoil",
+      "name": "Single Strike Urshifu VMAX (Secret)",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG29/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264232.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-brilliant-stars-264234-holofoil",
+      "name": "Rapid Strike Urshifu VMAX (Secret)",
+      "set": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG30/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/brilliant-stars/264234.jpg",
+      "rarity": "Ultra Rare"
+    }
+  ],
+  "sourceDate": "2026-12-21",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-21",
+      "url": "https://tcgcsv.com/tcgplayer/3/2948/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2022-02-25",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-21. The index start date is 25 February 2022. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "b59cef67d6328de67e4aa874a036bb6b7c4b0d570b4663046fee39d51d5dceca"
+}

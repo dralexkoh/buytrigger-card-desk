@@ -1,0 +1,963 @@
+{
+  "schemaVersion": 1,
+  "index": "celebrations",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-21",
+  "sourceBuildAt": "2026-12-21T20:06:23+00:00",
+  "expiresAt": "2026-12-23T20:06:23+00:00",
+  "cards": [
+    {
+      "productId": "250300",
+      "groupId": "2867",
+      "name": "Ho-Oh",
+      "set": "Celebrations",
+      "number": "001/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250300.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250301",
+      "groupId": "2867",
+      "name": "Reshiram",
+      "set": "Celebrations",
+      "number": "002/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250301.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250298",
+      "groupId": "2867",
+      "name": "Kyogre",
+      "set": "Celebrations",
+      "number": "003/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250298.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250302",
+      "groupId": "2867",
+      "name": "Palkia",
+      "set": "Celebrations",
+      "number": "004/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250302.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250303",
+      "groupId": "2867",
+      "name": "Pikachu",
+      "set": "Celebrations",
+      "number": "005/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250303.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250304",
+      "groupId": "2867",
+      "name": "Flying Pikachu V",
+      "set": "Celebrations",
+      "number": "006/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250304.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.02,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250305",
+      "groupId": "2867",
+      "name": "Flying Pikachu VMAX",
+      "set": "Celebrations",
+      "number": "007/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250305.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250306",
+      "groupId": "2867",
+      "name": "Surfing Pikachu V",
+      "set": "Celebrations",
+      "number": "008/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250306.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.9,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250307",
+      "groupId": "2867",
+      "name": "Surfing Pikachu VMAX",
+      "set": "Celebrations",
+      "number": "009/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250307.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.44,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250308",
+      "groupId": "2867",
+      "name": "Zekrom",
+      "set": "Celebrations",
+      "number": "010/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250308.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250309",
+      "groupId": "2867",
+      "name": "Mew",
+      "set": "Celebrations",
+      "number": "011/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250309.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250310",
+      "groupId": "2867",
+      "name": "Xerneas",
+      "set": "Celebrations",
+      "number": "012/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250310.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250311",
+      "groupId": "2867",
+      "name": "Cosmog",
+      "set": "Celebrations",
+      "number": "013/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250311.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250297",
+      "groupId": "2867",
+      "name": "Cosmoem",
+      "set": "Celebrations",
+      "number": "014/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250297.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.33,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250312",
+      "groupId": "2867",
+      "name": "Lunala",
+      "set": "Celebrations",
+      "number": "015/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250312.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250313",
+      "groupId": "2867",
+      "name": "Zacian V",
+      "set": "Celebrations",
+      "number": "016/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250313.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.69,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250314",
+      "groupId": "2867",
+      "name": "Groudon",
+      "set": "Celebrations",
+      "number": "017/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250314.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250299",
+      "groupId": "2867",
+      "name": "Zamazenta V",
+      "set": "Celebrations",
+      "number": "018/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250299.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.71,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250315",
+      "groupId": "2867",
+      "name": "Yveltal",
+      "set": "Celebrations",
+      "number": "019/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250315.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250296",
+      "groupId": "2867",
+      "name": "Dialga",
+      "set": "Celebrations",
+      "number": "020/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250296.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250316",
+      "groupId": "2867",
+      "name": "Solgaleo",
+      "set": "Celebrations",
+      "number": "021/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250316.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250317",
+      "groupId": "2867",
+      "name": "Lugia",
+      "set": "Celebrations",
+      "number": "022/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250317.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.41,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250318",
+      "groupId": "2867",
+      "name": "Professor's Research [Professor Oak]",
+      "set": "Celebrations",
+      "number": "023/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250318.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.33,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250293",
+      "groupId": "2867",
+      "name": "Professor's Research [Professor Oak] (Full Art)",
+      "set": "Celebrations",
+      "number": "024/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250293.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250295",
+      "groupId": "2867",
+      "name": "Mew (Secret)",
+      "set": "Celebrations",
+      "number": "025/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250295.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 49.59,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2867/prices",
+          "sourceSha256": "853b980c9463592e5b61176737eb22cedda0faadf1cfaffb3de182f0dd1f4cdf"
+        }
+      ]
+    },
+    {
+      "productId": "250319",
+      "groupId": "2931",
+      "name": "Blastoise",
+      "set": "Celebrations: Classic Collection",
+      "number": "2/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250319.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250320",
+      "groupId": "2931",
+      "name": "Charizard",
+      "set": "Celebrations: Classic Collection",
+      "number": "4/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250320.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 106.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250294",
+      "groupId": "2931",
+      "name": "Dark Gyarados",
+      "set": "Celebrations: Classic Collection",
+      "number": "8/82",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250294.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250328",
+      "groupId": "2931",
+      "name": "Team Magma's Groudon",
+      "set": "Celebrations: Classic Collection",
+      "number": "9/95",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250328.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250321",
+      "groupId": "2931",
+      "name": "Venusaur",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250321.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 9.97,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250333",
+      "groupId": "2931",
+      "name": "Claydol",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/106",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250333.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250324",
+      "groupId": "2931",
+      "name": "Rocket's Zapdos",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250324.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250323",
+      "groupId": "2931",
+      "name": "Here Comes Team Rocket!",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/82",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250323.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250332",
+      "groupId": "2931",
+      "name": "Umbreon Star",
+      "set": "Celebrations: Classic Collection",
+      "number": "17/17",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250332.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 67.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250326",
+      "groupId": "2931",
+      "name": "Cleffa",
+      "set": "Celebrations: Classic Collection",
+      "number": "20/111",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250326.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.05,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250325",
+      "groupId": "2931",
+      "name": "Birthday Pikachu",
+      "set": "Celebrations: Classic Collection",
+      "number": "24/53",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250325.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 24.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250339",
+      "groupId": "2931",
+      "name": "Mewtwo EX",
+      "set": "Celebrations: Classic Collection",
+      "number": "54/99",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250339.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 12.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250342",
+      "groupId": "2931",
+      "name": "Tapu Lele GX",
+      "set": "Celebrations: Classic Collection",
+      "number": "60/145",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250342.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250327",
+      "groupId": "2931",
+      "name": "Shining Magikarp",
+      "set": "Celebrations: Classic Collection",
+      "number": "66/64",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250327.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 27.45,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250322",
+      "groupId": "2931",
+      "name": "Imposter Professor Oak",
+      "set": "Celebrations: Classic Collection",
+      "number": "73/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250322.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250341",
+      "groupId": "2931",
+      "name": "M Rayquaza EX",
+      "set": "Celebrations: Classic Collection",
+      "number": "76/108",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250341.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 23.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250329",
+      "groupId": "2931",
+      "name": "Rocket's Admin.",
+      "set": "Celebrations: Classic Collection",
+      "number": "86/109",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250329.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250330",
+      "groupId": "2931",
+      "name": "Mew ex",
+      "set": "Celebrations: Classic Collection",
+      "number": "88/92",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250330.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 13.85,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250331",
+      "groupId": "2931",
+      "name": "Gardevoir ex (Delta Species)",
+      "set": "Celebrations: Classic Collection",
+      "number": "93/101",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250331.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250340",
+      "groupId": "2931",
+      "name": "Xerneas EX",
+      "set": "Celebrations: Classic Collection",
+      "number": "97/146",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250340.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.92,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250336",
+      "groupId": "2931",
+      "name": "Donphan (Prime)",
+      "set": "Celebrations: Classic Collection",
+      "number": "107/123",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250336.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250334",
+      "groupId": "2931",
+      "name": "Luxray GL LV.X",
+      "set": "Celebrations: Classic Collection",
+      "number": "109/111",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250334.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250337",
+      "groupId": "2931",
+      "name": "Reshiram",
+      "set": "Celebrations: Classic Collection",
+      "number": "113/114",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250337.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 13.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250338",
+      "groupId": "2931",
+      "name": "Zekrom",
+      "set": "Celebrations: Classic Collection",
+      "number": "114/114",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250338.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 16.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    },
+    {
+      "productId": "250335",
+      "groupId": "2931",
+      "name": "Garchomp C LV.X",
+      "set": "Celebrations: Classic Collection",
+      "number": "145/147",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250335.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/2931/prices",
+          "sourceSha256": "af3de79a4796df6535a7baf0fcd80f63de5ea5099b5d402b36ee58f9438eb443"
+        }
+      ]
+    }
+  ]
+}

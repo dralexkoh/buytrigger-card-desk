@@ -1,0 +1,4687 @@
+{
+  "schemaVersion": 1,
+  "index": "astral-radiance",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-21",
+  "sourceBuildAt": "2026-12-21T20:06:23+00:00",
+  "expiresAt": "2026-12-23T20:06:23+00:00",
+  "cards": [
+    {
+      "productId": "272201",
+      "groupId": "3040",
+      "name": "Beedrill V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "001/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272201.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.95,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272202",
+      "groupId": "3040",
+      "name": "Hisuian Voltorb",
+      "set": "SWSH10: Astral Radiance",
+      "number": "002/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272202.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272203",
+      "groupId": "3040",
+      "name": "Hisuian Electrode",
+      "set": "SWSH10: Astral Radiance",
+      "number": "003/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272203.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272204",
+      "groupId": "3040",
+      "name": "Scyther (004)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "004/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272204.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272205",
+      "groupId": "3040",
+      "name": "Scyther (005)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "005/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272205.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272206",
+      "groupId": "3040",
+      "name": "Yanma",
+      "set": "SWSH10: Astral Radiance",
+      "number": "006/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272206.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272207",
+      "groupId": "3040",
+      "name": "Yanmega",
+      "set": "SWSH10: Astral Radiance",
+      "number": "007/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272207.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272208",
+      "groupId": "3040",
+      "name": "Heracross",
+      "set": "SWSH10: Astral Radiance",
+      "number": "008/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272208.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272209",
+      "groupId": "3040",
+      "name": "Kricketot",
+      "set": "SWSH10: Astral Radiance",
+      "number": "009/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272209.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272210",
+      "groupId": "3040",
+      "name": "Kricketune",
+      "set": "SWSH10: Astral Radiance",
+      "number": "010/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272210.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272211",
+      "groupId": "3040",
+      "name": "Combee",
+      "set": "SWSH10: Astral Radiance",
+      "number": "011/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272211.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272212",
+      "groupId": "3040",
+      "name": "Vespiquen",
+      "set": "SWSH10: Astral Radiance",
+      "number": "012/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272212.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272213",
+      "groupId": "3040",
+      "name": "Leafeon",
+      "set": "SWSH10: Astral Radiance",
+      "number": "013/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272213.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272214",
+      "groupId": "3040",
+      "name": "Shaymin",
+      "set": "SWSH10: Astral Radiance",
+      "number": "014/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272214.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272215",
+      "groupId": "3040",
+      "name": "Petilil",
+      "set": "SWSH10: Astral Radiance",
+      "number": "015/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272215.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272216",
+      "groupId": "3040",
+      "name": "Hisuian Lilligant",
+      "set": "SWSH10: Astral Radiance",
+      "number": "016/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272216.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272217",
+      "groupId": "3040",
+      "name": "Hisuian Lilligant V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "017/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272217.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272218",
+      "groupId": "3040",
+      "name": "Hisuian Lilligant VSTAR",
+      "set": "SWSH10: Astral Radiance",
+      "number": "018/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272218.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272219",
+      "groupId": "3040",
+      "name": "Rowlet",
+      "set": "SWSH10: Astral Radiance",
+      "number": "019/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272219.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272220",
+      "groupId": "3040",
+      "name": "Dartrix",
+      "set": "SWSH10: Astral Radiance",
+      "number": "020/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272220.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272221",
+      "groupId": "3040",
+      "name": "Ponyta",
+      "set": "SWSH10: Astral Radiance",
+      "number": "021/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272221.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272222",
+      "groupId": "3040",
+      "name": "Rapidash",
+      "set": "SWSH10: Astral Radiance",
+      "number": "022/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272222.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272223",
+      "groupId": "3040",
+      "name": "Cyndaquil",
+      "set": "SWSH10: Astral Radiance",
+      "number": "023/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272223.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272224",
+      "groupId": "3040",
+      "name": "Quilava",
+      "set": "SWSH10: Astral Radiance",
+      "number": "024/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272224.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272225",
+      "groupId": "3040",
+      "name": "Heatran V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "025/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272225.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.87,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272226",
+      "groupId": "3040",
+      "name": "Heatran VMAX",
+      "set": "SWSH10: Astral Radiance",
+      "number": "026/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272226.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272227",
+      "groupId": "3040",
+      "name": "Radiant Heatran",
+      "set": "SWSH10: Astral Radiance",
+      "number": "027/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272227.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272228",
+      "groupId": "3040",
+      "name": "Psyduck",
+      "set": "SWSH10: Astral Radiance",
+      "number": "028/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272228.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272229",
+      "groupId": "3040",
+      "name": "Golduck",
+      "set": "SWSH10: Astral Radiance",
+      "number": "029/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272229.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272230",
+      "groupId": "3040",
+      "name": "Starmie V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "030/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272230.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.9,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272231",
+      "groupId": "3040",
+      "name": "Swinub",
+      "set": "SWSH10: Astral Radiance",
+      "number": "031/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272231.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272232",
+      "groupId": "3040",
+      "name": "Piloswine",
+      "set": "SWSH10: Astral Radiance",
+      "number": "032/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272232.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272233",
+      "groupId": "3040",
+      "name": "Mamoswine",
+      "set": "SWSH10: Astral Radiance",
+      "number": "033/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272233.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272234",
+      "groupId": "3040",
+      "name": "Mantine",
+      "set": "SWSH10: Astral Radiance",
+      "number": "034/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272234.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272235",
+      "groupId": "3040",
+      "name": "Barboach",
+      "set": "SWSH10: Astral Radiance",
+      "number": "035/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272235.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272236",
+      "groupId": "3040",
+      "name": "Whiscash",
+      "set": "SWSH10: Astral Radiance",
+      "number": "036/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272236.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272237",
+      "groupId": "3040",
+      "name": "Regice",
+      "set": "SWSH10: Astral Radiance",
+      "number": "037/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272237.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272238",
+      "groupId": "3040",
+      "name": "Glaceon",
+      "set": "SWSH10: Astral Radiance",
+      "number": "038/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272238.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272239",
+      "groupId": "3040",
+      "name": "Origin Forme Palkia V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "039/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272239.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272240",
+      "groupId": "3040",
+      "name": "Origin Forme Palkia VSTAR",
+      "set": "SWSH10: Astral Radiance",
+      "number": "040/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272240.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.59,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272241",
+      "groupId": "3040",
+      "name": "Oshawott",
+      "set": "SWSH10: Astral Radiance",
+      "number": "041/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272241.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272242",
+      "groupId": "3040",
+      "name": "Dewott",
+      "set": "SWSH10: Astral Radiance",
+      "number": "042/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272242.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272243",
+      "groupId": "3040",
+      "name": "Hisuian Basculin",
+      "set": "SWSH10: Astral Radiance",
+      "number": "043/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272243.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272244",
+      "groupId": "3040",
+      "name": "Hisuian Basculegion",
+      "set": "SWSH10: Astral Radiance",
+      "number": "044/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272244.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272245",
+      "groupId": "3040",
+      "name": "Keldeo",
+      "set": "SWSH10: Astral Radiance",
+      "number": "045/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272245.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272246",
+      "groupId": "3040",
+      "name": "Radiant Greninja",
+      "set": "SWSH10: Astral Radiance",
+      "number": "046/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272246.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272247",
+      "groupId": "3040",
+      "name": "Bergmite",
+      "set": "SWSH10: Astral Radiance",
+      "number": "047/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272247.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272248",
+      "groupId": "3040",
+      "name": "Hisuian Avalugg",
+      "set": "SWSH10: Astral Radiance",
+      "number": "048/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272248.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272249",
+      "groupId": "3040",
+      "name": "Galarian Mr. Rime V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "049/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272249.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272250",
+      "groupId": "3040",
+      "name": "Luxray V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "050/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272250.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.31,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272252",
+      "groupId": "3040",
+      "name": "Regieleki",
+      "set": "SWSH10: Astral Radiance",
+      "number": "051/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272252.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272253",
+      "groupId": "3040",
+      "name": "Hisuian Typhlosion",
+      "set": "SWSH10: Astral Radiance",
+      "number": "052/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272253.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272254",
+      "groupId": "3040",
+      "name": "Hisuian Typhlosion V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "053/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272254.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272255",
+      "groupId": "3040",
+      "name": "Hisuian Typhlosion VSTAR",
+      "set": "SWSH10: Astral Radiance",
+      "number": "054/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272255.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272256",
+      "groupId": "3040",
+      "name": "Togepi",
+      "set": "SWSH10: Astral Radiance",
+      "number": "055/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272256.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272257",
+      "groupId": "3040",
+      "name": "Togetic",
+      "set": "SWSH10: Astral Radiance",
+      "number": "056/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272257.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272258",
+      "groupId": "3040",
+      "name": "Togekiss",
+      "set": "SWSH10: Astral Radiance",
+      "number": "057/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272258.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272259",
+      "groupId": "3040",
+      "name": "Misdreavus",
+      "set": "SWSH10: Astral Radiance",
+      "number": "058/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272259.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272260",
+      "groupId": "3040",
+      "name": "Mismagius",
+      "set": "SWSH10: Astral Radiance",
+      "number": "059/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272260.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272261",
+      "groupId": "3040",
+      "name": "Ralts",
+      "set": "SWSH10: Astral Radiance",
+      "number": "060/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272261.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272262",
+      "groupId": "3040",
+      "name": "Kirlia",
+      "set": "SWSH10: Astral Radiance",
+      "number": "061/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272262.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272263",
+      "groupId": "3040",
+      "name": "Gallade",
+      "set": "SWSH10: Astral Radiance",
+      "number": "062/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272263.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272264",
+      "groupId": "3040",
+      "name": "Drifloon",
+      "set": "SWSH10: Astral Radiance",
+      "number": "063/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272264.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272265",
+      "groupId": "3040",
+      "name": "Drifblim",
+      "set": "SWSH10: Astral Radiance",
+      "number": "064/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272265.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272266",
+      "groupId": "3040",
+      "name": "Uxie",
+      "set": "SWSH10: Astral Radiance",
+      "number": "065/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272266.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272267",
+      "groupId": "3040",
+      "name": "Mesprit",
+      "set": "SWSH10: Astral Radiance",
+      "number": "066/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272267.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272268",
+      "groupId": "3040",
+      "name": "Azelf",
+      "set": "SWSH10: Astral Radiance",
+      "number": "067/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272268.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272269",
+      "groupId": "3040",
+      "name": "Diancie",
+      "set": "SWSH10: Astral Radiance",
+      "number": "068/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272269.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272270",
+      "groupId": "3040",
+      "name": "Wyrdeer",
+      "set": "SWSH10: Astral Radiance",
+      "number": "069/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272270.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272271",
+      "groupId": "3040",
+      "name": "Hisuian Growlithe",
+      "set": "SWSH10: Astral Radiance",
+      "number": "070/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272271.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272272",
+      "groupId": "3040",
+      "name": "Hisuian Arcanine",
+      "set": "SWSH10: Astral Radiance",
+      "number": "071/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272272.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272273",
+      "groupId": "3040",
+      "name": "Machamp V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "072/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272273.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.99,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272274",
+      "groupId": "3040",
+      "name": "Machamp VMAX",
+      "set": "SWSH10: Astral Radiance",
+      "number": "073/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272274.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272275",
+      "groupId": "3040",
+      "name": "Sudowoodo",
+      "set": "SWSH10: Astral Radiance",
+      "number": "074/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272275.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272276",
+      "groupId": "3040",
+      "name": "Regirock",
+      "set": "SWSH10: Astral Radiance",
+      "number": "075/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272276.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272277",
+      "groupId": "3040",
+      "name": "Cranidos",
+      "set": "SWSH10: Astral Radiance",
+      "number": "076/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272277.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272278",
+      "groupId": "3040",
+      "name": "Rampardos",
+      "set": "SWSH10: Astral Radiance",
+      "number": "077/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272278.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.48,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272279",
+      "groupId": "3040",
+      "name": "Lucario V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "078/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272279.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.31,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272280",
+      "groupId": "3040",
+      "name": "Hippopotas",
+      "set": "SWSH10: Astral Radiance",
+      "number": "079/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272280.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272281",
+      "groupId": "3040",
+      "name": "Hippowdon",
+      "set": "SWSH10: Astral Radiance",
+      "number": "080/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272281.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272282",
+      "groupId": "3040",
+      "name": "Radiant Hawlucha",
+      "set": "SWSH10: Astral Radiance",
+      "number": "081/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272282.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.6,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272283",
+      "groupId": "3040",
+      "name": "Hisuian Decidueye",
+      "set": "SWSH10: Astral Radiance",
+      "number": "082/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272283.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272284",
+      "groupId": "3040",
+      "name": "Hisuian Decidueye V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "083/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272284.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272285",
+      "groupId": "3040",
+      "name": "Hisuian Decidueye VSTAR",
+      "set": "SWSH10: Astral Radiance",
+      "number": "084/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272285.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272286",
+      "groupId": "3040",
+      "name": "Kleavor (85)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "085/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272286.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272287",
+      "groupId": "3040",
+      "name": "Kleavor (86)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "086/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272287.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272288",
+      "groupId": "3040",
+      "name": "Kleavor V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "087/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272288.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272289",
+      "groupId": "3040",
+      "name": "Hisuian Qwilfish (88)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "088/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272289.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272290",
+      "groupId": "3040",
+      "name": "Hisuian Qwilfish (89)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "089/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272290.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272291",
+      "groupId": "3040",
+      "name": "Hisuian Overqwil (90)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "090/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272291.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272292",
+      "groupId": "3040",
+      "name": "Hisuian Overqwil (91)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "091/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272292.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272293",
+      "groupId": "3040",
+      "name": "Hisuian Sneasel",
+      "set": "SWSH10: Astral Radiance",
+      "number": "092/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272293.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272294",
+      "groupId": "3040",
+      "name": "Hisuian Sneasler",
+      "set": "SWSH10: Astral Radiance",
+      "number": "093/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272294.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272295",
+      "groupId": "3040",
+      "name": "Hisuian Sneasler V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "094/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272295.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.94,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272296",
+      "groupId": "3040",
+      "name": "Poochyena",
+      "set": "SWSH10: Astral Radiance",
+      "number": "095/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272296.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272297",
+      "groupId": "3040",
+      "name": "Mightyena",
+      "set": "SWSH10: Astral Radiance",
+      "number": "096/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272297.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272298",
+      "groupId": "3040",
+      "name": "Absol",
+      "set": "SWSH10: Astral Radiance",
+      "number": "097/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272298.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272299",
+      "groupId": "3040",
+      "name": "Darkrai V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "098/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272299.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272300",
+      "groupId": "3040",
+      "name": "Darkrai VSTAR",
+      "set": "SWSH10: Astral Radiance",
+      "number": "099/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272300.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.89,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272301",
+      "groupId": "3040",
+      "name": "Hisuian Samurott",
+      "set": "SWSH10: Astral Radiance",
+      "number": "100/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272301.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.3,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272302",
+      "groupId": "3040",
+      "name": "Hisuian Samurott V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "101/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272302.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.86,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272303",
+      "groupId": "3040",
+      "name": "Hisuian Samurott VSTAR",
+      "set": "SWSH10: Astral Radiance",
+      "number": "102/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272303.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272304",
+      "groupId": "3040",
+      "name": "Nickit",
+      "set": "SWSH10: Astral Radiance",
+      "number": "103/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272304.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272305",
+      "groupId": "3040",
+      "name": "Thievul",
+      "set": "SWSH10: Astral Radiance",
+      "number": "104/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272305.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272306",
+      "groupId": "3040",
+      "name": "Magnemite",
+      "set": "SWSH10: Astral Radiance",
+      "number": "105/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272306.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272307",
+      "groupId": "3040",
+      "name": "Magneton",
+      "set": "SWSH10: Astral Radiance",
+      "number": "106/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272307.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272310",
+      "groupId": "3040",
+      "name": "Magnezone",
+      "set": "SWSH10: Astral Radiance",
+      "number": "107/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272310.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272708",
+      "groupId": "3040",
+      "name": "Registeel",
+      "set": "SWSH10: Astral Radiance",
+      "number": "108/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272708.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272324",
+      "groupId": "3040",
+      "name": "Shieldon",
+      "set": "SWSH10: Astral Radiance",
+      "number": "109/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272324.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272325",
+      "groupId": "3040",
+      "name": "Bastiodon",
+      "set": "SWSH10: Astral Radiance",
+      "number": "110/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272325.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272332",
+      "groupId": "3040",
+      "name": "Bronzor",
+      "set": "SWSH10: Astral Radiance",
+      "number": "111/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272332.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272337",
+      "groupId": "3040",
+      "name": "Bronzong",
+      "set": "SWSH10: Astral Radiance",
+      "number": "112/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272337.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272338",
+      "groupId": "3040",
+      "name": "Origin Forme Dialga V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "113/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272338.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272339",
+      "groupId": "3040",
+      "name": "Origin Forme Dialga VSTAR",
+      "set": "SWSH10: Astral Radiance",
+      "number": "114/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272339.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272343",
+      "groupId": "3040",
+      "name": "Pawniard",
+      "set": "SWSH10: Astral Radiance",
+      "number": "115/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272343.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272345",
+      "groupId": "3040",
+      "name": "Bisharp",
+      "set": "SWSH10: Astral Radiance",
+      "number": "116/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272345.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272346",
+      "groupId": "3040",
+      "name": "Garchomp V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "117/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272346.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272349",
+      "groupId": "3040",
+      "name": "Regidrago",
+      "set": "SWSH10: Astral Radiance",
+      "number": "118/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272349.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272353",
+      "groupId": "3040",
+      "name": "Eevee",
+      "set": "SWSH10: Astral Radiance",
+      "number": "119/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272353.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.31,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272355",
+      "groupId": "3040",
+      "name": "Hoothoot",
+      "set": "SWSH10: Astral Radiance",
+      "number": "120/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272355.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272356",
+      "groupId": "3040",
+      "name": "Noctowl",
+      "set": "SWSH10: Astral Radiance",
+      "number": "121/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272356.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272359",
+      "groupId": "3040",
+      "name": "Teddiursa",
+      "set": "SWSH10: Astral Radiance",
+      "number": "122/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272359.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272360",
+      "groupId": "3040",
+      "name": "Ursaring",
+      "set": "SWSH10: Astral Radiance",
+      "number": "123/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272360.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272361",
+      "groupId": "3040",
+      "name": "Ursaluna",
+      "set": "SWSH10: Astral Radiance",
+      "number": "124/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272361.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272362",
+      "groupId": "3040",
+      "name": "Stantler",
+      "set": "SWSH10: Astral Radiance",
+      "number": "125/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272362.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272363",
+      "groupId": "3040",
+      "name": "Miltank",
+      "set": "SWSH10: Astral Radiance",
+      "number": "126/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272363.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272364",
+      "groupId": "3040",
+      "name": "Glameow",
+      "set": "SWSH10: Astral Radiance",
+      "number": "127/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272364.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272367",
+      "groupId": "3040",
+      "name": "Purugly",
+      "set": "SWSH10: Astral Radiance",
+      "number": "128/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272367.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272370",
+      "groupId": "3040",
+      "name": "Chatot",
+      "set": "SWSH10: Astral Radiance",
+      "number": "129/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272370.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272371",
+      "groupId": "3040",
+      "name": "Regigigas",
+      "set": "SWSH10: Astral Radiance",
+      "number": "130/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272371.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272372",
+      "groupId": "3040",
+      "name": "Rufflet",
+      "set": "SWSH10: Astral Radiance",
+      "number": "131/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272372.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272373",
+      "groupId": "3040",
+      "name": "Hisuian Braviary",
+      "set": "SWSH10: Astral Radiance",
+      "number": "132/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272373.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272375",
+      "groupId": "3040",
+      "name": "Oranguru V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "133/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272375.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272377",
+      "groupId": "3040",
+      "name": "Wyrdeer V",
+      "set": "SWSH10: Astral Radiance",
+      "number": "134/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272377.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272387",
+      "groupId": "3040",
+      "name": "Adaman",
+      "set": "SWSH10: Astral Radiance",
+      "number": "135/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272387.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272388",
+      "groupId": "3040",
+      "name": "Canceling Cologne",
+      "set": "SWSH10: Astral Radiance",
+      "number": "136/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272388.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272389",
+      "groupId": "3040",
+      "name": "Choy",
+      "set": "SWSH10: Astral Radiance",
+      "number": "137/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272389.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272390",
+      "groupId": "3040",
+      "name": "Cyllene",
+      "set": "SWSH10: Astral Radiance",
+      "number": "138/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272390.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272391",
+      "groupId": "3040",
+      "name": "Dark Patch",
+      "set": "SWSH10: Astral Radiance",
+      "number": "139/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272391.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272392",
+      "groupId": "3040",
+      "name": "Energy Loto",
+      "set": "SWSH10: Astral Radiance",
+      "number": "140/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272392.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272393",
+      "groupId": "3040",
+      "name": "Feather Ball",
+      "set": "SWSH10: Astral Radiance",
+      "number": "141/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272393.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272394",
+      "groupId": "3040",
+      "name": "Gapejaw Bog",
+      "set": "SWSH10: Astral Radiance",
+      "number": "142/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272394.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272395",
+      "groupId": "3040",
+      "name": "Gardenia's Vigor",
+      "set": "SWSH10: Astral Radiance",
+      "number": "143/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272395.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272396",
+      "groupId": "3040",
+      "name": "Grant",
+      "set": "SWSH10: Astral Radiance",
+      "number": "144/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272396.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272397",
+      "groupId": "3040",
+      "name": "Gutsy Pickaxe",
+      "set": "SWSH10: Astral Radiance",
+      "number": "145/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272397.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272398",
+      "groupId": "3040",
+      "name": "Hisuian Heavy Ball",
+      "set": "SWSH10: Astral Radiance",
+      "number": "146/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272398.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272399",
+      "groupId": "3040",
+      "name": "Irida",
+      "set": "SWSH10: Astral Radiance",
+      "number": "147/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272399.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272400",
+      "groupId": "3040",
+      "name": "Jubilife Village",
+      "set": "SWSH10: Astral Radiance",
+      "number": "148/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272400.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272401",
+      "groupId": "3040",
+      "name": "Kamado",
+      "set": "SWSH10: Astral Radiance",
+      "number": "149/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272401.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272402",
+      "groupId": "3040",
+      "name": "Roxanne",
+      "set": "SWSH10: Astral Radiance",
+      "number": "150/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272402.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272403",
+      "groupId": "3040",
+      "name": "Spicy Seasoned Curry",
+      "set": "SWSH10: Astral Radiance",
+      "number": "151/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272403.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272404",
+      "groupId": "3040",
+      "name": "Supereffective Glasses",
+      "set": "SWSH10: Astral Radiance",
+      "number": "152/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272404.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272405",
+      "groupId": "3040",
+      "name": "Sweet Honey",
+      "set": "SWSH10: Astral Radiance",
+      "number": "153/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272405.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272406",
+      "groupId": "3040",
+      "name": "Switch Cart",
+      "set": "SWSH10: Astral Radiance",
+      "number": "154/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272406.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272407",
+      "groupId": "3040",
+      "name": "Temple of Sinnoh",
+      "set": "SWSH10: Astral Radiance",
+      "number": "155/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272407.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272408",
+      "groupId": "3040",
+      "name": "Trekking Shoes",
+      "set": "SWSH10: Astral Radiance",
+      "number": "156/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272408.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272409",
+      "groupId": "3040",
+      "name": "Unidentified Fossil",
+      "set": "SWSH10: Astral Radiance",
+      "number": "157/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272409.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272410",
+      "groupId": "3040",
+      "name": "Wait and See Turbo",
+      "set": "SWSH10: Astral Radiance",
+      "number": "158/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272410.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272411",
+      "groupId": "3040",
+      "name": "Zisu",
+      "set": "SWSH10: Astral Radiance",
+      "number": "159/189",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/astral-radiance/272411.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272412",
+      "groupId": "3040",
+      "name": "Beedrill V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "160/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272412.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.53,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272413",
+      "groupId": "3040",
+      "name": "Beedrill V (Alternate Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "161/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272413.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 67.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272414",
+      "groupId": "3040",
+      "name": "Hisuian Lilligant V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "162/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272414.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272415",
+      "groupId": "3040",
+      "name": "Hisuian Lilligant V (Alternate Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "163/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272415.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 27.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272416",
+      "groupId": "3040",
+      "name": "Virizion V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "164/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272416.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272417",
+      "groupId": "3040",
+      "name": "Heatran V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "165/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272417.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272418",
+      "groupId": "3040",
+      "name": "Starmie V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "166/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272418.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272419",
+      "groupId": "3040",
+      "name": "Origin Forme Palkia V (Alternate Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "167/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272419.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 90.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272420",
+      "groupId": "3040",
+      "name": "Luxray V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "168/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272420.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272709",
+      "groupId": "3040",
+      "name": "Hisuian Typhlosion V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "169/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272709.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.41,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272710",
+      "groupId": "3040",
+      "name": "Jirachi V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "170/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272710.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 24.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272421",
+      "groupId": "3040",
+      "name": "Machamp V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "171/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272421.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 10.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272422",
+      "groupId": "3040",
+      "name": "Machamp V (Alternate Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "172/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272422.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 171.96,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272423",
+      "groupId": "3040",
+      "name": "Hisuian Decidueye V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "173/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272423.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.9,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272424",
+      "groupId": "3040",
+      "name": "Hisuian Sneasler V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "174/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272424.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272425",
+      "groupId": "3040",
+      "name": "Hisuian Sneasler V (Alternate Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "175/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272425.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 31.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272426",
+      "groupId": "3040",
+      "name": "Hisuian Samurott V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "176/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272426.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272427",
+      "groupId": "3040",
+      "name": "Origin Forme Dialga V (Alternate Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "177/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272427.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 58.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272428",
+      "groupId": "3040",
+      "name": "Garchomp V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "178/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272428.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 10.58,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272429",
+      "groupId": "3040",
+      "name": "Oranguru V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "179/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272429.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.0,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272430",
+      "groupId": "3040",
+      "name": "Wyrdeer V (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "180/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272430.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272431",
+      "groupId": "3040",
+      "name": "Adaman (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "181/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272431.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.33,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272432",
+      "groupId": "3040",
+      "name": "Choy (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "182/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272432.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272433",
+      "groupId": "3040",
+      "name": "Cyllene (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "183/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272433.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272434",
+      "groupId": "3040",
+      "name": "Gardenia's Vigor (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "184/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272434.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272435",
+      "groupId": "3040",
+      "name": "Grant (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "185/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272435.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272436",
+      "groupId": "3040",
+      "name": "Irida (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "186/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272436.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.58,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272437",
+      "groupId": "3040",
+      "name": "Kamado (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "187/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272437.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272438",
+      "groupId": "3040",
+      "name": "Roxanne (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "188/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272438.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272439",
+      "groupId": "3040",
+      "name": "Zisu (Full Art)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "189/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272439.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.59,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272444",
+      "groupId": "3040",
+      "name": "Hisuian Lilligant VSTAR (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "190/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272444.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272445",
+      "groupId": "3040",
+      "name": "Heatran VMAX (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "191/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272445.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272446",
+      "groupId": "3040",
+      "name": "Origin Forme Palkia VSTAR (Secret) (192)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "192/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272446.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272447",
+      "groupId": "3040",
+      "name": "Hisuian Typhlosion VSTAR (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "193/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272447.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 17.44,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272448",
+      "groupId": "3040",
+      "name": "Machamp VMAX (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "194/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272448.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 17.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272449",
+      "groupId": "3040",
+      "name": "Hisuian Decidueye VSTAR (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "195/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272449.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272450",
+      "groupId": "3040",
+      "name": "Kleavor VSTAR (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "196/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272450.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.34,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272451",
+      "groupId": "3040",
+      "name": "Hisuian Samurott VSTAR (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "197/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272451.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272452",
+      "groupId": "3040",
+      "name": "Origin Forme Dialga VSTAR",
+      "set": "SWSH10: Astral Radiance",
+      "number": "198/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272452.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 15.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272453",
+      "groupId": "3040",
+      "name": "Adaman (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "199/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272453.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.9,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272454",
+      "groupId": "3040",
+      "name": "Choy (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "200/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272454.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272455",
+      "groupId": "3040",
+      "name": "Cyllene (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "201/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272455.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272457",
+      "groupId": "3040",
+      "name": "Gardenia's Vigor (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "202/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272457.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.52,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272458",
+      "groupId": "3040",
+      "name": "Grant (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "203/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272458.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.54,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272459",
+      "groupId": "3040",
+      "name": "Irida (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "204/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272459.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.96,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272460",
+      "groupId": "3040",
+      "name": "Kamado (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "205/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272460.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.83,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272461",
+      "groupId": "3040",
+      "name": "Roxanne (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "206/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272461.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.53,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272462",
+      "groupId": "3040",
+      "name": "Zisu (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "207/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272462.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272463",
+      "groupId": "3040",
+      "name": "Origin Forme Palkia VSTAR (Secret) (208)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "208/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272463.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 13.58,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272464",
+      "groupId": "3040",
+      "name": "Hisuian Samurott VSTAR (Secret) (209)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "209/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272464.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 9.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272465",
+      "groupId": "3040",
+      "name": "Origin Forme Dialga VSTAR",
+      "set": "SWSH10: Astral Radiance",
+      "number": "210/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272465.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.52,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272466",
+      "groupId": "3040",
+      "name": "Choice Belt (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "211/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272466.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272467",
+      "groupId": "3040",
+      "name": "Jubilife Village (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "212/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272467.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.87,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272468",
+      "groupId": "3040",
+      "name": "Path to the Peak (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "213/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272468.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 12.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272469",
+      "groupId": "3040",
+      "name": "Temple of Sinnoh (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "214/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272469.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.33,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272470",
+      "groupId": "3040",
+      "name": "Trekking Shoes (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "215/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272470.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272471",
+      "groupId": "3040",
+      "name": "Double Turbo Energy (Secret)",
+      "set": "SWSH10: Astral Radiance",
+      "number": "216/189",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272471.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3040/prices",
+          "sourceSha256": "353f93c74910647174bc6d9f9b9cfe5a22123c24006bd76508bb9d89baedd401"
+        }
+      ]
+    },
+    {
+      "productId": "272472",
+      "groupId": "3068",
+      "name": "Abomasnow",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG01/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272472.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.91,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272473",
+      "groupId": "3068",
+      "name": "Flapple",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG02/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272473.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272474",
+      "groupId": "3068",
+      "name": "Kingdra",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG03/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272474.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 11.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272475",
+      "groupId": "3068",
+      "name": "Frosmoth",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG04/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272475.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272476",
+      "groupId": "3068",
+      "name": "Gardevoir",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG05/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272476.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.97,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272477",
+      "groupId": "3068",
+      "name": "Wyrdeer",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG06/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272477.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272478",
+      "groupId": "3068",
+      "name": "Falinks",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG07/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272478.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272479",
+      "groupId": "3068",
+      "name": "Kleavor",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG08/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272479.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272480",
+      "groupId": "3068",
+      "name": "Mightyena",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG09/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272480.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272481",
+      "groupId": "3068",
+      "name": "Galarian Obstagoon",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG10/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272481.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272482",
+      "groupId": "3068",
+      "name": "Bronzong",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG11/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272482.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272483",
+      "groupId": "3068",
+      "name": "Hoothoot",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG12/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272483.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272484",
+      "groupId": "3068",
+      "name": "Starmie V",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG13/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272484.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 98.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272485",
+      "groupId": "3068",
+      "name": "Ice Rider Calyrex V",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG14/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272485.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272486",
+      "groupId": "3068",
+      "name": "Ice Rider Calyrex VMAX",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG15/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272486.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.48,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272487",
+      "groupId": "3068",
+      "name": "Galarian Articuno V",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG16/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272487.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 12.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272488",
+      "groupId": "3068",
+      "name": "Shadow Rider Calyrex V",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG17/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272488.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 11.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272489",
+      "groupId": "3068",
+      "name": "Shadow Rider Calyrex VMAX",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG18/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272489.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 11.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272491",
+      "groupId": "3068",
+      "name": "Galarian Zapdos V",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG19/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272491.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 13.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272492",
+      "groupId": "3068",
+      "name": "Galarian Moltres V",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG20/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272492.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 18.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272493",
+      "groupId": "3068",
+      "name": "Zacian V",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG21/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272493.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 17.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272494",
+      "groupId": "3068",
+      "name": "Zamazenta V",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG22/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272494.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.31,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272495",
+      "groupId": "3068",
+      "name": "Garchomp V",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG23/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272495.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 66.03,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272496",
+      "groupId": "3068",
+      "name": "Allister",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG24/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272496.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272497",
+      "groupId": "3068",
+      "name": "Bea",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG25/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272497.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272498",
+      "groupId": "3068",
+      "name": "Melony",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG26/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272498.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272499",
+      "groupId": "3068",
+      "name": "Milo",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG27/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272499.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.53,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272500",
+      "groupId": "3068",
+      "name": "Piers",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG28/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272500.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272501",
+      "groupId": "3068",
+      "name": "Ice Rider Calyrex VMAX (Secret)",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG29/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272501.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    },
+    {
+      "productId": "272502",
+      "groupId": "3068",
+      "name": "Shadow Rider Calyrex VMAX (Secret)",
+      "set": "SWSH10: Astral Radiance Trainer Gallery",
+      "number": "TG30/TG30",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/astral-radiance/272502.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.57,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/3068/prices",
+          "sourceSha256": "6ce78113be660e9584b7bc0118bce390351b7b334f0dc114fe0f358bcaef1291"
+        }
+      ]
+    }
+  ]
+}
