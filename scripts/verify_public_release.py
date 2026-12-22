@@ -20,7 +20,7 @@ NAMES += ['deals/black-friday/index.html','deals/index.html','black-friday-deals
 
 NAMES += ['bluechip-raw-archive.html','bluechip-engine.js','bluechip.js','bluechip.css','bluechip-release.json','bluechip-data.js']
 NAMES += ['bluechip-collection-data.js','bluechip-collection-sources.json']
-NAMES += ['undervalued.html','undervalued-japanese.html','undervalued-japan-shopping.html','public-targets.js','public-targets.css','public-targets-config.json']
+NAMES += ['undervalued.html','undervalued-japanese.html','undervalued-japan-shopping.html','undervalued-future-grails.html','future-grails.json','public-targets.js','public-targets.css','public-targets-config.json']
 
 def verify(dist,url=PRIMARY_URL,attempts=9,delay=10):
     names=list(NAMES)+(['deals/holiday-gift-guide/index.html'] if (dist/'deals/holiday-gift-guide/index.html').exists() else [])

@@ -1,6 +1,7 @@
 from pathlib import Path
 from bs4 import BeautifulSoup
 import json, html, shutil, hashlib, subprocess
+from urllib.parse import urlencode
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from editorial_visuals import validate_editorial_visuals
@@ -80,7 +81,7 @@ FEED_GUID_BASE='https://dralexkoh.github.io/buytrigger-card-desk/'
 BRAND='BuyTrigger.Cards';BYLINE='BuyTrigger Cards'
 if D.exists():shutil.rmtree(D)
 D.mkdir()
-FILES=['public-targets.js','public-targets.css','public-targets-config.json','shared-market-engine.js','shared-market.js','shared-market.css','shared-market-config.json','market-config.json','article-authors.js','article-features.css','commerce.js','commerce.css','refinement.css','index-refinement.css','card-art.js','homepage.css','typography.css','CNAME','analytics.js','analytics-config.json','index.html','tcg-modern-index.html','site.css','header.css','social.css','site.js','black-friday-deals.js','gift-guide.js','social.js','modern.css','modern.js','catalogue.js','editorial.js','market-engine.js','market-history.js','market-release.json','image-sources.json','market-sources.json','top-50.html','top50.css','top50.js','top50-data.js','top50-feature.js','top50-release.json','top50-sources.json','top50-image-sources.json','refresh-status.js','refresh-status.json']
+FILES=['public-targets.js','public-targets.css','public-targets-config.json','future-grails.json','shared-market-engine.js','shared-market.js','shared-market.css','shared-market-config.json','market-config.json','article-authors.js','article-features.css','commerce.js','commerce.css','refinement.css','index-refinement.css','card-art.js','homepage.css','typography.css','CNAME','analytics.js','analytics-config.json','index.html','tcg-modern-index.html','site.css','header.css','social.css','site.js','black-friday-deals.js','gift-guide.js','social.js','modern.css','modern.js','catalogue.js','editorial.js','market-engine.js','market-history.js','market-release.json','image-sources.json','market-sources.json','top-50.html','top50.css','top50.js','top50-data.js','top50-feature.js','top50-release.json','top50-sources.json','top50-image-sources.json','refresh-status.js','refresh-status.json']
 FILES+=['bluechip-raw-archive.html','bluechip-engine.js','bluechip.js','bluechip.css','bluechip-release.json']
 FILES+=['bluechip-collection-data.js','bluechip-collection-sources.json']
 FILES+=['grading-calculator.js','grading-calculator.css']
@@ -181,6 +182,82 @@ for(const code of ['en','ja']){
 process.stdout.write(JSON.stringify({heading:api.JAPAN_SHOPPING_TRIP_HEADING,blocks,japan:trip&&api.isFreshShoppingTrip(trip)?api.japanSection(trip):'',checked:trip&&trip.checkedAt,overviews}));
 """,str(D/'public-targets-config.json')],cwd=P))
 if reference_render['heading']!='Japan Shopping Trip List': raise SystemExit('Japan heading drifted from its one-line constant')
+def undervalued_nav(active):
+ tabs=[('en','undervalued.html','English'),('ja','undervalued-japanese.html','Japanese'),('shop','undervalued-japan-shopping.html','Japan Shopping List'),('future','undervalued-future-grails.html','Future Grails')]
+ return '<nav class="opportunity-languages" aria-label="Grading scenario sections">'+''.join('<a href="'+href+'"'+(' aria-current="page"' if key==active else '')+'>'+label+'</a>' for key,href,label in tabs)+'</nav>'
+def money_usd(value):
+ return '$'+format(float(value),',.2f')
+def future_ebay_url(card, grade):
+ words=[card['name'], card['number'], card['set']]
+ if grade=='psa10': words.append('PSA 10')
+ query=urlencode({
+  '_nkw':' '.join(words),
+  'LH_BIN':'1',
+  'mkevt':'1',
+  'mkcid':'1',
+  'mkrid':'710-53481-19255-0',
+  'campid':'5339239680',
+  'toolid':'10001',
+  'customid':'uvfg-'+('psa10' if grade=='psa10' else 'raw'),
+ })
+ return 'https://www.ebay.co.uk/sch/i.html?'+query
+def future_ebay_block(card):
+ raw=html.escape(future_ebay_url(card,'raw'))
+ psa=html.escape(future_ebay_url(card,'psa10'))
+ who=html.escape(card['name']+' '+card['number'])
+ rel='rel="nofollow sponsored noopener" target="_blank"'
+ return (
+  '<aside class="shop-strip shop-inline future-grail-ebay" aria-label="Buy on eBay">'
+  '<div class="ebay-bar ebay-bar-grey" role="group" aria-label="Buy on eBay">'
+  '<a class="ebay-brand" href="'+raw+'" '+rel+'><span>Buy on</span><img class="ebay-logo" src="assets/ebay/ebay-wordmark-b4-trimmed.png" alt="eBay" width="783" height="324"><span class="visually-hidden">, raw, Buy It Now search for '+who+'</span></a>'
+  '<a class="ebay-seg" href="'+raw+'" '+rel+'>Find Raw on eBay<span class="visually-hidden">, '+who+'</span></a>'
+  '<a class="ebay-seg" href="'+psa+'" '+rel+'>Find PSA 10 on eBay<span class="visually-hidden">, '+who+'</span></a>'
+  '</div>'
+  '<p class="shop-meta"><span class="shop-affil">Affiliate link</span><span class="shop-explain">eBay search (UK or US site depending on your location). Results, seller prices and availability vary.</span></p>'
+  '</aside>'
+ )
+def future_grails_html(roster):
+ cards=sorted(roster['cards'], key=lambda card:(card['gemRate'], -card['multiplier'], card['name']))
+ source='Prices: '+html.escape(roster['priceSource'])+' (checked 23 Dec 2026) · Pop and English gem rate: '+html.escape(roster['popSource'])+' (updated 22 Dec 2026)'
+ rows=[]
+ for card in cards:
+  image=card['image']
+  if not (P/image).is_file(): raise SystemExit('Missing Future Grails image: '+image)
+  pop=f"{card['psa10Pop']:,} / {card['gradedPop']:,} graded"
+  rows.append(
+   '<article class="public-target future-grail" id="grail-'+html.escape(card['id'])+'" data-gem-rate="'+html.escape(str(card['gemRate']))+'" data-multiplier="'+html.escape(str(card['multiplier']))+'">'
+   '<figure class="target-picture future-grail-picture"><img src="'+html.escape(image)+'" alt="'+html.escape(card['name']+' · '+card['set']+' · '+card['number'])+'" width="245" height="342"></figure>'
+   '<div class="target-copy"><span class="kicker">ENGLISH · FUTURE GRAIL</span><h3>'+html.escape(card['name'])+'</h3>'
+   '<p class="target-printing">'+html.escape(card['set'])+' ('+html.escape(card['setCode'])+') · '+html.escape(card['number'])+'</p>'
+   '<p class="future-grail-gem"><span>English Gem Rate</span><strong>'+html.escape(f"{card['gemRate']:.1f}")+'%</strong></p>'
+   '<p class="target-summary">'+html.escape(card['thesis'])+'</p>'
+   +future_ebay_block(card)+
+   '<p class="target-date">'+source+'</p></div>'
+   '<div class="target-outcomes"><h4>English figures</h4><dl class="target-upside-figures">'
+   '<div><dt>Raw (NM)</dt><dd>'+money_usd(card['rawUsd'])+'</dd></div>'
+   '<div><dt>PSA 10</dt><dd>'+money_usd(card['psa10Usd'])+'</dd></div>'
+   '<div><dt>PSA 10 / Raw Multiplier</dt><dd>'+html.escape(f"{card['multiplier']:.1f}")+'×</dd></div>'
+   '<div><dt>English PSA 10 Pop</dt><dd>'+html.escape(pop)+'</dd></div>'
+   '<div class="future-grail-gem-row"><dt>English Gem Rate</dt><dd>'+html.escape(f"{card['gemRate']:.1f}")+'%</dd></div>'
+   '</dl></div></article>'
+  )
+ return (
+  '<section class="page-intro public-targets-intro future-grails-page"><span class="kicker">FUTURE GRAILS</span>'
+  '<h1>Future Grails<span class="red-text">.</span></h1>'
+  '<p class="future-grails-thesis">'+html.escape(roster['summary'])+'</p>'
+  +undervalued_nav('future')+
+  '</section><section class="opportunity-board future-grails-board" aria-labelledby="future-grails-title">'
+  '<header><div><h2 id="future-grails-title">'+str(len(roster['cards']))+' English cards</h2>'
+  '<p class="future-grails-sort-note">Sorted by English gem rate, lowest first. Switch to multiplier to scan the largest PSA 10 gaps.</p></div>'
+  '<div class="future-grails-sort" role="group" aria-label="Sort Future Grails">'
+  '<button type="button" data-future-sort="gem" aria-pressed="true">Gem rate</button>'
+  '<button type="button" data-future-sort="multiplier" aria-pressed="false">Multiplier</button>'
+  '</div></header>'
+  '<div class="public-target-list future-grails-list">'+''.join(rows)+'</div>'
+  '<p class="opportunity-note">'+source+'. Prices are guides, not offers. Gem rate is English PSA 10 population divided by English copies graded.</p>'
+  '<div class="ebay-footnote"><p><strong>About the eBay links.</strong> Each “Buy on eBay” control opens an eBay search (UK or US site depending on your location) for that card’s name, number and set, not a single listing. Search results, seller prices and availability vary. These are affiliate links: as an eBay Partner Network partner, we may earn from qualifying purchases.</p></div>'
+  '</section>'
+ )
 BANNER='<p class="target-review-banner" role="note">None of these cards passed the earlier downside review. The figures below are grading scenarios.</p>'
 ASSUMPTION=('Best case assumes a PSA 10. Expected margin uses a 45% Pristine / 40% Gem Mint / 15% raw mix, '
             'where Gem Mint is 40% of the PSA 10 price and a 9 is treated as raw. Where no CGC Pristine 10 price is available, '
@@ -195,7 +272,7 @@ for route,filename,language,code in [('targets','undervalued.html','English','en
  findings=r.get('findings',{}).get(code,[])
  findings_html=('<ul class="target-review-findings" aria-label="What held the picks back">'+
                 ''.join(f'<li>{html.escape(line)}</li>' for line in findings)+'</ul>') if findings else ''
- section_nav='<nav class="opportunity-languages" aria-label="Grading scenario sections"><a href="undervalued.html"'+(' aria-current="page"' if code=='en' else '')+'>English</a><a href="undervalued-japanese.html"'+(' aria-current="page"' if code=='ja' else '')+'>Japanese</a><a href="undervalued-japan-shopping.html">Japan Shopping List</a></nav>'
+ section_nav=undervalued_nav(code)
  overview=reference_render['overviews'][code]
  dates=[reference_render.get('checked') or day]
  for card in r.get('psaUpside',[]):
@@ -211,9 +288,19 @@ shop.title.string=shop_title+' · BuyTrigger.Cards'
 shop_description="Alex's Picks vs Oscar's Picks: 64 Japanese printings for the Japan trip, with yen and pound prices. Raw prices checked 19 and 20 Dec 2026. Prices are guides, not offers. Best-case and expected margins exclude postage and selling fees."
 for tag,key,value in [('link[rel=canonical]','href',BASE+'undervalued-japan-shopping.html'),('meta[property="og:url"]','content',BASE+'undervalued-japan-shopping.html'),('meta[property="og:title"]','content',shop_title+' · BuyTrigger.Cards'),('meta[property="og:description"]','content',shop_description),('meta[name=description]','content',shop_description)]:
  shop.select_one(tag)[key]=value
-shop_nav='<nav class="opportunity-languages" aria-label="Grading scenario sections"><a href="undervalued.html">English</a><a href="undervalued-japanese.html">Japanese</a><a href="undervalued-japan-shopping.html" aria-current="page">Japan Shopping List</a></nav>'
+shop_nav=undervalued_nav('shop')
 shop.select_one('main').clear();shop.select_one('main').append(BeautifulSoup(f'<section class="page-intro"><span class="kicker">JAPAN SHOPPING LIST</span><h1>{shop_title}</h1>{shop_nav}{reference_render["japan"]}</section>','html.parser'))
 (D/'undervalued-japan-shopping.html').write_text(str(shop))
+future_roster=json.loads((P/'future-grails.json').read_text())
+(D/'future-grails.json').write_text(json.dumps(future_roster,indent=2,ensure_ascii=False)+'\n')
+future=BeautifulSoup((P/'index.html').read_text(),'html.parser');future.body['data-route']='future-grails'
+future_title='Future Grails'
+future.title.string=future_title+' · BuyTrigger.Cards'
+future_description='Low-Gem English Future Grails: 31 verified English cards with English PSA 10 pop, gem rate and PSA 10 / raw multipliers. Prices from PriceCharting, checked 23 Dec 2026. Pop from the PSA Population Report, updated 22 Dec 2026.'
+for tag,key,value in [('link[rel=canonical]','href',BASE+'undervalued-future-grails.html'),('meta[property="og:url"]','content',BASE+'undervalued-future-grails.html'),('meta[property="og:title"]','content',future_title+' · BuyTrigger.Cards'),('meta[property="og:description"]','content',future_description),('meta[name=description]','content',future_description)]:
+ future.select_one(tag)[key]=value
+future.select_one('main').clear();future.select_one('main').append(BeautifulSoup(future_grails_html(future_roster),'html.parser'))
+(D/'undervalued-future-grails.html').write_text(str(future))
 
 # Indexable Card Desk / Newsroom pages. Hash URLs (#desk/<id>) keep working.
 for w in e.get('wire',[]):
@@ -328,7 +415,7 @@ main=soup.select_one('main');main.clear();main.append(BeautifulSoup(bf.hub_html(
 absolutize_story_links(soup);absolutize_document_nav(soup)
 (D/'deals'/'index.html').write_text(str(soup))
 
-static_urls=[BASE,BASE+'grading-calculator.html',BASE+'undervalued.html',BASE+'undervalued-japanese.html',BASE+'undervalued-japan-shopping.html',BASE+'market.html',BASE+'30th-anniversary-index.html',BASE+'delta-reign-index.html',BASE+'sv-151-index.html',BASE+'prismatic-evolutions-index.html',BASE+'paldean-fates-index.html',BASE+'crown-zenith-index.html',BASE+'fusion-strike-index.html',BASE+'surging-sparks-index.html',BASE+'destined-rivals-index.html',BASE+'ascended-heroes-index.html',BASE+'pitch-black-index.html',BASE+'mega-evolution-index.html',BASE+'chaos-rising-index.html',BASE+'phantasmal-flames-index.html',BASE+'perfect-order-index.html',BASE+'paldea-evolved-index.html',BASE+'obsidian-flames-index.html',BASE+'twilight-masquerade-index.html',BASE+'black-bolt-index.html',BASE+'white-flare-index.html',BASE+'evolving-skies-index.html',BASE+'silver-tempest-index.html',BASE+'lost-origin-index.html',BASE+'scarlet-violet-index.html',BASE+'paradox-rift-index.html',BASE+'temporal-forces-index.html',BASE+'shrouded-fable-index.html',BASE+'stellar-crown-index.html',BASE+'journey-together-index.html',BASE+'drops.html',BASE+'tcg-modern-index.html',BASE+'top-50.html',BASE+'bluechip-raw-archive.html',BASE+'advertise/',BASE+'deals/',bf.URL]+([gg.URL] if gg_ready else [])
+static_urls=[BASE,BASE+'grading-calculator.html',BASE+'undervalued.html',BASE+'undervalued-japanese.html',BASE+'undervalued-japan-shopping.html',BASE+'undervalued-future-grails.html',BASE+'market.html',BASE+'30th-anniversary-index.html',BASE+'delta-reign-index.html',BASE+'sv-151-index.html',BASE+'prismatic-evolutions-index.html',BASE+'paldean-fates-index.html',BASE+'crown-zenith-index.html',BASE+'fusion-strike-index.html',BASE+'surging-sparks-index.html',BASE+'destined-rivals-index.html',BASE+'ascended-heroes-index.html',BASE+'pitch-black-index.html',BASE+'mega-evolution-index.html',BASE+'chaos-rising-index.html',BASE+'phantasmal-flames-index.html',BASE+'perfect-order-index.html',BASE+'paldea-evolved-index.html',BASE+'obsidian-flames-index.html',BASE+'twilight-masquerade-index.html',BASE+'black-bolt-index.html',BASE+'white-flare-index.html',BASE+'evolving-skies-index.html',BASE+'silver-tempest-index.html',BASE+'lost-origin-index.html',BASE+'scarlet-violet-index.html',BASE+'paradox-rift-index.html',BASE+'temporal-forces-index.html',BASE+'shrouded-fable-index.html',BASE+'stellar-crown-index.html',BASE+'journey-together-index.html',BASE+'drops.html',BASE+'tcg-modern-index.html',BASE+'top-50.html',BASE+'bluechip-raw-archive.html',BASE+'advertise/',BASE+'deals/',bf.URL]+([gg.URL] if gg_ready else [])
 sitemap_entries=seo.collect_sitemap_entries(e,static_urls)
 sitemap_entries.append({'url':THIRTIETH_PRICE_URL,'lastmod':thirtieth_source_date(P)})
 sitemap_entries.append({'url':MODERN_PRICE_URL,'lastmod':modern_source_date(P)})

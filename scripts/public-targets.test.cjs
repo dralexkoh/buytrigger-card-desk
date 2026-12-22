@@ -228,9 +228,11 @@ test('English cards keep the UK line and add the 30 Nov reference block',()=>{
  assert.match(site,/undervalued\.html/);
  assert.match(site,/undervalued-japanese\.html/);
  assert.match(site,/undervalued-japan-shopping\.html/);
+ assert.match(site,/undervalued-future-grails\.html/);
  assert.match(site,/'English'/);
  assert.match(site,/'Japanese'/);
  assert.match(site,/'Japan Shopping List'/);
+ assert.match(site,/'Future Grails'/);
  const english=datedConfig.review.psaUpside.filter(card=>card.language==='en'&&card.kind!=='watch');
  assert.equal(english.length,15);
  assert.equal(JAPAN_SHOPPING_TRIP_HEADING,'Japan Shopping Trip List');
@@ -422,4 +424,68 @@ test('raw prices older than 14 days are hidden on English, Japanese and Japan Sh
  assert.equal(isFreshShoppingTrip(datedConfig.japanShoppingTrip,Date.parse('2027-01-04T12:00:00Z')),false);
  assert.equal(isFreshShoppingTrip({checkedAt:'2026-11-01'},at),false);
  assert.equal(isFreshShoppingTrip(null,at),false);
+});
+
+test('Future Grails tab lists 31 English cards with PSA 10 pop, gem rate and eBay links',()=>{
+ const fs=require('node:fs');
+ const path=require('node:path');
+ const root=path.join(__dirname,'..');
+ const roster=require('../future-grails.json');
+ assert.equal(roster.cards.length,31);
+ assert.equal(roster.priceSource,'PriceCharting');
+ assert.equal(roster.priceCheckedAt,'2026-12-23');
+ assert.equal(roster.popSource,'PSA Population Report');
+ assert.equal(roster.popUpdatedAt,'2026-12-22');
+ assert.equal(roster.defaultSort,'gemRateAsc');
+ assert.match(roster.summary,/Low-Gem English Future Grails/);
+ const names=roster.cards.map(card=>card.name);
+ assert.deepEqual(names,['Armarouge','Greavard','Scizor','Slowpoke','Riolu','Ralts','Maushold','Drowzee','Charizard VSTAR','Charizard VMAX','Charizard V','Tyranitar','Marill','Magikarp','Ninetales','Raichu','Gloom','Cleffa','Kirlia','Larvitar','Pidgeotto','Pikachu','Lechonk','Charmander','Charmander','Pikachu','Snorlax','Psyduck','Poliwhirl','Groudon','Gastly']);
+ assert.equal(new Set(roster.cards.map(card=>card.id)).size,31);
+ for(const card of roster.cards){
+  assert.equal(card.language,'en',card.id);
+  assert.match(card.image,/^assets\/public-targets\/future-grail-[a-z0-9-]+-en\.webp$/);
+  assert.equal(fs.existsSync(path.join(root,card.image)),true,card.image);
+  assert.equal(typeof card.psa10Pop,'number');
+  assert.equal(typeof card.gradedPop,'number');
+  assert.equal(typeof card.gemRate,'number');
+  assert.ok(card.gemRate>0 && card.gemRate<40,card.id);
+  assert.ok(card.psa10Pop>0 && card.psa10Pop<=card.gradedPop,card.id);
+  assert.equal(Number((card.psa10Usd/card.rawUsd).toFixed(1)),card.multiplier,card.id);
+ }
+ const armarouge=roster.cards[0];
+ assert.equal(armarouge.psa10Pop,319);
+ assert.equal(armarouge.gradedPop,4199);
+ assert.equal(armarouge.gemRate,7.6);
+ assert.equal(armarouge.rawUsd,13);
+ assert.equal(armarouge.psa10Usd,699.11);
+ const htmlPath=path.join(root,'dist','undervalued-future-grails.html');
+ if(fs.existsSync(htmlPath)){
+  const html=fs.readFileSync(htmlPath,'utf8');
+  assert.match(html,/Future Grails/);
+  assert.match(html,/English PSA 10 Pop/);
+  assert.match(html,/English Gem Rate/);
+  assert.match(html,/319 \/ 4,199 graded/);
+  assert.match(html,/7\.6%/);
+  assert.match(html,/PriceCharting \(checked 23 Dec 2026\)/);
+  assert.match(html,/PSA Population Report \(updated 22 Dec 2026\)/);
+  assert.match(html,/aria-current="page" href="undervalued-future-grails\.html">Future Grails/);
+  assert.equal((html.match(/class="public-target future-grail"/g)||[]).length,31);
+  assert.equal((html.match(/Find Raw on eBay/g)||[]).length,31);
+  assert.equal((html.match(/Find PSA 10 on eBay/g)||[]).length,31);
+  assert.match(html,/campid=5339239680/);
+  assert.match(html,/customid=uvfg-raw/);
+  assert.match(html,/customid=uvfg-psa10/);
+  assert.match(html,/Affiliate link/);
+  assert.match(html,/31 English cards/);
+  assert.match(html,/Larvitar/);
+  assert.match(html,/Gastly/);
+  assert.match(html,/33\.6%/);
+  assert.doesNotMatch(html,/pokeinvest|ceiling|budget|\boscar\b|school|buy up to|holdings|receipt|usual raw/i);
+  for(const page of ['undervalued.html','undervalued-japanese.html','undervalued-japan-shopping.html']){
+   const other=fs.readFileSync(path.join(root,'dist',page),'utf8');
+   assert.match(other,/undervalued-future-grails\.html/);
+   assert.match(other,/>Future Grails</);
+  }
+ }
+ assert.doesNotMatch(JSON.stringify(roster),/pokeinvest|ceiling|budget|\boscar\b|school|buy up to|holdings|receipt|usual raw/i);
 });

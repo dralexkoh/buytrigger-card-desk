@@ -155,6 +155,7 @@ function citePlacement(win){
   if(news)return 'story-'+news[1].slice(0,45).replace(/-+$/,'')+'-cite';
   if(path.endsWith('undervalued-japanese.html')||hash==='japan'||route==='japan')return 'uvjp-cite';
   if(path.endsWith('undervalued.html')||hash==='targets'||route==='targets')return 'uv-cite';
+  if(path.endsWith('undervalued-future-grails.html')||hash==='future-grails'||route==='future-grails')return 'uvfg-cite';
   return '';
 }
 function mergeRel(value){
