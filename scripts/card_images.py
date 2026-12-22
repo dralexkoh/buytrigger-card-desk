@@ -52,6 +52,11 @@ INDEX_FOLDER = {
     'shrouded-fable': 'shrouded-fable',
     'stellar-crown': 'stellar-crown',
     'journey-together': 'journey-together',
+    'brilliant-stars': 'brilliant-stars',
+    'astral-radiance': 'astral-radiance',
+    'chilling-reign': 'chilling-reign',
+    'battle-styles': 'battle-styles',
+    'celebrations': 'celebrations',
     'thirtieth-anniversary': 'thirtieth',
 }
 SET_JPG = re.compile(r'^assets/[a-z0-9-]+/\d+\.jpg$')

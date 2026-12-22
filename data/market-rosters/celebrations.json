@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "index": "celebrations",
+  "chase_source": "21 Dec 2026 Raw market guide, highest first.",
+  "sourceList": "TCGCSV 2867 Celebrations, 2931 Celebrations: Classic Collection. English base printing only (Holofoil, or Normal where that card has no Holofoil). Reverse Holofoil and 51 sealed products with no collector number are left out. All 25 Classic Collection cards are included. Guides are the 21 Dec 2026 TCGCSV prices file (live group files, Last-Modified 2026-12-21T20:03:40Z and 2026-12-21T20:03:40Z). No launch-day archive was backfilled.",
+  "cards": [
+    {
+      "productId": "250300",
+      "groupId": "2867",
+      "name": "Ho-Oh",
+      "set": "Celebrations",
+      "number": "001/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250300.jpg"
+    },
+    {
+      "productId": "250301",
+      "groupId": "2867",
+      "name": "Reshiram",
+      "set": "Celebrations",
+      "number": "002/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250301.jpg"
+    },
+    {
+      "productId": "250298",
+      "groupId": "2867",
+      "name": "Kyogre",
+      "set": "Celebrations",
+      "number": "003/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250298.jpg"
+    },
+    {
+      "productId": "250302",
+      "groupId": "2867",
+      "name": "Palkia",
+      "set": "Celebrations",
+      "number": "004/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250302.jpg"
+    },
+    {
+      "productId": "250303",
+      "groupId": "2867",
+      "name": "Pikachu",
+      "set": "Celebrations",
+      "number": "005/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250303.jpg"
+    },
+    {
+      "productId": "250304",
+      "groupId": "2867",
+      "name": "Flying Pikachu V",
+      "set": "Celebrations",
+      "number": "006/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250304.jpg"
+    },
+    {
+      "productId": "250305",
+      "groupId": "2867",
+      "name": "Flying Pikachu VMAX",
+      "set": "Celebrations",
+      "number": "007/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250305.jpg"
+    },
+    {
+      "productId": "250306",
+      "groupId": "2867",
+      "name": "Surfing Pikachu V",
+      "set": "Celebrations",
+      "number": "008/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250306.jpg"
+    },
+    {
+      "productId": "250307",
+      "groupId": "2867",
+      "name": "Surfing Pikachu VMAX",
+      "set": "Celebrations",
+      "number": "009/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250307.jpg"
+    },
+    {
+      "productId": "250308",
+      "groupId": "2867",
+      "name": "Zekrom",
+      "set": "Celebrations",
+      "number": "010/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250308.jpg"
+    },
+    {
+      "productId": "250309",
+      "groupId": "2867",
+      "name": "Mew",
+      "set": "Celebrations",
+      "number": "011/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250309.jpg"
+    },
+    {
+      "productId": "250310",
+      "groupId": "2867",
+      "name": "Xerneas",
+      "set": "Celebrations",
+      "number": "012/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250310.jpg"
+    },
+    {
+      "productId": "250311",
+      "groupId": "2867",
+      "name": "Cosmog",
+      "set": "Celebrations",
+      "number": "013/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250311.jpg"
+    },
+    {
+      "productId": "250297",
+      "groupId": "2867",
+      "name": "Cosmoem",
+      "set": "Celebrations",
+      "number": "014/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250297.jpg"
+    },
+    {
+      "productId": "250312",
+      "groupId": "2867",
+      "name": "Lunala",
+      "set": "Celebrations",
+      "number": "015/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250312.jpg"
+    },
+    {
+      "productId": "250313",
+      "groupId": "2867",
+      "name": "Zacian V",
+      "set": "Celebrations",
+      "number": "016/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250313.jpg"
+    },
+    {
+      "productId": "250314",
+      "groupId": "2867",
+      "name": "Groudon",
+      "set": "Celebrations",
+      "number": "017/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250314.jpg"
+    },
+    {
+      "productId": "250299",
+      "groupId": "2867",
+      "name": "Zamazenta V",
+      "set": "Celebrations",
+      "number": "018/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250299.jpg"
+    },
+    {
+      "productId": "250315",
+      "groupId": "2867",
+      "name": "Yveltal",
+      "set": "Celebrations",
+      "number": "019/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250315.jpg"
+    },
+    {
+      "productId": "250296",
+      "groupId": "2867",
+      "name": "Dialga",
+      "set": "Celebrations",
+      "number": "020/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250296.jpg"
+    },
+    {
+      "productId": "250316",
+      "groupId": "2867",
+      "name": "Solgaleo",
+      "set": "Celebrations",
+      "number": "021/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250316.jpg"
+    },
+    {
+      "productId": "250317",
+      "groupId": "2867",
+      "name": "Lugia",
+      "set": "Celebrations",
+      "number": "022/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250317.jpg"
+    },
+    {
+      "productId": "250318",
+      "groupId": "2867",
+      "name": "Professor's Research [Professor Oak]",
+      "set": "Celebrations",
+      "number": "023/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250318.jpg"
+    },
+    {
+      "productId": "250293",
+      "groupId": "2867",
+      "name": "Professor's Research [Professor Oak] (Full Art)",
+      "set": "Celebrations",
+      "number": "024/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250293.jpg"
+    },
+    {
+      "productId": "250295",
+      "groupId": "2867",
+      "name": "Mew (Secret)",
+      "set": "Celebrations",
+      "number": "025/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250295.jpg",
+      "chase_rank": 3
+    },
+    {
+      "productId": "250319",
+      "groupId": "2931",
+      "name": "Blastoise",
+      "set": "Celebrations: Classic Collection",
+      "number": "2/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250319.jpg",
+      "chase_rank": 8
+    },
+    {
+      "productId": "250320",
+      "groupId": "2931",
+      "name": "Charizard",
+      "set": "Celebrations: Classic Collection",
+      "number": "4/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250320.jpg",
+      "chase_rank": 1
+    },
+    {
+      "productId": "250294",
+      "groupId": "2931",
+      "name": "Dark Gyarados",
+      "set": "Celebrations: Classic Collection",
+      "number": "8/82",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250294.jpg"
+    },
+    {
+      "productId": "250328",
+      "groupId": "2931",
+      "name": "Team Magma's Groudon",
+      "set": "Celebrations: Classic Collection",
+      "number": "9/95",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250328.jpg"
+    },
+    {
+      "productId": "250321",
+      "groupId": "2931",
+      "name": "Venusaur",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250321.jpg"
+    },
+    {
+      "productId": "250333",
+      "groupId": "2931",
+      "name": "Claydol",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/106",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250333.jpg"
+    },
+    {
+      "productId": "250324",
+      "groupId": "2931",
+      "name": "Rocket's Zapdos",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250324.jpg"
+    },
+    {
+      "productId": "250323",
+      "groupId": "2931",
+      "name": "Here Comes Team Rocket!",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/82",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250323.jpg"
+    },
+    {
+      "productId": "250332",
+      "groupId": "2931",
+      "name": "Umbreon Star",
+      "set": "Celebrations: Classic Collection",
+      "number": "17/17",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250332.jpg",
+      "chase_rank": 2
+    },
+    {
+      "productId": "250326",
+      "groupId": "2931",
+      "name": "Cleffa",
+      "set": "Celebrations: Classic Collection",
+      "number": "20/111",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250326.jpg"
+    },
+    {
+      "productId": "250325",
+      "groupId": "2931",
+      "name": "Birthday Pikachu",
+      "set": "Celebrations: Classic Collection",
+      "number": "24/53",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250325.jpg",
+      "chase_rank": 5
+    },
+    {
+      "productId": "250339",
+      "groupId": "2931",
+      "name": "Mewtwo EX",
+      "set": "Celebrations: Classic Collection",
+      "number": "54/99",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250339.jpg"
+    },
+    {
+      "productId": "250342",
+      "groupId": "2931",
+      "name": "Tapu Lele GX",
+      "set": "Celebrations: Classic Collection",
+      "number": "60/145",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250342.jpg"
+    },
+    {
+      "productId": "250327",
+      "groupId": "2931",
+      "name": "Shining Magikarp",
+      "set": "Celebrations: Classic Collection",
+      "number": "66/64",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250327.jpg",
+      "chase_rank": 4
+    },
+    {
+      "productId": "250322",
+      "groupId": "2931",
+      "name": "Imposter Professor Oak",
+      "set": "Celebrations: Classic Collection",
+      "number": "73/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250322.jpg"
+    },
+    {
+      "productId": "250341",
+      "groupId": "2931",
+      "name": "M Rayquaza EX",
+      "set": "Celebrations: Classic Collection",
+      "number": "76/108",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250341.jpg",
+      "chase_rank": 6
+    },
+    {
+      "productId": "250329",
+      "groupId": "2931",
+      "name": "Rocket's Admin.",
+      "set": "Celebrations: Classic Collection",
+      "number": "86/109",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250329.jpg"
+    },
+    {
+      "productId": "250330",
+      "groupId": "2931",
+      "name": "Mew ex",
+      "set": "Celebrations: Classic Collection",
+      "number": "88/92",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250330.jpg",
+      "chase_rank": 9
+    },
+    {
+      "productId": "250331",
+      "groupId": "2931",
+      "name": "Gardevoir ex (Delta Species)",
+      "set": "Celebrations: Classic Collection",
+      "number": "93/101",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250331.jpg"
+    },
+    {
+      "productId": "250340",
+      "groupId": "2931",
+      "name": "Xerneas EX",
+      "set": "Celebrations: Classic Collection",
+      "number": "97/146",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250340.jpg"
+    },
+    {
+      "productId": "250336",
+      "groupId": "2931",
+      "name": "Donphan (Prime)",
+      "set": "Celebrations: Classic Collection",
+      "number": "107/123",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250336.jpg"
+    },
+    {
+      "productId": "250334",
+      "groupId": "2931",
+      "name": "Luxray GL LV.X",
+      "set": "Celebrations: Classic Collection",
+      "number": "109/111",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250334.jpg"
+    },
+    {
+      "productId": "250337",
+      "groupId": "2931",
+      "name": "Reshiram",
+      "set": "Celebrations: Classic Collection",
+      "number": "113/114",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250337.jpg",
+      "chase_rank": 10
+    },
+    {
+      "productId": "250338",
+      "groupId": "2931",
+      "name": "Zekrom",
+      "set": "Celebrations: Classic Collection",
+      "number": "114/114",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250338.jpg",
+      "chase_rank": 7
+    },
+    {
+      "productId": "250335",
+      "groupId": "2931",
+      "name": "Garchomp C LV.X",
+      "set": "Celebrations: Classic Collection",
+      "number": "145/147",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250335.jpg"
+    }
+  ]
+}

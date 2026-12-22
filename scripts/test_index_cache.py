@@ -125,6 +125,7 @@ class IndexCacheTests(unittest.TestCase):
             'evolving-skies': ('246696', '246704', '246719', '246723', '246728', '246733', '246758'),
             'lost-origin': ('284137',),
             'silver-tempest': ('451834',),
+            'chilling-reign': ('241673',),
         }
         modern_cache = {str(card['productId']): card for card in published['cards']}
         modern_roster = {
@@ -374,6 +375,16 @@ class IndexCacheTests(unittest.TestCase):
         self.assertTrue(promoted_path_allowed('data/prices/stellar-crown.json'))
         self.assertTrue(promoted_path_allowed('data/market-cache/journey-together-current.json'))
         self.assertTrue(promoted_path_allowed('data/prices/journey-together.json'))
+        self.assertTrue(promoted_path_allowed('data/market-cache/brilliant-stars-current.json'))
+        self.assertTrue(promoted_path_allowed('data/prices/brilliant-stars.json'))
+        self.assertTrue(promoted_path_allowed('data/market-cache/astral-radiance-current.json'))
+        self.assertTrue(promoted_path_allowed('data/prices/astral-radiance.json'))
+        self.assertTrue(promoted_path_allowed('data/market-cache/chilling-reign-current.json'))
+        self.assertTrue(promoted_path_allowed('data/prices/chilling-reign.json'))
+        self.assertTrue(promoted_path_allowed('data/market-cache/battle-styles-current.json'))
+        self.assertTrue(promoted_path_allowed('data/prices/battle-styles.json'))
+        self.assertTrue(promoted_path_allowed('data/market-cache/celebrations-current.json'))
+        self.assertTrue(promoted_path_allowed('data/prices/celebrations.json'))
         self.assertFalse(promoted_path_allowed('data/prices/other.json'))
         self.assertTrue(promoted_path_allowed('data/market-cache/thirtieth-current.json'))
         self.assertFalse(promoted_path_allowed('data/market-cache/other-current.json'))

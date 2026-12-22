@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "celebrations",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-celebrations-250300-holofoil",
+      "name": "Ho-Oh",
+      "set": "Celebrations",
+      "number": "001/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250300.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250301-holofoil",
+      "name": "Reshiram",
+      "set": "Celebrations",
+      "number": "002/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250301.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250298-holofoil",
+      "name": "Kyogre",
+      "set": "Celebrations",
+      "number": "003/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250298.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250302-holofoil",
+      "name": "Palkia",
+      "set": "Celebrations",
+      "number": "004/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250302.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250303-holofoil",
+      "name": "Pikachu",
+      "set": "Celebrations",
+      "number": "005/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250303.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250304-holofoil",
+      "name": "Flying Pikachu V",
+      "set": "Celebrations",
+      "number": "006/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250304.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-celebrations-250305-holofoil",
+      "name": "Flying Pikachu VMAX",
+      "set": "Celebrations",
+      "number": "007/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250305.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-celebrations-250306-holofoil",
+      "name": "Surfing Pikachu V",
+      "set": "Celebrations",
+      "number": "008/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250306.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-celebrations-250307-holofoil",
+      "name": "Surfing Pikachu VMAX",
+      "set": "Celebrations",
+      "number": "009/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250307.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-celebrations-250308-holofoil",
+      "name": "Zekrom",
+      "set": "Celebrations",
+      "number": "010/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250308.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250309-holofoil",
+      "name": "Mew",
+      "set": "Celebrations",
+      "number": "011/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250309.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250310-holofoil",
+      "name": "Xerneas",
+      "set": "Celebrations",
+      "number": "012/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250310.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250311-holofoil",
+      "name": "Cosmog",
+      "set": "Celebrations",
+      "number": "013/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250311.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250297-holofoil",
+      "name": "Cosmoem",
+      "set": "Celebrations",
+      "number": "014/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250297.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250312-holofoil",
+      "name": "Lunala",
+      "set": "Celebrations",
+      "number": "015/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250312.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250313-holofoil",
+      "name": "Zacian V",
+      "set": "Celebrations",
+      "number": "016/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250313.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-celebrations-250314-holofoil",
+      "name": "Groudon",
+      "set": "Celebrations",
+      "number": "017/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250314.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250299-holofoil",
+      "name": "Zamazenta V",
+      "set": "Celebrations",
+      "number": "018/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250299.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-celebrations-250315-holofoil",
+      "name": "Yveltal",
+      "set": "Celebrations",
+      "number": "019/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250315.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250296-holofoil",
+      "name": "Dialga",
+      "set": "Celebrations",
+      "number": "020/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250296.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250316-holofoil",
+      "name": "Solgaleo",
+      "set": "Celebrations",
+      "number": "021/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250316.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250317-holofoil",
+      "name": "Lugia",
+      "set": "Celebrations",
+      "number": "022/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250317.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250318-holofoil",
+      "name": "Professor's Research [Professor Oak]",
+      "set": "Celebrations",
+      "number": "023/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250318.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-celebrations-250293-holofoil",
+      "name": "Professor's Research [Professor Oak] (Full Art)",
+      "set": "Celebrations",
+      "number": "024/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250293.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-celebrations-250295-holofoil",
+      "name": "Mew (Secret)",
+      "set": "Celebrations",
+      "number": "025/025",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250295.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-celebrations-250319-holofoil",
+      "name": "Blastoise",
+      "set": "Celebrations: Classic Collection",
+      "number": "2/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250319.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250320-holofoil",
+      "name": "Charizard",
+      "set": "Celebrations: Classic Collection",
+      "number": "4/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250320.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250294-holofoil",
+      "name": "Dark Gyarados",
+      "set": "Celebrations: Classic Collection",
+      "number": "8/82",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250294.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250328-holofoil",
+      "name": "Team Magma's Groudon",
+      "set": "Celebrations: Classic Collection",
+      "number": "9/95",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250328.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250321-holofoil",
+      "name": "Venusaur",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250321.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250333-holofoil",
+      "name": "Claydol",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/106",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250333.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250324-holofoil",
+      "name": "Rocket's Zapdos",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/132",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250324.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250323-holofoil",
+      "name": "Here Comes Team Rocket!",
+      "set": "Celebrations: Classic Collection",
+      "number": "15/82",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250323.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250332-holofoil",
+      "name": "Umbreon Star",
+      "set": "Celebrations: Classic Collection",
+      "number": "17/17",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250332.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250326-holofoil",
+      "name": "Cleffa",
+      "set": "Celebrations: Classic Collection",
+      "number": "20/111",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250326.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250325-holofoil",
+      "name": "Birthday Pikachu",
+      "set": "Celebrations: Classic Collection",
+      "number": "24/53",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250325.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250339-holofoil",
+      "name": "Mewtwo EX",
+      "set": "Celebrations: Classic Collection",
+      "number": "54/99",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250339.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250342-holofoil",
+      "name": "Tapu Lele GX",
+      "set": "Celebrations: Classic Collection",
+      "number": "60/145",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250342.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250327-holofoil",
+      "name": "Shining Magikarp",
+      "set": "Celebrations: Classic Collection",
+      "number": "66/64",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250327.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250322-holofoil",
+      "name": "Imposter Professor Oak",
+      "set": "Celebrations: Classic Collection",
+      "number": "73/102",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250322.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250341-holofoil",
+      "name": "M Rayquaza EX",
+      "set": "Celebrations: Classic Collection",
+      "number": "76/108",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250341.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250329-holofoil",
+      "name": "Rocket's Admin.",
+      "set": "Celebrations: Classic Collection",
+      "number": "86/109",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250329.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250330-holofoil",
+      "name": "Mew ex",
+      "set": "Celebrations: Classic Collection",
+      "number": "88/92",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250330.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250331-holofoil",
+      "name": "Gardevoir ex (Delta Species)",
+      "set": "Celebrations: Classic Collection",
+      "number": "93/101",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250331.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250340-holofoil",
+      "name": "Xerneas EX",
+      "set": "Celebrations: Classic Collection",
+      "number": "97/146",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250340.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250336-holofoil",
+      "name": "Donphan (Prime)",
+      "set": "Celebrations: Classic Collection",
+      "number": "107/123",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250336.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250334-holofoil",
+      "name": "Luxray GL LV.X",
+      "set": "Celebrations: Classic Collection",
+      "number": "109/111",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250334.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250337-holofoil",
+      "name": "Reshiram",
+      "set": "Celebrations: Classic Collection",
+      "number": "113/114",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250337.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250338-holofoil",
+      "name": "Zekrom",
+      "set": "Celebrations: Classic Collection",
+      "number": "114/114",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250338.jpg",
+      "rarity": "Classic Collection"
+    },
+    {
+      "key": "en-celebrations-250335-holofoil",
+      "name": "Garchomp C LV.X",
+      "set": "Celebrations: Classic Collection",
+      "number": "145/147",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/celebrations/250335.jpg",
+      "rarity": "Classic Collection"
+    }
+  ],
+  "sourceDate": "2026-12-21",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-21",
+      "url": "https://tcgcsv.com/tcgplayer/3/2867/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2021-10-08",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-21. The index start date is 8 October 2021. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "0087b6a33c8dc4af574041e46fd7be97d27bb842836fc20fce8bdad51745a2a6"
+}

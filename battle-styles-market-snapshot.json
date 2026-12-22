@@ -1,0 +1,1857 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "battle-styles",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-battle-styles-234035-normal",
+      "name": "Bellsprout",
+      "set": "SWSH05: Battle Styles",
+      "number": "001/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234035.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234037-normal",
+      "name": "Weepinbell",
+      "set": "SWSH05: Battle Styles",
+      "number": "002/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234037.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234038-normal",
+      "name": "Victreebel",
+      "set": "SWSH05: Battle Styles",
+      "number": "003/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234038.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234040-normal",
+      "name": "Cacnea",
+      "set": "SWSH05: Battle Styles",
+      "number": "004/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234040.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234041-normal",
+      "name": "Cacturne",
+      "set": "SWSH05: Battle Styles",
+      "number": "005/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234041.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234047-holofoil",
+      "name": "Kricketune V",
+      "set": "SWSH05: Battle Styles",
+      "number": "006/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234047.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234050-normal",
+      "name": "Cherubi",
+      "set": "SWSH05: Battle Styles",
+      "number": "007/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234050.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234054-holofoil",
+      "name": "Cherrim",
+      "set": "SWSH05: Battle Styles",
+      "number": "008/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234054.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234058-normal",
+      "name": "Carnivine",
+      "set": "SWSH05: Battle Styles",
+      "number": "009/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234058.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234061-normal",
+      "name": "Durant",
+      "set": "SWSH05: Battle Styles",
+      "number": "010/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234061.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234064-normal",
+      "name": "Scatterbug",
+      "set": "SWSH05: Battle Styles",
+      "number": "011/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234064.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234068-normal",
+      "name": "Spewpa",
+      "set": "SWSH05: Battle Styles",
+      "number": "012/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234068.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234072-normal",
+      "name": "Vivillon",
+      "set": "SWSH05: Battle Styles",
+      "number": "013/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234072.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234075-normal",
+      "name": "Fomantis",
+      "set": "SWSH05: Battle Styles",
+      "number": "014/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234075.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234078-normal",
+      "name": "Lurantis",
+      "set": "SWSH05: Battle Styles",
+      "number": "015/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234078.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234082-holofoil",
+      "name": "Tapu Bulu",
+      "set": "SWSH05: Battle Styles",
+      "number": "016/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234082.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234085-normal",
+      "name": "Blipbug",
+      "set": "SWSH05: Battle Styles",
+      "number": "017/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234085.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234087-holofoil",
+      "name": "Flapple V",
+      "set": "SWSH05: Battle Styles",
+      "number": "018/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234087.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234090-holofoil",
+      "name": "Flapple VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "019/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234090.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234098-holofoil",
+      "name": "Entei",
+      "set": "SWSH05: Battle Styles",
+      "number": "020/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234098.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234102-holofoil",
+      "name": "Victini V",
+      "set": "SWSH05: Battle Styles",
+      "number": "021/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234102.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234110-holofoil",
+      "name": "Victini VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "022/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234110.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234124-normal",
+      "name": "Tepig",
+      "set": "SWSH05: Battle Styles",
+      "number": "023/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234124.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234126-normal",
+      "name": "Pignite",
+      "set": "SWSH05: Battle Styles",
+      "number": "024/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234126.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234128-holofoil",
+      "name": "Emboar",
+      "set": "SWSH05: Battle Styles",
+      "number": "025/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234128.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234129-normal",
+      "name": "Heatmor",
+      "set": "SWSH05: Battle Styles",
+      "number": "026/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234129.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234130-normal",
+      "name": "Salandit",
+      "set": "SWSH05: Battle Styles",
+      "number": "027/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234130.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234133-normal",
+      "name": "Salazzle",
+      "set": "SWSH05: Battle Styles",
+      "number": "028/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234133.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234135-normal",
+      "name": "Sizzlipede",
+      "set": "SWSH05: Battle Styles",
+      "number": "029/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234135.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234140-normal",
+      "name": "Centiskorch",
+      "set": "SWSH05: Battle Styles",
+      "number": "030/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234140.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234154-normal",
+      "name": "Horsea",
+      "set": "SWSH05: Battle Styles",
+      "number": "031/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234154.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234156-normal",
+      "name": "Seadra",
+      "set": "SWSH05: Battle Styles",
+      "number": "032/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234156.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234161-holofoil",
+      "name": "Kingdra",
+      "set": "SWSH05: Battle Styles",
+      "number": "033/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234161.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234165-normal",
+      "name": "Galarian Mr. Mime",
+      "set": "SWSH05: Battle Styles",
+      "number": "034/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234165.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234166-normal",
+      "name": "Galarian Mr. Rime",
+      "set": "SWSH05: Battle Styles",
+      "number": "035/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234166.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234168-normal",
+      "name": "Remoraid",
+      "set": "SWSH05: Battle Styles",
+      "number": "036/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234168.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234172-holofoil",
+      "name": "Octillery",
+      "set": "SWSH05: Battle Styles",
+      "number": "037/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234172.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234174-normal",
+      "name": "Corphish",
+      "set": "SWSH05: Battle Styles",
+      "number": "038/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234174.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234176-normal",
+      "name": "Crawdaunt",
+      "set": "SWSH05: Battle Styles",
+      "number": "039/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234176.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234182-holofoil",
+      "name": "Empoleon V",
+      "set": "SWSH05: Battle Styles",
+      "number": "040/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234182.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234183-normal",
+      "name": "Frillish",
+      "set": "SWSH05: Battle Styles",
+      "number": "041/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234183.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234185-normal",
+      "name": "Jellicent",
+      "set": "SWSH05: Battle Styles",
+      "number": "042/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234185.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234189-normal",
+      "name": "Bruxish",
+      "set": "SWSH05: Battle Styles",
+      "number": "043/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234189.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234192-normal",
+      "name": "Electabuzz",
+      "set": "SWSH05: Battle Styles",
+      "number": "044/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234192.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234195-normal",
+      "name": "Electivire",
+      "set": "SWSH05: Battle Styles",
+      "number": "045/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234195.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234197-normal",
+      "name": "Shinx",
+      "set": "SWSH05: Battle Styles",
+      "number": "046/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234197.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234198-normal",
+      "name": "Luxio",
+      "set": "SWSH05: Battle Styles",
+      "number": "047/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234198.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234200-holofoil",
+      "name": "Luxray",
+      "set": "SWSH05: Battle Styles",
+      "number": "048/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234200.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234203-normal",
+      "name": "Pachirisu",
+      "set": "SWSH05: Battle Styles",
+      "number": "049/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234203.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234205-holofoil",
+      "name": "Tapu Koko V",
+      "set": "SWSH05: Battle Styles",
+      "number": "050/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234205.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234207-holofoil",
+      "name": "Tapu Koko VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "051/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234207.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234209-normal",
+      "name": "Yamper",
+      "set": "SWSH05: Battle Styles",
+      "number": "052/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234209.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234211-normal",
+      "name": "Boltund",
+      "set": "SWSH05: Battle Styles",
+      "number": "053/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234211.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234212-normal",
+      "name": "Galarian Slowpoke",
+      "set": "SWSH05: Battle Styles",
+      "number": "054/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234212.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234221-normal",
+      "name": "Spoink",
+      "set": "SWSH05: Battle Styles",
+      "number": "055/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234221.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234222-normal",
+      "name": "Grumpig",
+      "set": "SWSH05: Battle Styles",
+      "number": "056/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234222.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234223-normal",
+      "name": "Baltoy",
+      "set": "SWSH05: Battle Styles",
+      "number": "057/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234223.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234230-normal",
+      "name": "Claydol",
+      "set": "SWSH05: Battle Styles",
+      "number": "058/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234230.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234231-normal",
+      "name": "Chimecho",
+      "set": "SWSH05: Battle Styles",
+      "number": "059/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234231.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234232-normal",
+      "name": "Espurr",
+      "set": "SWSH05: Battle Styles",
+      "number": "060/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234232.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234233-holofoil",
+      "name": "Meowstic",
+      "set": "SWSH05: Battle Styles",
+      "number": "061/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234233.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234234-holofoil",
+      "name": "Mimikyu V",
+      "set": "SWSH05: Battle Styles",
+      "number": "062/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234234.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234237-holofoil",
+      "name": "Necrozma V",
+      "set": "SWSH05: Battle Styles",
+      "number": "063/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234237.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234238-normal",
+      "name": "Dottler",
+      "set": "SWSH05: Battle Styles",
+      "number": "064/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234238.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234241-holofoil",
+      "name": "Orbeetle",
+      "set": "SWSH05: Battle Styles",
+      "number": "065/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234241.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234242-normal",
+      "name": "Mankey",
+      "set": "SWSH05: Battle Styles",
+      "number": "066/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234242.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234243-normal",
+      "name": "Primeape",
+      "set": "SWSH05: Battle Styles",
+      "number": "067/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234243.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234244-normal",
+      "name": "Onix",
+      "set": "SWSH05: Battle Styles",
+      "number": "068/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234244.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234245-normal",
+      "name": "Cubone",
+      "set": "SWSH05: Battle Styles",
+      "number": "069/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234245.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234246-normal",
+      "name": "Marowak",
+      "set": "SWSH05: Battle Styles",
+      "number": "070/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234246.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234247-normal",
+      "name": "Gligar",
+      "set": "SWSH05: Battle Styles",
+      "number": "071/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234247.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234248-normal",
+      "name": "Gliscor",
+      "set": "SWSH05: Battle Styles",
+      "number": "072/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234248.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234249-normal",
+      "name": "Timburr",
+      "set": "SWSH05: Battle Styles",
+      "number": "073/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234249.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234250-normal",
+      "name": "Gurdurr",
+      "set": "SWSH05: Battle Styles",
+      "number": "074/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234250.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234251-normal",
+      "name": "Conkeldurr",
+      "set": "SWSH05: Battle Styles",
+      "number": "075/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234251.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234252-normal",
+      "name": "Mienfoo",
+      "set": "SWSH05: Battle Styles",
+      "number": "076/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234252.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234253-normal",
+      "name": "Mienshao",
+      "set": "SWSH05: Battle Styles",
+      "number": "077/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234253.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234254-normal",
+      "name": "Rolycoly",
+      "set": "SWSH05: Battle Styles",
+      "number": "078/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234254.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234255-normal",
+      "name": "Carkol",
+      "set": "SWSH05: Battle Styles",
+      "number": "079/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234255.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234256-holofoil",
+      "name": "Coalossal",
+      "set": "SWSH05: Battle Styles",
+      "number": "080/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234256.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234257-normal",
+      "name": "Silicobra",
+      "set": "SWSH05: Battle Styles",
+      "number": "081/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234257.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234259-holofoil",
+      "name": "Sandaconda",
+      "set": "SWSH05: Battle Styles",
+      "number": "082/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234259.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234260-normal",
+      "name": "Falinks",
+      "set": "SWSH05: Battle Styles",
+      "number": "083/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234260.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234261-normal",
+      "name": "Stonjourner",
+      "set": "SWSH05: Battle Styles",
+      "number": "084/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234261.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234262-holofoil",
+      "name": "Single Strike Urshifu V",
+      "set": "SWSH05: Battle Styles",
+      "number": "085/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234262.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234263-holofoil",
+      "name": "Single Strike Urshifu VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "086/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234263.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234267-holofoil",
+      "name": "Rapid Strike Urshifu V",
+      "set": "SWSH05: Battle Styles",
+      "number": "087/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234267.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234268-holofoil",
+      "name": "Rapid Strike Urshifu VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "088/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234268.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234199-normal",
+      "name": "Zubat",
+      "set": "SWSH05: Battle Styles",
+      "number": "089/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234199.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234201-normal",
+      "name": "Golbat",
+      "set": "SWSH05: Battle Styles",
+      "number": "090/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234201.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234202-holofoil",
+      "name": "Crobat",
+      "set": "SWSH05: Battle Styles",
+      "number": "091/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234202.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234204-normal",
+      "name": "Galarian Slowbro",
+      "set": "SWSH05: Battle Styles",
+      "number": "092/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234204.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234224-normal",
+      "name": "Murkrow",
+      "set": "SWSH05: Battle Styles",
+      "number": "093/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234224.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234225-normal",
+      "name": "Honchkrow",
+      "set": "SWSH05: Battle Styles",
+      "number": "094/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234225.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234226-normal",
+      "name": "Houndour",
+      "set": "SWSH05: Battle Styles",
+      "number": "095/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234226.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234227-holofoil",
+      "name": "Houndoom",
+      "set": "SWSH05: Battle Styles",
+      "number": "096/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234227.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234228-holofoil",
+      "name": "Tyranitar V",
+      "set": "SWSH05: Battle Styles",
+      "number": "097/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234228.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234229-normal",
+      "name": "Morpeko",
+      "set": "SWSH05: Battle Styles",
+      "number": "098/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234229.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234184-holofoil",
+      "name": "Steelix",
+      "set": "SWSH05: Battle Styles",
+      "number": "099/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234184.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234186-normal",
+      "name": "Mawile",
+      "set": "SWSH05: Battle Styles",
+      "number": "100/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234186.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234188-normal",
+      "name": "Bronzor",
+      "set": "SWSH05: Battle Styles",
+      "number": "101/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234188.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234181-holofoil",
+      "name": "Bronzong",
+      "set": "SWSH05: Battle Styles",
+      "number": "102/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234181.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234190-normal",
+      "name": "Pawniard",
+      "set": "SWSH05: Battle Styles",
+      "number": "103/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234190.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234193-normal",
+      "name": "Bisharp",
+      "set": "SWSH05: Battle Styles",
+      "number": "104/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234193.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234194-normal",
+      "name": "Honedge",
+      "set": "SWSH05: Battle Styles",
+      "number": "105/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234194.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234196-normal",
+      "name": "Doublade",
+      "set": "SWSH05: Battle Styles",
+      "number": "106/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234196.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234167-holofoil",
+      "name": "Aegislash (107)",
+      "set": "SWSH05: Battle Styles",
+      "number": "107/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234167.jpg",
+      "rarity": "Holo Rare"
+    },
+    {
+      "key": "en-battle-styles-234169-normal",
+      "name": "Aegislash (108)",
+      "set": "SWSH05: Battle Styles",
+      "number": "108/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234169.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234177-holofoil",
+      "name": "Corviknight V",
+      "set": "SWSH05: Battle Styles",
+      "number": "109/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234177.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234179-holofoil",
+      "name": "Corviknight VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "110/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234179.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234150-normal",
+      "name": "Spearow",
+      "set": "SWSH05: Battle Styles",
+      "number": "111/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234150.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234151-normal",
+      "name": "Fearow",
+      "set": "SWSH05: Battle Styles",
+      "number": "112/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234151.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234153-normal",
+      "name": "Lickitung",
+      "set": "SWSH05: Battle Styles",
+      "number": "113/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234153.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234155-normal",
+      "name": "Lickilicky",
+      "set": "SWSH05: Battle Styles",
+      "number": "114/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234155.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234157-normal",
+      "name": "Glameow",
+      "set": "SWSH05: Battle Styles",
+      "number": "115/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234157.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-battle-styles-234158-normal",
+      "name": "Purugly",
+      "set": "SWSH05: Battle Styles",
+      "number": "116/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234158.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234159-holofoil",
+      "name": "Stoutland V",
+      "set": "SWSH05: Battle Styles",
+      "number": "117/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234159.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234160-normal",
+      "name": "Bouffalant",
+      "set": "SWSH05: Battle Styles",
+      "number": "118/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234160.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234163-normal",
+      "name": "Drampa",
+      "set": "SWSH05: Battle Styles",
+      "number": "119/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234163.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-battle-styles-234164-normal",
+      "name": "Indeedee",
+      "set": "SWSH05: Battle Styles",
+      "number": "120/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234164.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234112-normal",
+      "name": "Bruno",
+      "set": "SWSH05: Battle Styles",
+      "number": "121/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234112.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234114-normal",
+      "name": "Camping Gear",
+      "set": "SWSH05: Battle Styles",
+      "number": "122/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234114.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234115-normal",
+      "name": "Cheryl",
+      "set": "SWSH05: Battle Styles",
+      "number": "123/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234115.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234116-normal",
+      "name": "Energy Recycler",
+      "set": "SWSH05: Battle Styles",
+      "number": "124/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234116.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234117-normal",
+      "name": "Escape Rope",
+      "set": "SWSH05: Battle Styles",
+      "number": "125/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234117.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234119-normal",
+      "name": "Exp. Share",
+      "set": "SWSH05: Battle Styles",
+      "number": "126/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234119.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234120-normal",
+      "name": "Fan of Waves",
+      "set": "SWSH05: Battle Styles",
+      "number": "127/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234120.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234121-normal",
+      "name": "Korrina's Focus",
+      "set": "SWSH05: Battle Styles",
+      "number": "128/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234121.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234123-normal",
+      "name": "Level Ball",
+      "set": "SWSH05: Battle Styles",
+      "number": "129/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234123.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234131-normal",
+      "name": "Phoebe",
+      "set": "SWSH05: Battle Styles",
+      "number": "130/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234131.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234134-normal",
+      "name": "Rapid Strike Scroll of Swirls",
+      "set": "SWSH05: Battle Styles",
+      "number": "131/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234134.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234137-normal",
+      "name": "Rapid Strike Style Mustard",
+      "set": "SWSH05: Battle Styles",
+      "number": "132/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234137.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234138-normal",
+      "name": "Single Strike Scroll of Scorn",
+      "set": "SWSH05: Battle Styles",
+      "number": "133/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234138.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234139-normal",
+      "name": "Single Strike Style Mustard",
+      "set": "SWSH05: Battle Styles",
+      "number": "134/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234139.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234142-normal",
+      "name": "Sordward & Shielbert",
+      "set": "SWSH05: Battle Styles",
+      "number": "135/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234142.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234143-normal",
+      "name": "Tool Jammer",
+      "set": "SWSH05: Battle Styles",
+      "number": "136/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234143.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234144-normal",
+      "name": "Tower of Darkness",
+      "set": "SWSH05: Battle Styles",
+      "number": "137/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234144.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234145-normal",
+      "name": "Tower of Waters",
+      "set": "SWSH05: Battle Styles",
+      "number": "138/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234145.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234146-normal",
+      "name": "Urn of Vitality",
+      "set": "SWSH05: Battle Styles",
+      "number": "139/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234146.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234147-normal",
+      "name": "Rapid Strike Energy",
+      "set": "SWSH05: Battle Styles",
+      "number": "140/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234147.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234149-normal",
+      "name": "Single Strike Energy",
+      "set": "SWSH05: Battle Styles",
+      "number": "141/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234149.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-battle-styles-234034-holofoil",
+      "name": "Kricketune V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "142/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234034.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234036-holofoil",
+      "name": "Flapple V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "143/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234036.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234039-holofoil",
+      "name": "Victini V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "144/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234039.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234042-holofoil",
+      "name": "Empoleon V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "145/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234042.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234043-holofoil",
+      "name": "Empoleon V (Alternate Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "146/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234043.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234044-holofoil",
+      "name": "Tapu Koko V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "147/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234044.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234045-holofoil",
+      "name": "Mimikyu V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "148/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234045.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234048-holofoil",
+      "name": "Necrozma V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "149/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234048.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234051-holofoil",
+      "name": "Single Strike Urshifu V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "150/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234051.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234052-holofoil",
+      "name": "Single Strike Urshifu V (Alternate Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "151/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234052.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234055-holofoil",
+      "name": "Rapid Strike Urshifu V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "152/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234055.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234056-holofoil",
+      "name": "Rapid Strike Urshifu V (Alternate Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "153/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234056.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234059-holofoil",
+      "name": "Tyranitar V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "154/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234059.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234060-holofoil",
+      "name": "Tyranitar V (Alternate Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "155/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234060.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234062-holofoil",
+      "name": "Corviknight V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "156/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234062.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234065-holofoil",
+      "name": "Stoutland V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "157/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234065.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234067-holofoil",
+      "name": "Bruno (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "158/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234067.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234069-holofoil",
+      "name": "Cheryl (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "159/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234069.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234071-holofoil",
+      "name": "Korrina's Focus (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "160/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234071.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234073-holofoil",
+      "name": "Phoebe (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "161/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234073.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234074-holofoil",
+      "name": "Rapid Strike Style Mustard (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "162/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234074.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234076-holofoil",
+      "name": "Single Strike Style Mustard (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "163/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234076.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-battle-styles-234079-holofoil",
+      "name": "Flapple VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "164/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234079.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234080-holofoil",
+      "name": "Victini VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "165/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234080.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234083-holofoil",
+      "name": "Tapu Koko VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "166/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234083.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234086-holofoil",
+      "name": "Single Strike Urshifu VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "167/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234086.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234088-holofoil",
+      "name": "Single Strike Urshifu VMAX (Alternate Art Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "168/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234088.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234091-holofoil",
+      "name": "Rapid Strike Urshifu VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "169/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234091.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234093-holofoil",
+      "name": "Rapid Strike Urshifu VMAX (Alternate Art Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "170/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234093.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234094-holofoil",
+      "name": "Corviknight VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "171/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234094.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234095-holofoil",
+      "name": "Bruno (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "172/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234095.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234096-holofoil",
+      "name": "Cheryl (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "173/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234096.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234097-holofoil",
+      "name": "Korrina's Focus (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "174/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234097.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234099-holofoil",
+      "name": "Phoebe (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "175/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234099.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234100-holofoil",
+      "name": "Rapid Strike Style Mustard (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "176/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234100.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234101-holofoil",
+      "name": "Single Strike Style Mustard (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "177/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234101.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234103-holofoil",
+      "name": "Octillery (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "178/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234103.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234104-holofoil",
+      "name": "Houndoom (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "179/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234104.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234105-holofoil",
+      "name": "Exp. Share (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "180/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234105.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234106-holofoil",
+      "name": "Level Ball (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "181/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234106.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234107-holofoil",
+      "name": "Rapid Strike Energy (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "182/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234107.jpg",
+      "rarity": "Secret Rare"
+    },
+    {
+      "key": "en-battle-styles-234109-holofoil",
+      "name": "Single Strike Energy (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "183/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234109.jpg",
+      "rarity": "Secret Rare"
+    }
+  ],
+  "sourceDate": "2026-12-21",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-21",
+      "url": "https://tcgcsv.com/tcgplayer/3/2765/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2021-03-19",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-21. The index start date is 19 March 2021. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "00169fdb5ab093a99baab5820a9331ce840e8786a0a78270f0848afc0973d730"
+}

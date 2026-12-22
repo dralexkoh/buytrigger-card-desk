@@ -1,0 +1,1848 @@
+{
+  "schemaVersion": 1,
+  "index": "battle-styles",
+  "chase_source": "21 Dec 2026 Raw market guide, highest first.",
+  "sourceList": "TCGCSV 2765 SWSH05: Battle Styles. English base printing only (Holofoil, or Normal where that card has no Holofoil). Reverse Holofoil and 49 sealed products with no collector number are left out. Guides are the 21 Dec 2026 TCGCSV prices file (live group file, Last-Modified 2026-12-21T20:03:42Z). No launch-day archive was backfilled.",
+  "cards": [
+    {
+      "productId": "234035",
+      "groupId": "2765",
+      "name": "Bellsprout",
+      "set": "SWSH05: Battle Styles",
+      "number": "001/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234035.jpg"
+    },
+    {
+      "productId": "234037",
+      "groupId": "2765",
+      "name": "Weepinbell",
+      "set": "SWSH05: Battle Styles",
+      "number": "002/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234037.jpg"
+    },
+    {
+      "productId": "234038",
+      "groupId": "2765",
+      "name": "Victreebel",
+      "set": "SWSH05: Battle Styles",
+      "number": "003/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234038.jpg"
+    },
+    {
+      "productId": "234040",
+      "groupId": "2765",
+      "name": "Cacnea",
+      "set": "SWSH05: Battle Styles",
+      "number": "004/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234040.jpg"
+    },
+    {
+      "productId": "234041",
+      "groupId": "2765",
+      "name": "Cacturne",
+      "set": "SWSH05: Battle Styles",
+      "number": "005/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234041.jpg"
+    },
+    {
+      "productId": "234047",
+      "groupId": "2765",
+      "name": "Kricketune V",
+      "set": "SWSH05: Battle Styles",
+      "number": "006/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234047.jpg"
+    },
+    {
+      "productId": "234050",
+      "groupId": "2765",
+      "name": "Cherubi",
+      "set": "SWSH05: Battle Styles",
+      "number": "007/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234050.jpg"
+    },
+    {
+      "productId": "234054",
+      "groupId": "2765",
+      "name": "Cherrim",
+      "set": "SWSH05: Battle Styles",
+      "number": "008/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234054.jpg"
+    },
+    {
+      "productId": "234058",
+      "groupId": "2765",
+      "name": "Carnivine",
+      "set": "SWSH05: Battle Styles",
+      "number": "009/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234058.jpg"
+    },
+    {
+      "productId": "234061",
+      "groupId": "2765",
+      "name": "Durant",
+      "set": "SWSH05: Battle Styles",
+      "number": "010/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234061.jpg"
+    },
+    {
+      "productId": "234064",
+      "groupId": "2765",
+      "name": "Scatterbug",
+      "set": "SWSH05: Battle Styles",
+      "number": "011/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234064.jpg"
+    },
+    {
+      "productId": "234068",
+      "groupId": "2765",
+      "name": "Spewpa",
+      "set": "SWSH05: Battle Styles",
+      "number": "012/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234068.jpg"
+    },
+    {
+      "productId": "234072",
+      "groupId": "2765",
+      "name": "Vivillon",
+      "set": "SWSH05: Battle Styles",
+      "number": "013/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234072.jpg"
+    },
+    {
+      "productId": "234075",
+      "groupId": "2765",
+      "name": "Fomantis",
+      "set": "SWSH05: Battle Styles",
+      "number": "014/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234075.jpg"
+    },
+    {
+      "productId": "234078",
+      "groupId": "2765",
+      "name": "Lurantis",
+      "set": "SWSH05: Battle Styles",
+      "number": "015/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234078.jpg"
+    },
+    {
+      "productId": "234082",
+      "groupId": "2765",
+      "name": "Tapu Bulu",
+      "set": "SWSH05: Battle Styles",
+      "number": "016/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234082.jpg"
+    },
+    {
+      "productId": "234085",
+      "groupId": "2765",
+      "name": "Blipbug",
+      "set": "SWSH05: Battle Styles",
+      "number": "017/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234085.jpg"
+    },
+    {
+      "productId": "234087",
+      "groupId": "2765",
+      "name": "Flapple V",
+      "set": "SWSH05: Battle Styles",
+      "number": "018/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234087.jpg"
+    },
+    {
+      "productId": "234090",
+      "groupId": "2765",
+      "name": "Flapple VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "019/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234090.jpg"
+    },
+    {
+      "productId": "234098",
+      "groupId": "2765",
+      "name": "Entei",
+      "set": "SWSH05: Battle Styles",
+      "number": "020/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234098.jpg"
+    },
+    {
+      "productId": "234102",
+      "groupId": "2765",
+      "name": "Victini V",
+      "set": "SWSH05: Battle Styles",
+      "number": "021/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234102.jpg"
+    },
+    {
+      "productId": "234110",
+      "groupId": "2765",
+      "name": "Victini VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "022/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234110.jpg"
+    },
+    {
+      "productId": "234124",
+      "groupId": "2765",
+      "name": "Tepig",
+      "set": "SWSH05: Battle Styles",
+      "number": "023/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234124.jpg"
+    },
+    {
+      "productId": "234126",
+      "groupId": "2765",
+      "name": "Pignite",
+      "set": "SWSH05: Battle Styles",
+      "number": "024/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234126.jpg"
+    },
+    {
+      "productId": "234128",
+      "groupId": "2765",
+      "name": "Emboar",
+      "set": "SWSH05: Battle Styles",
+      "number": "025/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234128.jpg"
+    },
+    {
+      "productId": "234129",
+      "groupId": "2765",
+      "name": "Heatmor",
+      "set": "SWSH05: Battle Styles",
+      "number": "026/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234129.jpg"
+    },
+    {
+      "productId": "234130",
+      "groupId": "2765",
+      "name": "Salandit",
+      "set": "SWSH05: Battle Styles",
+      "number": "027/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234130.jpg"
+    },
+    {
+      "productId": "234133",
+      "groupId": "2765",
+      "name": "Salazzle",
+      "set": "SWSH05: Battle Styles",
+      "number": "028/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234133.jpg"
+    },
+    {
+      "productId": "234135",
+      "groupId": "2765",
+      "name": "Sizzlipede",
+      "set": "SWSH05: Battle Styles",
+      "number": "029/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234135.jpg"
+    },
+    {
+      "productId": "234140",
+      "groupId": "2765",
+      "name": "Centiskorch",
+      "set": "SWSH05: Battle Styles",
+      "number": "030/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234140.jpg"
+    },
+    {
+      "productId": "234154",
+      "groupId": "2765",
+      "name": "Horsea",
+      "set": "SWSH05: Battle Styles",
+      "number": "031/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234154.jpg"
+    },
+    {
+      "productId": "234156",
+      "groupId": "2765",
+      "name": "Seadra",
+      "set": "SWSH05: Battle Styles",
+      "number": "032/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234156.jpg"
+    },
+    {
+      "productId": "234161",
+      "groupId": "2765",
+      "name": "Kingdra",
+      "set": "SWSH05: Battle Styles",
+      "number": "033/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234161.jpg"
+    },
+    {
+      "productId": "234165",
+      "groupId": "2765",
+      "name": "Galarian Mr. Mime",
+      "set": "SWSH05: Battle Styles",
+      "number": "034/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234165.jpg"
+    },
+    {
+      "productId": "234166",
+      "groupId": "2765",
+      "name": "Galarian Mr. Rime",
+      "set": "SWSH05: Battle Styles",
+      "number": "035/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234166.jpg"
+    },
+    {
+      "productId": "234168",
+      "groupId": "2765",
+      "name": "Remoraid",
+      "set": "SWSH05: Battle Styles",
+      "number": "036/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234168.jpg"
+    },
+    {
+      "productId": "234172",
+      "groupId": "2765",
+      "name": "Octillery",
+      "set": "SWSH05: Battle Styles",
+      "number": "037/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234172.jpg"
+    },
+    {
+      "productId": "234174",
+      "groupId": "2765",
+      "name": "Corphish",
+      "set": "SWSH05: Battle Styles",
+      "number": "038/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234174.jpg"
+    },
+    {
+      "productId": "234176",
+      "groupId": "2765",
+      "name": "Crawdaunt",
+      "set": "SWSH05: Battle Styles",
+      "number": "039/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234176.jpg"
+    },
+    {
+      "productId": "234182",
+      "groupId": "2765",
+      "name": "Empoleon V",
+      "set": "SWSH05: Battle Styles",
+      "number": "040/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234182.jpg"
+    },
+    {
+      "productId": "234183",
+      "groupId": "2765",
+      "name": "Frillish",
+      "set": "SWSH05: Battle Styles",
+      "number": "041/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234183.jpg"
+    },
+    {
+      "productId": "234185",
+      "groupId": "2765",
+      "name": "Jellicent",
+      "set": "SWSH05: Battle Styles",
+      "number": "042/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234185.jpg"
+    },
+    {
+      "productId": "234189",
+      "groupId": "2765",
+      "name": "Bruxish",
+      "set": "SWSH05: Battle Styles",
+      "number": "043/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234189.jpg"
+    },
+    {
+      "productId": "234192",
+      "groupId": "2765",
+      "name": "Electabuzz",
+      "set": "SWSH05: Battle Styles",
+      "number": "044/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234192.jpg"
+    },
+    {
+      "productId": "234195",
+      "groupId": "2765",
+      "name": "Electivire",
+      "set": "SWSH05: Battle Styles",
+      "number": "045/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234195.jpg"
+    },
+    {
+      "productId": "234197",
+      "groupId": "2765",
+      "name": "Shinx",
+      "set": "SWSH05: Battle Styles",
+      "number": "046/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234197.jpg"
+    },
+    {
+      "productId": "234198",
+      "groupId": "2765",
+      "name": "Luxio",
+      "set": "SWSH05: Battle Styles",
+      "number": "047/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234198.jpg"
+    },
+    {
+      "productId": "234200",
+      "groupId": "2765",
+      "name": "Luxray",
+      "set": "SWSH05: Battle Styles",
+      "number": "048/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234200.jpg"
+    },
+    {
+      "productId": "234203",
+      "groupId": "2765",
+      "name": "Pachirisu",
+      "set": "SWSH05: Battle Styles",
+      "number": "049/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234203.jpg"
+    },
+    {
+      "productId": "234205",
+      "groupId": "2765",
+      "name": "Tapu Koko V",
+      "set": "SWSH05: Battle Styles",
+      "number": "050/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234205.jpg"
+    },
+    {
+      "productId": "234207",
+      "groupId": "2765",
+      "name": "Tapu Koko VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "051/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234207.jpg"
+    },
+    {
+      "productId": "234209",
+      "groupId": "2765",
+      "name": "Yamper",
+      "set": "SWSH05: Battle Styles",
+      "number": "052/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234209.jpg"
+    },
+    {
+      "productId": "234211",
+      "groupId": "2765",
+      "name": "Boltund",
+      "set": "SWSH05: Battle Styles",
+      "number": "053/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234211.jpg"
+    },
+    {
+      "productId": "234212",
+      "groupId": "2765",
+      "name": "Galarian Slowpoke",
+      "set": "SWSH05: Battle Styles",
+      "number": "054/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234212.jpg"
+    },
+    {
+      "productId": "234221",
+      "groupId": "2765",
+      "name": "Spoink",
+      "set": "SWSH05: Battle Styles",
+      "number": "055/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234221.jpg"
+    },
+    {
+      "productId": "234222",
+      "groupId": "2765",
+      "name": "Grumpig",
+      "set": "SWSH05: Battle Styles",
+      "number": "056/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234222.jpg"
+    },
+    {
+      "productId": "234223",
+      "groupId": "2765",
+      "name": "Baltoy",
+      "set": "SWSH05: Battle Styles",
+      "number": "057/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234223.jpg"
+    },
+    {
+      "productId": "234230",
+      "groupId": "2765",
+      "name": "Claydol",
+      "set": "SWSH05: Battle Styles",
+      "number": "058/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234230.jpg"
+    },
+    {
+      "productId": "234231",
+      "groupId": "2765",
+      "name": "Chimecho",
+      "set": "SWSH05: Battle Styles",
+      "number": "059/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234231.jpg"
+    },
+    {
+      "productId": "234232",
+      "groupId": "2765",
+      "name": "Espurr",
+      "set": "SWSH05: Battle Styles",
+      "number": "060/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234232.jpg"
+    },
+    {
+      "productId": "234233",
+      "groupId": "2765",
+      "name": "Meowstic",
+      "set": "SWSH05: Battle Styles",
+      "number": "061/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234233.jpg"
+    },
+    {
+      "productId": "234234",
+      "groupId": "2765",
+      "name": "Mimikyu V",
+      "set": "SWSH05: Battle Styles",
+      "number": "062/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234234.jpg"
+    },
+    {
+      "productId": "234237",
+      "groupId": "2765",
+      "name": "Necrozma V",
+      "set": "SWSH05: Battle Styles",
+      "number": "063/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234237.jpg"
+    },
+    {
+      "productId": "234238",
+      "groupId": "2765",
+      "name": "Dottler",
+      "set": "SWSH05: Battle Styles",
+      "number": "064/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234238.jpg"
+    },
+    {
+      "productId": "234241",
+      "groupId": "2765",
+      "name": "Orbeetle",
+      "set": "SWSH05: Battle Styles",
+      "number": "065/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234241.jpg"
+    },
+    {
+      "productId": "234242",
+      "groupId": "2765",
+      "name": "Mankey",
+      "set": "SWSH05: Battle Styles",
+      "number": "066/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234242.jpg"
+    },
+    {
+      "productId": "234243",
+      "groupId": "2765",
+      "name": "Primeape",
+      "set": "SWSH05: Battle Styles",
+      "number": "067/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234243.jpg"
+    },
+    {
+      "productId": "234244",
+      "groupId": "2765",
+      "name": "Onix",
+      "set": "SWSH05: Battle Styles",
+      "number": "068/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234244.jpg"
+    },
+    {
+      "productId": "234245",
+      "groupId": "2765",
+      "name": "Cubone",
+      "set": "SWSH05: Battle Styles",
+      "number": "069/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234245.jpg"
+    },
+    {
+      "productId": "234246",
+      "groupId": "2765",
+      "name": "Marowak",
+      "set": "SWSH05: Battle Styles",
+      "number": "070/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234246.jpg"
+    },
+    {
+      "productId": "234247",
+      "groupId": "2765",
+      "name": "Gligar",
+      "set": "SWSH05: Battle Styles",
+      "number": "071/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234247.jpg"
+    },
+    {
+      "productId": "234248",
+      "groupId": "2765",
+      "name": "Gliscor",
+      "set": "SWSH05: Battle Styles",
+      "number": "072/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234248.jpg"
+    },
+    {
+      "productId": "234249",
+      "groupId": "2765",
+      "name": "Timburr",
+      "set": "SWSH05: Battle Styles",
+      "number": "073/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234249.jpg"
+    },
+    {
+      "productId": "234250",
+      "groupId": "2765",
+      "name": "Gurdurr",
+      "set": "SWSH05: Battle Styles",
+      "number": "074/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234250.jpg"
+    },
+    {
+      "productId": "234251",
+      "groupId": "2765",
+      "name": "Conkeldurr",
+      "set": "SWSH05: Battle Styles",
+      "number": "075/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234251.jpg"
+    },
+    {
+      "productId": "234252",
+      "groupId": "2765",
+      "name": "Mienfoo",
+      "set": "SWSH05: Battle Styles",
+      "number": "076/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234252.jpg"
+    },
+    {
+      "productId": "234253",
+      "groupId": "2765",
+      "name": "Mienshao",
+      "set": "SWSH05: Battle Styles",
+      "number": "077/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234253.jpg"
+    },
+    {
+      "productId": "234254",
+      "groupId": "2765",
+      "name": "Rolycoly",
+      "set": "SWSH05: Battle Styles",
+      "number": "078/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234254.jpg"
+    },
+    {
+      "productId": "234255",
+      "groupId": "2765",
+      "name": "Carkol",
+      "set": "SWSH05: Battle Styles",
+      "number": "079/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234255.jpg"
+    },
+    {
+      "productId": "234256",
+      "groupId": "2765",
+      "name": "Coalossal",
+      "set": "SWSH05: Battle Styles",
+      "number": "080/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234256.jpg"
+    },
+    {
+      "productId": "234257",
+      "groupId": "2765",
+      "name": "Silicobra",
+      "set": "SWSH05: Battle Styles",
+      "number": "081/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234257.jpg"
+    },
+    {
+      "productId": "234259",
+      "groupId": "2765",
+      "name": "Sandaconda",
+      "set": "SWSH05: Battle Styles",
+      "number": "082/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234259.jpg"
+    },
+    {
+      "productId": "234260",
+      "groupId": "2765",
+      "name": "Falinks",
+      "set": "SWSH05: Battle Styles",
+      "number": "083/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234260.jpg"
+    },
+    {
+      "productId": "234261",
+      "groupId": "2765",
+      "name": "Stonjourner",
+      "set": "SWSH05: Battle Styles",
+      "number": "084/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234261.jpg"
+    },
+    {
+      "productId": "234262",
+      "groupId": "2765",
+      "name": "Single Strike Urshifu V",
+      "set": "SWSH05: Battle Styles",
+      "number": "085/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234262.jpg"
+    },
+    {
+      "productId": "234263",
+      "groupId": "2765",
+      "name": "Single Strike Urshifu VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "086/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234263.jpg"
+    },
+    {
+      "productId": "234267",
+      "groupId": "2765",
+      "name": "Rapid Strike Urshifu V",
+      "set": "SWSH05: Battle Styles",
+      "number": "087/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234267.jpg"
+    },
+    {
+      "productId": "234268",
+      "groupId": "2765",
+      "name": "Rapid Strike Urshifu VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "088/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234268.jpg"
+    },
+    {
+      "productId": "234199",
+      "groupId": "2765",
+      "name": "Zubat",
+      "set": "SWSH05: Battle Styles",
+      "number": "089/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234199.jpg"
+    },
+    {
+      "productId": "234201",
+      "groupId": "2765",
+      "name": "Golbat",
+      "set": "SWSH05: Battle Styles",
+      "number": "090/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234201.jpg"
+    },
+    {
+      "productId": "234202",
+      "groupId": "2765",
+      "name": "Crobat",
+      "set": "SWSH05: Battle Styles",
+      "number": "091/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234202.jpg"
+    },
+    {
+      "productId": "234204",
+      "groupId": "2765",
+      "name": "Galarian Slowbro",
+      "set": "SWSH05: Battle Styles",
+      "number": "092/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234204.jpg"
+    },
+    {
+      "productId": "234224",
+      "groupId": "2765",
+      "name": "Murkrow",
+      "set": "SWSH05: Battle Styles",
+      "number": "093/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234224.jpg"
+    },
+    {
+      "productId": "234225",
+      "groupId": "2765",
+      "name": "Honchkrow",
+      "set": "SWSH05: Battle Styles",
+      "number": "094/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234225.jpg"
+    },
+    {
+      "productId": "234226",
+      "groupId": "2765",
+      "name": "Houndour",
+      "set": "SWSH05: Battle Styles",
+      "number": "095/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234226.jpg"
+    },
+    {
+      "productId": "234227",
+      "groupId": "2765",
+      "name": "Houndoom",
+      "set": "SWSH05: Battle Styles",
+      "number": "096/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234227.jpg"
+    },
+    {
+      "productId": "234228",
+      "groupId": "2765",
+      "name": "Tyranitar V",
+      "set": "SWSH05: Battle Styles",
+      "number": "097/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234228.jpg"
+    },
+    {
+      "productId": "234229",
+      "groupId": "2765",
+      "name": "Morpeko",
+      "set": "SWSH05: Battle Styles",
+      "number": "098/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234229.jpg"
+    },
+    {
+      "productId": "234184",
+      "groupId": "2765",
+      "name": "Steelix",
+      "set": "SWSH05: Battle Styles",
+      "number": "099/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234184.jpg"
+    },
+    {
+      "productId": "234186",
+      "groupId": "2765",
+      "name": "Mawile",
+      "set": "SWSH05: Battle Styles",
+      "number": "100/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234186.jpg"
+    },
+    {
+      "productId": "234188",
+      "groupId": "2765",
+      "name": "Bronzor",
+      "set": "SWSH05: Battle Styles",
+      "number": "101/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234188.jpg"
+    },
+    {
+      "productId": "234181",
+      "groupId": "2765",
+      "name": "Bronzong",
+      "set": "SWSH05: Battle Styles",
+      "number": "102/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234181.jpg"
+    },
+    {
+      "productId": "234190",
+      "groupId": "2765",
+      "name": "Pawniard",
+      "set": "SWSH05: Battle Styles",
+      "number": "103/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234190.jpg"
+    },
+    {
+      "productId": "234193",
+      "groupId": "2765",
+      "name": "Bisharp",
+      "set": "SWSH05: Battle Styles",
+      "number": "104/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234193.jpg"
+    },
+    {
+      "productId": "234194",
+      "groupId": "2765",
+      "name": "Honedge",
+      "set": "SWSH05: Battle Styles",
+      "number": "105/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234194.jpg"
+    },
+    {
+      "productId": "234196",
+      "groupId": "2765",
+      "name": "Doublade",
+      "set": "SWSH05: Battle Styles",
+      "number": "106/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234196.jpg"
+    },
+    {
+      "productId": "234167",
+      "groupId": "2765",
+      "name": "Aegislash (107)",
+      "set": "SWSH05: Battle Styles",
+      "number": "107/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234167.jpg"
+    },
+    {
+      "productId": "234169",
+      "groupId": "2765",
+      "name": "Aegislash (108)",
+      "set": "SWSH05: Battle Styles",
+      "number": "108/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234169.jpg"
+    },
+    {
+      "productId": "234177",
+      "groupId": "2765",
+      "name": "Corviknight V",
+      "set": "SWSH05: Battle Styles",
+      "number": "109/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234177.jpg"
+    },
+    {
+      "productId": "234179",
+      "groupId": "2765",
+      "name": "Corviknight VMAX",
+      "set": "SWSH05: Battle Styles",
+      "number": "110/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234179.jpg"
+    },
+    {
+      "productId": "234150",
+      "groupId": "2765",
+      "name": "Spearow",
+      "set": "SWSH05: Battle Styles",
+      "number": "111/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234150.jpg"
+    },
+    {
+      "productId": "234151",
+      "groupId": "2765",
+      "name": "Fearow",
+      "set": "SWSH05: Battle Styles",
+      "number": "112/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234151.jpg"
+    },
+    {
+      "productId": "234153",
+      "groupId": "2765",
+      "name": "Lickitung",
+      "set": "SWSH05: Battle Styles",
+      "number": "113/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234153.jpg"
+    },
+    {
+      "productId": "234155",
+      "groupId": "2765",
+      "name": "Lickilicky",
+      "set": "SWSH05: Battle Styles",
+      "number": "114/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234155.jpg"
+    },
+    {
+      "productId": "234157",
+      "groupId": "2765",
+      "name": "Glameow",
+      "set": "SWSH05: Battle Styles",
+      "number": "115/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234157.jpg"
+    },
+    {
+      "productId": "234158",
+      "groupId": "2765",
+      "name": "Purugly",
+      "set": "SWSH05: Battle Styles",
+      "number": "116/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234158.jpg"
+    },
+    {
+      "productId": "234159",
+      "groupId": "2765",
+      "name": "Stoutland V",
+      "set": "SWSH05: Battle Styles",
+      "number": "117/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234159.jpg"
+    },
+    {
+      "productId": "234160",
+      "groupId": "2765",
+      "name": "Bouffalant",
+      "set": "SWSH05: Battle Styles",
+      "number": "118/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234160.jpg"
+    },
+    {
+      "productId": "234163",
+      "groupId": "2765",
+      "name": "Drampa",
+      "set": "SWSH05: Battle Styles",
+      "number": "119/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234163.jpg"
+    },
+    {
+      "productId": "234164",
+      "groupId": "2765",
+      "name": "Indeedee",
+      "set": "SWSH05: Battle Styles",
+      "number": "120/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234164.jpg"
+    },
+    {
+      "productId": "234112",
+      "groupId": "2765",
+      "name": "Bruno",
+      "set": "SWSH05: Battle Styles",
+      "number": "121/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234112.jpg"
+    },
+    {
+      "productId": "234114",
+      "groupId": "2765",
+      "name": "Camping Gear",
+      "set": "SWSH05: Battle Styles",
+      "number": "122/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234114.jpg"
+    },
+    {
+      "productId": "234115",
+      "groupId": "2765",
+      "name": "Cheryl",
+      "set": "SWSH05: Battle Styles",
+      "number": "123/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234115.jpg"
+    },
+    {
+      "productId": "234116",
+      "groupId": "2765",
+      "name": "Energy Recycler",
+      "set": "SWSH05: Battle Styles",
+      "number": "124/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234116.jpg"
+    },
+    {
+      "productId": "234117",
+      "groupId": "2765",
+      "name": "Escape Rope",
+      "set": "SWSH05: Battle Styles",
+      "number": "125/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234117.jpg"
+    },
+    {
+      "productId": "234119",
+      "groupId": "2765",
+      "name": "Exp. Share",
+      "set": "SWSH05: Battle Styles",
+      "number": "126/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234119.jpg"
+    },
+    {
+      "productId": "234120",
+      "groupId": "2765",
+      "name": "Fan of Waves",
+      "set": "SWSH05: Battle Styles",
+      "number": "127/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234120.jpg"
+    },
+    {
+      "productId": "234121",
+      "groupId": "2765",
+      "name": "Korrina's Focus",
+      "set": "SWSH05: Battle Styles",
+      "number": "128/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234121.jpg"
+    },
+    {
+      "productId": "234123",
+      "groupId": "2765",
+      "name": "Level Ball",
+      "set": "SWSH05: Battle Styles",
+      "number": "129/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234123.jpg"
+    },
+    {
+      "productId": "234131",
+      "groupId": "2765",
+      "name": "Phoebe",
+      "set": "SWSH05: Battle Styles",
+      "number": "130/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234131.jpg"
+    },
+    {
+      "productId": "234134",
+      "groupId": "2765",
+      "name": "Rapid Strike Scroll of Swirls",
+      "set": "SWSH05: Battle Styles",
+      "number": "131/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234134.jpg"
+    },
+    {
+      "productId": "234137",
+      "groupId": "2765",
+      "name": "Rapid Strike Style Mustard",
+      "set": "SWSH05: Battle Styles",
+      "number": "132/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234137.jpg"
+    },
+    {
+      "productId": "234138",
+      "groupId": "2765",
+      "name": "Single Strike Scroll of Scorn",
+      "set": "SWSH05: Battle Styles",
+      "number": "133/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234138.jpg"
+    },
+    {
+      "productId": "234139",
+      "groupId": "2765",
+      "name": "Single Strike Style Mustard",
+      "set": "SWSH05: Battle Styles",
+      "number": "134/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234139.jpg"
+    },
+    {
+      "productId": "234142",
+      "groupId": "2765",
+      "name": "Sordward & Shielbert",
+      "set": "SWSH05: Battle Styles",
+      "number": "135/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234142.jpg"
+    },
+    {
+      "productId": "234143",
+      "groupId": "2765",
+      "name": "Tool Jammer",
+      "set": "SWSH05: Battle Styles",
+      "number": "136/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234143.jpg"
+    },
+    {
+      "productId": "234144",
+      "groupId": "2765",
+      "name": "Tower of Darkness",
+      "set": "SWSH05: Battle Styles",
+      "number": "137/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234144.jpg"
+    },
+    {
+      "productId": "234145",
+      "groupId": "2765",
+      "name": "Tower of Waters",
+      "set": "SWSH05: Battle Styles",
+      "number": "138/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234145.jpg"
+    },
+    {
+      "productId": "234146",
+      "groupId": "2765",
+      "name": "Urn of Vitality",
+      "set": "SWSH05: Battle Styles",
+      "number": "139/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234146.jpg"
+    },
+    {
+      "productId": "234147",
+      "groupId": "2765",
+      "name": "Rapid Strike Energy",
+      "set": "SWSH05: Battle Styles",
+      "number": "140/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234147.jpg"
+    },
+    {
+      "productId": "234149",
+      "groupId": "2765",
+      "name": "Single Strike Energy",
+      "set": "SWSH05: Battle Styles",
+      "number": "141/163",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/battle-styles/234149.jpg"
+    },
+    {
+      "productId": "234034",
+      "groupId": "2765",
+      "name": "Kricketune V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "142/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234034.jpg"
+    },
+    {
+      "productId": "234036",
+      "groupId": "2765",
+      "name": "Flapple V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "143/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234036.jpg"
+    },
+    {
+      "productId": "234039",
+      "groupId": "2765",
+      "name": "Victini V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "144/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234039.jpg",
+      "chase_rank": 8
+    },
+    {
+      "productId": "234042",
+      "groupId": "2765",
+      "name": "Empoleon V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "145/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234042.jpg"
+    },
+    {
+      "productId": "234043",
+      "groupId": "2765",
+      "name": "Empoleon V (Alternate Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "146/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234043.jpg",
+      "chase_rank": 3
+    },
+    {
+      "productId": "234044",
+      "groupId": "2765",
+      "name": "Tapu Koko V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "147/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234044.jpg"
+    },
+    {
+      "productId": "234045",
+      "groupId": "2765",
+      "name": "Mimikyu V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "148/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234045.jpg",
+      "chase_rank": 4
+    },
+    {
+      "productId": "234048",
+      "groupId": "2765",
+      "name": "Necrozma V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "149/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234048.jpg"
+    },
+    {
+      "productId": "234051",
+      "groupId": "2765",
+      "name": "Single Strike Urshifu V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "150/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234051.jpg"
+    },
+    {
+      "productId": "234052",
+      "groupId": "2765",
+      "name": "Single Strike Urshifu V (Alternate Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "151/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234052.jpg",
+      "chase_rank": 9
+    },
+    {
+      "productId": "234055",
+      "groupId": "2765",
+      "name": "Rapid Strike Urshifu V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "152/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234055.jpg"
+    },
+    {
+      "productId": "234056",
+      "groupId": "2765",
+      "name": "Rapid Strike Urshifu V (Alternate Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "153/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234056.jpg",
+      "chase_rank": 10
+    },
+    {
+      "productId": "234059",
+      "groupId": "2765",
+      "name": "Tyranitar V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "154/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234059.jpg"
+    },
+    {
+      "productId": "234060",
+      "groupId": "2765",
+      "name": "Tyranitar V (Alternate Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "155/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234060.jpg",
+      "chase_rank": 1
+    },
+    {
+      "productId": "234062",
+      "groupId": "2765",
+      "name": "Corviknight V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "156/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234062.jpg"
+    },
+    {
+      "productId": "234065",
+      "groupId": "2765",
+      "name": "Stoutland V (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "157/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234065.jpg"
+    },
+    {
+      "productId": "234067",
+      "groupId": "2765",
+      "name": "Bruno (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "158/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234067.jpg"
+    },
+    {
+      "productId": "234069",
+      "groupId": "2765",
+      "name": "Cheryl (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "159/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234069.jpg"
+    },
+    {
+      "productId": "234071",
+      "groupId": "2765",
+      "name": "Korrina's Focus (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "160/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234071.jpg"
+    },
+    {
+      "productId": "234073",
+      "groupId": "2765",
+      "name": "Phoebe (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "161/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234073.jpg"
+    },
+    {
+      "productId": "234074",
+      "groupId": "2765",
+      "name": "Rapid Strike Style Mustard (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "162/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234074.jpg"
+    },
+    {
+      "productId": "234076",
+      "groupId": "2765",
+      "name": "Single Strike Style Mustard (Full Art)",
+      "set": "SWSH05: Battle Styles",
+      "number": "163/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234076.jpg"
+    },
+    {
+      "productId": "234079",
+      "groupId": "2765",
+      "name": "Flapple VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "164/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234079.jpg"
+    },
+    {
+      "productId": "234080",
+      "groupId": "2765",
+      "name": "Victini VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "165/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234080.jpg",
+      "chase_rank": 7
+    },
+    {
+      "productId": "234083",
+      "groupId": "2765",
+      "name": "Tapu Koko VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "166/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234083.jpg"
+    },
+    {
+      "productId": "234086",
+      "groupId": "2765",
+      "name": "Single Strike Urshifu VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "167/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234086.jpg"
+    },
+    {
+      "productId": "234088",
+      "groupId": "2765",
+      "name": "Single Strike Urshifu VMAX (Alternate Art Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "168/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234088.jpg",
+      "chase_rank": 6
+    },
+    {
+      "productId": "234091",
+      "groupId": "2765",
+      "name": "Rapid Strike Urshifu VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "169/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234091.jpg"
+    },
+    {
+      "productId": "234093",
+      "groupId": "2765",
+      "name": "Rapid Strike Urshifu VMAX (Alternate Art Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "170/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234093.jpg",
+      "chase_rank": 2
+    },
+    {
+      "productId": "234094",
+      "groupId": "2765",
+      "name": "Corviknight VMAX (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "171/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234094.jpg"
+    },
+    {
+      "productId": "234095",
+      "groupId": "2765",
+      "name": "Bruno (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "172/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234095.jpg"
+    },
+    {
+      "productId": "234096",
+      "groupId": "2765",
+      "name": "Cheryl (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "173/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234096.jpg"
+    },
+    {
+      "productId": "234097",
+      "groupId": "2765",
+      "name": "Korrina's Focus (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "174/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234097.jpg"
+    },
+    {
+      "productId": "234099",
+      "groupId": "2765",
+      "name": "Phoebe (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "175/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234099.jpg"
+    },
+    {
+      "productId": "234100",
+      "groupId": "2765",
+      "name": "Rapid Strike Style Mustard (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "176/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234100.jpg"
+    },
+    {
+      "productId": "234101",
+      "groupId": "2765",
+      "name": "Single Strike Style Mustard (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "177/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234101.jpg"
+    },
+    {
+      "productId": "234103",
+      "groupId": "2765",
+      "name": "Octillery (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "178/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234103.jpg"
+    },
+    {
+      "productId": "234104",
+      "groupId": "2765",
+      "name": "Houndoom (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "179/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234104.jpg",
+      "chase_rank": 5
+    },
+    {
+      "productId": "234105",
+      "groupId": "2765",
+      "name": "Exp. Share (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "180/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234105.jpg"
+    },
+    {
+      "productId": "234106",
+      "groupId": "2765",
+      "name": "Level Ball (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "181/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234106.jpg"
+    },
+    {
+      "productId": "234107",
+      "groupId": "2765",
+      "name": "Rapid Strike Energy (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "182/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234107.jpg"
+    },
+    {
+      "productId": "234109",
+      "groupId": "2765",
+      "name": "Single Strike Energy (Secret)",
+      "set": "SWSH05: Battle Styles",
+      "number": "183/163",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/battle-styles/234109.jpg"
+    }
+  ]
+}

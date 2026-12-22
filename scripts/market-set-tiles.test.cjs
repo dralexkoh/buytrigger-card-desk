@@ -40,8 +40,13 @@ const expected = [
   ['Crown Zenith Index (2023)', 'crown-zenith-index.html', 'crown-zenith'],
   ['Silver Tempest Index (2022)', 'silver-tempest-index.html', 'silver-tempest'],
   ['Lost Origin Index (2022)', 'lost-origin-index.html', 'lost-origin'],
+  ['Astral Radiance Index (2022)', 'astral-radiance-index.html', 'astral-radiance'],
+  ['Brilliant Stars Index (2022)', 'brilliant-stars-index.html', 'brilliant-stars'],
   ['Fusion Strike Index (2021)', 'fusion-strike-index.html', 'fusion-strike'],
+  ['Celebrations Index (2021)', 'celebrations-index.html', 'celebrations'],
   ['Evolving Skies Index (2021)', 'evolving-skies-index.html', 'evolving-skies'],
+  ['Chilling Reign Index (2021)', 'chilling-reign-index.html', 'chilling-reign'],
+  ['Battle Styles Index (2021)', 'battle-styles-index.html', 'battle-styles'],
 ];
 
 function tiles(markup) {
@@ -62,7 +67,7 @@ test('market set tiles show the English release year, newest first', () => {
 test('benchmark headings stay without a release year', () => {
   assert.match(html, /<h3>TCG Modern Index<\/h3>/);
   assert.match(html, /<h3>BlueChip Index<\/h3>/);
-  assert.equal(tiles(html).length, 29);
+  assert.equal(tiles(html).length, 34);
 });
 
 test('the six mega-era tiles still point at their trackers', () => {
@@ -75,6 +80,13 @@ test('the six mega-era tiles still point at their trackers', () => {
 test('the six missing Scarlet & Violet tiles sit with that era', () => {
   const hrefs = tiles(html).map(tile => tile.match(/href="([^"]+)"/)[1]);
   for (const slug of ['scarlet-violet', 'paradox-rift', 'temporal-forces', 'shrouded-fable', 'stellar-crown', 'journey-together']) {
+    assert.ok(hrefs.includes(`${slug}-index.html`), slug);
+  }
+});
+
+test('the five missing Sword & Shield tiles sit with that era', () => {
+  const hrefs = tiles(html).map(tile => tile.match(/href="([^"]+)"/)[1]);
+  for (const slug of ['brilliant-stars', 'astral-radiance', 'chilling-reign', 'battle-styles', 'celebrations']) {
     assert.ok(hrefs.includes(`${slug}-index.html`), slug);
   }
 });

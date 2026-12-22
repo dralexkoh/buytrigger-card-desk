@@ -262,7 +262,7 @@ from price_release import assert_price_as_of, release_date, visible_as_of_dates
 from check_cross_surface_prices import assert_same_release
 NAV_HREFS=(
  '/index.html#home','/market.html','/index.html#desk','/index.html#journal','/index.html#targets','/drops.html',
- '/index.html#about','/prices/thirtieth-anniversary/','/prices/tcg-modern/','/prices/delta-reign/','/prices/sv-151/','/prices/prismatic-evolutions/','/prices/paldean-fates/','/prices/crown-zenith/','/prices/fusion-strike/','/prices/surging-sparks/','/prices/destined-rivals/','/prices/ascended-heroes/','/prices/pitch-black/','/prices/mega-evolution/','/prices/chaos-rising/','/prices/phantasmal-flames/','/prices/perfect-order/','/prices/paldea-evolved/','/prices/obsidian-flames/','/prices/twilight-masquerade/','/prices/black-bolt/','/prices/white-flare/','/prices/evolving-skies/','/prices/silver-tempest/','/prices/lost-origin/','/prices/scarlet-violet/','/prices/paradox-rift/','/prices/temporal-forces/','/prices/shrouded-fable/','/prices/stellar-crown/','/prices/journey-together/','/advertise/',
+ '/index.html#about','/prices/thirtieth-anniversary/','/prices/tcg-modern/','/prices/delta-reign/','/prices/sv-151/','/prices/prismatic-evolutions/','/prices/paldean-fates/','/prices/crown-zenith/','/prices/fusion-strike/','/prices/surging-sparks/','/prices/destined-rivals/','/prices/ascended-heroes/','/prices/pitch-black/','/prices/mega-evolution/','/prices/chaos-rising/','/prices/phantasmal-flames/','/prices/perfect-order/','/prices/paldea-evolved/','/prices/obsidian-flames/','/prices/twilight-masquerade/','/prices/black-bolt/','/prices/white-flare/','/prices/evolving-skies/','/prices/silver-tempest/','/prices/lost-origin/','/prices/scarlet-violet/','/prices/paradox-rift/','/prices/temporal-forces/','/prices/shrouded-fable/','/prices/stellar-crown/','/prices/journey-together/','/prices/brilliant-stars/','/prices/astral-radiance/','/prices/chilling-reign/','/prices/battle-styles/','/prices/celebrations/','/advertise/',
  '/index.html#method','/index.html#privacy','/rss.xml',
 )
 def assert_root_nav(page, label):
@@ -368,6 +368,11 @@ assert_price_guide('temporal-forces', 'Raw (ungraded) market guide prices, sourc
 assert_price_guide('shrouded-fable', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
 assert_price_guide('stellar-crown', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
 assert_price_guide('journey-together', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('brilliant-stars', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('astral-radiance', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('chilling-reign', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('battle-styles', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
+assert_price_guide('celebrations', 'Raw (ungraded) market guide prices, source: TCGCSV market price')
 assert_same_release(p)
 market_config=json.loads((d/'market-config.json').read_text())
 assert market_config=={'schemaVersion':1,'enabled':True,'endpoint':APPROVED_MARKET}
@@ -405,6 +410,11 @@ assert home.select_one('footer a[href="prices/temporal-forces/"]')
 assert home.select_one('footer a[href="prices/shrouded-fable/"]')
 assert home.select_one('footer a[href="prices/stellar-crown/"]')
 assert home.select_one('footer a[href="prices/journey-together/"]')
+assert home.select_one('footer a[href="prices/brilliant-stars/"]')
+assert home.select_one('footer a[href="prices/astral-radiance/"]')
+assert home.select_one('footer a[href="prices/chilling-reign/"]')
+assert home.select_one('footer a[href="prices/battle-styles/"]')
+assert home.select_one('footer a[href="prices/celebrations/"]')
 assert home.select_one('#site-nav a[href="#journal"]')
 assert home.select_one('#site-nav a[href="drops.html"]')
 for link in home.select('header a[href], footer a[href]'):
