@@ -15,6 +15,7 @@ class EbayCitationTests(unittest.TestCase):
     def test_page_ids_follow_the_placement_rule(self):
         self.assertEqual(cite_custom_id('undervalued.html'), 'uv-cite')
         self.assertEqual(cite_custom_id('undervalued-japanese.html'), 'uvjp-cite')
+        self.assertEqual(cite_custom_id('undervalued-future-grails.html'), 'uvfg-cite')
         self.assertEqual(
             cite_custom_id('stories/delta-reign-chase-card-prices-november-2026/index.html'),
             'story-delta-reign-chase-card-prices-november-2026-cite',

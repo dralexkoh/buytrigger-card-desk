@@ -55,6 +55,8 @@ def cite_custom_id(rel):
         return 'uv-cite'
     if rel == 'undervalued-japanese.html':
         return 'uvjp-cite'
+    if rel == 'undervalued-future-grails.html':
+        return 'uvfg-cite'
     story = re.fullmatch(r'stories/([a-z0-9]+(?:-[a-z0-9]+)*)/(?:index\.html)?', rel)
     if story:
         custom = f'story-{story.group(1)}-cite'

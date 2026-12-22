@@ -17,6 +17,23 @@
 .target-review-history li+li{margin-top:8px}
 
 .target-review-banner{max-width:720px;margin:12px 0 16px;padding:12px 14px;border:1px solid #deded9;background:#f4f4f1;font-size:16px;line-height:1.45}
+.future-grails-thesis{max-width:760px}
+.future-grails-board>header{align-items:flex-start}
+.future-grails-sort-note{margin:8px 0 0;color:#626269;font-size:14px;max-width:46ch}
+.future-grails-sort{display:flex;flex-wrap:wrap;gap:8px}
+.future-grails-sort button{min-height:44px;padding:8px 14px;border:1px solid #deded9;border-radius:5px;background:#fff;font:600 14px 'IBM Plex Sans',sans-serif;cursor:pointer}
+.future-grails-sort button[aria-pressed=true]{background:#171719;color:#fff;border-color:#171719}
+.future-grail-picture{margin:0;cursor:default}
+.future-grail-ebay{margin:14px 0 0;max-width:100%}
+.future-grail-ebay .ebay-bar{display:flex;flex-wrap:wrap;width:100%;max-width:100%;overflow:visible;border-radius:10px;height:auto}
+.future-grail-ebay .ebay-bar a{min-height:44px}
+.future-grail .ebay-seg{font-size:12px;padding-inline:8px;flex:1 1 auto}
+@media(max-width:650px){.future-grail-ebay .ebay-bar{flex-direction:column}.future-grail-ebay .ebay-bar a{width:100%;white-space:normal}.future-grail-ebay .ebay-bar a+a{box-shadow:inset 0 1px 0 #c8c8c2}}
+.future-grail-gem{display:flex;flex-direction:column;gap:2px;margin:12px 0 0;padding:10px 12px;background:#f4f4f1;border-left:4px solid #df242b;border-radius:4px}
+.future-grail-gem span{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#626269}
+.future-grail-gem strong{font:700 36px/1 'Barlow Condensed',sans-serif;color:#b51c23}
+.future-grail .target-upside-figures>div.future-grail-gem-row{font-weight:700;color:#b51c23}
+@media(max-width:650px){.future-grails-board>header{display:block}.future-grails-sort{margin-top:14px}.future-grail-gem strong{font-size:32px}}
 .target-upside-figures>div.target-expected{font-weight:700;color:#171719}
 .target-upside-figures>div:last-child.target-expected{color:#171719}
 .japan-head-to-head{margin:22px 0 8px;padding:22px;background:#f4f4f1;border-top:6px solid #df242b;border-radius:8px}.japan-head-to-head h2{font-family:"Barlow Condensed",Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(30px,4vw,44px);line-height:1;margin:6px 0 16px;color:#171719}
