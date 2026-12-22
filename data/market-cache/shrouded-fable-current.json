@@ -1,0 +1,1894 @@
+{
+  "schemaVersion": 1,
+  "index": "shrouded-fable",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-21",
+  "sourceBuildAt": "2026-12-21T20:06:23+00:00",
+  "expiresAt": "2026-12-23T20:06:23+00:00",
+  "cards": [
+    {
+      "productId": "560311",
+      "groupId": "23529",
+      "name": "Joltik",
+      "set": "SV: Shrouded Fable",
+      "number": "001/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560311.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560312",
+      "groupId": "23529",
+      "name": "Galvantula",
+      "set": "SV: Shrouded Fable",
+      "number": "002/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560312.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560313",
+      "groupId": "23529",
+      "name": "Rowlet",
+      "set": "SV: Shrouded Fable",
+      "number": "003/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560313.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560314",
+      "groupId": "23529",
+      "name": "Dartrix",
+      "set": "SV: Shrouded Fable",
+      "number": "004/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560314.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560315",
+      "groupId": "23529",
+      "name": "Decidueye",
+      "set": "SV: Shrouded Fable",
+      "number": "005/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560315.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560316",
+      "groupId": "23529",
+      "name": "Tapu Bulu - 006/064",
+      "set": "SV: Shrouded Fable",
+      "number": "006/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560316.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560317",
+      "groupId": "23529",
+      "name": "Houndour",
+      "set": "SV: Shrouded Fable",
+      "number": "007/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560317.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560318",
+      "groupId": "23529",
+      "name": "Houndoom - 008/064",
+      "set": "SV: Shrouded Fable",
+      "number": "008/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560318.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560319",
+      "groupId": "23529",
+      "name": "Iron Moth",
+      "set": "SV: Shrouded Fable",
+      "number": "009/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560319.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560320",
+      "groupId": "23529",
+      "name": "Horsea - 010/064",
+      "set": "SV: Shrouded Fable",
+      "number": "010/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560320.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560321",
+      "groupId": "23529",
+      "name": "Seadra",
+      "set": "SV: Shrouded Fable",
+      "number": "011/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560321.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560322",
+      "groupId": "23529",
+      "name": "Kingdra ex - 012/064",
+      "set": "SV: Shrouded Fable",
+      "number": "012/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560322.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560323",
+      "groupId": "23529",
+      "name": "Sneasel",
+      "set": "SV: Shrouded Fable",
+      "number": "013/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560323.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560324",
+      "groupId": "23529",
+      "name": "Weavile",
+      "set": "SV: Shrouded Fable",
+      "number": "014/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560324.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560325",
+      "groupId": "23529",
+      "name": "Revavroom ex - 015/064",
+      "set": "SV: Shrouded Fable",
+      "number": "015/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560325.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560326",
+      "groupId": "23529",
+      "name": "Drowzee",
+      "set": "SV: Shrouded Fable",
+      "number": "016/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560326.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560327",
+      "groupId": "23529",
+      "name": "Hypno",
+      "set": "SV: Shrouded Fable",
+      "number": "017/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560327.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560328",
+      "groupId": "23529",
+      "name": "Duskull - 018/064",
+      "set": "SV: Shrouded Fable",
+      "number": "018/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560328.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560329",
+      "groupId": "23529",
+      "name": "Dusclops - 019/064",
+      "set": "SV: Shrouded Fable",
+      "number": "019/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560329.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560330",
+      "groupId": "23529",
+      "name": "Dusknoir - 020/064",
+      "set": "SV: Shrouded Fable",
+      "number": "020/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560330.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560331",
+      "groupId": "23529",
+      "name": "Cresselia - 021/064",
+      "set": "SV: Shrouded Fable",
+      "number": "021/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560331.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560332",
+      "groupId": "23529",
+      "name": "Sylveon",
+      "set": "SV: Shrouded Fable",
+      "number": "022/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560332.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.27,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560333",
+      "groupId": "23529",
+      "name": "Croagunk",
+      "set": "SV: Shrouded Fable",
+      "number": "023/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560333.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560334",
+      "groupId": "23529",
+      "name": "Toxicroak",
+      "set": "SV: Shrouded Fable",
+      "number": "024/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560334.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560335",
+      "groupId": "23529",
+      "name": "Bloodmoon Ursaluna",
+      "set": "SV: Shrouded Fable",
+      "number": "025/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560335.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560336",
+      "groupId": "23529",
+      "name": "Slither Wing",
+      "set": "SV: Shrouded Fable",
+      "number": "026/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560336.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560337",
+      "groupId": "23529",
+      "name": "Zubat",
+      "set": "SV: Shrouded Fable",
+      "number": "027/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560337.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560338",
+      "groupId": "23529",
+      "name": "Golbat",
+      "set": "SV: Shrouded Fable",
+      "number": "028/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560338.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560339",
+      "groupId": "23529",
+      "name": "Crobat",
+      "set": "SV: Shrouded Fable",
+      "number": "029/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560339.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560340",
+      "groupId": "23529",
+      "name": "Absol",
+      "set": "SV: Shrouded Fable",
+      "number": "030/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560340.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560341",
+      "groupId": "23529",
+      "name": "Zorua - 031/064",
+      "set": "SV: Shrouded Fable",
+      "number": "031/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560341.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560342",
+      "groupId": "23529",
+      "name": "Zoroark",
+      "set": "SV: Shrouded Fable",
+      "number": "032/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560342.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560343",
+      "groupId": "23529",
+      "name": "Inkay",
+      "set": "SV: Shrouded Fable",
+      "number": "033/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560343.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560344",
+      "groupId": "23529",
+      "name": "Malamar",
+      "set": "SV: Shrouded Fable",
+      "number": "034/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560344.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560345",
+      "groupId": "23529",
+      "name": "Yveltal",
+      "set": "SV: Shrouded Fable",
+      "number": "035/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560345.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560346",
+      "groupId": "23529",
+      "name": "Okidogi ex - 036/064",
+      "set": "SV: Shrouded Fable",
+      "number": "036/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560346.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560347",
+      "groupId": "23529",
+      "name": "Munkidori ex - 037/064",
+      "set": "SV: Shrouded Fable",
+      "number": "037/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560347.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.58,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560348",
+      "groupId": "23529",
+      "name": "Fezandipiti ex - 038/064",
+      "set": "SV: Shrouded Fable",
+      "number": "038/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560348.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560349",
+      "groupId": "23529",
+      "name": "Pecharunt ex - 039/064",
+      "set": "SV: Shrouded Fable",
+      "number": "039/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560349.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 9.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560350",
+      "groupId": "23529",
+      "name": "Genesect",
+      "set": "SV: Shrouded Fable",
+      "number": "040/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560350.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560351",
+      "groupId": "23529",
+      "name": "Cufant - 041/064",
+      "set": "SV: Shrouded Fable",
+      "number": "041/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560351.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.06,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560352",
+      "groupId": "23529",
+      "name": "Copperajah",
+      "set": "SV: Shrouded Fable",
+      "number": "042/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560352.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560353",
+      "groupId": "23529",
+      "name": "Varoom",
+      "set": "SV: Shrouded Fable",
+      "number": "043/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560353.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560354",
+      "groupId": "23529",
+      "name": "Axew",
+      "set": "SV: Shrouded Fable",
+      "number": "044/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560354.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560355",
+      "groupId": "23529",
+      "name": "Fraxure - 045/064",
+      "set": "SV: Shrouded Fable",
+      "number": "045/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560355.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560356",
+      "groupId": "23529",
+      "name": "Haxorus",
+      "set": "SV: Shrouded Fable",
+      "number": "046/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560356.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560358",
+      "groupId": "23529",
+      "name": "Kyurem",
+      "set": "SV: Shrouded Fable",
+      "number": "047/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560358.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560359",
+      "groupId": "23529",
+      "name": "Meowth",
+      "set": "SV: Shrouded Fable",
+      "number": "048/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560359.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560360",
+      "groupId": "23529",
+      "name": "Persian - 049/064",
+      "set": "SV: Shrouded Fable",
+      "number": "049/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560360.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560361",
+      "groupId": "23529",
+      "name": "Eevee",
+      "set": "SV: Shrouded Fable",
+      "number": "050/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560361.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560362",
+      "groupId": "23529",
+      "name": "Furfrou",
+      "set": "SV: Shrouded Fable",
+      "number": "051/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560362.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560363",
+      "groupId": "23529",
+      "name": "Stufful",
+      "set": "SV: Shrouded Fable",
+      "number": "052/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560363.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560364",
+      "groupId": "23529",
+      "name": "Bewear - 053/064",
+      "set": "SV: Shrouded Fable",
+      "number": "053/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560364.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560365",
+      "groupId": "23529",
+      "name": "Academy at Night",
+      "set": "SV: Shrouded Fable",
+      "number": "054/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560365.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560366",
+      "groupId": "23529",
+      "name": "Binding Mochi",
+      "set": "SV: Shrouded Fable",
+      "number": "055/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560366.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560367",
+      "groupId": "23529",
+      "name": "Cassiopeia - 056/064",
+      "set": "SV: Shrouded Fable",
+      "number": "056/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560367.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560368",
+      "groupId": "23529",
+      "name": "Colress's Tenacity - 057/064",
+      "set": "SV: Shrouded Fable",
+      "number": "057/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560368.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.28,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560369",
+      "groupId": "23529",
+      "name": "Dangerous Laser",
+      "set": "SV: Shrouded Fable",
+      "number": "058/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560369.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560370",
+      "groupId": "23529",
+      "name": "Janine's Secret Art - 059/064",
+      "set": "SV: Shrouded Fable",
+      "number": "059/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560370.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560371",
+      "groupId": "23529",
+      "name": "Neutralization Zone",
+      "set": "SV: Shrouded Fable",
+      "number": "060/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560371.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.91,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560372",
+      "groupId": "23529",
+      "name": "Night Stretcher",
+      "set": "SV: Shrouded Fable",
+      "number": "061/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560372.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560373",
+      "groupId": "23529",
+      "name": "Poke Vital A",
+      "set": "SV: Shrouded Fable",
+      "number": "062/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560373.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.5,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560374",
+      "groupId": "23529",
+      "name": "Powerglass - 063/064",
+      "set": "SV: Shrouded Fable",
+      "number": "063/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560374.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560375",
+      "groupId": "23529",
+      "name": "Xerosic's Machinations - 064/064",
+      "set": "SV: Shrouded Fable",
+      "number": "064/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560375.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560376",
+      "groupId": "23529",
+      "name": "Tapu Bulu - 065/064",
+      "set": "SV: Shrouded Fable",
+      "number": "065/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560376.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 10.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560377",
+      "groupId": "23529",
+      "name": "Houndoom - 066/064",
+      "set": "SV: Shrouded Fable",
+      "number": "066/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560377.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 49.26,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560378",
+      "groupId": "23529",
+      "name": "Horsea - 067/064",
+      "set": "SV: Shrouded Fable",
+      "number": "067/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560378.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 38.0,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560379",
+      "groupId": "23529",
+      "name": "Duskull - 068/064",
+      "set": "SV: Shrouded Fable",
+      "number": "068/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560379.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 40.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560380",
+      "groupId": "23529",
+      "name": "Dusclops - 069/064",
+      "set": "SV: Shrouded Fable",
+      "number": "069/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560380.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 29.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560381",
+      "groupId": "23529",
+      "name": "Dusknoir - 070/064",
+      "set": "SV: Shrouded Fable",
+      "number": "070/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560381.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 28.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560382",
+      "groupId": "23529",
+      "name": "Cresselia - 071/064",
+      "set": "SV: Shrouded Fable",
+      "number": "071/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560382.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 25.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560383",
+      "groupId": "23529",
+      "name": "Munkidori",
+      "set": "SV: Shrouded Fable",
+      "number": "072/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560383.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 21.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560384",
+      "groupId": "23529",
+      "name": "Fezandipiti",
+      "set": "SV: Shrouded Fable",
+      "number": "073/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560384.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 9.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560385",
+      "groupId": "23529",
+      "name": "Okidogi",
+      "set": "SV: Shrouded Fable",
+      "number": "074/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560385.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 10.88,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560386",
+      "groupId": "23529",
+      "name": "Zorua - 075/064",
+      "set": "SV: Shrouded Fable",
+      "number": "075/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560386.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 22.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560387",
+      "groupId": "23529",
+      "name": "Cufant - 076/064",
+      "set": "SV: Shrouded Fable",
+      "number": "076/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560387.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 15.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560388",
+      "groupId": "23529",
+      "name": "Fraxure - 077/064",
+      "set": "SV: Shrouded Fable",
+      "number": "077/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560388.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 15.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560389",
+      "groupId": "23529",
+      "name": "Persian - 078/064",
+      "set": "SV: Shrouded Fable",
+      "number": "078/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560389.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 65.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560390",
+      "groupId": "23529",
+      "name": "Bewear - 079/064",
+      "set": "SV: Shrouded Fable",
+      "number": "079/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560390.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 21.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560391",
+      "groupId": "23529",
+      "name": "Kingdra ex - 080/064",
+      "set": "SV: Shrouded Fable",
+      "number": "080/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560391.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560392",
+      "groupId": "23529",
+      "name": "Revavroom ex - 081/064",
+      "set": "SV: Shrouded Fable",
+      "number": "081/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560392.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560393",
+      "groupId": "23529",
+      "name": "Okidogi ex - 082/064",
+      "set": "SV: Shrouded Fable",
+      "number": "082/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560393.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.95,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560394",
+      "groupId": "23529",
+      "name": "Munkidori ex - 083/064",
+      "set": "SV: Shrouded Fable",
+      "number": "083/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560394.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560395",
+      "groupId": "23529",
+      "name": "Fezandipiti ex - 084/064",
+      "set": "SV: Shrouded Fable",
+      "number": "084/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560395.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 9.42,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560396",
+      "groupId": "23529",
+      "name": "Pecharunt ex - 085/064",
+      "set": "SV: Shrouded Fable",
+      "number": "085/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560396.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 10.41,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560397",
+      "groupId": "23529",
+      "name": "Cassiopeia - 086/064",
+      "set": "SV: Shrouded Fable",
+      "number": "086/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560397.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560398",
+      "groupId": "23529",
+      "name": "Colress's Tenacity - 087/064",
+      "set": "SV: Shrouded Fable",
+      "number": "087/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560398.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.6,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560399",
+      "groupId": "23529",
+      "name": "Janine's Secret Art - 088/064",
+      "set": "SV: Shrouded Fable",
+      "number": "088/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560399.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.37,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560400",
+      "groupId": "23529",
+      "name": "Xerosic's Machinations - 089/064",
+      "set": "SV: Shrouded Fable",
+      "number": "089/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560400.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560401",
+      "groupId": "23529",
+      "name": "Okidogi ex - 090/064",
+      "set": "SV: Shrouded Fable",
+      "number": "090/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560401.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 16.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560402",
+      "groupId": "23529",
+      "name": "Munkidori ex - 091/064",
+      "set": "SV: Shrouded Fable",
+      "number": "091/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560402.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560403",
+      "groupId": "23529",
+      "name": "Fezandipiti ex - 092/064",
+      "set": "SV: Shrouded Fable",
+      "number": "092/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560403.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 26.39,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560404",
+      "groupId": "23529",
+      "name": "Pecharunt ex - 093/064",
+      "set": "SV: Shrouded Fable",
+      "number": "093/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560404.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 26.04,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560405",
+      "groupId": "23529",
+      "name": "Cassiopeia - 094/064",
+      "set": "SV: Shrouded Fable",
+      "number": "094/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560405.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 34.03,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560406",
+      "groupId": "23529",
+      "name": "Pecharunt ex - 095/064",
+      "set": "SV: Shrouded Fable",
+      "number": "095/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560406.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 21.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560407",
+      "groupId": "23529",
+      "name": "Earthen Vessel",
+      "set": "SV: Shrouded Fable",
+      "number": "096/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560407.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.87,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560408",
+      "groupId": "23529",
+      "name": "Powerglass - 097/064",
+      "set": "SV: Shrouded Fable",
+      "number": "097/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560408.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560409",
+      "groupId": "23529",
+      "name": "Basic Darkness Energy",
+      "set": "SV: Shrouded Fable",
+      "number": "098/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560409.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 51.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    },
+    {
+      "productId": "560410",
+      "groupId": "23529",
+      "name": "Basic Metal Energy",
+      "set": "SV: Shrouded Fable",
+      "number": "099/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560410.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 28.46,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23529/prices",
+          "sourceSha256": "961ef9d898edc54d19f996cfc7767d6242c56e82a9d085c215d9e5a894cb365a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1777 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "stellar-crown",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-stellar-crown-567227-holofoil",
+      "name": "Venusaur ex",
+      "set": "SV07: Stellar Crown",
+      "number": "001/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567227.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567228-normal",
+      "name": "Ledyba",
+      "set": "SV07: Stellar Crown",
+      "number": "002/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567228.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567229-holofoil",
+      "name": "Ledian - 003/142",
+      "set": "SV07: Stellar Crown",
+      "number": "003/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567229.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567230-normal",
+      "name": "Celebi",
+      "set": "SV07: Stellar Crown",
+      "number": "004/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567230.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567231-normal",
+      "name": "Lileep - 005/142",
+      "set": "SV07: Stellar Crown",
+      "number": "005/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567231.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567232-holofoil",
+      "name": "Cradily",
+      "set": "SV07: Stellar Crown",
+      "number": "006/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567232.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567233-normal",
+      "name": "Carnivine",
+      "set": "SV07: Stellar Crown",
+      "number": "007/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567233.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567234-normal",
+      "name": "Mow Rotom",
+      "set": "SV07: Stellar Crown",
+      "number": "008/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567234.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567235-normal",
+      "name": "Grubbin",
+      "set": "SV07: Stellar Crown",
+      "number": "009/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567235.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567236-normal",
+      "name": "Gossifleur",
+      "set": "SV07: Stellar Crown",
+      "number": "010/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567236.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567237-normal",
+      "name": "Eldegoss",
+      "set": "SV07: Stellar Crown",
+      "number": "011/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567237.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567238-normal",
+      "name": "Applin",
+      "set": "SV07: Stellar Crown",
+      "number": "012/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567238.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567239-normal",
+      "name": "Dipplin",
+      "set": "SV07: Stellar Crown",
+      "number": "013/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567239.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567240-holofoil",
+      "name": "Hydrapple ex - 014/142",
+      "set": "SV07: Stellar Crown",
+      "number": "014/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567240.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567241-normal",
+      "name": "Nymble",
+      "set": "SV07: Stellar Crown",
+      "number": "015/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567241.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567242-normal",
+      "name": "Lokix",
+      "set": "SV07: Stellar Crown",
+      "number": "016/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567242.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567243-normal",
+      "name": "Toedscool",
+      "set": "SV07: Stellar Crown",
+      "number": "017/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567243.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567244-normal",
+      "name": "Toedscruel",
+      "set": "SV07: Stellar Crown",
+      "number": "018/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567244.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567245-normal",
+      "name": "Ponyta",
+      "set": "SV07: Stellar Crown",
+      "number": "019/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567245.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567246-normal",
+      "name": "Rapidash",
+      "set": "SV07: Stellar Crown",
+      "number": "020/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567246.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567247-normal",
+      "name": "Pansear",
+      "set": "SV07: Stellar Crown",
+      "number": "021/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567247.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567248-normal",
+      "name": "Reshiram",
+      "set": "SV07: Stellar Crown",
+      "number": "022/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567248.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567249-normal",
+      "name": "Salandit",
+      "set": "SV07: Stellar Crown",
+      "number": "023/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567249.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567250-normal",
+      "name": "Salazzle",
+      "set": "SV07: Stellar Crown",
+      "number": "024/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567250.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567251-normal",
+      "name": "Turtonator - 025/142",
+      "set": "SV07: Stellar Crown",
+      "number": "025/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567251.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567252-normal",
+      "name": "Scorbunny",
+      "set": "SV07: Stellar Crown",
+      "number": "026/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567252.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567253-normal",
+      "name": "Raboot - 027/142",
+      "set": "SV07: Stellar Crown",
+      "number": "027/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567253.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567254-holofoil",
+      "name": "Cinderace ex - 028/142",
+      "set": "SV07: Stellar Crown",
+      "number": "028/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567254.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567255-normal",
+      "name": "Charcadet",
+      "set": "SV07: Stellar Crown",
+      "number": "029/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567255.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567256-holofoil",
+      "name": "Blastoise ex",
+      "set": "SV07: Stellar Crown",
+      "number": "030/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567256.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567257-normal",
+      "name": "Lapras",
+      "set": "SV07: Stellar Crown",
+      "number": "031/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567257.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567258-holofoil",
+      "name": "Lapras ex - 032/142",
+      "set": "SV07: Stellar Crown",
+      "number": "032/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567258.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567259-normal",
+      "name": "Marill",
+      "set": "SV07: Stellar Crown",
+      "number": "033/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567259.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567260-normal",
+      "name": "Azumarill",
+      "set": "SV07: Stellar Crown",
+      "number": "034/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567260.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567261-normal",
+      "name": "Finneon",
+      "set": "SV07: Stellar Crown",
+      "number": "035/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567261.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567262-normal",
+      "name": "Lumineon",
+      "set": "SV07: Stellar Crown",
+      "number": "036/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567262.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567263-normal",
+      "name": "Tirtouga",
+      "set": "SV07: Stellar Crown",
+      "number": "037/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567263.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567264-holofoil",
+      "name": "Carracosta",
+      "set": "SV07: Stellar Crown",
+      "number": "038/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567264.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567265-normal",
+      "name": "Froakie",
+      "set": "SV07: Stellar Crown",
+      "number": "039/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567265.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567266-normal",
+      "name": "Frogadier",
+      "set": "SV07: Stellar Crown",
+      "number": "040/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567266.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567267-holofoil",
+      "name": "Greninja ex",
+      "set": "SV07: Stellar Crown",
+      "number": "041/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567267.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567268-normal",
+      "name": "Crabominable - 042/142",
+      "set": "SV07: Stellar Crown",
+      "number": "042/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567268.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567269-normal",
+      "name": "Chewtle",
+      "set": "SV07: Stellar Crown",
+      "number": "043/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567269.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567270-holofoil",
+      "name": "Drednaw",
+      "set": "SV07: Stellar Crown",
+      "number": "044/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567270.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567271-normal",
+      "name": "Veluza",
+      "set": "SV07: Stellar Crown",
+      "number": "045/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567271.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567272-normal",
+      "name": "Electabuzz",
+      "set": "SV07: Stellar Crown",
+      "number": "046/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567272.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567273-normal",
+      "name": "Electivire",
+      "set": "SV07: Stellar Crown",
+      "number": "047/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567273.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567274-normal",
+      "name": "Chinchou",
+      "set": "SV07: Stellar Crown",
+      "number": "048/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567274.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567275-normal",
+      "name": "Lanturn",
+      "set": "SV07: Stellar Crown",
+      "number": "049/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567275.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567276-normal",
+      "name": "Joltik - 050/142",
+      "set": "SV07: Stellar Crown",
+      "number": "050/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567276.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567277-holofoil",
+      "name": "Galvantula ex - 051/142",
+      "set": "SV07: Stellar Crown",
+      "number": "051/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567277.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567278-normal",
+      "name": "Charjabug",
+      "set": "SV07: Stellar Crown",
+      "number": "052/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567278.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567279-normal",
+      "name": "Vikavolt",
+      "set": "SV07: Stellar Crown",
+      "number": "053/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567279.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567280-normal",
+      "name": "Togedemaru",
+      "set": "SV07: Stellar Crown",
+      "number": "054/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567280.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567281-holofoil",
+      "name": "Zeraora - 055/142",
+      "set": "SV07: Stellar Crown",
+      "number": "055/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567281.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567282-normal",
+      "name": "Pawmi",
+      "set": "SV07: Stellar Crown",
+      "number": "056/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567282.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567283-normal",
+      "name": "Slowpoke",
+      "set": "SV07: Stellar Crown",
+      "number": "057/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567283.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567284-normal",
+      "name": "Slowking",
+      "set": "SV07: Stellar Crown",
+      "number": "058/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567284.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567285-normal",
+      "name": "Mewtwo",
+      "set": "SV07: Stellar Crown",
+      "number": "059/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567285.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567286-normal",
+      "name": "Drifloon",
+      "set": "SV07: Stellar Crown",
+      "number": "060/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567286.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567287-normal",
+      "name": "Drifblim",
+      "set": "SV07: Stellar Crown",
+      "number": "061/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567287.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567288-normal",
+      "name": "Yamask",
+      "set": "SV07: Stellar Crown",
+      "number": "062/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567288.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567289-normal",
+      "name": "Comfey",
+      "set": "SV07: Stellar Crown",
+      "number": "063/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567289.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567290-normal",
+      "name": "Milcery - 064/142",
+      "set": "SV07: Stellar Crown",
+      "number": "064/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567290.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567291-holofoil",
+      "name": "Alcremie",
+      "set": "SV07: Stellar Crown",
+      "number": "065/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567291.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567292-normal",
+      "name": "Fidough",
+      "set": "SV07: Stellar Crown",
+      "number": "066/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567292.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567293-holofoil",
+      "name": "Dachsbun ex - 067/142",
+      "set": "SV07: Stellar Crown",
+      "number": "067/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567293.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567294-normal",
+      "name": "Flittle",
+      "set": "SV07: Stellar Crown",
+      "number": "068/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567294.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567295-normal",
+      "name": "Espathra",
+      "set": "SV07: Stellar Crown",
+      "number": "069/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567295.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567296-normal",
+      "name": "Greavard",
+      "set": "SV07: Stellar Crown",
+      "number": "070/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567296.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567297-holofoil",
+      "name": "Iron Boulder",
+      "set": "SV07: Stellar Crown",
+      "number": "071/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567297.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567298-normal",
+      "name": "Cubone",
+      "set": "SV07: Stellar Crown",
+      "number": "072/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567298.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567299-normal",
+      "name": "Marowak",
+      "set": "SV07: Stellar Crown",
+      "number": "073/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567299.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567300-normal",
+      "name": "Rhyhorn",
+      "set": "SV07: Stellar Crown",
+      "number": "074/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567300.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567301-normal",
+      "name": "Rhydon",
+      "set": "SV07: Stellar Crown",
+      "number": "075/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567301.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567302-holofoil",
+      "name": "Rhyperior",
+      "set": "SV07: Stellar Crown",
+      "number": "076/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567302.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567303-normal",
+      "name": "Meditite - 077/142",
+      "set": "SV07: Stellar Crown",
+      "number": "077/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567303.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567304-normal",
+      "name": "Meditite - 078/142",
+      "set": "SV07: Stellar Crown",
+      "number": "078/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567304.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567305-normal",
+      "name": "Medicham",
+      "set": "SV07: Stellar Crown",
+      "number": "079/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567305.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567306-holofoil",
+      "name": "Medicham ex - 080/142",
+      "set": "SV07: Stellar Crown",
+      "number": "080/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567306.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567307-normal",
+      "name": "Riolu",
+      "set": "SV07: Stellar Crown",
+      "number": "081/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567307.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567308-holofoil",
+      "name": "Lucario ex",
+      "set": "SV07: Stellar Crown",
+      "number": "082/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567308.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567309-normal",
+      "name": "Mienfoo",
+      "set": "SV07: Stellar Crown",
+      "number": "083/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567309.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567310-normal",
+      "name": "Mienshao",
+      "set": "SV07: Stellar Crown",
+      "number": "084/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567310.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567311-normal",
+      "name": "Pancham",
+      "set": "SV07: Stellar Crown",
+      "number": "085/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567311.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567312-normal",
+      "name": "Diancie",
+      "set": "SV07: Stellar Crown",
+      "number": "086/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567312.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567313-normal",
+      "name": "Crabrawler",
+      "set": "SV07: Stellar Crown",
+      "number": "087/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567313.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567314-normal",
+      "name": "Falinks",
+      "set": "SV07: Stellar Crown",
+      "number": "088/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567314.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567315-holofoil",
+      "name": "Garganacl ex",
+      "set": "SV07: Stellar Crown",
+      "number": "089/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567315.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567316-normal",
+      "name": "Koraidon",
+      "set": "SV07: Stellar Crown",
+      "number": "090/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567316.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567317-normal",
+      "name": "Gulpin - 091/142",
+      "set": "SV07: Stellar Crown",
+      "number": "091/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567317.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567318-normal",
+      "name": "Swalot",
+      "set": "SV07: Stellar Crown",
+      "number": "092/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567318.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567319-normal",
+      "name": "Pangoro",
+      "set": "SV07: Stellar Crown",
+      "number": "093/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567319.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567320-normal",
+      "name": "Impidimp",
+      "set": "SV07: Stellar Crown",
+      "number": "094/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567320.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567321-normal",
+      "name": "Morgrem",
+      "set": "SV07: Stellar Crown",
+      "number": "095/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567321.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567322-holofoil",
+      "name": "Grimmsnarl",
+      "set": "SV07: Stellar Crown",
+      "number": "096/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567322.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567323-normal",
+      "name": "Bombirdier",
+      "set": "SV07: Stellar Crown",
+      "number": "097/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567323.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567324-normal",
+      "name": "Jirachi",
+      "set": "SV07: Stellar Crown",
+      "number": "098/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567324.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567325-normal",
+      "name": "Klink",
+      "set": "SV07: Stellar Crown",
+      "number": "099/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567325.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567326-normal",
+      "name": "Klang",
+      "set": "SV07: Stellar Crown",
+      "number": "100/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567326.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567327-holofoil",
+      "name": "Klinklang",
+      "set": "SV07: Stellar Crown",
+      "number": "101/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567327.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567328-normal",
+      "name": "Meltan - 102/142",
+      "set": "SV07: Stellar Crown",
+      "number": "102/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567328.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567329-normal",
+      "name": "Meltan - 103/142",
+      "set": "SV07: Stellar Crown",
+      "number": "103/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567329.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567330-holofoil",
+      "name": "Melmetal",
+      "set": "SV07: Stellar Crown",
+      "number": "104/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567330.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567331-holofoil",
+      "name": "Melmetal ex",
+      "set": "SV07: Stellar Crown",
+      "number": "105/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567331.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567332-normal",
+      "name": "Duraludon",
+      "set": "SV07: Stellar Crown",
+      "number": "106/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567332.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567333-holofoil",
+      "name": "Archaludon - 107/142",
+      "set": "SV07: Stellar Crown",
+      "number": "107/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567333.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567334-normal",
+      "name": "Varoom",
+      "set": "SV07: Stellar Crown",
+      "number": "108/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567334.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567335-normal",
+      "name": "Revavroom",
+      "set": "SV07: Stellar Crown",
+      "number": "109/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567335.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567336-holofoil",
+      "name": "Orthworm ex - 110/142",
+      "set": "SV07: Stellar Crown",
+      "number": "110/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567336.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567337-holofoil",
+      "name": "Raging Bolt",
+      "set": "SV07: Stellar Crown",
+      "number": "111/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567337.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567338-normal",
+      "name": "Tauros",
+      "set": "SV07: Stellar Crown",
+      "number": "112/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567338.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567339-normal",
+      "name": "Eevee",
+      "set": "SV07: Stellar Crown",
+      "number": "113/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567339.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567340-normal",
+      "name": "Hoothoot",
+      "set": "SV07: Stellar Crown",
+      "number": "114/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567340.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567341-holofoil",
+      "name": "Noctowl",
+      "set": "SV07: Stellar Crown",
+      "number": "115/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567341.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567342-normal",
+      "name": "Glameow",
+      "set": "SV07: Stellar Crown",
+      "number": "116/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567342.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567343-normal",
+      "name": "Purugly",
+      "set": "SV07: Stellar Crown",
+      "number": "117/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567343.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567344-normal",
+      "name": "Fan Rotom",
+      "set": "SV07: Stellar Crown",
+      "number": "118/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567344.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567345-holofoil",
+      "name": "Bouffalant",
+      "set": "SV07: Stellar Crown",
+      "number": "119/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567345.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-stellar-crown-567346-normal",
+      "name": "Tornadus",
+      "set": "SV07: Stellar Crown",
+      "number": "120/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567346.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567348-normal",
+      "name": "Fletchling",
+      "set": "SV07: Stellar Crown",
+      "number": "121/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567348.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567353-normal",
+      "name": "Fletchinder",
+      "set": "SV07: Stellar Crown",
+      "number": "122/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567353.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567356-normal",
+      "name": "Talonflame",
+      "set": "SV07: Stellar Crown",
+      "number": "123/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567356.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567358-normal",
+      "name": "Wooloo",
+      "set": "SV07: Stellar Crown",
+      "number": "124/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567358.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567365-normal",
+      "name": "Dubwool",
+      "set": "SV07: Stellar Crown",
+      "number": "125/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567365.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567369-normal",
+      "name": "Lechonk",
+      "set": "SV07: Stellar Crown",
+      "number": "126/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567369.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567372-normal",
+      "name": "Cyclizar",
+      "set": "SV07: Stellar Crown",
+      "number": "127/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567372.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567376-holofoil",
+      "name": "Terapagos ex - 128/142",
+      "set": "SV07: Stellar Crown",
+      "number": "128/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567376.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-stellar-crown-567378-normal",
+      "name": "Antique Cover Fossil",
+      "set": "SV07: Stellar Crown",
+      "number": "129/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567378.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567380-normal",
+      "name": "Antique Root Fossil",
+      "set": "SV07: Stellar Crown",
+      "number": "130/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567380.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-stellar-crown-567384-normal",
+      "name": "Area Zero Underdepths - 131/142",
+      "set": "SV07: Stellar Crown",
+      "number": "131/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567384.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567385-normal",
+      "name": "Briar - 132/142",
+      "set": "SV07: Stellar Crown",
+      "number": "132/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567385.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567390-normal",
+      "name": "Crispin - 133/142",
+      "set": "SV07: Stellar Crown",
+      "number": "133/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567390.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567392-holofoil",
+      "name": "Deluxe Bomb",
+      "set": "SV07: Stellar Crown",
+      "number": "134/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567392.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-stellar-crown-567394-normal",
+      "name": "Glass Trumpet",
+      "set": "SV07: Stellar Crown",
+      "number": "135/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567394.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567397-holofoil",
+      "name": "Grand Tree",
+      "set": "SV07: Stellar Crown",
+      "number": "136/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567397.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-stellar-crown-567400-normal",
+      "name": "Gravity Gemstone",
+      "set": "SV07: Stellar Crown",
+      "number": "137/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567400.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567404-normal",
+      "name": "Kofu - 138/142",
+      "set": "SV07: Stellar Crown",
+      "number": "138/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567404.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567407-normal",
+      "name": "Lacey - 139/142",
+      "set": "SV07: Stellar Crown",
+      "number": "139/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567407.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567409-normal",
+      "name": "Occa Berry",
+      "set": "SV07: Stellar Crown",
+      "number": "140/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567409.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567414-normal",
+      "name": "Payapa Berry",
+      "set": "SV07: Stellar Crown",
+      "number": "141/142",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/stellar-crown/567414.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-stellar-crown-567416-holofoil",
+      "name": "Sparkling Crystal",
+      "set": "SV07: Stellar Crown",
+      "number": "142/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567416.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-stellar-crown-567418-holofoil",
+      "name": "Bulbasaur",
+      "set": "SV07: Stellar Crown",
+      "number": "143/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567418.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567420-holofoil",
+      "name": "Ledian - 144/142",
+      "set": "SV07: Stellar Crown",
+      "number": "144/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567420.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567421-holofoil",
+      "name": "Lileep - 145/142",
+      "set": "SV07: Stellar Crown",
+      "number": "145/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567421.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567424-holofoil",
+      "name": "Turtonator - 146/142",
+      "set": "SV07: Stellar Crown",
+      "number": "146/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567424.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567427-holofoil",
+      "name": "Raboot - 147/142",
+      "set": "SV07: Stellar Crown",
+      "number": "147/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567427.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567429-holofoil",
+      "name": "Squirtle",
+      "set": "SV07: Stellar Crown",
+      "number": "148/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567429.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567431-holofoil",
+      "name": "Crabominable - 149/142",
+      "set": "SV07: Stellar Crown",
+      "number": "149/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567431.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567433-holofoil",
+      "name": "Joltik - 150/142",
+      "set": "SV07: Stellar Crown",
+      "number": "150/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567433.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567434-holofoil",
+      "name": "Zeraora - 151/142",
+      "set": "SV07: Stellar Crown",
+      "number": "151/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567434.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567435-holofoil",
+      "name": "Milcery - 152/142",
+      "set": "SV07: Stellar Crown",
+      "number": "152/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567435.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567436-holofoil",
+      "name": "Meditite - 153/142",
+      "set": "SV07: Stellar Crown",
+      "number": "153/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567436.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567439-holofoil",
+      "name": "Gulpin - 154/142",
+      "set": "SV07: Stellar Crown",
+      "number": "154/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567439.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567441-holofoil",
+      "name": "Archaludon - 155/142",
+      "set": "SV07: Stellar Crown",
+      "number": "155/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567441.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567443-holofoil",
+      "name": "Hydrapple ex - 156/142",
+      "set": "SV07: Stellar Crown",
+      "number": "156/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567443.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-stellar-crown-567447-holofoil",
+      "name": "Cinderace ex - 157/142",
+      "set": "SV07: Stellar Crown",
+      "number": "157/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567447.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-stellar-crown-567448-holofoil",
+      "name": "Lapras ex - 158/142",
+      "set": "SV07: Stellar Crown",
+      "number": "158/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567448.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-stellar-crown-567449-holofoil",
+      "name": "Galvantula ex - 159/142",
+      "set": "SV07: Stellar Crown",
+      "number": "159/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567449.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-stellar-crown-567452-holofoil",
+      "name": "Dachsbun ex - 160/142",
+      "set": "SV07: Stellar Crown",
+      "number": "160/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567452.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-stellar-crown-567455-holofoil",
+      "name": "Medicham ex - 161/142",
+      "set": "SV07: Stellar Crown",
+      "number": "161/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567455.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-stellar-crown-567457-holofoil",
+      "name": "Orthworm ex - 162/142",
+      "set": "SV07: Stellar Crown",
+      "number": "162/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567457.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-stellar-crown-567460-holofoil",
+      "name": "Briar - 163/142",
+      "set": "SV07: Stellar Crown",
+      "number": "163/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567460.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-stellar-crown-567465-holofoil",
+      "name": "Crispin - 164/142",
+      "set": "SV07: Stellar Crown",
+      "number": "164/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567465.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-stellar-crown-567467-holofoil",
+      "name": "Kofu - 165/142",
+      "set": "SV07: Stellar Crown",
+      "number": "165/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567467.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-stellar-crown-567470-holofoil",
+      "name": "Lacey - 166/142",
+      "set": "SV07: Stellar Crown",
+      "number": "166/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567470.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-stellar-crown-567472-holofoil",
+      "name": "Hydrapple ex - 167/142",
+      "set": "SV07: Stellar Crown",
+      "number": "167/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567472.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567474-holofoil",
+      "name": "Galvantula ex - 168/142",
+      "set": "SV07: Stellar Crown",
+      "number": "168/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567474.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567476-holofoil",
+      "name": "Dachsbun ex - 169/142",
+      "set": "SV07: Stellar Crown",
+      "number": "169/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567476.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567478-holofoil",
+      "name": "Terapagos ex - 170/142",
+      "set": "SV07: Stellar Crown",
+      "number": "170/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567478.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567482-holofoil",
+      "name": "Briar - 171/142",
+      "set": "SV07: Stellar Crown",
+      "number": "171/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567482.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567484-holofoil",
+      "name": "Lacey - 172/142",
+      "set": "SV07: Stellar Crown",
+      "number": "172/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567484.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-stellar-crown-567486-holofoil",
+      "name": "Terapagos ex - 173/142",
+      "set": "SV07: Stellar Crown",
+      "number": "173/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567486.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-stellar-crown-567490-holofoil",
+      "name": "Area Zero Underdepths - 174/142",
+      "set": "SV07: Stellar Crown",
+      "number": "174/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567490.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-stellar-crown-567491-holofoil",
+      "name": "Bravery Charm",
+      "set": "SV07: Stellar Crown",
+      "number": "175/142",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/stellar-crown/567491.jpg",
+      "rarity": "Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-21",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-21",
+      "url": "https://tcgcsv.com/tcgplayer/3/23537/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2024-09-13",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-21. The index start date is 13 September 2024. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "b0cd52a50bc0171a2b00f8481796f2bd9e54f050e3d289002a886c1bc7693ea1"
+}

@@ -1,0 +1,1927 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "journey-together",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-journey-together-623428-normal",
+      "name": "Caterpie",
+      "set": "SV09: Journey Together",
+      "number": "001/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623428.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623429-normal",
+      "name": "Metapod",
+      "set": "SV09: Journey Together",
+      "number": "002/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623429.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623430-holofoil",
+      "name": "Butterfree",
+      "set": "SV09: Journey Together",
+      "number": "003/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623430.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623431-normal",
+      "name": "Paras",
+      "set": "SV09: Journey Together",
+      "number": "004/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623431.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623432-normal",
+      "name": "Parasect",
+      "set": "SV09: Journey Together",
+      "number": "005/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623432.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623433-normal",
+      "name": "Petilil",
+      "set": "SV09: Journey Together",
+      "number": "006/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623433.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623434-normal",
+      "name": "Lilligant",
+      "set": "SV09: Journey Together",
+      "number": "007/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623434.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623435-normal",
+      "name": "Maractus - 008/159",
+      "set": "SV09: Journey Together",
+      "number": "008/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623435.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623436-normal",
+      "name": "Karrablast",
+      "set": "SV09: Journey Together",
+      "number": "009/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623436.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623437-normal",
+      "name": "Foongus",
+      "set": "SV09: Journey Together",
+      "number": "010/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623437.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623438-holofoil",
+      "name": "Amoonguss ex",
+      "set": "SV09: Journey Together",
+      "number": "011/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623438.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623439-normal",
+      "name": "Shelmet",
+      "set": "SV09: Journey Together",
+      "number": "012/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623439.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623440-normal",
+      "name": "Accelgor",
+      "set": "SV09: Journey Together",
+      "number": "013/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623440.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623441-normal",
+      "name": "Durant",
+      "set": "SV09: Journey Together",
+      "number": "014/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623441.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623442-normal",
+      "name": "Virizion",
+      "set": "SV09: Journey Together",
+      "number": "015/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623442.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623443-normal",
+      "name": "Sprigatito",
+      "set": "SV09: Journey Together",
+      "number": "016/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623443.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623444-normal",
+      "name": "Floragato",
+      "set": "SV09: Journey Together",
+      "number": "017/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623444.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623445-holofoil",
+      "name": "Meowscarada",
+      "set": "SV09: Journey Together",
+      "number": "018/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623445.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623446-normal",
+      "name": "Nymble",
+      "set": "SV09: Journey Together",
+      "number": "019/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623446.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623447-normal",
+      "name": "Magmar",
+      "set": "SV09: Journey Together",
+      "number": "020/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623447.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623448-holofoil",
+      "name": "Magmortar",
+      "set": "SV09: Journey Together",
+      "number": "021/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623448.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623449-normal",
+      "name": "Torchic",
+      "set": "SV09: Journey Together",
+      "number": "022/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623449.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623450-normal",
+      "name": "Combusken",
+      "set": "SV09: Journey Together",
+      "number": "023/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623450.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623451-holofoil",
+      "name": "Blaziken ex",
+      "set": "SV09: Journey Together",
+      "number": "024/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623451.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623452-normal",
+      "name": "Torkoal",
+      "set": "SV09: Journey Together",
+      "number": "025/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623452.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623453-normal",
+      "name": "N's Darumaka",
+      "set": "SV09: Journey Together",
+      "number": "026/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623453.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623454-normal",
+      "name": "N's Darmanitan - 027/159",
+      "set": "SV09: Journey Together",
+      "number": "027/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623454.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623455-normal",
+      "name": "Larvesta",
+      "set": "SV09: Journey Together",
+      "number": "028/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623455.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623456-normal",
+      "name": "Volcarona",
+      "set": "SV09: Journey Together",
+      "number": "029/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623456.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623457-holofoil",
+      "name": "Reshiram ex",
+      "set": "SV09: Journey Together",
+      "number": "030/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623457.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623458-holofoil",
+      "name": "Volcanion ex - 031/159",
+      "set": "SV09: Journey Together",
+      "number": "031/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623458.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623459-normal",
+      "name": "Articuno - 032/159",
+      "set": "SV09: Journey Together",
+      "number": "032/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623459.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623460-normal",
+      "name": "Remoraid",
+      "set": "SV09: Journey Together",
+      "number": "033/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623460.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623461-normal",
+      "name": "Octillery",
+      "set": "SV09: Journey Together",
+      "number": "034/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623461.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623462-normal",
+      "name": "Lotad",
+      "set": "SV09: Journey Together",
+      "number": "035/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623462.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623463-normal",
+      "name": "Lombre",
+      "set": "SV09: Journey Together",
+      "number": "036/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623463.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623464-holofoil",
+      "name": "Ludicolo",
+      "set": "SV09: Journey Together",
+      "number": "037/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623464.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623465-normal",
+      "name": "Wingull",
+      "set": "SV09: Journey Together",
+      "number": "038/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623465.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623466-normal",
+      "name": "Pelipper",
+      "set": "SV09: Journey Together",
+      "number": "039/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623466.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623467-normal",
+      "name": "Wailmer",
+      "set": "SV09: Journey Together",
+      "number": "040/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623467.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623468-holofoil",
+      "name": "Wailord - 041/159",
+      "set": "SV09: Journey Together",
+      "number": "041/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623468.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623469-normal",
+      "name": "Regice",
+      "set": "SV09: Journey Together",
+      "number": "042/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623469.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623470-holofoil",
+      "name": "Veluza ex",
+      "set": "SV09: Journey Together",
+      "number": "043/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623470.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623471-normal",
+      "name": "Alolan Geodude",
+      "set": "SV09: Journey Together",
+      "number": "044/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623471.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623472-normal",
+      "name": "Alolan Graveler",
+      "set": "SV09: Journey Together",
+      "number": "045/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623472.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623473-normal",
+      "name": "Alolan Golem",
+      "set": "SV09: Journey Together",
+      "number": "046/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623473.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623474-normal",
+      "name": "Iono's Voltorb",
+      "set": "SV09: Journey Together",
+      "number": "047/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623474.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623475-normal",
+      "name": "Iono's Electrode",
+      "set": "SV09: Journey Together",
+      "number": "048/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623475.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623476-normal",
+      "name": "N's Joltik",
+      "set": "SV09: Journey Together",
+      "number": "049/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623476.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623477-normal",
+      "name": "Togedemaru",
+      "set": "SV09: Journey Together",
+      "number": "050/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623477.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623478-holofoil",
+      "name": "Tapu Koko ex",
+      "set": "SV09: Journey Together",
+      "number": "051/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623478.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623479-normal",
+      "name": "Iono's Tadbulb",
+      "set": "SV09: Journey Together",
+      "number": "052/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623479.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623480-holofoil",
+      "name": "Iono's Bellibolt ex - 053/159",
+      "set": "SV09: Journey Together",
+      "number": "053/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623480.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623481-normal",
+      "name": "Iono's Wattrel",
+      "set": "SV09: Journey Together",
+      "number": "054/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623481.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623482-holofoil",
+      "name": "Iono's Kilowattrel - 055/159",
+      "set": "SV09: Journey Together",
+      "number": "055/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623482.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623483-holofoil",
+      "name": "Lillie's Clefairy ex - 056/159",
+      "set": "SV09: Journey Together",
+      "number": "056/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623483.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623484-normal",
+      "name": "Alolan Marowak",
+      "set": "SV09: Journey Together",
+      "number": "057/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623484.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623485-normal",
+      "name": "Mr. Mime",
+      "set": "SV09: Journey Together",
+      "number": "058/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623485.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623486-normal",
+      "name": "Shuppet",
+      "set": "SV09: Journey Together",
+      "number": "059/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623486.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623487-normal",
+      "name": "Banette",
+      "set": "SV09: Journey Together",
+      "number": "060/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623487.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623488-normal",
+      "name": "Beldum",
+      "set": "SV09: Journey Together",
+      "number": "061/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623488.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623489-normal",
+      "name": "Metang",
+      "set": "SV09: Journey Together",
+      "number": "062/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623489.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623490-holofoil",
+      "name": "Metagross",
+      "set": "SV09: Journey Together",
+      "number": "063/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623490.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623491-normal",
+      "name": "N's Sigilyph",
+      "set": "SV09: Journey Together",
+      "number": "064/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623491.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623492-normal",
+      "name": "Oricorio",
+      "set": "SV09: Journey Together",
+      "number": "065/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623492.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623493-normal",
+      "name": "Lillie's Cutiefly",
+      "set": "SV09: Journey Together",
+      "number": "066/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623493.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623494-holofoil",
+      "name": "Lillie's Ribombee - 067/159",
+      "set": "SV09: Journey Together",
+      "number": "067/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623494.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623495-normal",
+      "name": "Lillie's Comfey",
+      "set": "SV09: Journey Together",
+      "number": "068/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623495.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623496-holofoil",
+      "name": "Mimikyu ex",
+      "set": "SV09: Journey Together",
+      "number": "069/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623496.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623497-normal",
+      "name": "Dhelmise",
+      "set": "SV09: Journey Together",
+      "number": "070/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623497.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623498-normal",
+      "name": "Impidimp",
+      "set": "SV09: Journey Together",
+      "number": "071/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623498.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623499-normal",
+      "name": "Morgrem",
+      "set": "SV09: Journey Together",
+      "number": "072/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623499.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623500-normal",
+      "name": "Grimmsnarl",
+      "set": "SV09: Journey Together",
+      "number": "073/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623500.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623501-normal",
+      "name": "Milcery",
+      "set": "SV09: Journey Together",
+      "number": "074/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623501.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623502-holofoil",
+      "name": "Alcremie ex",
+      "set": "SV09: Journey Together",
+      "number": "075/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623502.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623503-normal",
+      "name": "Cubone",
+      "set": "SV09: Journey Together",
+      "number": "076/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623503.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623504-normal",
+      "name": "Swinub - 077/159",
+      "set": "SV09: Journey Together",
+      "number": "077/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623504.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623505-normal",
+      "name": "Piloswine",
+      "set": "SV09: Journey Together",
+      "number": "078/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623505.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623506-holofoil",
+      "name": "Mamoswine ex - 079/159",
+      "set": "SV09: Journey Together",
+      "number": "079/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623506.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623507-normal",
+      "name": "Larvitar",
+      "set": "SV09: Journey Together",
+      "number": "080/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623507.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623508-normal",
+      "name": "Pupitar",
+      "set": "SV09: Journey Together",
+      "number": "081/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623508.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623509-holofoil",
+      "name": "Regirock",
+      "set": "SV09: Journey Together",
+      "number": "082/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623509.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623510-normal",
+      "name": "Pancham",
+      "set": "SV09: Journey Together",
+      "number": "083/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623510.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623511-normal",
+      "name": "Rockruff",
+      "set": "SV09: Journey Together",
+      "number": "084/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623511.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623512-holofoil",
+      "name": "Lycanroc - 085/159",
+      "set": "SV09: Journey Together",
+      "number": "085/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623512.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623513-normal",
+      "name": "Hop's Silicobra",
+      "set": "SV09: Journey Together",
+      "number": "086/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623513.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623514-normal",
+      "name": "Hop's Sandaconda",
+      "set": "SV09: Journey Together",
+      "number": "087/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623514.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623515-normal",
+      "name": "Toedscool",
+      "set": "SV09: Journey Together",
+      "number": "088/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623515.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623516-normal",
+      "name": "Toedscruel",
+      "set": "SV09: Journey Together",
+      "number": "089/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623516.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623517-normal",
+      "name": "Klawf",
+      "set": "SV09: Journey Together",
+      "number": "090/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623517.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623518-normal",
+      "name": "Koffing",
+      "set": "SV09: Journey Together",
+      "number": "091/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623518.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623519-normal",
+      "name": "Weezing",
+      "set": "SV09: Journey Together",
+      "number": "092/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623519.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623520-normal",
+      "name": "Paldean Wooper",
+      "set": "SV09: Journey Together",
+      "number": "093/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623520.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623521-holofoil",
+      "name": "Paldean Clodsire ex",
+      "set": "SV09: Journey Together",
+      "number": "094/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623521.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623522-holofoil",
+      "name": "Tyranitar",
+      "set": "SV09: Journey Together",
+      "number": "095/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623522.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623523-normal",
+      "name": "N's Purrloin",
+      "set": "SV09: Journey Together",
+      "number": "096/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623523.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623524-normal",
+      "name": "N's Zorua",
+      "set": "SV09: Journey Together",
+      "number": "097/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623524.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623525-holofoil",
+      "name": "N's Zoroark ex - 098/159",
+      "set": "SV09: Journey Together",
+      "number": "098/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623525.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623526-normal",
+      "name": "Pangoro",
+      "set": "SV09: Journey Together",
+      "number": "099/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623526.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623527-normal",
+      "name": "Lokix",
+      "set": "SV09: Journey Together",
+      "number": "100/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623527.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623528-normal",
+      "name": "Bombirdier",
+      "set": "SV09: Journey Together",
+      "number": "101/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623528.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623529-normal",
+      "name": "Escavalier",
+      "set": "SV09: Journey Together",
+      "number": "102/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623529.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623530-normal",
+      "name": "N's Klink",
+      "set": "SV09: Journey Together",
+      "number": "103/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623530.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623531-normal",
+      "name": "N's Klang",
+      "set": "SV09: Journey Together",
+      "number": "104/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623531.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623532-normal",
+      "name": "N's Klinklang",
+      "set": "SV09: Journey Together",
+      "number": "105/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623532.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623533-normal",
+      "name": "Galarian Stunfisk",
+      "set": "SV09: Journey Together",
+      "number": "106/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623533.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623534-holofoil",
+      "name": "Magearna",
+      "set": "SV09: Journey Together",
+      "number": "107/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623534.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623535-normal",
+      "name": "Hop's Corviknight",
+      "set": "SV09: Journey Together",
+      "number": "108/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623535.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623536-normal",
+      "name": "Cufant",
+      "set": "SV09: Journey Together",
+      "number": "109/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623536.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623537-normal",
+      "name": "Copperajah",
+      "set": "SV09: Journey Together",
+      "number": "110/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623537.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623538-holofoil",
+      "name": "Hop's Zacian ex - 111/159",
+      "set": "SV09: Journey Together",
+      "number": "111/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623538.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623539-normal",
+      "name": "Bagon",
+      "set": "SV09: Journey Together",
+      "number": "112/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623539.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623540-normal",
+      "name": "Shelgon",
+      "set": "SV09: Journey Together",
+      "number": "113/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623540.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623541-holofoil",
+      "name": "Salamence ex - 114/159",
+      "set": "SV09: Journey Together",
+      "number": "114/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623541.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623542-normal",
+      "name": "Druddigon",
+      "set": "SV09: Journey Together",
+      "number": "115/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623542.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623543-holofoil",
+      "name": "N's Reshiram - 116/159",
+      "set": "SV09: Journey Together",
+      "number": "116/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623543.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623544-holofoil",
+      "name": "Hop's Snorlax",
+      "set": "SV09: Journey Together",
+      "number": "117/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623544.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623545-normal",
+      "name": "Sentret",
+      "set": "SV09: Journey Together",
+      "number": "118/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623545.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623546-normal",
+      "name": "Furret - 119/159",
+      "set": "SV09: Journey Together",
+      "number": "119/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623546.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623547-normal",
+      "name": "Dunsparce",
+      "set": "SV09: Journey Together",
+      "number": "120/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623547.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623548-holofoil",
+      "name": "Dudunsparce ex - 121/159",
+      "set": "SV09: Journey Together",
+      "number": "121/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623548.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-journey-together-623549-normal",
+      "name": "Kecleon",
+      "set": "SV09: Journey Together",
+      "number": "122/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623549.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623550-normal",
+      "name": "Tropius",
+      "set": "SV09: Journey Together",
+      "number": "123/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623550.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623551-normal",
+      "name": "Audino",
+      "set": "SV09: Journey Together",
+      "number": "124/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623551.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623552-normal",
+      "name": "Minccino",
+      "set": "SV09: Journey Together",
+      "number": "125/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623552.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623553-normal",
+      "name": "Cinccino",
+      "set": "SV09: Journey Together",
+      "number": "126/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623553.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623554-normal",
+      "name": "Noibat - 127/159",
+      "set": "SV09: Journey Together",
+      "number": "127/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623554.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623555-holofoil",
+      "name": "Noivern",
+      "set": "SV09: Journey Together",
+      "number": "128/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623555.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623556-normal",
+      "name": "Komala",
+      "set": "SV09: Journey Together",
+      "number": "129/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623556.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623557-normal",
+      "name": "Drampa",
+      "set": "SV09: Journey Together",
+      "number": "130/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623557.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623558-normal",
+      "name": "Skwovet",
+      "set": "SV09: Journey Together",
+      "number": "131/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623558.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623559-normal",
+      "name": "Greedent",
+      "set": "SV09: Journey Together",
+      "number": "132/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623559.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623560-normal",
+      "name": "Hop's Rookidee",
+      "set": "SV09: Journey Together",
+      "number": "133/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623560.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623561-normal",
+      "name": "Hop's Corvisquire",
+      "set": "SV09: Journey Together",
+      "number": "134/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623561.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623562-normal",
+      "name": "Hop's Wooloo - 135/159",
+      "set": "SV09: Journey Together",
+      "number": "135/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623562.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623563-holofoil",
+      "name": "Hop's Dubwool",
+      "set": "SV09: Journey Together",
+      "number": "136/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623563.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-journey-together-623564-normal",
+      "name": "Cramorant",
+      "set": "SV09: Journey Together",
+      "number": "137/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623564.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623565-normal",
+      "name": "Hop's Cramorant",
+      "set": "SV09: Journey Together",
+      "number": "138/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623565.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623566-normal",
+      "name": "Lechonk",
+      "set": "SV09: Journey Together",
+      "number": "139/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623566.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623567-normal",
+      "name": "Oinkologne",
+      "set": "SV09: Journey Together",
+      "number": "140/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623567.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623568-normal",
+      "name": "Squawkabilly",
+      "set": "SV09: Journey Together",
+      "number": "141/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623568.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623569-normal",
+      "name": "Billy & O'Nare",
+      "set": "SV09: Journey Together",
+      "number": "142/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623569.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623570-normal",
+      "name": "Black Belt's Training - 143/159",
+      "set": "SV09: Journey Together",
+      "number": "143/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623570.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623571-normal",
+      "name": "Black Belt's Training - 144/159",
+      "set": "SV09: Journey Together",
+      "number": "144/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623571.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623572-normal",
+      "name": "Black Belt's Training - 145/159",
+      "set": "SV09: Journey Together",
+      "number": "145/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623572.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623573-normal",
+      "name": "Brock's Scouting - 146/159",
+      "set": "SV09: Journey Together",
+      "number": "146/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623573.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623574-normal",
+      "name": "Hop's Bag",
+      "set": "SV09: Journey Together",
+      "number": "147/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623574.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623575-normal",
+      "name": "Hop's Choice Band",
+      "set": "SV09: Journey Together",
+      "number": "148/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623575.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623576-normal",
+      "name": "Iris's Fighting Spirit - 149/159",
+      "set": "SV09: Journey Together",
+      "number": "149/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623576.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623577-normal",
+      "name": "Levincia",
+      "set": "SV09: Journey Together",
+      "number": "150/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623577.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623578-normal",
+      "name": "Lillie's Pearl",
+      "set": "SV09: Journey Together",
+      "number": "151/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623578.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623579-normal",
+      "name": "N's Castle",
+      "set": "SV09: Journey Together",
+      "number": "152/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623579.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623580-normal",
+      "name": "N's PP Up",
+      "set": "SV09: Journey Together",
+      "number": "153/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623580.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623581-normal",
+      "name": "Postwick",
+      "set": "SV09: Journey Together",
+      "number": "154/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623581.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623582-normal",
+      "name": "Professor's Research [Professor Sada]",
+      "set": "SV09: Journey Together",
+      "number": "155/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623582.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-journey-together-623583-normal",
+      "name": "Redeemable Ticket",
+      "set": "SV09: Journey Together",
+      "number": "156/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623583.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623584-normal",
+      "name": "Ruffian - 157/159",
+      "set": "SV09: Journey Together",
+      "number": "157/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623584.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623585-normal",
+      "name": "Super Potion",
+      "set": "SV09: Journey Together",
+      "number": "158/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623585.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623586-normal",
+      "name": "Spiky Energy - 159/159",
+      "set": "SV09: Journey Together",
+      "number": "159/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623586.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-journey-together-623587-holofoil",
+      "name": "Maractus - 160/159",
+      "set": "SV09: Journey Together",
+      "number": "160/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623587.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623588-holofoil",
+      "name": "Articuno - 161/159",
+      "set": "SV09: Journey Together",
+      "number": "161/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623588.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623589-holofoil",
+      "name": "Wailord - 162/159",
+      "set": "SV09: Journey Together",
+      "number": "162/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623589.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623590-holofoil",
+      "name": "Iono's Kilowattrel - 163/159",
+      "set": "SV09: Journey Together",
+      "number": "163/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623590.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623591-holofoil",
+      "name": "Lillie's Ribombee - 164/159",
+      "set": "SV09: Journey Together",
+      "number": "164/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623591.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623592-holofoil",
+      "name": "Swinub - 165/159",
+      "set": "SV09: Journey Together",
+      "number": "165/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623592.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623593-holofoil",
+      "name": "Lycanroc - 166/159",
+      "set": "SV09: Journey Together",
+      "number": "166/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623593.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-624677-holofoil",
+      "name": "N's Reshiram - 167/159",
+      "set": "SV09: Journey Together",
+      "number": "167/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/624677.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623595-holofoil",
+      "name": "Furret - 168/159",
+      "set": "SV09: Journey Together",
+      "number": "168/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623595.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623596-holofoil",
+      "name": "Noibat - 169/159",
+      "set": "SV09: Journey Together",
+      "number": "169/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623596.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623597-holofoil",
+      "name": "Hop's Wooloo - 170/159",
+      "set": "SV09: Journey Together",
+      "number": "170/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623597.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623598-holofoil",
+      "name": "Volcanion ex - 171/159",
+      "set": "SV09: Journey Together",
+      "number": "171/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623598.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-journey-together-623599-holofoil",
+      "name": "Iono's Bellibolt ex - 172/159",
+      "set": "SV09: Journey Together",
+      "number": "172/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623599.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-journey-together-623600-holofoil",
+      "name": "Lillie's Clefairy ex - 173/159",
+      "set": "SV09: Journey Together",
+      "number": "173/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623600.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-journey-together-623601-holofoil",
+      "name": "Mamoswine ex - 174/159",
+      "set": "SV09: Journey Together",
+      "number": "174/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623601.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-journey-together-623602-holofoil",
+      "name": "N's Zoroark ex - 175/159",
+      "set": "SV09: Journey Together",
+      "number": "175/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623602.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-journey-together-623603-holofoil",
+      "name": "Hop's Zacian ex - 176/159",
+      "set": "SV09: Journey Together",
+      "number": "176/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623603.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-journey-together-623604-holofoil",
+      "name": "Salamence ex - 177/159",
+      "set": "SV09: Journey Together",
+      "number": "177/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623604.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-journey-together-623605-holofoil",
+      "name": "Dudunsparce ex - 178/159",
+      "set": "SV09: Journey Together",
+      "number": "178/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623605.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-journey-together-623606-holofoil",
+      "name": "Brock's Scouting - 179/159",
+      "set": "SV09: Journey Together",
+      "number": "179/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623606.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-journey-together-623607-holofoil",
+      "name": "Iris's Fighting Spirit - 180/159",
+      "set": "SV09: Journey Together",
+      "number": "180/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623607.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-journey-together-623608-holofoil",
+      "name": "Ruffian - 181/159",
+      "set": "SV09: Journey Together",
+      "number": "181/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623608.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-journey-together-623609-holofoil",
+      "name": "Volcanion ex - 182/159",
+      "set": "SV09: Journey Together",
+      "number": "182/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623609.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623610-holofoil",
+      "name": "Iono's Bellibolt ex - 183/159",
+      "set": "SV09: Journey Together",
+      "number": "183/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623610.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623611-holofoil",
+      "name": "Lillie's Clefairy ex - 184/159",
+      "set": "SV09: Journey Together",
+      "number": "184/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623611.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623612-holofoil",
+      "name": "N's Zoroark ex - 185/159",
+      "set": "SV09: Journey Together",
+      "number": "185/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623612.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623613-holofoil",
+      "name": "Hop's Zacian ex - 186/159",
+      "set": "SV09: Journey Together",
+      "number": "186/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623613.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623614-holofoil",
+      "name": "Salamence ex - 187/159",
+      "set": "SV09: Journey Together",
+      "number": "187/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623614.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-journey-together-623615-holofoil",
+      "name": "Iono's Bellibolt ex - 188/159",
+      "set": "SV09: Journey Together",
+      "number": "188/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623615.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-journey-together-623616-holofoil",
+      "name": "N's Zoroark ex - 189/159",
+      "set": "SV09: Journey Together",
+      "number": "189/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623616.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-journey-together-623617-holofoil",
+      "name": "Spiky Energy - 190/159",
+      "set": "SV09: Journey Together",
+      "number": "190/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623617.jpg",
+      "rarity": "Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-21",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-21",
+      "url": "https://tcgcsv.com/tcgplayer/3/24073/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2025-03-28",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-21. The index start date is 28 March 2025. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "686d27d6927641e814eb46c1833bbd4cfc904ca0ff9449d713965272850d4b19"
+}
