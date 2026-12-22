@@ -46,6 +46,12 @@ INDEX_FOLDER = {
     'evolving-skies': 'evolving-skies',
     'silver-tempest': 'silver-tempest',
     'lost-origin': 'lost-origin',
+    'scarlet-violet': 'scarlet-violet',
+    'paradox-rift': 'paradox-rift',
+    'temporal-forces': 'temporal-forces',
+    'shrouded-fable': 'shrouded-fable',
+    'stellar-crown': 'stellar-crown',
+    'journey-together': 'journey-together',
     'thirtieth-anniversary': 'thirtieth',
 }
 SET_JPG = re.compile(r'^assets/[a-z0-9-]+/\d+\.jpg$')
