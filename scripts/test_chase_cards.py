@@ -36,6 +36,12 @@ import white_flare_prices
 import evolving_skies_prices
 import silver_tempest_prices
 import lost_origin_prices
+import scarlet_violet_prices
+import paradox_rift_prices
+import temporal_forces_prices
+import shrouded_fable_prices
+import stellar_crown_prices
+import journey_together_prices
 from chase_cards import render_chase_cards, validate_chase_cards
 from editorial_visuals import validate_editorial_visuals
 
@@ -63,6 +69,12 @@ KEEPER = {
     'evolving-skies': ['246723', '246733', '246728', '246758', '246719', '246696', '246704', '246756', '246689', '246700'],
     'silver-tempest': ['451834', '452034', '451995', '452009', '452030', '451825', '452048', '452031', '451987', '451833'],
     'lost-origin': ['284137', '284122', '284278', '284283', '284266', '284258', '284303', '284156', '284270', '284251'],
+    'scarlet-violet': ['486623', '490064', '490070', '490071', '490072', '490074', '487086', '485259', '490073', '490044'],
+    'paradox-rift': ['523880', '523887', '523934', '523875', '523874', '523926', '523933', '523932', '523870', '523889'],
+    'temporal-forces': ['542898', '542929', '542932', '542914', '542925', '542887', '542927', '542888', '542926', '542886'],
+    'shrouded-fable': ['560389', '560409', '560377', '560379', '560378', '560405', '560380', '560410', '560381', '560403'],
+    'stellar-crown': ['567429', '567418', '567476', '567472', '567478', '567474', '567435', '567484', '567439', '567482'],
+    'journey-together': ['623611', '623614', '623612', '623610', '623613', '623588', '623609', '623616', '624677', '623589'],
 }
 MODULES = {
     'delta-reign': delta_reign_prices,
@@ -87,6 +99,12 @@ MODULES = {
     'evolving-skies': evolving_skies_prices,
     'silver-tempest': silver_tempest_prices,
     'lost-origin': lost_origin_prices,
+    'scarlet-violet': scarlet_violet_prices,
+    'paradox-rift': paradox_rift_prices,
+    'temporal-forces': temporal_forces_prices,
+    'shrouded-fable': shrouded_fable_prices,
+    'stellar-crown': stellar_crown_prices,
+    'journey-together': journey_together_prices,
 }
 
 

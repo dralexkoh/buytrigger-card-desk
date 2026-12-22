@@ -14,7 +14,7 @@ import json
 import re
 import sys
 
-SET_INDEXES = ('delta-reign', 'sv-151', 'prismatic-evolutions', 'paldean-fates', 'crown-zenith', 'fusion-strike', 'surging-sparks', 'destined-rivals', 'ascended-heroes', 'pitch-black', 'mega-evolution', 'chaos-rising', 'phantasmal-flames', 'perfect-order', 'paldea-evolved', 'obsidian-flames', 'twilight-masquerade', 'black-bolt', 'white-flare', 'evolving-skies', 'silver-tempest', 'lost-origin')
+SET_INDEXES = ('delta-reign', 'sv-151', 'prismatic-evolutions', 'paldean-fates', 'crown-zenith', 'fusion-strike', 'surging-sparks', 'destined-rivals', 'ascended-heroes', 'pitch-black', 'mega-evolution', 'chaos-rising', 'phantasmal-flames', 'perfect-order', 'paldea-evolved', 'obsidian-flames', 'twilight-masquerade', 'black-bolt', 'white-flare', 'evolving-skies', 'silver-tempest', 'lost-origin', 'scarlet-violet', 'paradox-rift', 'temporal-forces', 'shrouded-fable', 'stellar-crown', 'journey-together')
 
 
 def _cents(value):
@@ -79,7 +79,7 @@ def displayed_prices(root: Path) -> dict:
             return
         surfaces.setdefault(str(pid), {})[surface] = _cents(price)
 
-    for slug in ('thirtieth-anniversary', 'tcg-modern', 'delta-reign', 'sv-151', 'prismatic-evolutions', 'paldean-fates', 'crown-zenith', 'fusion-strike', 'surging-sparks', 'destined-rivals', 'ascended-heroes', 'pitch-black', 'mega-evolution', 'chaos-rising', 'phantasmal-flames', 'perfect-order', 'paldea-evolved', 'obsidian-flames', 'twilight-masquerade', 'black-bolt', 'white-flare', 'evolving-skies', 'silver-tempest', 'lost-origin'):
+    for slug in ('thirtieth-anniversary', 'tcg-modern', 'delta-reign', 'sv-151', 'prismatic-evolutions', 'paldean-fates', 'crown-zenith', 'fusion-strike', 'surging-sparks', 'destined-rivals', 'ascended-heroes', 'pitch-black', 'mega-evolution', 'chaos-rising', 'phantasmal-flames', 'perfect-order', 'paldea-evolved', 'obsidian-flames', 'twilight-masquerade', 'black-bolt', 'white-flare', 'evolving-skies', 'silver-tempest', 'lost-origin', 'scarlet-violet', 'paradox-rift', 'temporal-forces', 'shrouded-fable', 'stellar-crown', 'journey-together'):
         snapshot = json.loads((root / 'data' / 'prices' / f'{slug}.json').read_text())
         for card in snapshot['cards']:
             put(card['tcgplayer_product_id'], f'price:{slug}', card.get('raw_price_usd'))

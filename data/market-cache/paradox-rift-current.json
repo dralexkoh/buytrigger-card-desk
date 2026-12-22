@@ -1,0 +1,5067 @@
+{
+  "schemaVersion": 1,
+  "index": "paradox-rift",
+  "sourceSystem": "shared-cards-market-cache",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "sourceDate": "2026-12-21",
+  "sourceBuildAt": "2026-12-21T20:06:23+00:00",
+  "expiresAt": "2026-12-23T20:06:23+00:00",
+  "cards": [
+    {
+      "productId": "523584",
+      "groupId": "23286",
+      "name": "Surskit",
+      "set": "SV04: Paradox Rift",
+      "number": "001/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523584.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523585",
+      "groupId": "23286",
+      "name": "Masquerain",
+      "set": "SV04: Paradox Rift",
+      "number": "002/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523585.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523587",
+      "groupId": "23286",
+      "name": "Froslass ex - 003/182",
+      "set": "SV04: Paradox Rift",
+      "number": "003/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523587.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523603",
+      "groupId": "23286",
+      "name": "Pansage",
+      "set": "SV04: Paradox Rift",
+      "number": "004/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523603.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523604",
+      "groupId": "23286",
+      "name": "Simisage",
+      "set": "SV04: Paradox Rift",
+      "number": "005/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523604.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523605",
+      "groupId": "23286",
+      "name": "Dwebble",
+      "set": "SV04: Paradox Rift",
+      "number": "006/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523605.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523606",
+      "groupId": "23286",
+      "name": "Crustle - 007/182",
+      "set": "SV04: Paradox Rift",
+      "number": "007/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523606.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523607",
+      "groupId": "23286",
+      "name": "Bounsweet",
+      "set": "SV04: Paradox Rift",
+      "number": "008/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523607.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523608",
+      "groupId": "23286",
+      "name": "Steenee",
+      "set": "SV04: Paradox Rift",
+      "number": "009/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523608.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523609",
+      "groupId": "23286",
+      "name": "Blipbug",
+      "set": "SV04: Paradox Rift",
+      "number": "010/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523609.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523610",
+      "groupId": "23286",
+      "name": "Dottler - 011/182",
+      "set": "SV04: Paradox Rift",
+      "number": "011/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523610.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523611",
+      "groupId": "23286",
+      "name": "Orbeetle",
+      "set": "SV04: Paradox Rift",
+      "number": "012/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523611.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523612",
+      "groupId": "23286",
+      "name": "Nymble - 013/182",
+      "set": "SV04: Paradox Rift",
+      "number": "013/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523612.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523614",
+      "groupId": "23286",
+      "name": "Nymble - 014/182",
+      "set": "SV04: Paradox Rift",
+      "number": "014/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523614.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523615",
+      "groupId": "23286",
+      "name": "Toedscool - 015/182",
+      "set": "SV04: Paradox Rift",
+      "number": "015/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523615.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523616",
+      "groupId": "23286",
+      "name": "Toedscool - 016/182",
+      "set": "SV04: Paradox Rift",
+      "number": "016/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523616.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523617",
+      "groupId": "23286",
+      "name": "Toedscruel - 017/182",
+      "set": "SV04: Paradox Rift",
+      "number": "017/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523617.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523618",
+      "groupId": "23286",
+      "name": "Wo-Chien",
+      "set": "SV04: Paradox Rift",
+      "number": "018/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523618.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523619",
+      "groupId": "23286",
+      "name": "Magby - 019/182",
+      "set": "SV04: Paradox Rift",
+      "number": "019/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523619.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523621",
+      "groupId": "23286",
+      "name": "Pansear",
+      "set": "SV04: Paradox Rift",
+      "number": "020/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523621.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523622",
+      "groupId": "23286",
+      "name": "Simisear",
+      "set": "SV04: Paradox Rift",
+      "number": "021/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523622.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523625",
+      "groupId": "23286",
+      "name": "Volcanion",
+      "set": "SV04: Paradox Rift",
+      "number": "022/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523625.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523630",
+      "groupId": "23286",
+      "name": "Fuecoco",
+      "set": "SV04: Paradox Rift",
+      "number": "023/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523630.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523631",
+      "groupId": "23286",
+      "name": "Crocalor",
+      "set": "SV04: Paradox Rift",
+      "number": "024/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523631.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523633",
+      "groupId": "23286",
+      "name": "Charcadet - 025/182",
+      "set": "SV04: Paradox Rift",
+      "number": "025/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523633.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523634",
+      "groupId": "23286",
+      "name": "Charcadet - 026/182",
+      "set": "SV04: Paradox Rift",
+      "number": "026/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523634.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523636",
+      "groupId": "23286",
+      "name": "Armarouge ex",
+      "set": "SV04: Paradox Rift",
+      "number": "027/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523636.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523637",
+      "groupId": "23286",
+      "name": "Iron Moth - 028/182",
+      "set": "SV04: Paradox Rift",
+      "number": "028/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523637.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523638",
+      "groupId": "23286",
+      "name": "Chi-Yu",
+      "set": "SV04: Paradox Rift",
+      "number": "029/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523638.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523639",
+      "groupId": "23286",
+      "name": "Horsea",
+      "set": "SV04: Paradox Rift",
+      "number": "030/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523639.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523640",
+      "groupId": "23286",
+      "name": "Seadra",
+      "set": "SV04: Paradox Rift",
+      "number": "031/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523640.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523641",
+      "groupId": "23286",
+      "name": "Kingdra",
+      "set": "SV04: Paradox Rift",
+      "number": "032/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523641.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523642",
+      "groupId": "23286",
+      "name": "Remoraid",
+      "set": "SV04: Paradox Rift",
+      "number": "033/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523642.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523643",
+      "groupId": "23286",
+      "name": "Octillery",
+      "set": "SV04: Paradox Rift",
+      "number": "034/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523643.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523644",
+      "groupId": "23286",
+      "name": "Feebas",
+      "set": "SV04: Paradox Rift",
+      "number": "035/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523644.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523645",
+      "groupId": "23286",
+      "name": "Milotic",
+      "set": "SV04: Paradox Rift",
+      "number": "036/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523645.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523646",
+      "groupId": "23286",
+      "name": "Snorunt - 037/182",
+      "set": "SV04: Paradox Rift",
+      "number": "037/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523646.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523647",
+      "groupId": "23286",
+      "name": "Garchomp ex - 038/182",
+      "set": "SV04: Paradox Rift",
+      "number": "038/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523647.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.89,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523648",
+      "groupId": "23286",
+      "name": "Mantyke - 039/182",
+      "set": "SV04: Paradox Rift",
+      "number": "039/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523648.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523649",
+      "groupId": "23286",
+      "name": "Palkia",
+      "set": "SV04: Paradox Rift",
+      "number": "040/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523649.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523650",
+      "groupId": "23286",
+      "name": "Panpour",
+      "set": "SV04: Paradox Rift",
+      "number": "041/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523650.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523651",
+      "groupId": "23286",
+      "name": "Simipour",
+      "set": "SV04: Paradox Rift",
+      "number": "042/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523651.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523652",
+      "groupId": "23286",
+      "name": "Vanillite",
+      "set": "SV04: Paradox Rift",
+      "number": "043/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523652.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523653",
+      "groupId": "23286",
+      "name": "Vanillish - 044/182",
+      "set": "SV04: Paradox Rift",
+      "number": "044/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523653.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523654",
+      "groupId": "23286",
+      "name": "Vanilluxe",
+      "set": "SV04: Paradox Rift",
+      "number": "045/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523654.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523655",
+      "groupId": "23286",
+      "name": "Tsareena ex - 046/182",
+      "set": "SV04: Paradox Rift",
+      "number": "046/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523655.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523656",
+      "groupId": "23286",
+      "name": "Wimpod - 047/182",
+      "set": "SV04: Paradox Rift",
+      "number": "047/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523656.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523657",
+      "groupId": "23286",
+      "name": "Wimpod - 048/182",
+      "set": "SV04: Paradox Rift",
+      "number": "048/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523657.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523659",
+      "groupId": "23286",
+      "name": "Golisopod",
+      "set": "SV04: Paradox Rift",
+      "number": "049/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523659.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523660",
+      "groupId": "23286",
+      "name": "Golisopod ex - 050/182",
+      "set": "SV04: Paradox Rift",
+      "number": "050/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523660.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523661",
+      "groupId": "23286",
+      "name": "Wiglett - 051/182",
+      "set": "SV04: Paradox Rift",
+      "number": "051/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523661.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523662",
+      "groupId": "23286",
+      "name": "Wiglett - 052/182",
+      "set": "SV04: Paradox Rift",
+      "number": "052/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523662.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523663",
+      "groupId": "23286",
+      "name": "Wugtrio",
+      "set": "SV04: Paradox Rift",
+      "number": "053/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523663.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523664",
+      "groupId": "23286",
+      "name": "Veluza - 054/182",
+      "set": "SV04: Paradox Rift",
+      "number": "054/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523664.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523665",
+      "groupId": "23286",
+      "name": "Dondozo",
+      "set": "SV04: Paradox Rift",
+      "number": "055/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523665.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523666",
+      "groupId": "23286",
+      "name": "Iron Bundle",
+      "set": "SV04: Paradox Rift",
+      "number": "056/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523666.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523668",
+      "groupId": "23286",
+      "name": "Chien-Pao",
+      "set": "SV04: Paradox Rift",
+      "number": "057/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523668.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523670",
+      "groupId": "23286",
+      "name": "Mewtwo ex",
+      "set": "SV04: Paradox Rift",
+      "number": "058/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523670.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.79,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523671",
+      "groupId": "23286",
+      "name": "Elekid",
+      "set": "SV04: Paradox Rift",
+      "number": "059/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523671.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523673",
+      "groupId": "23286",
+      "name": "Plusle - 060/182",
+      "set": "SV04: Paradox Rift",
+      "number": "060/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523673.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523674",
+      "groupId": "23286",
+      "name": "Minun - 061/182",
+      "set": "SV04: Paradox Rift",
+      "number": "061/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523674.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523675",
+      "groupId": "23286",
+      "name": "Blitzle - 062/182",
+      "set": "SV04: Paradox Rift",
+      "number": "062/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523675.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523679",
+      "groupId": "23286",
+      "name": "Zebstrika",
+      "set": "SV04: Paradox Rift",
+      "number": "063/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523679.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523698",
+      "groupId": "23286",
+      "name": "Joltik - 064/182",
+      "set": "SV04: Paradox Rift",
+      "number": "064/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523698.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523699",
+      "groupId": "23286",
+      "name": "Galvantula",
+      "set": "SV04: Paradox Rift",
+      "number": "065/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523699.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523700",
+      "groupId": "23286",
+      "name": "Zekrom",
+      "set": "SV04: Paradox Rift",
+      "number": "066/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523700.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523702",
+      "groupId": "23286",
+      "name": "Oricorio",
+      "set": "SV04: Paradox Rift",
+      "number": "067/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523702.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523703",
+      "groupId": "23286",
+      "name": "Tapu Koko ex - 068/182",
+      "set": "SV04: Paradox Rift",
+      "number": "068/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523703.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523705",
+      "groupId": "23286",
+      "name": "Toxel",
+      "set": "SV04: Paradox Rift",
+      "number": "069/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523705.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523706",
+      "groupId": "23286",
+      "name": "Iron Hands ex - 070/182",
+      "set": "SV04: Paradox Rift",
+      "number": "070/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523706.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523707",
+      "groupId": "23286",
+      "name": "Natu",
+      "set": "SV04: Paradox Rift",
+      "number": "071/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523707.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523725",
+      "groupId": "23286",
+      "name": "Xatu",
+      "set": "SV04: Paradox Rift",
+      "number": "072/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523725.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523727",
+      "groupId": "23286",
+      "name": "Latios",
+      "set": "SV04: Paradox Rift",
+      "number": "073/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523727.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523734",
+      "groupId": "23286",
+      "name": "Deoxys",
+      "set": "SV04: Paradox Rift",
+      "number": "074/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523734.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523735",
+      "groupId": "23286",
+      "name": "Yamask",
+      "set": "SV04: Paradox Rift",
+      "number": "075/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523735.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523736",
+      "groupId": "23286",
+      "name": "Cofagrigus ex",
+      "set": "SV04: Paradox Rift",
+      "number": "076/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523736.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523743",
+      "groupId": "23286",
+      "name": "Pumpkaboo",
+      "set": "SV04: Paradox Rift",
+      "number": "077/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523743.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523744",
+      "groupId": "23286",
+      "name": "Gourgeist",
+      "set": "SV04: Paradox Rift",
+      "number": "078/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523744.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523745",
+      "groupId": "23286",
+      "name": "Flittle - 079/182",
+      "set": "SV04: Paradox Rift",
+      "number": "079/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523745.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523746",
+      "groupId": "23286",
+      "name": "Flittle - 080/182",
+      "set": "SV04: Paradox Rift",
+      "number": "080/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523746.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523747",
+      "groupId": "23286",
+      "name": "Espathra - 081/182",
+      "set": "SV04: Paradox Rift",
+      "number": "081/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523747.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523748",
+      "groupId": "23286",
+      "name": "Tinkatink - 082/182",
+      "set": "SV04: Paradox Rift",
+      "number": "082/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523748.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523749",
+      "groupId": "23286",
+      "name": "Tinkatink - 083/182",
+      "set": "SV04: Paradox Rift",
+      "number": "083/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523749.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523750",
+      "groupId": "23286",
+      "name": "Tinkatuff",
+      "set": "SV04: Paradox Rift",
+      "number": "084/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523750.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523751",
+      "groupId": "23286",
+      "name": "Tinkaton",
+      "set": "SV04: Paradox Rift",
+      "number": "085/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523751.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523752",
+      "groupId": "23286",
+      "name": "Scream Tail",
+      "set": "SV04: Paradox Rift",
+      "number": "086/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523752.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523753",
+      "groupId": "23286",
+      "name": "Gimmighoul - 087/182",
+      "set": "SV04: Paradox Rift",
+      "number": "087/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523753.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523754",
+      "groupId": "23286",
+      "name": "Gimmighoul - 088/182",
+      "set": "SV04: Paradox Rift",
+      "number": "088/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523754.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523756",
+      "groupId": "23286",
+      "name": "Iron Valiant ex - 089/182",
+      "set": "SV04: Paradox Rift",
+      "number": "089/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523756.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.76,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523757",
+      "groupId": "23286",
+      "name": "Onix",
+      "set": "SV04: Paradox Rift",
+      "number": "090/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523757.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523758",
+      "groupId": "23286",
+      "name": "Gligar",
+      "set": "SV04: Paradox Rift",
+      "number": "091/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523758.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523759",
+      "groupId": "23286",
+      "name": "Gliscor",
+      "set": "SV04: Paradox Rift",
+      "number": "092/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523759.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523762",
+      "groupId": "23286",
+      "name": "Groudon - 093/182",
+      "set": "SV04: Paradox Rift",
+      "number": "093/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523762.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523764",
+      "groupId": "23286",
+      "name": "Gible",
+      "set": "SV04: Paradox Rift",
+      "number": "094/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523764.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523765",
+      "groupId": "23286",
+      "name": "Gabite",
+      "set": "SV04: Paradox Rift",
+      "number": "095/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523765.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523766",
+      "groupId": "23286",
+      "name": "Mienfoo",
+      "set": "SV04: Paradox Rift",
+      "number": "096/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523766.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523767",
+      "groupId": "23286",
+      "name": "Mienshao - 097/182",
+      "set": "SV04: Paradox Rift",
+      "number": "097/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523767.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523768",
+      "groupId": "23286",
+      "name": "Hoopa ex",
+      "set": "SV04: Paradox Rift",
+      "number": "098/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523768.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523769",
+      "groupId": "23286",
+      "name": "Minior - 099/182",
+      "set": "SV04: Paradox Rift",
+      "number": "099/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523769.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523770",
+      "groupId": "23286",
+      "name": "Toxtricity ex",
+      "set": "SV04: Paradox Rift",
+      "number": "100/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523770.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.74,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523771",
+      "groupId": "23286",
+      "name": "Nacli - 101/182",
+      "set": "SV04: Paradox Rift",
+      "number": "101/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523771.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523772",
+      "groupId": "23286",
+      "name": "Nacli - 102/182",
+      "set": "SV04: Paradox Rift",
+      "number": "102/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523772.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523773",
+      "groupId": "23286",
+      "name": "Naclstack",
+      "set": "SV04: Paradox Rift",
+      "number": "103/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523773.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523774",
+      "groupId": "23286",
+      "name": "Garganacl - 104/182",
+      "set": "SV04: Paradox Rift",
+      "number": "104/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523774.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523777",
+      "groupId": "23286",
+      "name": "Klawf",
+      "set": "SV04: Paradox Rift",
+      "number": "105/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523777.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523778",
+      "groupId": "23286",
+      "name": "Flamigo",
+      "set": "SV04: Paradox Rift",
+      "number": "106/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523778.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523779",
+      "groupId": "23286",
+      "name": "Slither Wing - 107/182",
+      "set": "SV04: Paradox Rift",
+      "number": "107/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523779.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523780",
+      "groupId": "23286",
+      "name": "Sandy Shocks ex - 108/182",
+      "set": "SV04: Paradox Rift",
+      "number": "108/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523780.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.52,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523781",
+      "groupId": "23286",
+      "name": "Ting-Lu",
+      "set": "SV04: Paradox Rift",
+      "number": "109/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523781.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523783",
+      "groupId": "23286",
+      "name": "Zubat",
+      "set": "SV04: Paradox Rift",
+      "number": "110/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523783.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523784",
+      "groupId": "23286",
+      "name": "Golbat",
+      "set": "SV04: Paradox Rift",
+      "number": "111/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523784.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523786",
+      "groupId": "23286",
+      "name": "Crobat",
+      "set": "SV04: Paradox Rift",
+      "number": "112/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523786.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523787",
+      "groupId": "23286",
+      "name": "Absol",
+      "set": "SV04: Paradox Rift",
+      "number": "113/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523787.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523788",
+      "groupId": "23286",
+      "name": "Purrloin",
+      "set": "SV04: Paradox Rift",
+      "number": "114/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523788.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523789",
+      "groupId": "23286",
+      "name": "Liepard",
+      "set": "SV04: Paradox Rift",
+      "number": "115/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523789.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523790",
+      "groupId": "23286",
+      "name": "Trubbish",
+      "set": "SV04: Paradox Rift",
+      "number": "116/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523790.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523791",
+      "groupId": "23286",
+      "name": "Garbodor - 117/182",
+      "set": "SV04: Paradox Rift",
+      "number": "117/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523791.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523793",
+      "groupId": "23286",
+      "name": "Yveltal - 118/182",
+      "set": "SV04: Paradox Rift",
+      "number": "118/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523793.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523794",
+      "groupId": "23286",
+      "name": "Nickit",
+      "set": "SV04: Paradox Rift",
+      "number": "119/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523794.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523795",
+      "groupId": "23286",
+      "name": "Thievul",
+      "set": "SV04: Paradox Rift",
+      "number": "120/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523795.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523796",
+      "groupId": "23286",
+      "name": "Morpeko - 121/182",
+      "set": "SV04: Paradox Rift",
+      "number": "121/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523796.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523797",
+      "groupId": "23286",
+      "name": "Lokix",
+      "set": "SV04: Paradox Rift",
+      "number": "122/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523797.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523799",
+      "groupId": "23286",
+      "name": "Brute Bonnet - 123/182",
+      "set": "SV04: Paradox Rift",
+      "number": "123/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523799.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523800",
+      "groupId": "23286",
+      "name": "Roaring Moon ex",
+      "set": "SV04: Paradox Rift",
+      "number": "124/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523800.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523801",
+      "groupId": "23286",
+      "name": "Steelix - 125/182",
+      "set": "SV04: Paradox Rift",
+      "number": "125/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523801.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523803",
+      "groupId": "23286",
+      "name": "Jirachi",
+      "set": "SV04: Paradox Rift",
+      "number": "126/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523803.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523804",
+      "groupId": "23286",
+      "name": "Ferroseed",
+      "set": "SV04: Paradox Rift",
+      "number": "127/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523804.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523805",
+      "groupId": "23286",
+      "name": "Ferrothorn - 128/182",
+      "set": "SV04: Paradox Rift",
+      "number": "128/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523805.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523806",
+      "groupId": "23286",
+      "name": "Durant",
+      "set": "SV04: Paradox Rift",
+      "number": "129/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523806.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523807",
+      "groupId": "23286",
+      "name": "Honedge - 130/182",
+      "set": "SV04: Paradox Rift",
+      "number": "130/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523807.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523808",
+      "groupId": "23286",
+      "name": "Honedge - 131/182",
+      "set": "SV04: Paradox Rift",
+      "number": "131/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523808.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523809",
+      "groupId": "23286",
+      "name": "Doublade - 132/182",
+      "set": "SV04: Paradox Rift",
+      "number": "132/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523809.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523810",
+      "groupId": "23286",
+      "name": "Doublade - 133/182",
+      "set": "SV04: Paradox Rift",
+      "number": "133/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523810.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523813",
+      "groupId": "23286",
+      "name": "Aegislash - 134/182",
+      "set": "SV04: Paradox Rift",
+      "number": "134/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523813.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523814",
+      "groupId": "23286",
+      "name": "Aegislash ex",
+      "set": "SV04: Paradox Rift",
+      "number": "135/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523814.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.66,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523815",
+      "groupId": "23286",
+      "name": "Zacian",
+      "set": "SV04: Paradox Rift",
+      "number": "136/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523815.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523816",
+      "groupId": "23286",
+      "name": "Skeledirge ex",
+      "set": "SV04: Paradox Rift",
+      "number": "137/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523816.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523817",
+      "groupId": "23286",
+      "name": "Orthworm",
+      "set": "SV04: Paradox Rift",
+      "number": "138/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523817.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523818",
+      "groupId": "23286",
+      "name": "Gholdengo ex - 139/182",
+      "set": "SV04: Paradox Rift",
+      "number": "139/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523818.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523821",
+      "groupId": "23286",
+      "name": "Altaria ex",
+      "set": "SV04: Paradox Rift",
+      "number": "140/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523821.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.6,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523822",
+      "groupId": "23286",
+      "name": "Tatsugiri",
+      "set": "SV04: Paradox Rift",
+      "number": "141/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523822.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523823",
+      "groupId": "23286",
+      "name": "Porygon",
+      "set": "SV04: Paradox Rift",
+      "number": "142/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523823.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523824",
+      "groupId": "23286",
+      "name": "Porygon2",
+      "set": "SV04: Paradox Rift",
+      "number": "143/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523824.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523825",
+      "groupId": "23286",
+      "name": "Porygon-Z",
+      "set": "SV04: Paradox Rift",
+      "number": "144/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523825.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523826",
+      "groupId": "23286",
+      "name": "Aipom - 145/182",
+      "set": "SV04: Paradox Rift",
+      "number": "145/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523826.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523827",
+      "groupId": "23286",
+      "name": "Ambipom",
+      "set": "SV04: Paradox Rift",
+      "number": "146/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523827.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523828",
+      "groupId": "23286",
+      "name": "Miltank",
+      "set": "SV04: Paradox Rift",
+      "number": "147/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523828.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523829",
+      "groupId": "23286",
+      "name": "Whismur",
+      "set": "SV04: Paradox Rift",
+      "number": "148/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523829.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523830",
+      "groupId": "23286",
+      "name": "Loudred",
+      "set": "SV04: Paradox Rift",
+      "number": "149/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523830.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523831",
+      "groupId": "23286",
+      "name": "Exploud",
+      "set": "SV04: Paradox Rift",
+      "number": "150/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523831.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523832",
+      "groupId": "23286",
+      "name": "Spinda",
+      "set": "SV04: Paradox Rift",
+      "number": "151/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523832.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523833",
+      "groupId": "23286",
+      "name": "Swablu - 152/182",
+      "set": "SV04: Paradox Rift",
+      "number": "152/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523833.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523834",
+      "groupId": "23286",
+      "name": "Tandemaus - 153/182",
+      "set": "SV04: Paradox Rift",
+      "number": "153/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523834.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523835",
+      "groupId": "23286",
+      "name": "Tandemaus - 154/182",
+      "set": "SV04: Paradox Rift",
+      "number": "154/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523835.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523836",
+      "groupId": "23286",
+      "name": "Maushold ex",
+      "set": "SV04: Paradox Rift",
+      "number": "155/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523836.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523837",
+      "groupId": "23286",
+      "name": "Bombirdier ex",
+      "set": "SV04: Paradox Rift",
+      "number": "156/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523837.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523838",
+      "groupId": "23286",
+      "name": "Cyclizar - 157/182",
+      "set": "SV04: Paradox Rift",
+      "number": "157/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523838.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523839",
+      "groupId": "23286",
+      "name": "Iron Jugulis - 158/182",
+      "set": "SV04: Paradox Rift",
+      "number": "158/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523839.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523840",
+      "groupId": "23286",
+      "name": "Ancient Booster Energy Capsule",
+      "set": "SV04: Paradox Rift",
+      "number": "159/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523840.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523841",
+      "groupId": "23286",
+      "name": "Counter Catcher",
+      "set": "SV04: Paradox Rift",
+      "number": "160/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523841.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.29,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523842",
+      "groupId": "23286",
+      "name": "Cursed Duster",
+      "set": "SV04: Paradox Rift",
+      "number": "161/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523842.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523843",
+      "groupId": "23286",
+      "name": "Defiance Vest",
+      "set": "SV04: Paradox Rift",
+      "number": "162/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523843.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523844",
+      "groupId": "23286",
+      "name": "Earthen Vessel",
+      "set": "SV04: Paradox Rift",
+      "number": "163/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523844.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.25,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523845",
+      "groupId": "23286",
+      "name": "Future Booster Energy Capsule",
+      "set": "SV04: Paradox Rift",
+      "number": "164/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523845.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523846",
+      "groupId": "23286",
+      "name": "Larry",
+      "set": "SV04: Paradox Rift",
+      "number": "165/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523846.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.19,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523847",
+      "groupId": "23286",
+      "name": "Luxurious Cape",
+      "set": "SV04: Paradox Rift",
+      "number": "166/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523847.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523848",
+      "groupId": "23286",
+      "name": "Mela",
+      "set": "SV04: Paradox Rift",
+      "number": "167/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523848.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523849",
+      "groupId": "23286",
+      "name": "Norman",
+      "set": "SV04: Paradox Rift",
+      "number": "168/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523849.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523850",
+      "groupId": "23286",
+      "name": "Parasol Lady",
+      "set": "SV04: Paradox Rift",
+      "number": "169/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523850.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523851",
+      "groupId": "23286",
+      "name": "Professor Sada's Vitality",
+      "set": "SV04: Paradox Rift",
+      "number": "170/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523851.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523852",
+      "groupId": "23286",
+      "name": "Professor Turo's Scenario",
+      "set": "SV04: Paradox Rift",
+      "number": "171/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523852.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523853",
+      "groupId": "23286",
+      "name": "Rika",
+      "set": "SV04: Paradox Rift",
+      "number": "172/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523853.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.09,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523854",
+      "groupId": "23286",
+      "name": "Roark",
+      "set": "SV04: Paradox Rift",
+      "number": "173/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523854.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523855",
+      "groupId": "23286",
+      "name": "Shauntal",
+      "set": "SV04: Paradox Rift",
+      "number": "174/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523855.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523856",
+      "groupId": "23286",
+      "name": "Snorlax Doll",
+      "set": "SV04: Paradox Rift",
+      "number": "175/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523856.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523857",
+      "groupId": "23286",
+      "name": "Technical Machine: Blindside",
+      "set": "SV04: Paradox Rift",
+      "number": "176/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523857.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523858",
+      "groupId": "23286",
+      "name": "Technical Machine: Devolution",
+      "set": "SV04: Paradox Rift",
+      "number": "177/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523858.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523859",
+      "groupId": "23286",
+      "name": "Technical Machine: Evolution",
+      "set": "SV04: Paradox Rift",
+      "number": "178/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523859.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523860",
+      "groupId": "23286",
+      "name": "Technical Machine: Turbo Energize",
+      "set": "SV04: Paradox Rift",
+      "number": "179/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523860.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523861",
+      "groupId": "23286",
+      "name": "Techno Radar",
+      "set": "SV04: Paradox Rift",
+      "number": "180/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523861.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.15,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523862",
+      "groupId": "23286",
+      "name": "Tulip",
+      "set": "SV04: Paradox Rift",
+      "number": "181/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523862.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523863",
+      "groupId": "23286",
+      "name": "Medical Energy",
+      "set": "SV04: Paradox Rift",
+      "number": "182/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523863.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 0.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523864",
+      "groupId": "23286",
+      "name": "Crustle - 183/182",
+      "set": "SV04: Paradox Rift",
+      "number": "183/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523864.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.46,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523865",
+      "groupId": "23286",
+      "name": "Dottler - 184/182",
+      "set": "SV04: Paradox Rift",
+      "number": "184/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523865.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.9,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523866",
+      "groupId": "23286",
+      "name": "Toedscruel - 185/182",
+      "set": "SV04: Paradox Rift",
+      "number": "185/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523866.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523867",
+      "groupId": "23286",
+      "name": "Magby - 186/182",
+      "set": "SV04: Paradox Rift",
+      "number": "186/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523867.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 19.91,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523868",
+      "groupId": "23286",
+      "name": "Iron Moth - 187/182",
+      "set": "SV04: Paradox Rift",
+      "number": "187/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523868.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523869",
+      "groupId": "23286",
+      "name": "Snorunt - 188/182",
+      "set": "SV04: Paradox Rift",
+      "number": "188/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523869.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 9.16,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523870",
+      "groupId": "23286",
+      "name": "Mantyke - 189/182",
+      "set": "SV04: Paradox Rift",
+      "number": "189/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523870.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 30.46,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523871",
+      "groupId": "23286",
+      "name": "Vanillish - 190/182",
+      "set": "SV04: Paradox Rift",
+      "number": "190/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523871.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 10.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523872",
+      "groupId": "23286",
+      "name": "Wimpod - 191/182",
+      "set": "SV04: Paradox Rift",
+      "number": "191/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523872.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523873",
+      "groupId": "23286",
+      "name": "Veluza - 192/182",
+      "set": "SV04: Paradox Rift",
+      "number": "192/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523873.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 9.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523874",
+      "groupId": "23286",
+      "name": "Plusle - 193/182",
+      "set": "SV04: Paradox Rift",
+      "number": "193/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523874.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 37.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523875",
+      "groupId": "23286",
+      "name": "Minun - 194/182",
+      "set": "SV04: Paradox Rift",
+      "number": "194/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523875.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 39.94,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523876",
+      "groupId": "23286",
+      "name": "Blitzle - 195/182",
+      "set": "SV04: Paradox Rift",
+      "number": "195/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523876.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 10.14,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523877",
+      "groupId": "23286",
+      "name": "Joltik - 196/182",
+      "set": "SV04: Paradox Rift",
+      "number": "196/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523877.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 23.6,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523878",
+      "groupId": "23286",
+      "name": "Espathra - 197/182",
+      "set": "SV04: Paradox Rift",
+      "number": "197/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523878.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523879",
+      "groupId": "23286",
+      "name": "Gimmighoul - 198/182",
+      "set": "SV04: Paradox Rift",
+      "number": "198/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523879.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 12.07,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523880",
+      "groupId": "23286",
+      "name": "Groudon - 199/182",
+      "set": "SV04: Paradox Rift",
+      "number": "199/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523880.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 84.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523881",
+      "groupId": "23286",
+      "name": "Mienshao - 200/182",
+      "set": "SV04: Paradox Rift",
+      "number": "200/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523881.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.86,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523882",
+      "groupId": "23286",
+      "name": "Minior - 201/182",
+      "set": "SV04: Paradox Rift",
+      "number": "201/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523882.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 26.9,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523883",
+      "groupId": "23286",
+      "name": "Garganacl - 202/182",
+      "set": "SV04: Paradox Rift",
+      "number": "202/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523883.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523884",
+      "groupId": "23286",
+      "name": "Slither Wing - 203/182",
+      "set": "SV04: Paradox Rift",
+      "number": "203/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523884.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523885",
+      "groupId": "23286",
+      "name": "Garbodor - 204/182",
+      "set": "SV04: Paradox Rift",
+      "number": "204/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523885.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 18.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523886",
+      "groupId": "23286",
+      "name": "Yveltal - 205/182",
+      "set": "SV04: Paradox Rift",
+      "number": "205/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523886.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 23.35,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523887",
+      "groupId": "23286",
+      "name": "Morpeko - 206/182",
+      "set": "SV04: Paradox Rift",
+      "number": "206/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523887.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 57.78,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523888",
+      "groupId": "23286",
+      "name": "Brute Bonnet - 207/182",
+      "set": "SV04: Paradox Rift",
+      "number": "207/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523888.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 18.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523889",
+      "groupId": "23286",
+      "name": "Steelix - 208/182",
+      "set": "SV04: Paradox Rift",
+      "number": "208/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523889.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 29.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523890",
+      "groupId": "23286",
+      "name": "Ferrothorn - 209/182",
+      "set": "SV04: Paradox Rift",
+      "number": "209/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523890.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.93,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523891",
+      "groupId": "23286",
+      "name": "Aegislash - 210/182",
+      "set": "SV04: Paradox Rift",
+      "number": "210/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523891.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.83,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523892",
+      "groupId": "23286",
+      "name": "Aipom - 211/182",
+      "set": "SV04: Paradox Rift",
+      "number": "211/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523892.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 28.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523893",
+      "groupId": "23286",
+      "name": "Loudred - 212/182",
+      "set": "SV04: Paradox Rift",
+      "number": "212/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523893.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 13.51,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523894",
+      "groupId": "23286",
+      "name": "Swablu - 213/182",
+      "set": "SV04: Paradox Rift",
+      "number": "213/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523894.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 17.49,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523895",
+      "groupId": "23286",
+      "name": "Porygon-Z - 214/182",
+      "set": "SV04: Paradox Rift",
+      "number": "214/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523895.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523896",
+      "groupId": "23286",
+      "name": "Cyclizar - 215/182",
+      "set": "SV04: Paradox Rift",
+      "number": "215/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523896.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.63,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523897",
+      "groupId": "23286",
+      "name": "Iron Jugulis - 216/182",
+      "set": "SV04: Paradox Rift",
+      "number": "216/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523897.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 9.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523898",
+      "groupId": "23286",
+      "name": "Froslass ex - 217/182",
+      "set": "SV04: Paradox Rift",
+      "number": "217/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523898.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.33,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523899",
+      "groupId": "23286",
+      "name": "Armarouge ex - 218/182",
+      "set": "SV04: Paradox Rift",
+      "number": "218/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523899.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.96,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523900",
+      "groupId": "23286",
+      "name": "Garchomp ex - 219/182",
+      "set": "SV04: Paradox Rift",
+      "number": "219/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523900.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.43,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523901",
+      "groupId": "23286",
+      "name": "Tsareena ex - 220/182",
+      "set": "SV04: Paradox Rift",
+      "number": "220/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523901.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.86,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523902",
+      "groupId": "23286",
+      "name": "Golisopod ex - 221/182",
+      "set": "SV04: Paradox Rift",
+      "number": "221/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523902.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523903",
+      "groupId": "23286",
+      "name": "Tapu Koko ex - 222/182",
+      "set": "SV04: Paradox Rift",
+      "number": "222/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523903.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.71,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523904",
+      "groupId": "23286",
+      "name": "Iron Hands ex - 223/182",
+      "set": "SV04: Paradox Rift",
+      "number": "223/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523904.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.62,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523905",
+      "groupId": "23286",
+      "name": "Cofagrigus ex - 224/182",
+      "set": "SV04: Paradox Rift",
+      "number": "224/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523905.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523906",
+      "groupId": "23286",
+      "name": "Iron Valiant ex - 225/182",
+      "set": "SV04: Paradox Rift",
+      "number": "225/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523906.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.72,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523907",
+      "groupId": "23286",
+      "name": "Hoopa ex - 226/182",
+      "set": "SV04: Paradox Rift",
+      "number": "226/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523907.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.67,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523908",
+      "groupId": "23286",
+      "name": "Toxtricity ex - 227/182",
+      "set": "SV04: Paradox Rift",
+      "number": "227/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523908.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.81,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523909",
+      "groupId": "23286",
+      "name": "Sandy Shocks ex - 228/182",
+      "set": "SV04: Paradox Rift",
+      "number": "228/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523909.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.94,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523910",
+      "groupId": "23286",
+      "name": "Roaring Moon ex - 229/182",
+      "set": "SV04: Paradox Rift",
+      "number": "229/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523910.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.36,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523911",
+      "groupId": "23286",
+      "name": "Aegislash ex - 230/182",
+      "set": "SV04: Paradox Rift",
+      "number": "230/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523911.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.94,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523912",
+      "groupId": "23286",
+      "name": "Gholdengo ex - 231/182",
+      "set": "SV04: Paradox Rift",
+      "number": "231/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523912.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.71,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523913",
+      "groupId": "23286",
+      "name": "Altaria ex - 232/182",
+      "set": "SV04: Paradox Rift",
+      "number": "232/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523913.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523914",
+      "groupId": "23286",
+      "name": "Maushold ex - 233/182",
+      "set": "SV04: Paradox Rift",
+      "number": "233/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523914.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 21.77,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523915",
+      "groupId": "23286",
+      "name": "Bombirdier ex - 234/182",
+      "set": "SV04: Paradox Rift",
+      "number": "234/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523915.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.7,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523916",
+      "groupId": "23286",
+      "name": "Larry - 235/182",
+      "set": "SV04: Paradox Rift",
+      "number": "235/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523916.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.1,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523917",
+      "groupId": "23286",
+      "name": "Mela - 236/182",
+      "set": "SV04: Paradox Rift",
+      "number": "236/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523917.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.82,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523918",
+      "groupId": "23286",
+      "name": "Norman - 237/182",
+      "set": "SV04: Paradox Rift",
+      "number": "237/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523918.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.21,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523919",
+      "groupId": "23286",
+      "name": "Parasol Lady - 238/182",
+      "set": "SV04: Paradox Rift",
+      "number": "238/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523919.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.22,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523920",
+      "groupId": "23286",
+      "name": "Professor Sada's Vitality - 239/182",
+      "set": "SV04: Paradox Rift",
+      "number": "239/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523920.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.61,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523921",
+      "groupId": "23286",
+      "name": "Professor Turo's Scenario - 240/182",
+      "set": "SV04: Paradox Rift",
+      "number": "240/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523921.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.03,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523922",
+      "groupId": "23286",
+      "name": "Rika - 241/182",
+      "set": "SV04: Paradox Rift",
+      "number": "241/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523922.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523923",
+      "groupId": "23286",
+      "name": "Roark - 242/182",
+      "set": "SV04: Paradox Rift",
+      "number": "242/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523923.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.12,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523924",
+      "groupId": "23286",
+      "name": "Shauntal - 243/182",
+      "set": "SV04: Paradox Rift",
+      "number": "243/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523924.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.64,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523925",
+      "groupId": "23286",
+      "name": "Tulip - 244/182",
+      "set": "SV04: Paradox Rift",
+      "number": "244/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523925.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523926",
+      "groupId": "23286",
+      "name": "Garchomp ex - 245/182",
+      "set": "SV04: Paradox Rift",
+      "number": "245/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523926.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 35.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523927",
+      "groupId": "23286",
+      "name": "Golisopod ex - 246/182",
+      "set": "SV04: Paradox Rift",
+      "number": "246/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523927.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 26.23,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523928",
+      "groupId": "23286",
+      "name": "Tapu Koko ex - 247/182",
+      "set": "SV04: Paradox Rift",
+      "number": "247/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523928.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 18.2,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523929",
+      "groupId": "23286",
+      "name": "Iron Hands ex - 248/182",
+      "set": "SV04: Paradox Rift",
+      "number": "248/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523929.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 11.73,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523930",
+      "groupId": "23286",
+      "name": "Iron Valiant ex - 249/182",
+      "set": "SV04: Paradox Rift",
+      "number": "249/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523930.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 19.32,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523931",
+      "groupId": "23286",
+      "name": "Sandy Shocks ex - 250/182",
+      "set": "SV04: Paradox Rift",
+      "number": "250/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523931.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.84,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523932",
+      "groupId": "23286",
+      "name": "Roaring Moon ex - 251/182",
+      "set": "SV04: Paradox Rift",
+      "number": "251/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523932.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 30.68,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523933",
+      "groupId": "23286",
+      "name": "Gholdengo ex - 252/182",
+      "set": "SV04: Paradox Rift",
+      "number": "252/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523933.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 32.55,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523934",
+      "groupId": "23286",
+      "name": "Altaria ex - 253/182",
+      "set": "SV04: Paradox Rift",
+      "number": "253/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523934.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 43.59,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523935",
+      "groupId": "23286",
+      "name": "Mela - 254/182",
+      "set": "SV04: Paradox Rift",
+      "number": "254/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523935.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.08,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523936",
+      "groupId": "23286",
+      "name": "Parasol Lady - 255/182",
+      "set": "SV04: Paradox Rift",
+      "number": "255/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523936.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 12.13,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523937",
+      "groupId": "23286",
+      "name": "Professor Sada's Vitality - 256/182",
+      "set": "SV04: Paradox Rift",
+      "number": "256/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523937.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.01,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523938",
+      "groupId": "23286",
+      "name": "Professor Turo's Scenario - 257/182",
+      "set": "SV04: Paradox Rift",
+      "number": "257/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523938.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 4.24,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523939",
+      "groupId": "23286",
+      "name": "Rika - 258/182",
+      "set": "SV04: Paradox Rift",
+      "number": "258/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523939.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 8.47,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523940",
+      "groupId": "23286",
+      "name": "Tulip - 259/182",
+      "set": "SV04: Paradox Rift",
+      "number": "259/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523940.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 7.6,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523941",
+      "groupId": "23286",
+      "name": "Garchomp ex - 260/182",
+      "set": "SV04: Paradox Rift",
+      "number": "260/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523941.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 14.17,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523942",
+      "groupId": "23286",
+      "name": "Iron Valiant ex - 261/182",
+      "set": "SV04: Paradox Rift",
+      "number": "261/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523942.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 5.65,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523943",
+      "groupId": "23286",
+      "name": "Roaring Moon ex - 262/182",
+      "set": "SV04: Paradox Rift",
+      "number": "262/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523943.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 6.89,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523944",
+      "groupId": "23286",
+      "name": "Beach Court - 263/182",
+      "set": "SV04: Paradox Rift",
+      "number": "263/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523944.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.94,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523945",
+      "groupId": "23286",
+      "name": "Counter Catcher - 264/182",
+      "set": "SV04: Paradox Rift",
+      "number": "264/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523945.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 1.96,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523946",
+      "groupId": "23286",
+      "name": "Luxurious Cape - 265/182",
+      "set": "SV04: Paradox Rift",
+      "number": "265/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523946.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 3.18,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    },
+    {
+      "productId": "523947",
+      "groupId": "23286",
+      "name": "Reversal Energy - 266/182",
+      "set": "SV04: Paradox Rift",
+      "number": "266/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523947.jpg",
+      "points": [
+        {
+          "day": "2026-12-21",
+          "usd": 2.11,
+          "status": "ok",
+          "source": "https://tcgcsv.com/tcgplayer/3/23286/prices",
+          "sourceSha256": "d1f2e85ef631effa90467a73fe7b37c6a149bdfaa83dfebd38cffa5c4999605f"
+        }
+      ]
+    }
+  ]
+}

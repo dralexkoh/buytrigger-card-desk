@@ -24,13 +24,19 @@ const expected = [
   ['Black Bolt Index (2025)', 'black-bolt-index.html', 'black-bolt'],
   ['White Flare Index (2025)', 'white-flare-index.html', 'white-flare'],
   ['Destined Rivals Index (2025)', 'destined-rivals-index.html', 'destined-rivals'],
+  ['Journey Together Index (2025)', 'journey-together-index.html', 'journey-together'],
   ['Prismatic Evolutions Index (2025)', 'prismatic-evolutions-index.html', 'prismatic-evolutions'],
   ['Surging Sparks Index (2024)', 'surging-sparks-index.html', 'surging-sparks'],
+  ['Stellar Crown Index (2024)', 'stellar-crown-index.html', 'stellar-crown'],
+  ['Shrouded Fable Index (2024)', 'shrouded-fable-index.html', 'shrouded-fable'],
   ['Twilight Masquerade Index (2024)', 'twilight-masquerade-index.html', 'twilight-masquerade'],
+  ['Temporal Forces Index (2024)', 'temporal-forces-index.html', 'temporal-forces'],
   ['Paldean Fates Index (2024)', 'paldean-fates-index.html', 'paldean-fates'],
+  ['Paradox Rift Index (2023)', 'paradox-rift-index.html', 'paradox-rift'],
   ['SV 151 Index (2023)', 'sv-151-index.html', 'sv-151'],
   ['Obsidian Flames Index (2023)', 'obsidian-flames-index.html', 'obsidian-flames'],
   ['Paldea Evolved Index (2023)', 'paldea-evolved-index.html', 'paldea-evolved'],
+  ['Scarlet & Violet Index (2023)', 'scarlet-violet-index.html', 'scarlet-violet'],
   ['Crown Zenith Index (2023)', 'crown-zenith-index.html', 'crown-zenith'],
   ['Silver Tempest Index (2022)', 'silver-tempest-index.html', 'silver-tempest'],
   ['Lost Origin Index (2022)', 'lost-origin-index.html', 'lost-origin'],
@@ -56,12 +62,19 @@ test('market set tiles show the English release year, newest first', () => {
 test('benchmark headings stay without a release year', () => {
   assert.match(html, /<h3>TCG Modern Index<\/h3>/);
   assert.match(html, /<h3>BlueChip Index<\/h3>/);
-  assert.equal(tiles(html).length, 23);
+  assert.equal(tiles(html).length, 29);
 });
 
 test('the six mega-era tiles still point at their trackers', () => {
   const hrefs = tiles(html).map(tile => tile.match(/href="([^"]+)"/)[1]);
   for (const slug of ['ascended-heroes', 'pitch-black', 'mega-evolution', 'chaos-rising', 'phantasmal-flames', 'perfect-order']) {
+    assert.ok(hrefs.includes(`${slug}-index.html`), slug);
+  }
+});
+
+test('the six missing Scarlet & Violet tiles sit with that era', () => {
+  const hrefs = tiles(html).map(tile => tile.match(/href="([^"]+)"/)[1]);
+  for (const slug of ['scarlet-violet', 'paradox-rift', 'temporal-forces', 'shrouded-fable', 'stellar-crown', 'journey-together']) {
     assert.ok(hrefs.includes(`${slug}-index.html`), slug);
   }
 });

@@ -1,0 +1,1918 @@
+{
+  "schemaVersion": 1,
+  "index": "journey-together",
+  "chase_source": "21 Dec 2026 Raw market guide, highest first.",
+  "sourceList": "TCGCSV 24073 SV09: Journey Together. English base printing only (Holofoil, or Normal where that card has no Holofoil). Reverse Holofoil and 38 sealed products with no collector number are left out. Guides are the 21 Dec 2026 TCGCSV prices file (live group file, Last-Modified 2026-12-21T20:03:39Z). No launch-day archive was backfilled.",
+  "cards": [
+    {
+      "productId": "623428",
+      "groupId": "24073",
+      "name": "Caterpie",
+      "set": "SV09: Journey Together",
+      "number": "001/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623428.jpg"
+    },
+    {
+      "productId": "623429",
+      "groupId": "24073",
+      "name": "Metapod",
+      "set": "SV09: Journey Together",
+      "number": "002/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623429.jpg"
+    },
+    {
+      "productId": "623430",
+      "groupId": "24073",
+      "name": "Butterfree",
+      "set": "SV09: Journey Together",
+      "number": "003/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623430.jpg"
+    },
+    {
+      "productId": "623431",
+      "groupId": "24073",
+      "name": "Paras",
+      "set": "SV09: Journey Together",
+      "number": "004/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623431.jpg"
+    },
+    {
+      "productId": "623432",
+      "groupId": "24073",
+      "name": "Parasect",
+      "set": "SV09: Journey Together",
+      "number": "005/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623432.jpg"
+    },
+    {
+      "productId": "623433",
+      "groupId": "24073",
+      "name": "Petilil",
+      "set": "SV09: Journey Together",
+      "number": "006/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623433.jpg"
+    },
+    {
+      "productId": "623434",
+      "groupId": "24073",
+      "name": "Lilligant",
+      "set": "SV09: Journey Together",
+      "number": "007/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623434.jpg"
+    },
+    {
+      "productId": "623435",
+      "groupId": "24073",
+      "name": "Maractus - 008/159",
+      "set": "SV09: Journey Together",
+      "number": "008/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623435.jpg"
+    },
+    {
+      "productId": "623436",
+      "groupId": "24073",
+      "name": "Karrablast",
+      "set": "SV09: Journey Together",
+      "number": "009/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623436.jpg"
+    },
+    {
+      "productId": "623437",
+      "groupId": "24073",
+      "name": "Foongus",
+      "set": "SV09: Journey Together",
+      "number": "010/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623437.jpg"
+    },
+    {
+      "productId": "623438",
+      "groupId": "24073",
+      "name": "Amoonguss ex",
+      "set": "SV09: Journey Together",
+      "number": "011/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623438.jpg"
+    },
+    {
+      "productId": "623439",
+      "groupId": "24073",
+      "name": "Shelmet",
+      "set": "SV09: Journey Together",
+      "number": "012/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623439.jpg"
+    },
+    {
+      "productId": "623440",
+      "groupId": "24073",
+      "name": "Accelgor",
+      "set": "SV09: Journey Together",
+      "number": "013/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623440.jpg"
+    },
+    {
+      "productId": "623441",
+      "groupId": "24073",
+      "name": "Durant",
+      "set": "SV09: Journey Together",
+      "number": "014/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623441.jpg"
+    },
+    {
+      "productId": "623442",
+      "groupId": "24073",
+      "name": "Virizion",
+      "set": "SV09: Journey Together",
+      "number": "015/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623442.jpg"
+    },
+    {
+      "productId": "623443",
+      "groupId": "24073",
+      "name": "Sprigatito",
+      "set": "SV09: Journey Together",
+      "number": "016/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623443.jpg"
+    },
+    {
+      "productId": "623444",
+      "groupId": "24073",
+      "name": "Floragato",
+      "set": "SV09: Journey Together",
+      "number": "017/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623444.jpg"
+    },
+    {
+      "productId": "623445",
+      "groupId": "24073",
+      "name": "Meowscarada",
+      "set": "SV09: Journey Together",
+      "number": "018/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623445.jpg"
+    },
+    {
+      "productId": "623446",
+      "groupId": "24073",
+      "name": "Nymble",
+      "set": "SV09: Journey Together",
+      "number": "019/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623446.jpg"
+    },
+    {
+      "productId": "623447",
+      "groupId": "24073",
+      "name": "Magmar",
+      "set": "SV09: Journey Together",
+      "number": "020/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623447.jpg"
+    },
+    {
+      "productId": "623448",
+      "groupId": "24073",
+      "name": "Magmortar",
+      "set": "SV09: Journey Together",
+      "number": "021/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623448.jpg"
+    },
+    {
+      "productId": "623449",
+      "groupId": "24073",
+      "name": "Torchic",
+      "set": "SV09: Journey Together",
+      "number": "022/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623449.jpg"
+    },
+    {
+      "productId": "623450",
+      "groupId": "24073",
+      "name": "Combusken",
+      "set": "SV09: Journey Together",
+      "number": "023/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623450.jpg"
+    },
+    {
+      "productId": "623451",
+      "groupId": "24073",
+      "name": "Blaziken ex",
+      "set": "SV09: Journey Together",
+      "number": "024/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623451.jpg"
+    },
+    {
+      "productId": "623452",
+      "groupId": "24073",
+      "name": "Torkoal",
+      "set": "SV09: Journey Together",
+      "number": "025/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623452.jpg"
+    },
+    {
+      "productId": "623453",
+      "groupId": "24073",
+      "name": "N's Darumaka",
+      "set": "SV09: Journey Together",
+      "number": "026/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623453.jpg"
+    },
+    {
+      "productId": "623454",
+      "groupId": "24073",
+      "name": "N's Darmanitan - 027/159",
+      "set": "SV09: Journey Together",
+      "number": "027/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623454.jpg"
+    },
+    {
+      "productId": "623455",
+      "groupId": "24073",
+      "name": "Larvesta",
+      "set": "SV09: Journey Together",
+      "number": "028/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623455.jpg"
+    },
+    {
+      "productId": "623456",
+      "groupId": "24073",
+      "name": "Volcarona",
+      "set": "SV09: Journey Together",
+      "number": "029/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623456.jpg"
+    },
+    {
+      "productId": "623457",
+      "groupId": "24073",
+      "name": "Reshiram ex",
+      "set": "SV09: Journey Together",
+      "number": "030/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623457.jpg"
+    },
+    {
+      "productId": "623458",
+      "groupId": "24073",
+      "name": "Volcanion ex - 031/159",
+      "set": "SV09: Journey Together",
+      "number": "031/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623458.jpg"
+    },
+    {
+      "productId": "623459",
+      "groupId": "24073",
+      "name": "Articuno - 032/159",
+      "set": "SV09: Journey Together",
+      "number": "032/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623459.jpg"
+    },
+    {
+      "productId": "623460",
+      "groupId": "24073",
+      "name": "Remoraid",
+      "set": "SV09: Journey Together",
+      "number": "033/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623460.jpg"
+    },
+    {
+      "productId": "623461",
+      "groupId": "24073",
+      "name": "Octillery",
+      "set": "SV09: Journey Together",
+      "number": "034/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623461.jpg"
+    },
+    {
+      "productId": "623462",
+      "groupId": "24073",
+      "name": "Lotad",
+      "set": "SV09: Journey Together",
+      "number": "035/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623462.jpg"
+    },
+    {
+      "productId": "623463",
+      "groupId": "24073",
+      "name": "Lombre",
+      "set": "SV09: Journey Together",
+      "number": "036/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623463.jpg"
+    },
+    {
+      "productId": "623464",
+      "groupId": "24073",
+      "name": "Ludicolo",
+      "set": "SV09: Journey Together",
+      "number": "037/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623464.jpg"
+    },
+    {
+      "productId": "623465",
+      "groupId": "24073",
+      "name": "Wingull",
+      "set": "SV09: Journey Together",
+      "number": "038/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623465.jpg"
+    },
+    {
+      "productId": "623466",
+      "groupId": "24073",
+      "name": "Pelipper",
+      "set": "SV09: Journey Together",
+      "number": "039/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623466.jpg"
+    },
+    {
+      "productId": "623467",
+      "groupId": "24073",
+      "name": "Wailmer",
+      "set": "SV09: Journey Together",
+      "number": "040/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623467.jpg"
+    },
+    {
+      "productId": "623468",
+      "groupId": "24073",
+      "name": "Wailord - 041/159",
+      "set": "SV09: Journey Together",
+      "number": "041/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623468.jpg"
+    },
+    {
+      "productId": "623469",
+      "groupId": "24073",
+      "name": "Regice",
+      "set": "SV09: Journey Together",
+      "number": "042/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623469.jpg"
+    },
+    {
+      "productId": "623470",
+      "groupId": "24073",
+      "name": "Veluza ex",
+      "set": "SV09: Journey Together",
+      "number": "043/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623470.jpg"
+    },
+    {
+      "productId": "623471",
+      "groupId": "24073",
+      "name": "Alolan Geodude",
+      "set": "SV09: Journey Together",
+      "number": "044/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623471.jpg"
+    },
+    {
+      "productId": "623472",
+      "groupId": "24073",
+      "name": "Alolan Graveler",
+      "set": "SV09: Journey Together",
+      "number": "045/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623472.jpg"
+    },
+    {
+      "productId": "623473",
+      "groupId": "24073",
+      "name": "Alolan Golem",
+      "set": "SV09: Journey Together",
+      "number": "046/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623473.jpg"
+    },
+    {
+      "productId": "623474",
+      "groupId": "24073",
+      "name": "Iono's Voltorb",
+      "set": "SV09: Journey Together",
+      "number": "047/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623474.jpg"
+    },
+    {
+      "productId": "623475",
+      "groupId": "24073",
+      "name": "Iono's Electrode",
+      "set": "SV09: Journey Together",
+      "number": "048/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623475.jpg"
+    },
+    {
+      "productId": "623476",
+      "groupId": "24073",
+      "name": "N's Joltik",
+      "set": "SV09: Journey Together",
+      "number": "049/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623476.jpg"
+    },
+    {
+      "productId": "623477",
+      "groupId": "24073",
+      "name": "Togedemaru",
+      "set": "SV09: Journey Together",
+      "number": "050/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623477.jpg"
+    },
+    {
+      "productId": "623478",
+      "groupId": "24073",
+      "name": "Tapu Koko ex",
+      "set": "SV09: Journey Together",
+      "number": "051/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623478.jpg"
+    },
+    {
+      "productId": "623479",
+      "groupId": "24073",
+      "name": "Iono's Tadbulb",
+      "set": "SV09: Journey Together",
+      "number": "052/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623479.jpg"
+    },
+    {
+      "productId": "623480",
+      "groupId": "24073",
+      "name": "Iono's Bellibolt ex - 053/159",
+      "set": "SV09: Journey Together",
+      "number": "053/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623480.jpg"
+    },
+    {
+      "productId": "623481",
+      "groupId": "24073",
+      "name": "Iono's Wattrel",
+      "set": "SV09: Journey Together",
+      "number": "054/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623481.jpg"
+    },
+    {
+      "productId": "623482",
+      "groupId": "24073",
+      "name": "Iono's Kilowattrel - 055/159",
+      "set": "SV09: Journey Together",
+      "number": "055/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623482.jpg"
+    },
+    {
+      "productId": "623483",
+      "groupId": "24073",
+      "name": "Lillie's Clefairy ex - 056/159",
+      "set": "SV09: Journey Together",
+      "number": "056/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623483.jpg"
+    },
+    {
+      "productId": "623484",
+      "groupId": "24073",
+      "name": "Alolan Marowak",
+      "set": "SV09: Journey Together",
+      "number": "057/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623484.jpg"
+    },
+    {
+      "productId": "623485",
+      "groupId": "24073",
+      "name": "Mr. Mime",
+      "set": "SV09: Journey Together",
+      "number": "058/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623485.jpg"
+    },
+    {
+      "productId": "623486",
+      "groupId": "24073",
+      "name": "Shuppet",
+      "set": "SV09: Journey Together",
+      "number": "059/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623486.jpg"
+    },
+    {
+      "productId": "623487",
+      "groupId": "24073",
+      "name": "Banette",
+      "set": "SV09: Journey Together",
+      "number": "060/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623487.jpg"
+    },
+    {
+      "productId": "623488",
+      "groupId": "24073",
+      "name": "Beldum",
+      "set": "SV09: Journey Together",
+      "number": "061/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623488.jpg"
+    },
+    {
+      "productId": "623489",
+      "groupId": "24073",
+      "name": "Metang",
+      "set": "SV09: Journey Together",
+      "number": "062/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623489.jpg"
+    },
+    {
+      "productId": "623490",
+      "groupId": "24073",
+      "name": "Metagross",
+      "set": "SV09: Journey Together",
+      "number": "063/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623490.jpg"
+    },
+    {
+      "productId": "623491",
+      "groupId": "24073",
+      "name": "N's Sigilyph",
+      "set": "SV09: Journey Together",
+      "number": "064/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623491.jpg"
+    },
+    {
+      "productId": "623492",
+      "groupId": "24073",
+      "name": "Oricorio",
+      "set": "SV09: Journey Together",
+      "number": "065/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623492.jpg"
+    },
+    {
+      "productId": "623493",
+      "groupId": "24073",
+      "name": "Lillie's Cutiefly",
+      "set": "SV09: Journey Together",
+      "number": "066/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623493.jpg"
+    },
+    {
+      "productId": "623494",
+      "groupId": "24073",
+      "name": "Lillie's Ribombee - 067/159",
+      "set": "SV09: Journey Together",
+      "number": "067/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623494.jpg"
+    },
+    {
+      "productId": "623495",
+      "groupId": "24073",
+      "name": "Lillie's Comfey",
+      "set": "SV09: Journey Together",
+      "number": "068/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623495.jpg"
+    },
+    {
+      "productId": "623496",
+      "groupId": "24073",
+      "name": "Mimikyu ex",
+      "set": "SV09: Journey Together",
+      "number": "069/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623496.jpg"
+    },
+    {
+      "productId": "623497",
+      "groupId": "24073",
+      "name": "Dhelmise",
+      "set": "SV09: Journey Together",
+      "number": "070/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623497.jpg"
+    },
+    {
+      "productId": "623498",
+      "groupId": "24073",
+      "name": "Impidimp",
+      "set": "SV09: Journey Together",
+      "number": "071/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623498.jpg"
+    },
+    {
+      "productId": "623499",
+      "groupId": "24073",
+      "name": "Morgrem",
+      "set": "SV09: Journey Together",
+      "number": "072/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623499.jpg"
+    },
+    {
+      "productId": "623500",
+      "groupId": "24073",
+      "name": "Grimmsnarl",
+      "set": "SV09: Journey Together",
+      "number": "073/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623500.jpg"
+    },
+    {
+      "productId": "623501",
+      "groupId": "24073",
+      "name": "Milcery",
+      "set": "SV09: Journey Together",
+      "number": "074/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623501.jpg"
+    },
+    {
+      "productId": "623502",
+      "groupId": "24073",
+      "name": "Alcremie ex",
+      "set": "SV09: Journey Together",
+      "number": "075/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623502.jpg"
+    },
+    {
+      "productId": "623503",
+      "groupId": "24073",
+      "name": "Cubone",
+      "set": "SV09: Journey Together",
+      "number": "076/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623503.jpg"
+    },
+    {
+      "productId": "623504",
+      "groupId": "24073",
+      "name": "Swinub - 077/159",
+      "set": "SV09: Journey Together",
+      "number": "077/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623504.jpg"
+    },
+    {
+      "productId": "623505",
+      "groupId": "24073",
+      "name": "Piloswine",
+      "set": "SV09: Journey Together",
+      "number": "078/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623505.jpg"
+    },
+    {
+      "productId": "623506",
+      "groupId": "24073",
+      "name": "Mamoswine ex - 079/159",
+      "set": "SV09: Journey Together",
+      "number": "079/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623506.jpg"
+    },
+    {
+      "productId": "623507",
+      "groupId": "24073",
+      "name": "Larvitar",
+      "set": "SV09: Journey Together",
+      "number": "080/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623507.jpg"
+    },
+    {
+      "productId": "623508",
+      "groupId": "24073",
+      "name": "Pupitar",
+      "set": "SV09: Journey Together",
+      "number": "081/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623508.jpg"
+    },
+    {
+      "productId": "623509",
+      "groupId": "24073",
+      "name": "Regirock",
+      "set": "SV09: Journey Together",
+      "number": "082/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623509.jpg"
+    },
+    {
+      "productId": "623510",
+      "groupId": "24073",
+      "name": "Pancham",
+      "set": "SV09: Journey Together",
+      "number": "083/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623510.jpg"
+    },
+    {
+      "productId": "623511",
+      "groupId": "24073",
+      "name": "Rockruff",
+      "set": "SV09: Journey Together",
+      "number": "084/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623511.jpg"
+    },
+    {
+      "productId": "623512",
+      "groupId": "24073",
+      "name": "Lycanroc - 085/159",
+      "set": "SV09: Journey Together",
+      "number": "085/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623512.jpg"
+    },
+    {
+      "productId": "623513",
+      "groupId": "24073",
+      "name": "Hop's Silicobra",
+      "set": "SV09: Journey Together",
+      "number": "086/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623513.jpg"
+    },
+    {
+      "productId": "623514",
+      "groupId": "24073",
+      "name": "Hop's Sandaconda",
+      "set": "SV09: Journey Together",
+      "number": "087/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623514.jpg"
+    },
+    {
+      "productId": "623515",
+      "groupId": "24073",
+      "name": "Toedscool",
+      "set": "SV09: Journey Together",
+      "number": "088/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623515.jpg"
+    },
+    {
+      "productId": "623516",
+      "groupId": "24073",
+      "name": "Toedscruel",
+      "set": "SV09: Journey Together",
+      "number": "089/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623516.jpg"
+    },
+    {
+      "productId": "623517",
+      "groupId": "24073",
+      "name": "Klawf",
+      "set": "SV09: Journey Together",
+      "number": "090/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623517.jpg"
+    },
+    {
+      "productId": "623518",
+      "groupId": "24073",
+      "name": "Koffing",
+      "set": "SV09: Journey Together",
+      "number": "091/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623518.jpg"
+    },
+    {
+      "productId": "623519",
+      "groupId": "24073",
+      "name": "Weezing",
+      "set": "SV09: Journey Together",
+      "number": "092/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623519.jpg"
+    },
+    {
+      "productId": "623520",
+      "groupId": "24073",
+      "name": "Paldean Wooper",
+      "set": "SV09: Journey Together",
+      "number": "093/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623520.jpg"
+    },
+    {
+      "productId": "623521",
+      "groupId": "24073",
+      "name": "Paldean Clodsire ex",
+      "set": "SV09: Journey Together",
+      "number": "094/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623521.jpg"
+    },
+    {
+      "productId": "623522",
+      "groupId": "24073",
+      "name": "Tyranitar",
+      "set": "SV09: Journey Together",
+      "number": "095/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623522.jpg"
+    },
+    {
+      "productId": "623523",
+      "groupId": "24073",
+      "name": "N's Purrloin",
+      "set": "SV09: Journey Together",
+      "number": "096/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623523.jpg"
+    },
+    {
+      "productId": "623524",
+      "groupId": "24073",
+      "name": "N's Zorua",
+      "set": "SV09: Journey Together",
+      "number": "097/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623524.jpg"
+    },
+    {
+      "productId": "623525",
+      "groupId": "24073",
+      "name": "N's Zoroark ex - 098/159",
+      "set": "SV09: Journey Together",
+      "number": "098/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623525.jpg"
+    },
+    {
+      "productId": "623526",
+      "groupId": "24073",
+      "name": "Pangoro",
+      "set": "SV09: Journey Together",
+      "number": "099/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623526.jpg"
+    },
+    {
+      "productId": "623527",
+      "groupId": "24073",
+      "name": "Lokix",
+      "set": "SV09: Journey Together",
+      "number": "100/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623527.jpg"
+    },
+    {
+      "productId": "623528",
+      "groupId": "24073",
+      "name": "Bombirdier",
+      "set": "SV09: Journey Together",
+      "number": "101/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623528.jpg"
+    },
+    {
+      "productId": "623529",
+      "groupId": "24073",
+      "name": "Escavalier",
+      "set": "SV09: Journey Together",
+      "number": "102/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623529.jpg"
+    },
+    {
+      "productId": "623530",
+      "groupId": "24073",
+      "name": "N's Klink",
+      "set": "SV09: Journey Together",
+      "number": "103/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623530.jpg"
+    },
+    {
+      "productId": "623531",
+      "groupId": "24073",
+      "name": "N's Klang",
+      "set": "SV09: Journey Together",
+      "number": "104/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623531.jpg"
+    },
+    {
+      "productId": "623532",
+      "groupId": "24073",
+      "name": "N's Klinklang",
+      "set": "SV09: Journey Together",
+      "number": "105/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623532.jpg"
+    },
+    {
+      "productId": "623533",
+      "groupId": "24073",
+      "name": "Galarian Stunfisk",
+      "set": "SV09: Journey Together",
+      "number": "106/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623533.jpg"
+    },
+    {
+      "productId": "623534",
+      "groupId": "24073",
+      "name": "Magearna",
+      "set": "SV09: Journey Together",
+      "number": "107/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623534.jpg"
+    },
+    {
+      "productId": "623535",
+      "groupId": "24073",
+      "name": "Hop's Corviknight",
+      "set": "SV09: Journey Together",
+      "number": "108/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623535.jpg"
+    },
+    {
+      "productId": "623536",
+      "groupId": "24073",
+      "name": "Cufant",
+      "set": "SV09: Journey Together",
+      "number": "109/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623536.jpg"
+    },
+    {
+      "productId": "623537",
+      "groupId": "24073",
+      "name": "Copperajah",
+      "set": "SV09: Journey Together",
+      "number": "110/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623537.jpg"
+    },
+    {
+      "productId": "623538",
+      "groupId": "24073",
+      "name": "Hop's Zacian ex - 111/159",
+      "set": "SV09: Journey Together",
+      "number": "111/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623538.jpg"
+    },
+    {
+      "productId": "623539",
+      "groupId": "24073",
+      "name": "Bagon",
+      "set": "SV09: Journey Together",
+      "number": "112/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623539.jpg"
+    },
+    {
+      "productId": "623540",
+      "groupId": "24073",
+      "name": "Shelgon",
+      "set": "SV09: Journey Together",
+      "number": "113/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623540.jpg"
+    },
+    {
+      "productId": "623541",
+      "groupId": "24073",
+      "name": "Salamence ex - 114/159",
+      "set": "SV09: Journey Together",
+      "number": "114/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623541.jpg"
+    },
+    {
+      "productId": "623542",
+      "groupId": "24073",
+      "name": "Druddigon",
+      "set": "SV09: Journey Together",
+      "number": "115/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623542.jpg"
+    },
+    {
+      "productId": "623543",
+      "groupId": "24073",
+      "name": "N's Reshiram - 116/159",
+      "set": "SV09: Journey Together",
+      "number": "116/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623543.jpg"
+    },
+    {
+      "productId": "623544",
+      "groupId": "24073",
+      "name": "Hop's Snorlax",
+      "set": "SV09: Journey Together",
+      "number": "117/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623544.jpg"
+    },
+    {
+      "productId": "623545",
+      "groupId": "24073",
+      "name": "Sentret",
+      "set": "SV09: Journey Together",
+      "number": "118/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623545.jpg"
+    },
+    {
+      "productId": "623546",
+      "groupId": "24073",
+      "name": "Furret - 119/159",
+      "set": "SV09: Journey Together",
+      "number": "119/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623546.jpg"
+    },
+    {
+      "productId": "623547",
+      "groupId": "24073",
+      "name": "Dunsparce",
+      "set": "SV09: Journey Together",
+      "number": "120/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623547.jpg"
+    },
+    {
+      "productId": "623548",
+      "groupId": "24073",
+      "name": "Dudunsparce ex - 121/159",
+      "set": "SV09: Journey Together",
+      "number": "121/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623548.jpg"
+    },
+    {
+      "productId": "623549",
+      "groupId": "24073",
+      "name": "Kecleon",
+      "set": "SV09: Journey Together",
+      "number": "122/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623549.jpg"
+    },
+    {
+      "productId": "623550",
+      "groupId": "24073",
+      "name": "Tropius",
+      "set": "SV09: Journey Together",
+      "number": "123/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623550.jpg"
+    },
+    {
+      "productId": "623551",
+      "groupId": "24073",
+      "name": "Audino",
+      "set": "SV09: Journey Together",
+      "number": "124/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623551.jpg"
+    },
+    {
+      "productId": "623552",
+      "groupId": "24073",
+      "name": "Minccino",
+      "set": "SV09: Journey Together",
+      "number": "125/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623552.jpg"
+    },
+    {
+      "productId": "623553",
+      "groupId": "24073",
+      "name": "Cinccino",
+      "set": "SV09: Journey Together",
+      "number": "126/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623553.jpg"
+    },
+    {
+      "productId": "623554",
+      "groupId": "24073",
+      "name": "Noibat - 127/159",
+      "set": "SV09: Journey Together",
+      "number": "127/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623554.jpg"
+    },
+    {
+      "productId": "623555",
+      "groupId": "24073",
+      "name": "Noivern",
+      "set": "SV09: Journey Together",
+      "number": "128/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623555.jpg"
+    },
+    {
+      "productId": "623556",
+      "groupId": "24073",
+      "name": "Komala",
+      "set": "SV09: Journey Together",
+      "number": "129/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623556.jpg"
+    },
+    {
+      "productId": "623557",
+      "groupId": "24073",
+      "name": "Drampa",
+      "set": "SV09: Journey Together",
+      "number": "130/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623557.jpg"
+    },
+    {
+      "productId": "623558",
+      "groupId": "24073",
+      "name": "Skwovet",
+      "set": "SV09: Journey Together",
+      "number": "131/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623558.jpg"
+    },
+    {
+      "productId": "623559",
+      "groupId": "24073",
+      "name": "Greedent",
+      "set": "SV09: Journey Together",
+      "number": "132/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623559.jpg"
+    },
+    {
+      "productId": "623560",
+      "groupId": "24073",
+      "name": "Hop's Rookidee",
+      "set": "SV09: Journey Together",
+      "number": "133/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623560.jpg"
+    },
+    {
+      "productId": "623561",
+      "groupId": "24073",
+      "name": "Hop's Corvisquire",
+      "set": "SV09: Journey Together",
+      "number": "134/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623561.jpg"
+    },
+    {
+      "productId": "623562",
+      "groupId": "24073",
+      "name": "Hop's Wooloo - 135/159",
+      "set": "SV09: Journey Together",
+      "number": "135/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623562.jpg"
+    },
+    {
+      "productId": "623563",
+      "groupId": "24073",
+      "name": "Hop's Dubwool",
+      "set": "SV09: Journey Together",
+      "number": "136/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623563.jpg"
+    },
+    {
+      "productId": "623564",
+      "groupId": "24073",
+      "name": "Cramorant",
+      "set": "SV09: Journey Together",
+      "number": "137/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623564.jpg"
+    },
+    {
+      "productId": "623565",
+      "groupId": "24073",
+      "name": "Hop's Cramorant",
+      "set": "SV09: Journey Together",
+      "number": "138/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623565.jpg"
+    },
+    {
+      "productId": "623566",
+      "groupId": "24073",
+      "name": "Lechonk",
+      "set": "SV09: Journey Together",
+      "number": "139/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623566.jpg"
+    },
+    {
+      "productId": "623567",
+      "groupId": "24073",
+      "name": "Oinkologne",
+      "set": "SV09: Journey Together",
+      "number": "140/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623567.jpg"
+    },
+    {
+      "productId": "623568",
+      "groupId": "24073",
+      "name": "Squawkabilly",
+      "set": "SV09: Journey Together",
+      "number": "141/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623568.jpg"
+    },
+    {
+      "productId": "623569",
+      "groupId": "24073",
+      "name": "Billy & O'Nare",
+      "set": "SV09: Journey Together",
+      "number": "142/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623569.jpg"
+    },
+    {
+      "productId": "623570",
+      "groupId": "24073",
+      "name": "Black Belt's Training - 143/159",
+      "set": "SV09: Journey Together",
+      "number": "143/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623570.jpg"
+    },
+    {
+      "productId": "623571",
+      "groupId": "24073",
+      "name": "Black Belt's Training - 144/159",
+      "set": "SV09: Journey Together",
+      "number": "144/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623571.jpg"
+    },
+    {
+      "productId": "623572",
+      "groupId": "24073",
+      "name": "Black Belt's Training - 145/159",
+      "set": "SV09: Journey Together",
+      "number": "145/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623572.jpg"
+    },
+    {
+      "productId": "623573",
+      "groupId": "24073",
+      "name": "Brock's Scouting - 146/159",
+      "set": "SV09: Journey Together",
+      "number": "146/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623573.jpg"
+    },
+    {
+      "productId": "623574",
+      "groupId": "24073",
+      "name": "Hop's Bag",
+      "set": "SV09: Journey Together",
+      "number": "147/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623574.jpg"
+    },
+    {
+      "productId": "623575",
+      "groupId": "24073",
+      "name": "Hop's Choice Band",
+      "set": "SV09: Journey Together",
+      "number": "148/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623575.jpg"
+    },
+    {
+      "productId": "623576",
+      "groupId": "24073",
+      "name": "Iris's Fighting Spirit - 149/159",
+      "set": "SV09: Journey Together",
+      "number": "149/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623576.jpg"
+    },
+    {
+      "productId": "623577",
+      "groupId": "24073",
+      "name": "Levincia",
+      "set": "SV09: Journey Together",
+      "number": "150/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623577.jpg"
+    },
+    {
+      "productId": "623578",
+      "groupId": "24073",
+      "name": "Lillie's Pearl",
+      "set": "SV09: Journey Together",
+      "number": "151/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623578.jpg"
+    },
+    {
+      "productId": "623579",
+      "groupId": "24073",
+      "name": "N's Castle",
+      "set": "SV09: Journey Together",
+      "number": "152/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623579.jpg"
+    },
+    {
+      "productId": "623580",
+      "groupId": "24073",
+      "name": "N's PP Up",
+      "set": "SV09: Journey Together",
+      "number": "153/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623580.jpg"
+    },
+    {
+      "productId": "623581",
+      "groupId": "24073",
+      "name": "Postwick",
+      "set": "SV09: Journey Together",
+      "number": "154/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623581.jpg"
+    },
+    {
+      "productId": "623582",
+      "groupId": "24073",
+      "name": "Professor's Research [Professor Sada]",
+      "set": "SV09: Journey Together",
+      "number": "155/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623582.jpg"
+    },
+    {
+      "productId": "623583",
+      "groupId": "24073",
+      "name": "Redeemable Ticket",
+      "set": "SV09: Journey Together",
+      "number": "156/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623583.jpg"
+    },
+    {
+      "productId": "623584",
+      "groupId": "24073",
+      "name": "Ruffian - 157/159",
+      "set": "SV09: Journey Together",
+      "number": "157/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623584.jpg"
+    },
+    {
+      "productId": "623585",
+      "groupId": "24073",
+      "name": "Super Potion",
+      "set": "SV09: Journey Together",
+      "number": "158/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623585.jpg"
+    },
+    {
+      "productId": "623586",
+      "groupId": "24073",
+      "name": "Spiky Energy - 159/159",
+      "set": "SV09: Journey Together",
+      "number": "159/159",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/journey-together/623586.jpg"
+    },
+    {
+      "productId": "623587",
+      "groupId": "24073",
+      "name": "Maractus - 160/159",
+      "set": "SV09: Journey Together",
+      "number": "160/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623587.jpg"
+    },
+    {
+      "productId": "623588",
+      "groupId": "24073",
+      "name": "Articuno - 161/159",
+      "set": "SV09: Journey Together",
+      "number": "161/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623588.jpg",
+      "chase_rank": 6
+    },
+    {
+      "productId": "623589",
+      "groupId": "24073",
+      "name": "Wailord - 162/159",
+      "set": "SV09: Journey Together",
+      "number": "162/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623589.jpg",
+      "chase_rank": 10
+    },
+    {
+      "productId": "623590",
+      "groupId": "24073",
+      "name": "Iono's Kilowattrel - 163/159",
+      "set": "SV09: Journey Together",
+      "number": "163/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623590.jpg"
+    },
+    {
+      "productId": "623591",
+      "groupId": "24073",
+      "name": "Lillie's Ribombee - 164/159",
+      "set": "SV09: Journey Together",
+      "number": "164/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623591.jpg"
+    },
+    {
+      "productId": "623592",
+      "groupId": "24073",
+      "name": "Swinub - 165/159",
+      "set": "SV09: Journey Together",
+      "number": "165/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623592.jpg"
+    },
+    {
+      "productId": "623593",
+      "groupId": "24073",
+      "name": "Lycanroc - 166/159",
+      "set": "SV09: Journey Together",
+      "number": "166/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623593.jpg"
+    },
+    {
+      "productId": "624677",
+      "groupId": "24073",
+      "name": "N's Reshiram - 167/159",
+      "set": "SV09: Journey Together",
+      "number": "167/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/624677.jpg",
+      "chase_rank": 9
+    },
+    {
+      "productId": "623595",
+      "groupId": "24073",
+      "name": "Furret - 168/159",
+      "set": "SV09: Journey Together",
+      "number": "168/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623595.jpg"
+    },
+    {
+      "productId": "623596",
+      "groupId": "24073",
+      "name": "Noibat - 169/159",
+      "set": "SV09: Journey Together",
+      "number": "169/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623596.jpg"
+    },
+    {
+      "productId": "623597",
+      "groupId": "24073",
+      "name": "Hop's Wooloo - 170/159",
+      "set": "SV09: Journey Together",
+      "number": "170/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623597.jpg"
+    },
+    {
+      "productId": "623598",
+      "groupId": "24073",
+      "name": "Volcanion ex - 171/159",
+      "set": "SV09: Journey Together",
+      "number": "171/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623598.jpg"
+    },
+    {
+      "productId": "623599",
+      "groupId": "24073",
+      "name": "Iono's Bellibolt ex - 172/159",
+      "set": "SV09: Journey Together",
+      "number": "172/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623599.jpg"
+    },
+    {
+      "productId": "623600",
+      "groupId": "24073",
+      "name": "Lillie's Clefairy ex - 173/159",
+      "set": "SV09: Journey Together",
+      "number": "173/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623600.jpg"
+    },
+    {
+      "productId": "623601",
+      "groupId": "24073",
+      "name": "Mamoswine ex - 174/159",
+      "set": "SV09: Journey Together",
+      "number": "174/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623601.jpg"
+    },
+    {
+      "productId": "623602",
+      "groupId": "24073",
+      "name": "N's Zoroark ex - 175/159",
+      "set": "SV09: Journey Together",
+      "number": "175/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623602.jpg"
+    },
+    {
+      "productId": "623603",
+      "groupId": "24073",
+      "name": "Hop's Zacian ex - 176/159",
+      "set": "SV09: Journey Together",
+      "number": "176/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623603.jpg"
+    },
+    {
+      "productId": "623604",
+      "groupId": "24073",
+      "name": "Salamence ex - 177/159",
+      "set": "SV09: Journey Together",
+      "number": "177/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623604.jpg"
+    },
+    {
+      "productId": "623605",
+      "groupId": "24073",
+      "name": "Dudunsparce ex - 178/159",
+      "set": "SV09: Journey Together",
+      "number": "178/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623605.jpg"
+    },
+    {
+      "productId": "623606",
+      "groupId": "24073",
+      "name": "Brock's Scouting - 179/159",
+      "set": "SV09: Journey Together",
+      "number": "179/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623606.jpg"
+    },
+    {
+      "productId": "623607",
+      "groupId": "24073",
+      "name": "Iris's Fighting Spirit - 180/159",
+      "set": "SV09: Journey Together",
+      "number": "180/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623607.jpg"
+    },
+    {
+      "productId": "623608",
+      "groupId": "24073",
+      "name": "Ruffian - 181/159",
+      "set": "SV09: Journey Together",
+      "number": "181/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623608.jpg"
+    },
+    {
+      "productId": "623609",
+      "groupId": "24073",
+      "name": "Volcanion ex - 182/159",
+      "set": "SV09: Journey Together",
+      "number": "182/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623609.jpg",
+      "chase_rank": 7
+    },
+    {
+      "productId": "623610",
+      "groupId": "24073",
+      "name": "Iono's Bellibolt ex - 183/159",
+      "set": "SV09: Journey Together",
+      "number": "183/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623610.jpg",
+      "chase_rank": 4
+    },
+    {
+      "productId": "623611",
+      "groupId": "24073",
+      "name": "Lillie's Clefairy ex - 184/159",
+      "set": "SV09: Journey Together",
+      "number": "184/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623611.jpg",
+      "chase_rank": 1
+    },
+    {
+      "productId": "623612",
+      "groupId": "24073",
+      "name": "N's Zoroark ex - 185/159",
+      "set": "SV09: Journey Together",
+      "number": "185/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623612.jpg",
+      "chase_rank": 3
+    },
+    {
+      "productId": "623613",
+      "groupId": "24073",
+      "name": "Hop's Zacian ex - 186/159",
+      "set": "SV09: Journey Together",
+      "number": "186/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623613.jpg",
+      "chase_rank": 5
+    },
+    {
+      "productId": "623614",
+      "groupId": "24073",
+      "name": "Salamence ex - 187/159",
+      "set": "SV09: Journey Together",
+      "number": "187/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623614.jpg",
+      "chase_rank": 2
+    },
+    {
+      "productId": "623615",
+      "groupId": "24073",
+      "name": "Iono's Bellibolt ex - 188/159",
+      "set": "SV09: Journey Together",
+      "number": "188/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623615.jpg"
+    },
+    {
+      "productId": "623616",
+      "groupId": "24073",
+      "name": "N's Zoroark ex - 189/159",
+      "set": "SV09: Journey Together",
+      "number": "189/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623616.jpg",
+      "chase_rank": 8
+    },
+    {
+      "productId": "623617",
+      "groupId": "24073",
+      "name": "Spiky Energy - 190/159",
+      "set": "SV09: Journey Together",
+      "number": "190/159",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/journey-together/623617.jpg"
+    }
+  ]
+}

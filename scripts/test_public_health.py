@@ -60,6 +60,8 @@ class PublicHealth(unittest.TestCase):
             'fusion-strike', 'paldean-fates', 'prismatic-evolutions', 'surging-sparks', 'sv-151',
             'paldea-evolved', 'obsidian-flames', 'twilight-masquerade', 'black-bolt', 'white-flare',
             'evolving-skies', 'silver-tempest', 'lost-origin',
+            'scarlet-violet', 'paradox-rift', 'temporal-forces', 'shrouded-fable',
+            'stellar-crown', 'journey-together',
         ))
         # The daily publisher tests a copy of the site that omits .github.
         workflow = ROOT / '.github/workflows/health.yml'

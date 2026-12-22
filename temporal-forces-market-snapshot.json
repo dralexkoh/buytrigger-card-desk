@@ -1,0 +1,2207 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "temporal-forces",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-temporal-forces-542646-normal",
+      "name": "Scyther",
+      "set": "SV05: Temporal Forces",
+      "number": "001/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542646.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542647-normal",
+      "name": "Pineco",
+      "set": "SV05: Temporal Forces",
+      "number": "002/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542647.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542648-normal",
+      "name": "Seedot",
+      "set": "SV05: Temporal Forces",
+      "number": "003/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542648.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542649-normal",
+      "name": "Nuzleaf",
+      "set": "SV05: Temporal Forces",
+      "number": "004/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542649.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542650-normal",
+      "name": "Shiftry - 005/162",
+      "set": "SV05: Temporal Forces",
+      "number": "005/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542650.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542652-normal",
+      "name": "Shroomish",
+      "set": "SV05: Temporal Forces",
+      "number": "006/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542652.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542653-normal",
+      "name": "Breloom",
+      "set": "SV05: Temporal Forces",
+      "number": "007/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542653.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542655-normal",
+      "name": "Roselia",
+      "set": "SV05: Temporal Forces",
+      "number": "008/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542655.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542759-normal",
+      "name": "Roserade",
+      "set": "SV05: Temporal Forces",
+      "number": "009/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542759.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542760-normal",
+      "name": "Turtwig",
+      "set": "SV05: Temporal Forces",
+      "number": "010/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542760.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542669-normal",
+      "name": "Grotle - 011/162",
+      "set": "SV05: Temporal Forces",
+      "number": "011/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542669.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542658-holofoil",
+      "name": "Torterra ex - 012/162",
+      "set": "SV05: Temporal Forces",
+      "number": "012/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542658.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542761-normal",
+      "name": "Shaymin",
+      "set": "SV05: Temporal Forces",
+      "number": "013/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542761.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542672-normal",
+      "name": "Cottonee",
+      "set": "SV05: Temporal Forces",
+      "number": "014/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542672.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542676-holofoil",
+      "name": "Whimsicott",
+      "set": "SV05: Temporal Forces",
+      "number": "015/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542676.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542678-normal",
+      "name": "Deerling - 016/162",
+      "set": "SV05: Temporal Forces",
+      "number": "016/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542678.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542762-normal",
+      "name": "Sawsbuck - 017/162",
+      "set": "SV05: Temporal Forces",
+      "number": "017/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542762.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542763-normal",
+      "name": "Grubbin",
+      "set": "SV05: Temporal Forces",
+      "number": "018/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542763.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542764-normal",
+      "name": "Dhelmise",
+      "set": "SV05: Temporal Forces",
+      "number": "019/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542764.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542680-normal",
+      "name": "Bramblin",
+      "set": "SV05: Temporal Forces",
+      "number": "020/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542680.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542765-holofoil",
+      "name": "Brambleghast",
+      "set": "SV05: Temporal Forces",
+      "number": "021/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542765.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542766-holofoil",
+      "name": "Scovillain ex",
+      "set": "SV05: Temporal Forces",
+      "number": "022/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542766.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542767-normal",
+      "name": "Rellor",
+      "set": "SV05: Temporal Forces",
+      "number": "023/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542767.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542768-normal",
+      "name": "Rabsca",
+      "set": "SV05: Temporal Forces",
+      "number": "024/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542768.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542769-holofoil",
+      "name": "Iron Leaves ex - 025/162",
+      "set": "SV05: Temporal Forces",
+      "number": "025/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542769.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542770-normal",
+      "name": "Ponyta",
+      "set": "SV05: Temporal Forces",
+      "number": "026/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542770.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542771-normal",
+      "name": "Rapidash",
+      "set": "SV05: Temporal Forces",
+      "number": "027/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542771.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542772-normal",
+      "name": "Slugma",
+      "set": "SV05: Temporal Forces",
+      "number": "028/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542772.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542773-holofoil",
+      "name": "Magcargo",
+      "set": "SV05: Temporal Forces",
+      "number": "029/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542773.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542774-normal",
+      "name": "Victini",
+      "set": "SV05: Temporal Forces",
+      "number": "030/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542774.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542775-normal",
+      "name": "Heatmor",
+      "set": "SV05: Temporal Forces",
+      "number": "031/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542775.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542776-normal",
+      "name": "Litten - 032/162",
+      "set": "SV05: Temporal Forces",
+      "number": "032/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542776.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542777-normal",
+      "name": "Torracat",
+      "set": "SV05: Temporal Forces",
+      "number": "033/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542777.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542778-holofoil",
+      "name": "Incineroar ex - 034/162",
+      "set": "SV05: Temporal Forces",
+      "number": "034/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542778.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542779-normal",
+      "name": "Turtonator",
+      "set": "SV05: Temporal Forces",
+      "number": "035/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542779.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542780-normal",
+      "name": "Sizzlipede",
+      "set": "SV05: Temporal Forces",
+      "number": "036/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542780.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542781-normal",
+      "name": "Centiskorch",
+      "set": "SV05: Temporal Forces",
+      "number": "037/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542781.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542782-holofoil",
+      "name": "Gouging Fire ex - 038/162",
+      "set": "SV05: Temporal Forces",
+      "number": "038/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542782.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542783-normal",
+      "name": "Totodile",
+      "set": "SV05: Temporal Forces",
+      "number": "039/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542783.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542784-normal",
+      "name": "Croconaw",
+      "set": "SV05: Temporal Forces",
+      "number": "040/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542784.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542785-holofoil",
+      "name": "Feraligatr",
+      "set": "SV05: Temporal Forces",
+      "number": "041/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542785.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542786-normal",
+      "name": "Carvanha",
+      "set": "SV05: Temporal Forces",
+      "number": "042/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542786.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542787-normal",
+      "name": "Sharpedo",
+      "set": "SV05: Temporal Forces",
+      "number": "043/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542787.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542788-normal",
+      "name": "Keldeo",
+      "set": "SV05: Temporal Forces",
+      "number": "044/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542788.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542789-normal",
+      "name": "Snom - 045/162",
+      "set": "SV05: Temporal Forces",
+      "number": "045/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542789.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542790-normal",
+      "name": "Frosmoth",
+      "set": "SV05: Temporal Forces",
+      "number": "046/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542790.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542791-normal",
+      "name": "Wiglett",
+      "set": "SV05: Temporal Forces",
+      "number": "047/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542791.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542792-normal",
+      "name": "Finizen",
+      "set": "SV05: Temporal Forces",
+      "number": "048/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542792.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542793-normal",
+      "name": "Palafin",
+      "set": "SV05: Temporal Forces",
+      "number": "049/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542793.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542794-holofoil",
+      "name": "Walking Wake ex - 050/162",
+      "set": "SV05: Temporal Forces",
+      "number": "050/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542794.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542795-normal",
+      "name": "Pikachu",
+      "set": "SV05: Temporal Forces",
+      "number": "051/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542795.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542796-normal",
+      "name": "Raichu",
+      "set": "SV05: Temporal Forces",
+      "number": "052/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542796.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542797-normal",
+      "name": "Electabuzz",
+      "set": "SV05: Temporal Forces",
+      "number": "053/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542797.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542798-normal",
+      "name": "Electivire",
+      "set": "SV05: Temporal Forces",
+      "number": "054/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542798.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542799-normal",
+      "name": "Charjabug - 055/162",
+      "set": "SV05: Temporal Forces",
+      "number": "055/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542799.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542800-normal",
+      "name": "Vikavolt",
+      "set": "SV05: Temporal Forces",
+      "number": "056/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542800.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542801-normal",
+      "name": "Zeraora",
+      "set": "SV05: Temporal Forces",
+      "number": "057/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542801.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542802-normal",
+      "name": "Yamper",
+      "set": "SV05: Temporal Forces",
+      "number": "058/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542802.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542803-normal",
+      "name": "Boltund",
+      "set": "SV05: Temporal Forces",
+      "number": "059/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542803.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542804-holofoil",
+      "name": "Wugtrio ex - 060/162",
+      "set": "SV05: Temporal Forces",
+      "number": "060/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542804.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542805-normal",
+      "name": "Iron Hands",
+      "set": "SV05: Temporal Forces",
+      "number": "061/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542805.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542806-holofoil",
+      "name": "Iron Thorns",
+      "set": "SV05: Temporal Forces",
+      "number": "062/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542806.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542807-normal",
+      "name": "Mr. Mime",
+      "set": "SV05: Temporal Forces",
+      "number": "063/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542807.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542808-normal",
+      "name": "Marill",
+      "set": "SV05: Temporal Forces",
+      "number": "064/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542808.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542809-normal",
+      "name": "Azumarill",
+      "set": "SV05: Temporal Forces",
+      "number": "065/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542809.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542810-normal",
+      "name": "Girafarig",
+      "set": "SV05: Temporal Forces",
+      "number": "066/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542810.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542811-normal",
+      "name": "Latias",
+      "set": "SV05: Temporal Forces",
+      "number": "067/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542811.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542812-normal",
+      "name": "Bronzor - 068/162",
+      "set": "SV05: Temporal Forces",
+      "number": "068/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542812.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542813-normal",
+      "name": "Bronzong",
+      "set": "SV05: Temporal Forces",
+      "number": "069/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542813.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542814-normal",
+      "name": "Solosis",
+      "set": "SV05: Temporal Forces",
+      "number": "070/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542814.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542815-normal",
+      "name": "Duosion",
+      "set": "SV05: Temporal Forces",
+      "number": "071/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542815.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542816-normal",
+      "name": "Reuniclus - 072/162",
+      "set": "SV05: Temporal Forces",
+      "number": "072/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542816.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542817-normal",
+      "name": "Elgyem",
+      "set": "SV05: Temporal Forces",
+      "number": "073/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542817.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542818-normal",
+      "name": "Beheeyem",
+      "set": "SV05: Temporal Forces",
+      "number": "074/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542818.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542819-normal",
+      "name": "Cutiefly - 075/162",
+      "set": "SV05: Temporal Forces",
+      "number": "075/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542819.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542820-normal",
+      "name": "Ribombee",
+      "set": "SV05: Temporal Forces",
+      "number": "076/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542820.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542821-normal",
+      "name": "Scream Tail",
+      "set": "SV05: Temporal Forces",
+      "number": "077/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542821.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542822-holofoil",
+      "name": "Flutter Mane",
+      "set": "SV05: Temporal Forces",
+      "number": "078/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542822.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542823-normal",
+      "name": "Iron Valiant - 079/162",
+      "set": "SV05: Temporal Forces",
+      "number": "079/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542823.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542824-holofoil",
+      "name": "Iron Valiant - 080/162",
+      "set": "SV05: Temporal Forces",
+      "number": "080/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542824.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542825-holofoil",
+      "name": "Iron Crown ex - 081/162",
+      "set": "SV05: Temporal Forces",
+      "number": "081/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542825.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542826-normal",
+      "name": "Meditite",
+      "set": "SV05: Temporal Forces",
+      "number": "082/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542826.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542827-normal",
+      "name": "Medicham",
+      "set": "SV05: Temporal Forces",
+      "number": "083/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542827.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542828-holofoil",
+      "name": "Relicanth - 084/162",
+      "set": "SV05: Temporal Forces",
+      "number": "084/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542828.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542829-normal",
+      "name": "Drilbur",
+      "set": "SV05: Temporal Forces",
+      "number": "085/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542829.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542830-normal",
+      "name": "Excadrill - 086/162",
+      "set": "SV05: Temporal Forces",
+      "number": "086/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542830.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542831-normal",
+      "name": "Golett",
+      "set": "SV05: Temporal Forces",
+      "number": "087/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542831.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542832-normal",
+      "name": "Golurk",
+      "set": "SV05: Temporal Forces",
+      "number": "088/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542832.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542833-normal",
+      "name": "Rockruff",
+      "set": "SV05: Temporal Forces",
+      "number": "089/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542833.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542834-normal",
+      "name": "Lycanroc",
+      "set": "SV05: Temporal Forces",
+      "number": "090/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542834.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542835-normal",
+      "name": "Mudbray",
+      "set": "SV05: Temporal Forces",
+      "number": "091/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542835.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542836-normal",
+      "name": "Mudsdale - 092/162",
+      "set": "SV05: Temporal Forces",
+      "number": "092/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542836.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542837-normal",
+      "name": "Rolycoly",
+      "set": "SV05: Temporal Forces",
+      "number": "093/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542837.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542838-normal",
+      "name": "Carkol",
+      "set": "SV05: Temporal Forces",
+      "number": "094/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542838.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542839-normal",
+      "name": "Coalossal",
+      "set": "SV05: Temporal Forces",
+      "number": "095/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542839.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542840-normal",
+      "name": "Great Tusk - 096/162",
+      "set": "SV05: Temporal Forces",
+      "number": "096/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542840.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542841-normal",
+      "name": "Great Tusk - 097/162",
+      "set": "SV05: Temporal Forces",
+      "number": "097/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542841.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542842-normal",
+      "name": "Sandy Shocks",
+      "set": "SV05: Temporal Forces",
+      "number": "098/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542842.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542843-holofoil",
+      "name": "Iron Boulder ex - 099/162",
+      "set": "SV05: Temporal Forces",
+      "number": "099/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542843.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542844-normal",
+      "name": "Ekans",
+      "set": "SV05: Temporal Forces",
+      "number": "100/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542844.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542845-normal",
+      "name": "Arbok - 101/162",
+      "set": "SV05: Temporal Forces",
+      "number": "101/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542845.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542846-normal",
+      "name": "Gastly - 102/162",
+      "set": "SV05: Temporal Forces",
+      "number": "102/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542846.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542847-normal",
+      "name": "Haunter",
+      "set": "SV05: Temporal Forces",
+      "number": "103/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542847.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542848-holofoil",
+      "name": "Gengar ex - 104/162",
+      "set": "SV05: Temporal Forces",
+      "number": "104/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542848.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542849-normal",
+      "name": "Poochyena",
+      "set": "SV05: Temporal Forces",
+      "number": "105/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542849.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542850-normal",
+      "name": "Mightyena",
+      "set": "SV05: Temporal Forces",
+      "number": "106/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542850.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542851-normal",
+      "name": "Sableye",
+      "set": "SV05: Temporal Forces",
+      "number": "107/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542851.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542852-holofoil",
+      "name": "Farigiraf ex - 108/162",
+      "set": "SV05: Temporal Forces",
+      "number": "108/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542852.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542853-holofoil",
+      "name": "Roaring Moon",
+      "set": "SV05: Temporal Forces",
+      "number": "109/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542853.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542854-normal",
+      "name": "Forretress",
+      "set": "SV05: Temporal Forces",
+      "number": "110/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542854.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542855-holofoil",
+      "name": "Scizor ex - 111/162",
+      "set": "SV05: Temporal Forces",
+      "number": "111/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542855.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542856-normal",
+      "name": "Mawile",
+      "set": "SV05: Temporal Forces",
+      "number": "112/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542856.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542857-normal",
+      "name": "Beldum",
+      "set": "SV05: Temporal Forces",
+      "number": "113/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542857.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542858-normal",
+      "name": "Metang",
+      "set": "SV05: Temporal Forces",
+      "number": "114/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542858.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542859-normal",
+      "name": "Metagross - 115/162",
+      "set": "SV05: Temporal Forces",
+      "number": "115/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542859.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542860-normal",
+      "name": "Meltan - 116/162",
+      "set": "SV05: Temporal Forces",
+      "number": "116/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542860.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542861-holofoil",
+      "name": "Melmetal",
+      "set": "SV05: Temporal Forces",
+      "number": "117/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542861.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542862-normal",
+      "name": "Iron Treads",
+      "set": "SV05: Temporal Forces",
+      "number": "118/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542862.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542863-holofoil",
+      "name": "Koraidon",
+      "set": "SV05: Temporal Forces",
+      "number": "119/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542863.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542864-holofoil",
+      "name": "Koraidon ex",
+      "set": "SV05: Temporal Forces",
+      "number": "120/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542864.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542865-holofoil",
+      "name": "Miraidon",
+      "set": "SV05: Temporal Forces",
+      "number": "121/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542865.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542866-holofoil",
+      "name": "Miraidon ex",
+      "set": "SV05: Temporal Forces",
+      "number": "122/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542866.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542867-holofoil",
+      "name": "Raging Bolt ex - 123/162",
+      "set": "SV05: Temporal Forces",
+      "number": "123/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542867.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-temporal-forces-542868-normal",
+      "name": "Lickitung - 124/162",
+      "set": "SV05: Temporal Forces",
+      "number": "124/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542868.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542869-normal",
+      "name": "Lickilicky",
+      "set": "SV05: Temporal Forces",
+      "number": "125/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542869.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542870-normal",
+      "name": "Hoothoot",
+      "set": "SV05: Temporal Forces",
+      "number": "126/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542870.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542871-normal",
+      "name": "Noctowl",
+      "set": "SV05: Temporal Forces",
+      "number": "127/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542871.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542872-normal",
+      "name": "Dunsparce",
+      "set": "SV05: Temporal Forces",
+      "number": "128/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542872.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542873-holofoil",
+      "name": "Dudunsparce",
+      "set": "SV05: Temporal Forces",
+      "number": "129/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542873.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542874-normal",
+      "name": "Skitty",
+      "set": "SV05: Temporal Forces",
+      "number": "130/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542874.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542875-normal",
+      "name": "Delcatty",
+      "set": "SV05: Temporal Forces",
+      "number": "131/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542875.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542876-normal",
+      "name": "Chatot - 132/162",
+      "set": "SV05: Temporal Forces",
+      "number": "132/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542876.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542877-normal",
+      "name": "Pidove",
+      "set": "SV05: Temporal Forces",
+      "number": "133/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542877.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542878-normal",
+      "name": "Tranquill",
+      "set": "SV05: Temporal Forces",
+      "number": "134/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542878.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542879-normal",
+      "name": "Unfezant",
+      "set": "SV05: Temporal Forces",
+      "number": "135/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542879.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542880-normal",
+      "name": "Minccino - 136/162",
+      "set": "SV05: Temporal Forces",
+      "number": "136/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542880.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-temporal-forces-542881-normal",
+      "name": "Cinccino - 137/162",
+      "set": "SV05: Temporal Forces",
+      "number": "137/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542881.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542882-holofoil",
+      "name": "Drampa - 138/162",
+      "set": "SV05: Temporal Forces",
+      "number": "138/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542882.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-temporal-forces-542883-normal",
+      "name": "Iron Jugulis",
+      "set": "SV05: Temporal Forces",
+      "number": "139/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542883.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542651-normal",
+      "name": "Ancient Booster Energy Capsule",
+      "set": "SV05: Temporal Forces",
+      "number": "140/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542651.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542654-holofoil",
+      "name": "Awakening Drum",
+      "set": "SV05: Temporal Forces",
+      "number": "141/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542654.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-temporal-forces-542656-normal",
+      "name": "Bianca's Devotion - 142/162",
+      "set": "SV05: Temporal Forces",
+      "number": "142/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542656.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542657-normal",
+      "name": "Boxed Order",
+      "set": "SV05: Temporal Forces",
+      "number": "143/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542657.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542659-normal",
+      "name": "Buddy-Buddy Poffin",
+      "set": "SV05: Temporal Forces",
+      "number": "144/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542659.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542660-normal",
+      "name": "Ciphermaniac's Codebreaking - 145/162",
+      "set": "SV05: Temporal Forces",
+      "number": "145/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542660.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542661-normal",
+      "name": "Eri - 146/162",
+      "set": "SV05: Temporal Forces",
+      "number": "146/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542661.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542662-normal",
+      "name": "Explorer's Guidance - 147/162",
+      "set": "SV05: Temporal Forces",
+      "number": "147/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542662.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542663-normal",
+      "name": "Full Metal Lab",
+      "set": "SV05: Temporal Forces",
+      "number": "148/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542663.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542664-normal",
+      "name": "Future Booster Energy Capsule",
+      "set": "SV05: Temporal Forces",
+      "number": "149/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542664.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542665-normal",
+      "name": "Hand Trimmer",
+      "set": "SV05: Temporal Forces",
+      "number": "150/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542665.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542666-normal",
+      "name": "Heavy Baton",
+      "set": "SV05: Temporal Forces",
+      "number": "151/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542666.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542667-holofoil",
+      "name": "Hero's Cape",
+      "set": "SV05: Temporal Forces",
+      "number": "152/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542667.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-temporal-forces-542668-holofoil",
+      "name": "Master Ball",
+      "set": "SV05: Temporal Forces",
+      "number": "153/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542668.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-temporal-forces-542670-holofoil",
+      "name": "Maximum Belt",
+      "set": "SV05: Temporal Forces",
+      "number": "154/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542670.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-temporal-forces-542671-normal",
+      "name": "Morty's Conviction - 155/162",
+      "set": "SV05: Temporal Forces",
+      "number": "155/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542671.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542673-normal",
+      "name": "Perilous Jungle",
+      "set": "SV05: Temporal Forces",
+      "number": "156/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542673.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542674-holofoil",
+      "name": "Prime Catcher",
+      "set": "SV05: Temporal Forces",
+      "number": "157/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542674.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-temporal-forces-542675-holofoil",
+      "name": "Reboot Pod",
+      "set": "SV05: Temporal Forces",
+      "number": "158/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542675.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-temporal-forces-542677-normal",
+      "name": "Rescue Board",
+      "set": "SV05: Temporal Forces",
+      "number": "159/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542677.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542679-normal",
+      "name": "Salvatore - 160/162",
+      "set": "SV05: Temporal Forces",
+      "number": "160/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542679.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542681-normal",
+      "name": "Mist Energy",
+      "set": "SV05: Temporal Forces",
+      "number": "161/162",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/temporal-forces/542681.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-temporal-forces-542682-holofoil",
+      "name": "Neo Upper Energy",
+      "set": "SV05: Temporal Forces",
+      "number": "162/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542682.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-temporal-forces-542884-holofoil",
+      "name": "Shiftry - 163/162",
+      "set": "SV05: Temporal Forces",
+      "number": "163/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542884.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542885-holofoil",
+      "name": "Grotle - 164/162",
+      "set": "SV05: Temporal Forces",
+      "number": "164/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542885.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542886-holofoil",
+      "name": "Deerling - 165/162",
+      "set": "SV05: Temporal Forces",
+      "number": "165/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542886.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542887-holofoil",
+      "name": "Sawsbuck - 166/162",
+      "set": "SV05: Temporal Forces",
+      "number": "166/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542887.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542888-holofoil",
+      "name": "Litten - 167/162",
+      "set": "SV05: Temporal Forces",
+      "number": "167/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542888.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542889-holofoil",
+      "name": "Snom - 168/162",
+      "set": "SV05: Temporal Forces",
+      "number": "168/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542889.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542890-holofoil",
+      "name": "Charjabug - 169/162",
+      "set": "SV05: Temporal Forces",
+      "number": "169/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542890.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542891-holofoil",
+      "name": "Bronzor - 170/162",
+      "set": "SV05: Temporal Forces",
+      "number": "170/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542891.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542892-holofoil",
+      "name": "Reuniclus - 171/162",
+      "set": "SV05: Temporal Forces",
+      "number": "171/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542892.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542893-holofoil",
+      "name": "Cutiefly - 172/162",
+      "set": "SV05: Temporal Forces",
+      "number": "172/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542893.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542894-holofoil",
+      "name": "Relicanth - 173/162",
+      "set": "SV05: Temporal Forces",
+      "number": "173/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542894.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542895-holofoil",
+      "name": "Excadrill - 174/162",
+      "set": "SV05: Temporal Forces",
+      "number": "174/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542895.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542896-holofoil",
+      "name": "Mudsdale - 175/162",
+      "set": "SV05: Temporal Forces",
+      "number": "175/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542896.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542897-holofoil",
+      "name": "Arbok - 176/162",
+      "set": "SV05: Temporal Forces",
+      "number": "176/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542897.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542898-holofoil",
+      "name": "Gastly - 177/162",
+      "set": "SV05: Temporal Forces",
+      "number": "177/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542898.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542899-holofoil",
+      "name": "Metagross - 178/162",
+      "set": "SV05: Temporal Forces",
+      "number": "178/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542899.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542900-holofoil",
+      "name": "Meltan - 179/162",
+      "set": "SV05: Temporal Forces",
+      "number": "179/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542900.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542901-holofoil",
+      "name": "Lickitung - 180/162",
+      "set": "SV05: Temporal Forces",
+      "number": "180/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542901.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542902-holofoil",
+      "name": "Chatot - 181/162",
+      "set": "SV05: Temporal Forces",
+      "number": "181/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542902.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542903-holofoil",
+      "name": "Minccino - 182/162",
+      "set": "SV05: Temporal Forces",
+      "number": "182/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542903.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542904-holofoil",
+      "name": "Cinccino - 183/162",
+      "set": "SV05: Temporal Forces",
+      "number": "183/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542904.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542905-holofoil",
+      "name": "Drampa - 184/162",
+      "set": "SV05: Temporal Forces",
+      "number": "184/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542905.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542906-holofoil",
+      "name": "Torterra ex - 185/162",
+      "set": "SV05: Temporal Forces",
+      "number": "185/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542906.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542907-holofoil",
+      "name": "Iron Leaves ex - 186/162",
+      "set": "SV05: Temporal Forces",
+      "number": "186/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542907.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542908-holofoil",
+      "name": "Incineroar ex - 187/162",
+      "set": "SV05: Temporal Forces",
+      "number": "187/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542908.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542909-holofoil",
+      "name": "Gouging Fire ex - 188/162",
+      "set": "SV05: Temporal Forces",
+      "number": "188/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542909.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542910-holofoil",
+      "name": "Walking Wake ex - 189/162",
+      "set": "SV05: Temporal Forces",
+      "number": "189/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542910.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542911-holofoil",
+      "name": "Wugtrio ex - 190/162",
+      "set": "SV05: Temporal Forces",
+      "number": "190/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542911.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542912-holofoil",
+      "name": "Iron Crown ex - 191/162",
+      "set": "SV05: Temporal Forces",
+      "number": "191/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542912.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542913-holofoil",
+      "name": "Iron Boulder ex - 192/162",
+      "set": "SV05: Temporal Forces",
+      "number": "192/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542913.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542914-holofoil",
+      "name": "Gengar ex - 193/162",
+      "set": "SV05: Temporal Forces",
+      "number": "193/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542914.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542915-holofoil",
+      "name": "Farigiraf ex - 194/162",
+      "set": "SV05: Temporal Forces",
+      "number": "194/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542915.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542916-holofoil",
+      "name": "Scizor ex - 195/162",
+      "set": "SV05: Temporal Forces",
+      "number": "195/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542916.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542917-holofoil",
+      "name": "Raging Bolt ex - 196/162",
+      "set": "SV05: Temporal Forces",
+      "number": "196/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542917.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542918-holofoil",
+      "name": "Bianca's Devotion - 197/162",
+      "set": "SV05: Temporal Forces",
+      "number": "197/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542918.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542919-holofoil",
+      "name": "Ciphermaniac's Codebreaking - 198/162",
+      "set": "SV05: Temporal Forces",
+      "number": "198/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542919.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542920-holofoil",
+      "name": "Eri - 199/162",
+      "set": "SV05: Temporal Forces",
+      "number": "199/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542920.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542921-holofoil",
+      "name": "Explorer's Guidance - 200/162",
+      "set": "SV05: Temporal Forces",
+      "number": "200/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542921.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542922-holofoil",
+      "name": "Morty's Conviction - 201/162",
+      "set": "SV05: Temporal Forces",
+      "number": "201/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542922.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542923-holofoil",
+      "name": "Salvatore - 202/162",
+      "set": "SV05: Temporal Forces",
+      "number": "202/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542923.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-temporal-forces-542924-holofoil",
+      "name": "Iron Leaves ex - 203/162",
+      "set": "SV05: Temporal Forces",
+      "number": "203/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542924.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542925-holofoil",
+      "name": "Gouging Fire ex - 204/162",
+      "set": "SV05: Temporal Forces",
+      "number": "204/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542925.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542926-holofoil",
+      "name": "Walking Wake ex - 205/162",
+      "set": "SV05: Temporal Forces",
+      "number": "205/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542926.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542927-holofoil",
+      "name": "Iron Crown ex - 206/162",
+      "set": "SV05: Temporal Forces",
+      "number": "206/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542927.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542928-holofoil",
+      "name": "Iron Boulder ex - 207/162",
+      "set": "SV05: Temporal Forces",
+      "number": "207/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542928.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542929-holofoil",
+      "name": "Raging Bolt ex - 208/162",
+      "set": "SV05: Temporal Forces",
+      "number": "208/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542929.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542930-holofoil",
+      "name": "Bianca's Devotion - 209/162",
+      "set": "SV05: Temporal Forces",
+      "number": "209/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542930.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542931-holofoil",
+      "name": "Eri - 210/162",
+      "set": "SV05: Temporal Forces",
+      "number": "210/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542931.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542932-holofoil",
+      "name": "Morty's Conviction - 211/162",
+      "set": "SV05: Temporal Forces",
+      "number": "211/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542932.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542933-holofoil",
+      "name": "Salvatore - 212/162",
+      "set": "SV05: Temporal Forces",
+      "number": "212/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542933.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-temporal-forces-542934-holofoil",
+      "name": "Iron Leaves ex - 213/162",
+      "set": "SV05: Temporal Forces",
+      "number": "213/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542934.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-temporal-forces-542935-holofoil",
+      "name": "Gouging Fire ex - 214/162",
+      "set": "SV05: Temporal Forces",
+      "number": "214/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542935.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-temporal-forces-542936-holofoil",
+      "name": "Walking Wake ex - 215/162",
+      "set": "SV05: Temporal Forces",
+      "number": "215/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542936.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-temporal-forces-542937-holofoil",
+      "name": "Iron Crown ex - 216/162",
+      "set": "SV05: Temporal Forces",
+      "number": "216/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542937.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-temporal-forces-542938-holofoil",
+      "name": "Iron Boulder ex - 217/162",
+      "set": "SV05: Temporal Forces",
+      "number": "217/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542938.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-temporal-forces-542939-holofoil",
+      "name": "Raging Bolt ex - 218/162",
+      "set": "SV05: Temporal Forces",
+      "number": "218/162",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/temporal-forces/542939.jpg",
+      "rarity": "Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-21",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-21",
+      "url": "https://tcgcsv.com/tcgplayer/3/23381/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2024-03-22",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-21. The index start date is 22 March 2024. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "8dafc364c5ca470a3ecb341678895a3850f944792a19d337ed78284103eb90ea"
+}

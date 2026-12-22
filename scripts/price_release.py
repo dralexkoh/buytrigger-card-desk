@@ -38,6 +38,12 @@ SLUGS = (
     ('evolving-skies', 'evolving-skies'),
     ('silver-tempest', 'silver-tempest'),
     ('lost-origin', 'lost-origin'),
+    ('scarlet-violet', 'scarlet-violet'),
+    ('paradox-rift', 'paradox-rift'),
+    ('temporal-forces', 'temporal-forces'),
+    ('shrouded-fable', 'shrouded-fable'),
+    ('stellar-crown', 'stellar-crown'),
+    ('journey-together', 'journey-together'),
 )
 PRICE_SNAPSHOTS = tuple(f'data/prices/{slug}.json' for slug, _index in SLUGS)
 DAY = re.compile(r'\d{4}-\d{2}-\d{2}')

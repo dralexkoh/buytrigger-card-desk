@@ -1,0 +1,2598 @@
+{
+  "schemaVersion": 1,
+  "index": "scarlet-violet",
+  "chase_source": "21 Dec 2026 Raw market guide, highest first.",
+  "sourceList": "TCGCSV 22873 SV01: Scarlet & Violet Base Set. English base printing only (Holofoil, or Normal where that card has no Holofoil). Reverse Holofoil and 46 sealed products with no collector number are left out. Guides are the 21 Dec 2026 TCGCSV prices file (live group file, Last-Modified 2026-12-21T20:03:42Z). No launch-day archive was backfilled.",
+  "cards": [
+    {
+      "productId": "487828",
+      "groupId": "22873",
+      "name": "Pineco",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "001/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487828.jpg"
+    },
+    {
+      "productId": "487831",
+      "groupId": "22873",
+      "name": "Heracross",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "002/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487831.jpg"
+    },
+    {
+      "productId": "487832",
+      "groupId": "22873",
+      "name": "Shroomish",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "003/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487832.jpg"
+    },
+    {
+      "productId": "487833",
+      "groupId": "22873",
+      "name": "Breloom",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "004/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487833.jpg"
+    },
+    {
+      "productId": "487834",
+      "groupId": "22873",
+      "name": "Cacnea - 005/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "005/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487834.jpg"
+    },
+    {
+      "productId": "487836",
+      "groupId": "22873",
+      "name": "Cacturne - 006/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "006/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487836.jpg"
+    },
+    {
+      "productId": "487838",
+      "groupId": "22873",
+      "name": "Tropius",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "007/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487838.jpg"
+    },
+    {
+      "productId": "487839",
+      "groupId": "22873",
+      "name": "Scatterbug",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "008/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487839.jpg"
+    },
+    {
+      "productId": "487840",
+      "groupId": "22873",
+      "name": "Spewpa",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "009/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487840.jpg"
+    },
+    {
+      "productId": "487842",
+      "groupId": "22873",
+      "name": "Vivillon",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "010/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487842.jpg"
+    },
+    {
+      "productId": "487053",
+      "groupId": "22873",
+      "name": "Skiddo",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "011/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487053.jpg"
+    },
+    {
+      "productId": "487843",
+      "groupId": "22873",
+      "name": "Gogoat",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "012/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487843.jpg"
+    },
+    {
+      "productId": "475417",
+      "groupId": "22873",
+      "name": "Sprigatito",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "013/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/475417.jpg"
+    },
+    {
+      "productId": "487846",
+      "groupId": "22873",
+      "name": "Floragato",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "014/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487846.jpg"
+    },
+    {
+      "productId": "487848",
+      "groupId": "22873",
+      "name": "Meowscarada - 015/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "015/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487848.jpg"
+    },
+    {
+      "productId": "487851",
+      "groupId": "22873",
+      "name": "Tarountula - 016/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "016/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487851.jpg"
+    },
+    {
+      "productId": "487854",
+      "groupId": "22873",
+      "name": "Tarountula - 017/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "017/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487854.jpg"
+    },
+    {
+      "productId": "487855",
+      "groupId": "22873",
+      "name": "Tarountula - 018/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "018/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487855.jpg"
+    },
+    {
+      "productId": "487856",
+      "groupId": "22873",
+      "name": "Spidops ex - 019/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "019/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487856.jpg"
+    },
+    {
+      "productId": "487857",
+      "groupId": "22873",
+      "name": "Smoliv - 020/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "020/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487857.jpg"
+    },
+    {
+      "productId": "487858",
+      "groupId": "22873",
+      "name": "Smoliv - 021/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "021/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487858.jpg"
+    },
+    {
+      "productId": "487859",
+      "groupId": "22873",
+      "name": "Dolliv - 022/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "022/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487859.jpg"
+    },
+    {
+      "productId": "487860",
+      "groupId": "22873",
+      "name": "Arboliva",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "023/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487860.jpg"
+    },
+    {
+      "productId": "487861",
+      "groupId": "22873",
+      "name": "Toedscool - 024/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "024/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487861.jpg"
+    },
+    {
+      "productId": "487862",
+      "groupId": "22873",
+      "name": "Toedscool - 025/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "025/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487862.jpg"
+    },
+    {
+      "productId": "487864",
+      "groupId": "22873",
+      "name": "Toedscruel",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "026/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487864.jpg"
+    },
+    {
+      "productId": "487866",
+      "groupId": "22873",
+      "name": "Capsakid - 027/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "027/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487866.jpg"
+    },
+    {
+      "productId": "487867",
+      "groupId": "22873",
+      "name": "Capsakid - 028/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "028/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487867.jpg"
+    },
+    {
+      "productId": "487868",
+      "groupId": "22873",
+      "name": "Scovillain - 029/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "029/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487868.jpg"
+    },
+    {
+      "productId": "487869",
+      "groupId": "22873",
+      "name": "Growlithe - 030/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "030/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487869.jpg"
+    },
+    {
+      "productId": "487870",
+      "groupId": "22873",
+      "name": "Growlithe - 031/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "031/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487870.jpg"
+    },
+    {
+      "productId": "487872",
+      "groupId": "22873",
+      "name": "Arcanine ex - 032/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "032/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487872.jpg"
+    },
+    {
+      "productId": "487873",
+      "groupId": "22873",
+      "name": "Houndour - 033/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "033/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487873.jpg"
+    },
+    {
+      "productId": "487874",
+      "groupId": "22873",
+      "name": "Houndoom - 034/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "034/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487874.jpg"
+    },
+    {
+      "productId": "487875",
+      "groupId": "22873",
+      "name": "Torkoal",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "035/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487875.jpg"
+    },
+    {
+      "productId": "475418",
+      "groupId": "22873",
+      "name": "Fuecoco",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "036/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/475418.jpg"
+    },
+    {
+      "productId": "487877",
+      "groupId": "22873",
+      "name": "Crocalor",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "037/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487877.jpg"
+    },
+    {
+      "productId": "487879",
+      "groupId": "22873",
+      "name": "Skeledirge",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "038/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487879.jpg"
+    },
+    {
+      "productId": "487881",
+      "groupId": "22873",
+      "name": "Charcadet - 039/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "039/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487881.jpg"
+    },
+    {
+      "productId": "487882",
+      "groupId": "22873",
+      "name": "Charcadet - 040/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "040/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487882.jpg"
+    },
+    {
+      "productId": "487883",
+      "groupId": "22873",
+      "name": "Armarouge - 041/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "041/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487883.jpg"
+    },
+    {
+      "productId": "487885",
+      "groupId": "22873",
+      "name": "Slowpoke - 042/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "042/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487885.jpg"
+    },
+    {
+      "productId": "487887",
+      "groupId": "22873",
+      "name": "Slowbro",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "043/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487887.jpg"
+    },
+    {
+      "productId": "487888",
+      "groupId": "22873",
+      "name": "Magikarp",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "044/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487888.jpg"
+    },
+    {
+      "productId": "487889",
+      "groupId": "22873",
+      "name": "Gyarados ex - 045/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "045/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487889.jpg"
+    },
+    {
+      "productId": "487891",
+      "groupId": "22873",
+      "name": "Buizel",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "046/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487891.jpg"
+    },
+    {
+      "productId": "487893",
+      "groupId": "22873",
+      "name": "Floatzel",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "047/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487893.jpg"
+    },
+    {
+      "productId": "487894",
+      "groupId": "22873",
+      "name": "Alomomola",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "048/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487894.jpg"
+    },
+    {
+      "productId": "487895",
+      "groupId": "22873",
+      "name": "Clauncher - 049/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "049/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487895.jpg"
+    },
+    {
+      "productId": "487897",
+      "groupId": "22873",
+      "name": "Clawitzer",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "050/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487897.jpg"
+    },
+    {
+      "productId": "487898",
+      "groupId": "22873",
+      "name": "Bruxish",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "051/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487898.jpg"
+    },
+    {
+      "productId": "475419",
+      "groupId": "22873",
+      "name": "Quaxly",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "052/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/475419.jpg"
+    },
+    {
+      "productId": "487899",
+      "groupId": "22873",
+      "name": "Quaxwell",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "053/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487899.jpg"
+    },
+    {
+      "productId": "487902",
+      "groupId": "22873",
+      "name": "Quaquaval",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "054/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487902.jpg"
+    },
+    {
+      "productId": "487903",
+      "groupId": "22873",
+      "name": "Wiglett - 055/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "055/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487903.jpg"
+    },
+    {
+      "productId": "487905",
+      "groupId": "22873",
+      "name": "Wiglett - 056/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "056/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487905.jpg"
+    },
+    {
+      "productId": "487906",
+      "groupId": "22873",
+      "name": "Wugtrio",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "057/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487906.jpg"
+    },
+    {
+      "productId": "487908",
+      "groupId": "22873",
+      "name": "Cetoddle - 058/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "058/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487908.jpg"
+    },
+    {
+      "productId": "487910",
+      "groupId": "22873",
+      "name": "Cetoddle - 059/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "059/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487910.jpg"
+    },
+    {
+      "productId": "487912",
+      "groupId": "22873",
+      "name": "Cetitan",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "060/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487912.jpg"
+    },
+    {
+      "productId": "487913",
+      "groupId": "22873",
+      "name": "Dondozo - 061/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "061/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487913.jpg"
+    },
+    {
+      "productId": "487914",
+      "groupId": "22873",
+      "name": "Tatsugiri",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "062/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487914.jpg"
+    },
+    {
+      "productId": "487916",
+      "groupId": "22873",
+      "name": "Magnemite",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "063/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487916.jpg"
+    },
+    {
+      "productId": "487917",
+      "groupId": "22873",
+      "name": "Magneton",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "064/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487917.jpg"
+    },
+    {
+      "productId": "486612",
+      "groupId": "22873",
+      "name": "Magnezone ex - 065/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "065/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/486612.jpg"
+    },
+    {
+      "productId": "487919",
+      "groupId": "22873",
+      "name": "Mareep",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "066/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487919.jpg"
+    },
+    {
+      "productId": "487920",
+      "groupId": "22873",
+      "name": "Flaaffy",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "067/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487920.jpg"
+    },
+    {
+      "productId": "487922",
+      "groupId": "22873",
+      "name": "Pachirisu - 068/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "068/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487922.jpg"
+    },
+    {
+      "productId": "487923",
+      "groupId": "22873",
+      "name": "Rotom - 069/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "069/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487923.jpg"
+    },
+    {
+      "productId": "487924",
+      "groupId": "22873",
+      "name": "Rotom - 070/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "070/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487924.jpg"
+    },
+    {
+      "productId": "487925",
+      "groupId": "22873",
+      "name": "Toxel",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "071/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487925.jpg"
+    },
+    {
+      "productId": "487926",
+      "groupId": "22873",
+      "name": "Toxtricity",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "072/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487926.jpg"
+    },
+    {
+      "productId": "487927",
+      "groupId": "22873",
+      "name": "Pawmi - 073/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "073/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487927.jpg"
+    },
+    {
+      "productId": "487929",
+      "groupId": "22873",
+      "name": "Pawmi - 074/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "074/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487929.jpg"
+    },
+    {
+      "productId": "487930",
+      "groupId": "22873",
+      "name": "Pawmo",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "075/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487930.jpg"
+    },
+    {
+      "productId": "487931",
+      "groupId": "22873",
+      "name": "Pawmot - 076/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "076/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487931.jpg"
+    },
+    {
+      "productId": "487932",
+      "groupId": "22873",
+      "name": "Wattrel - 077/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "077/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487932.jpg"
+    },
+    {
+      "productId": "487933",
+      "groupId": "22873",
+      "name": "Wattrel - 078/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "078/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487933.jpg"
+    },
+    {
+      "productId": "487935",
+      "groupId": "22873",
+      "name": "Kilowattrel",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "079/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487935.jpg"
+    },
+    {
+      "productId": "487942",
+      "groupId": "22873",
+      "name": "Miraidon",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "080/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487942.jpg"
+    },
+    {
+      "productId": "475420",
+      "groupId": "22873",
+      "name": "Miraidon ex - 081/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "081/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/475420.jpg"
+    },
+    {
+      "productId": "487944",
+      "groupId": "22873",
+      "name": "Drowzee - 082/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "082/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487944.jpg"
+    },
+    {
+      "productId": "487946",
+      "groupId": "22873",
+      "name": "Hypno",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "083/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487946.jpg"
+    },
+    {
+      "productId": "487948",
+      "groupId": "22873",
+      "name": "Ralts - 084/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "084/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487948.jpg"
+    },
+    {
+      "productId": "487949",
+      "groupId": "22873",
+      "name": "Kirlia - 085/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "085/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487949.jpg"
+    },
+    {
+      "productId": "487951",
+      "groupId": "22873",
+      "name": "Gardevoir ex - 086/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "086/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487951.jpg"
+    },
+    {
+      "productId": "487952",
+      "groupId": "22873",
+      "name": "Shuppet",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "087/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487952.jpg"
+    },
+    {
+      "productId": "487954",
+      "groupId": "22873",
+      "name": "Banette ex - 088/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "088/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487954.jpg"
+    },
+    {
+      "productId": "487955",
+      "groupId": "22873",
+      "name": "Drifloon",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "089/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487955.jpg"
+    },
+    {
+      "productId": "487956",
+      "groupId": "22873",
+      "name": "Drifblim",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "090/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487956.jpg"
+    },
+    {
+      "productId": "487958",
+      "groupId": "22873",
+      "name": "Flabebe",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "091/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487958.jpg"
+    },
+    {
+      "productId": "487959",
+      "groupId": "22873",
+      "name": "Floette",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "092/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487959.jpg"
+    },
+    {
+      "productId": "487960",
+      "groupId": "22873",
+      "name": "Florges",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "093/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487960.jpg"
+    },
+    {
+      "productId": "487961",
+      "groupId": "22873",
+      "name": "Dedenne - 094/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "094/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487961.jpg"
+    },
+    {
+      "productId": "487054",
+      "groupId": "22873",
+      "name": "Dedenne - 095/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "095/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487054.jpg"
+    },
+    {
+      "productId": "486602",
+      "groupId": "22873",
+      "name": "Klefki",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "096/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/486602.jpg"
+    },
+    {
+      "productId": "487968",
+      "groupId": "22873",
+      "name": "Fidough - 097/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "097/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487968.jpg"
+    },
+    {
+      "productId": "487969",
+      "groupId": "22873",
+      "name": "Fidough - 098/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "098/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487969.jpg"
+    },
+    {
+      "productId": "487971",
+      "groupId": "22873",
+      "name": "Dachsbun",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "099/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487971.jpg"
+    },
+    {
+      "productId": "487973",
+      "groupId": "22873",
+      "name": "Flittle - 100/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "100/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487973.jpg"
+    },
+    {
+      "productId": "487975",
+      "groupId": "22873",
+      "name": "Flittle - 101/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "101/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487975.jpg"
+    },
+    {
+      "productId": "487976",
+      "groupId": "22873",
+      "name": "Flittle - 102/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "102/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487976.jpg"
+    },
+    {
+      "productId": "487978",
+      "groupId": "22873",
+      "name": "Espathra",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "103/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487978.jpg"
+    },
+    {
+      "productId": "487980",
+      "groupId": "22873",
+      "name": "Greavard - 104/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "104/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487980.jpg"
+    },
+    {
+      "productId": "487981",
+      "groupId": "22873",
+      "name": "Greavard - 105/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "105/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487981.jpg"
+    },
+    {
+      "productId": "487983",
+      "groupId": "22873",
+      "name": "Houndstone",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "106/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487983.jpg"
+    },
+    {
+      "productId": "487993",
+      "groupId": "22873",
+      "name": "Mankey",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "107/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487993.jpg"
+    },
+    {
+      "productId": "487994",
+      "groupId": "22873",
+      "name": "Primeape",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "108/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487994.jpg"
+    },
+    {
+      "productId": "486617",
+      "groupId": "22873",
+      "name": "Annihilape",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "109/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/486617.jpg"
+    },
+    {
+      "productId": "487999",
+      "groupId": "22873",
+      "name": "Meditite - 110/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "110/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487999.jpg"
+    },
+    {
+      "productId": "488000",
+      "groupId": "22873",
+      "name": "Medicham - 111/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "111/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488000.jpg"
+    },
+    {
+      "productId": "488001",
+      "groupId": "22873",
+      "name": "Riolu - 112/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "112/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488001.jpg"
+    },
+    {
+      "productId": "488002",
+      "groupId": "22873",
+      "name": "Riolu - 113/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "113/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488002.jpg"
+    },
+    {
+      "productId": "488003",
+      "groupId": "22873",
+      "name": "Lucario - 114/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "114/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488003.jpg"
+    },
+    {
+      "productId": "488004",
+      "groupId": "22873",
+      "name": "Sandile - 115/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "115/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488004.jpg"
+    },
+    {
+      "productId": "488005",
+      "groupId": "22873",
+      "name": "Krokorok",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "116/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488005.jpg"
+    },
+    {
+      "productId": "488006",
+      "groupId": "22873",
+      "name": "Krookodile",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "117/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488006.jpg"
+    },
+    {
+      "productId": "488007",
+      "groupId": "22873",
+      "name": "Hawlucha",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "118/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/488007.jpg"
+    },
+    {
+      "productId": "488008",
+      "groupId": "22873",
+      "name": "Silicobra",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "119/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488008.jpg"
+    },
+    {
+      "productId": "488009",
+      "groupId": "22873",
+      "name": "Sandaconda",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "120/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488009.jpg"
+    },
+    {
+      "productId": "488010",
+      "groupId": "22873",
+      "name": "Stonjourner",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "121/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488010.jpg"
+    },
+    {
+      "productId": "488011",
+      "groupId": "22873",
+      "name": "Klawf - 122/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "122/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/488011.jpg"
+    },
+    {
+      "productId": "488012",
+      "groupId": "22873",
+      "name": "Great Tusk ex - 123/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "123/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/488012.jpg"
+    },
+    {
+      "productId": "488013",
+      "groupId": "22873",
+      "name": "Koraidon",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "124/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/488013.jpg"
+    },
+    {
+      "productId": "475421",
+      "groupId": "22873",
+      "name": "Koraidon ex - 125/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "125/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/475421.jpg"
+    },
+    {
+      "productId": "487055",
+      "groupId": "22873",
+      "name": "Grimer",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "126/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487055.jpg"
+    },
+    {
+      "productId": "488015",
+      "groupId": "22873",
+      "name": "Muk",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "127/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488015.jpg"
+    },
+    {
+      "productId": "488016",
+      "groupId": "22873",
+      "name": "Seviper",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "128/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488016.jpg"
+    },
+    {
+      "productId": "488017",
+      "groupId": "22873",
+      "name": "Spiritomb",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "129/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488017.jpg"
+    },
+    {
+      "productId": "487056",
+      "groupId": "22873",
+      "name": "Croagunk",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "130/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/487056.jpg"
+    },
+    {
+      "productId": "488019",
+      "groupId": "22873",
+      "name": "Toxicroak ex - 131/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "131/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/488019.jpg"
+    },
+    {
+      "productId": "488021",
+      "groupId": "22873",
+      "name": "Pawniard",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "132/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488021.jpg"
+    },
+    {
+      "productId": "488023",
+      "groupId": "22873",
+      "name": "Bisharp",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "133/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488023.jpg"
+    },
+    {
+      "productId": "488024",
+      "groupId": "22873",
+      "name": "Kingambit - 134/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "134/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/488024.jpg"
+    },
+    {
+      "productId": "488025",
+      "groupId": "22873",
+      "name": "Maschiff - 135/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "135/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488025.jpg"
+    },
+    {
+      "productId": "485867",
+      "groupId": "22873",
+      "name": "Maschiff - 136/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "136/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/485867.jpg"
+    },
+    {
+      "productId": "485871",
+      "groupId": "22873",
+      "name": "Mabosstiff - 137/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "137/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/485871.jpg"
+    },
+    {
+      "productId": "488026",
+      "groupId": "22873",
+      "name": "Bombirdier - 138/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "138/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488026.jpg"
+    },
+    {
+      "productId": "488027",
+      "groupId": "22873",
+      "name": "Forretress",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "139/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488027.jpg"
+    },
+    {
+      "productId": "488028",
+      "groupId": "22873",
+      "name": "Varoom - 140/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "140/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488028.jpg"
+    },
+    {
+      "productId": "488029",
+      "groupId": "22873",
+      "name": "Varoom - 141/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "141/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488029.jpg"
+    },
+    {
+      "productId": "488030",
+      "groupId": "22873",
+      "name": "Revavroom",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "142/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/488030.jpg"
+    },
+    {
+      "productId": "485106",
+      "groupId": "22873",
+      "name": "Iron Treads ex - 143/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "143/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/485106.jpg"
+    },
+    {
+      "productId": "488031",
+      "groupId": "22873",
+      "name": "Chansey",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "144/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488031.jpg"
+    },
+    {
+      "productId": "488033",
+      "groupId": "22873",
+      "name": "Blissey",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "145/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488033.jpg"
+    },
+    {
+      "productId": "488035",
+      "groupId": "22873",
+      "name": "Zangoose - 146/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "146/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488035.jpg"
+    },
+    {
+      "productId": "488036",
+      "groupId": "22873",
+      "name": "Zangoose - 147/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "147/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488036.jpg"
+    },
+    {
+      "productId": "488037",
+      "groupId": "22873",
+      "name": "Starly - 148/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "148/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488037.jpg"
+    },
+    {
+      "productId": "488038",
+      "groupId": "22873",
+      "name": "Staravia",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "149/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488038.jpg"
+    },
+    {
+      "productId": "488040",
+      "groupId": "22873",
+      "name": "Staraptor",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "150/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488040.jpg"
+    },
+    {
+      "productId": "488041",
+      "groupId": "22873",
+      "name": "Skwovet - 151/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "151/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488041.jpg"
+    },
+    {
+      "productId": "488043",
+      "groupId": "22873",
+      "name": "Greedent",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "152/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488043.jpg"
+    },
+    {
+      "productId": "488045",
+      "groupId": "22873",
+      "name": "Indeedee",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "153/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/488045.jpg"
+    },
+    {
+      "productId": "488048",
+      "groupId": "22873",
+      "name": "Lechonk - 154/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "154/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488048.jpg"
+    },
+    {
+      "productId": "485108",
+      "groupId": "22873",
+      "name": "Lechonk - 155/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "155/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/485108.jpg"
+    },
+    {
+      "productId": "488050",
+      "groupId": "22873",
+      "name": "Lechonk - 156/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "156/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488050.jpg"
+    },
+    {
+      "productId": "488052",
+      "groupId": "22873",
+      "name": "Oinkologne",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "157/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488052.jpg"
+    },
+    {
+      "productId": "488053",
+      "groupId": "22873",
+      "name": "Oinkologne ex - 158/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "158/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/488053.jpg"
+    },
+    {
+      "productId": "488054",
+      "groupId": "22873",
+      "name": "Tandemaus - 159/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "159/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488054.jpg"
+    },
+    {
+      "productId": "488056",
+      "groupId": "22873",
+      "name": "Tandemaus - 160/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "160/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488056.jpg"
+    },
+    {
+      "productId": "488057",
+      "groupId": "22873",
+      "name": "Maushold",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "161/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488057.jpg"
+    },
+    {
+      "productId": "488058",
+      "groupId": "22873",
+      "name": "Squawkabilly",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "162/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488058.jpg"
+    },
+    {
+      "productId": "488059",
+      "groupId": "22873",
+      "name": "Cyclizar - 163/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "163/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488059.jpg"
+    },
+    {
+      "productId": "487059",
+      "groupId": "22873",
+      "name": "Cyclizar - 164/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "164/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487059.jpg"
+    },
+    {
+      "productId": "488060",
+      "groupId": "22873",
+      "name": "Flamigo",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "165/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488060.jpg"
+    },
+    {
+      "productId": "488071",
+      "groupId": "22873",
+      "name": "Arven - 166/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "166/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488071.jpg"
+    },
+    {
+      "productId": "488072",
+      "groupId": "22873",
+      "name": "Beach Court",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "167/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488072.jpg"
+    },
+    {
+      "productId": "488073",
+      "groupId": "22873",
+      "name": "Crushing Hammer",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "168/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488073.jpg"
+    },
+    {
+      "productId": "488074",
+      "groupId": "22873",
+      "name": "Defiance Band",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "169/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488074.jpg"
+    },
+    {
+      "productId": "488075",
+      "groupId": "22873",
+      "name": "Electric Generator",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "170/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488075.jpg"
+    },
+    {
+      "productId": "488076",
+      "groupId": "22873",
+      "name": "Energy Retrieval",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "171/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488076.jpg"
+    },
+    {
+      "productId": "488077",
+      "groupId": "22873",
+      "name": "Energy Search",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "172/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488077.jpg"
+    },
+    {
+      "productId": "488078",
+      "groupId": "22873",
+      "name": "Energy Switch",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "173/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488078.jpg"
+    },
+    {
+      "productId": "488079",
+      "groupId": "22873",
+      "name": "Exp. Share",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "174/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488079.jpg"
+    },
+    {
+      "productId": "488080",
+      "groupId": "22873",
+      "name": "Jacq - 175/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "175/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488080.jpg"
+    },
+    {
+      "productId": "488081",
+      "groupId": "22873",
+      "name": "Judge",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "176/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488081.jpg"
+    },
+    {
+      "productId": "488082",
+      "groupId": "22873",
+      "name": "Katy - 177/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "177/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488082.jpg"
+    },
+    {
+      "productId": "488083",
+      "groupId": "22873",
+      "name": "Mesagoza - 178/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "178/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488083.jpg"
+    },
+    {
+      "productId": "488085",
+      "groupId": "22873",
+      "name": "Miriam - 179/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "179/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488085.jpg"
+    },
+    {
+      "productId": "488086",
+      "groupId": "22873",
+      "name": "Nemona",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "180/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488086.jpg"
+    },
+    {
+      "productId": "488087",
+      "groupId": "22873",
+      "name": "Nest Ball - 181/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "181/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488087.jpg"
+    },
+    {
+      "productId": "488088",
+      "groupId": "22873",
+      "name": "Pal Pad",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "182/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488088.jpg"
+    },
+    {
+      "productId": "488089",
+      "groupId": "22873",
+      "name": "Penny - 183/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "183/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488089.jpg"
+    },
+    {
+      "productId": "488090",
+      "groupId": "22873",
+      "name": "Picnic Basket",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "184/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488090.jpg"
+    },
+    {
+      "productId": "488091",
+      "groupId": "22873",
+      "name": "Poke Ball",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "185/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488091.jpg"
+    },
+    {
+      "productId": "488092",
+      "groupId": "22873",
+      "name": "Pokegear 3.0",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "186/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488092.jpg"
+    },
+    {
+      "productId": "488093",
+      "groupId": "22873",
+      "name": "Pokemon Catcher",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "187/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488093.jpg"
+    },
+    {
+      "productId": "488094",
+      "groupId": "22873",
+      "name": "Potion",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "188/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488094.jpg"
+    },
+    {
+      "productId": "475423",
+      "groupId": "22873",
+      "name": "Professor's Research [Professor Sada] - 189/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "189/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/475423.jpg"
+    },
+    {
+      "productId": "475424",
+      "groupId": "22873",
+      "name": "Professor's Research [Professor Turo] - 190/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "190/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/475424.jpg"
+    },
+    {
+      "productId": "488098",
+      "groupId": "22873",
+      "name": "Rare Candy - 191/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "191/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488098.jpg"
+    },
+    {
+      "productId": "475443",
+      "groupId": "22873",
+      "name": "Rock Chestplate",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "192/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/475443.jpg"
+    },
+    {
+      "productId": "488100",
+      "groupId": "22873",
+      "name": "Rocky Helmet",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "193/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488100.jpg"
+    },
+    {
+      "productId": "488102",
+      "groupId": "22873",
+      "name": "Switch",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "194/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488102.jpg"
+    },
+    {
+      "productId": "488104",
+      "groupId": "22873",
+      "name": "Team Star Grunt - 195/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "195/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488104.jpg"
+    },
+    {
+      "productId": "488105",
+      "groupId": "22873",
+      "name": "Ultra Ball",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "196/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488105.jpg"
+    },
+    {
+      "productId": "488107",
+      "groupId": "22873",
+      "name": "Vitality Band",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "197/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488107.jpg"
+    },
+    {
+      "productId": "488108",
+      "groupId": "22873",
+      "name": "Youngster",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "198/198",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/scarlet-violet/488108.jpg"
+    },
+    {
+      "productId": "490293",
+      "groupId": "22873",
+      "name": "Tarountula - 199/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "199/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490293.jpg"
+    },
+    {
+      "productId": "486622",
+      "groupId": "22873",
+      "name": "Dolliv - 200/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "200/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/486622.jpg"
+    },
+    {
+      "productId": "490049",
+      "groupId": "22873",
+      "name": "Toedscool - 201/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "201/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490049.jpg"
+    },
+    {
+      "productId": "490062",
+      "groupId": "22873",
+      "name": "Scovillain - 202/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "202/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490062.jpg"
+    },
+    {
+      "productId": "490063",
+      "groupId": "22873",
+      "name": "Armarouge - 203/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "203/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490063.jpg"
+    },
+    {
+      "productId": "490064",
+      "groupId": "22873",
+      "name": "Slowpoke - 204/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "204/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490064.jpg",
+      "chase_rank": 2
+    },
+    {
+      "productId": "490066",
+      "groupId": "22873",
+      "name": "Clauncher - 205/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "205/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490066.jpg"
+    },
+    {
+      "productId": "490067",
+      "groupId": "22873",
+      "name": "Wiglett - 206/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "206/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490067.jpg"
+    },
+    {
+      "productId": "487060",
+      "groupId": "22873",
+      "name": "Dondozo - 207/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "207/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487060.jpg"
+    },
+    {
+      "productId": "490068",
+      "groupId": "22873",
+      "name": "Pachirisu - 208/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "208/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490068.jpg"
+    },
+    {
+      "productId": "490069",
+      "groupId": "22873",
+      "name": "Pawmot - 209/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "209/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490069.jpg"
+    },
+    {
+      "productId": "490070",
+      "groupId": "22873",
+      "name": "Drowzee - 210/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "210/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490070.jpg",
+      "chase_rank": 3
+    },
+    {
+      "productId": "490071",
+      "groupId": "22873",
+      "name": "Ralts - 211/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "211/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490071.jpg",
+      "chase_rank": 4
+    },
+    {
+      "productId": "490072",
+      "groupId": "22873",
+      "name": "Kirlia - 212/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "212/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490072.jpg",
+      "chase_rank": 5
+    },
+    {
+      "productId": "487086",
+      "groupId": "22873",
+      "name": "Fidough - 213/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "213/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487086.jpg",
+      "chase_rank": 7
+    },
+    {
+      "productId": "490073",
+      "groupId": "22873",
+      "name": "Greavard - 214/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "214/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490073.jpg",
+      "chase_rank": 9
+    },
+    {
+      "productId": "490074",
+      "groupId": "22873",
+      "name": "Riolu - 215/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "215/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490074.jpg",
+      "chase_rank": 6
+    },
+    {
+      "productId": "489631",
+      "groupId": "22873",
+      "name": "Sandile - 216/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "216/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/489631.jpg"
+    },
+    {
+      "productId": "490075",
+      "groupId": "22873",
+      "name": "Klawf - 217/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "217/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490075.jpg"
+    },
+    {
+      "productId": "490076",
+      "groupId": "22873",
+      "name": "Mabosstiff - 218/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "218/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490076.jpg"
+    },
+    {
+      "productId": "490077",
+      "groupId": "22873",
+      "name": "Bombirdier - 219/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "219/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490077.jpg"
+    },
+    {
+      "productId": "490078",
+      "groupId": "22873",
+      "name": "Kingambit - 220/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "220/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490078.jpg"
+    },
+    {
+      "productId": "490079",
+      "groupId": "22873",
+      "name": "Starly - 221/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "221/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490079.jpg"
+    },
+    {
+      "productId": "490080",
+      "groupId": "22873",
+      "name": "Skwovet - 222/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "222/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490080.jpg"
+    },
+    {
+      "productId": "490081",
+      "groupId": "22873",
+      "name": "Spidops ex - 223/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "223/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490081.jpg"
+    },
+    {
+      "productId": "490082",
+      "groupId": "22873",
+      "name": "Arcanine ex - 224/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "224/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490082.jpg"
+    },
+    {
+      "productId": "490083",
+      "groupId": "22873",
+      "name": "Gyarados ex - 225/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "225/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490083.jpg"
+    },
+    {
+      "productId": "490084",
+      "groupId": "22873",
+      "name": "Magnezone ex - 226/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "226/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490084.jpg"
+    },
+    {
+      "productId": "490085",
+      "groupId": "22873",
+      "name": "Miraidon ex - 227/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "227/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490085.jpg"
+    },
+    {
+      "productId": "490086",
+      "groupId": "22873",
+      "name": "Gardevoir ex - 228/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "228/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490086.jpg"
+    },
+    {
+      "productId": "490087",
+      "groupId": "22873",
+      "name": "Banette ex - 229/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "229/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490087.jpg"
+    },
+    {
+      "productId": "490088",
+      "groupId": "22873",
+      "name": "Great Tusk ex - 230/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "230/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490088.jpg"
+    },
+    {
+      "productId": "490089",
+      "groupId": "22873",
+      "name": "Koraidon ex - 231/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "231/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490089.jpg"
+    },
+    {
+      "productId": "490090",
+      "groupId": "22873",
+      "name": "Toxicroak ex - 232/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "232/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490090.jpg"
+    },
+    {
+      "productId": "490091",
+      "groupId": "22873",
+      "name": "Iron Treads ex - 233/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "233/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490091.jpg"
+    },
+    {
+      "productId": "490092",
+      "groupId": "22873",
+      "name": "Oinkologne ex - 234/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "234/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490092.jpg"
+    },
+    {
+      "productId": "490093",
+      "groupId": "22873",
+      "name": "Arven - 235/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "235/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490093.jpg"
+    },
+    {
+      "productId": "490094",
+      "groupId": "22873",
+      "name": "Jacq - 236/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "236/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490094.jpg"
+    },
+    {
+      "productId": "490095",
+      "groupId": "22873",
+      "name": "Katy - 237/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "237/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490095.jpg"
+    },
+    {
+      "productId": "490096",
+      "groupId": "22873",
+      "name": "Miriam - 238/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "238/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490096.jpg"
+    },
+    {
+      "productId": "490097",
+      "groupId": "22873",
+      "name": "Penny - 239/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "239/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490097.jpg"
+    },
+    {
+      "productId": "490098",
+      "groupId": "22873",
+      "name": "Professor's Research [Professor Sada] - 240/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "240/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490098.jpg"
+    },
+    {
+      "productId": "490099",
+      "groupId": "22873",
+      "name": "Professor's Research [Professor Turo] - 241/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "241/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490099.jpg"
+    },
+    {
+      "productId": "487149",
+      "groupId": "22873",
+      "name": "Team Star Grunt - 242/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "242/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487149.jpg"
+    },
+    {
+      "productId": "487147",
+      "groupId": "22873",
+      "name": "Spidops ex - 243/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "243/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487147.jpg"
+    },
+    {
+      "productId": "485259",
+      "groupId": "22873",
+      "name": "Miraidon ex - 244/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "244/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/485259.jpg",
+      "chase_rank": 8
+    },
+    {
+      "productId": "486623",
+      "groupId": "22873",
+      "name": "Gardevoir ex - 245/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "245/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/486623.jpg",
+      "chase_rank": 1
+    },
+    {
+      "productId": "490290",
+      "groupId": "22873",
+      "name": "Great Tusk ex - 246/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "246/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490290.jpg"
+    },
+    {
+      "productId": "490044",
+      "groupId": "22873",
+      "name": "Koraidon ex - 247/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "247/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490044.jpg",
+      "chase_rank": 10
+    },
+    {
+      "productId": "490291",
+      "groupId": "22873",
+      "name": "Iron Treads ex - 248/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "248/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490291.jpg"
+    },
+    {
+      "productId": "490292",
+      "groupId": "22873",
+      "name": "Arven - 249/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "249/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490292.jpg"
+    },
+    {
+      "productId": "490289",
+      "groupId": "22873",
+      "name": "Jacq - 250/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "250/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490289.jpg"
+    },
+    {
+      "productId": "487061",
+      "groupId": "22873",
+      "name": "Miriam - 251/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "251/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/487061.jpg"
+    },
+    {
+      "productId": "490041",
+      "groupId": "22873",
+      "name": "Penny - 252/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "252/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490041.jpg"
+    },
+    {
+      "productId": "490043",
+      "groupId": "22873",
+      "name": "Miraidon ex - 253/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "253/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490043.jpg"
+    },
+    {
+      "productId": "490045",
+      "groupId": "22873",
+      "name": "Koraidon ex - 254/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "254/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490045.jpg"
+    },
+    {
+      "productId": "490297",
+      "groupId": "22873",
+      "name": "Nest Ball - 255/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "255/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490297.jpg"
+    },
+    {
+      "productId": "490296",
+      "groupId": "22873",
+      "name": "Rare Candy - 256/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "256/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490296.jpg"
+    },
+    {
+      "productId": "490295",
+      "groupId": "22873",
+      "name": "Basic Lightning Energy - 257/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "257/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490295.jpg"
+    },
+    {
+      "productId": "490294",
+      "groupId": "22873",
+      "name": "Basic Fighting Energy - 258/198",
+      "set": "SV01: Scarlet & Violet Base Set",
+      "number": "258/198",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/scarlet-violet/490294.jpg"
+    }
+  ]
+}

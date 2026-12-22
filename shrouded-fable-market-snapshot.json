@@ -1,0 +1,1017 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "shrouded-fable",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-shrouded-fable-560311-normal",
+      "name": "Joltik",
+      "set": "SV: Shrouded Fable",
+      "number": "001/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560311.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560312-normal",
+      "name": "Galvantula",
+      "set": "SV: Shrouded Fable",
+      "number": "002/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560312.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560313-normal",
+      "name": "Rowlet",
+      "set": "SV: Shrouded Fable",
+      "number": "003/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560313.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560314-normal",
+      "name": "Dartrix",
+      "set": "SV: Shrouded Fable",
+      "number": "004/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560314.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560315-normal",
+      "name": "Decidueye",
+      "set": "SV: Shrouded Fable",
+      "number": "005/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560315.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560316-holofoil",
+      "name": "Tapu Bulu - 006/064",
+      "set": "SV: Shrouded Fable",
+      "number": "006/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560316.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560317-normal",
+      "name": "Houndour",
+      "set": "SV: Shrouded Fable",
+      "number": "007/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560317.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560318-normal",
+      "name": "Houndoom - 008/064",
+      "set": "SV: Shrouded Fable",
+      "number": "008/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560318.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560319-normal",
+      "name": "Iron Moth",
+      "set": "SV: Shrouded Fable",
+      "number": "009/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560319.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560320-normal",
+      "name": "Horsea - 010/064",
+      "set": "SV: Shrouded Fable",
+      "number": "010/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560320.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560321-normal",
+      "name": "Seadra",
+      "set": "SV: Shrouded Fable",
+      "number": "011/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560321.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560322-holofoil",
+      "name": "Kingdra ex - 012/064",
+      "set": "SV: Shrouded Fable",
+      "number": "012/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560322.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560323-normal",
+      "name": "Sneasel",
+      "set": "SV: Shrouded Fable",
+      "number": "013/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560323.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560324-normal",
+      "name": "Weavile",
+      "set": "SV: Shrouded Fable",
+      "number": "014/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560324.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560325-holofoil",
+      "name": "Revavroom ex - 015/064",
+      "set": "SV: Shrouded Fable",
+      "number": "015/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560325.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560326-normal",
+      "name": "Drowzee",
+      "set": "SV: Shrouded Fable",
+      "number": "016/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560326.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560327-normal",
+      "name": "Hypno",
+      "set": "SV: Shrouded Fable",
+      "number": "017/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560327.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560328-normal",
+      "name": "Duskull - 018/064",
+      "set": "SV: Shrouded Fable",
+      "number": "018/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560328.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560329-normal",
+      "name": "Dusclops - 019/064",
+      "set": "SV: Shrouded Fable",
+      "number": "019/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560329.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560330-holofoil",
+      "name": "Dusknoir - 020/064",
+      "set": "SV: Shrouded Fable",
+      "number": "020/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560330.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560331-holofoil",
+      "name": "Cresselia - 021/064",
+      "set": "SV: Shrouded Fable",
+      "number": "021/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560331.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560332-normal",
+      "name": "Sylveon",
+      "set": "SV: Shrouded Fable",
+      "number": "022/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560332.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560333-normal",
+      "name": "Croagunk",
+      "set": "SV: Shrouded Fable",
+      "number": "023/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560333.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560334-normal",
+      "name": "Toxicroak",
+      "set": "SV: Shrouded Fable",
+      "number": "024/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560334.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560335-holofoil",
+      "name": "Bloodmoon Ursaluna",
+      "set": "SV: Shrouded Fable",
+      "number": "025/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560335.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560336-normal",
+      "name": "Slither Wing",
+      "set": "SV: Shrouded Fable",
+      "number": "026/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560336.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560337-normal",
+      "name": "Zubat",
+      "set": "SV: Shrouded Fable",
+      "number": "027/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560337.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560338-normal",
+      "name": "Golbat",
+      "set": "SV: Shrouded Fable",
+      "number": "028/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560338.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560339-normal",
+      "name": "Crobat",
+      "set": "SV: Shrouded Fable",
+      "number": "029/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560339.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560340-normal",
+      "name": "Absol",
+      "set": "SV: Shrouded Fable",
+      "number": "030/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560340.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560341-normal",
+      "name": "Zorua - 031/064",
+      "set": "SV: Shrouded Fable",
+      "number": "031/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560341.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560342-holofoil",
+      "name": "Zoroark",
+      "set": "SV: Shrouded Fable",
+      "number": "032/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560342.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560343-normal",
+      "name": "Inkay",
+      "set": "SV: Shrouded Fable",
+      "number": "033/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560343.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560344-normal",
+      "name": "Malamar",
+      "set": "SV: Shrouded Fable",
+      "number": "034/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560344.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560345-normal",
+      "name": "Yveltal",
+      "set": "SV: Shrouded Fable",
+      "number": "035/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560345.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560346-holofoil",
+      "name": "Okidogi ex - 036/064",
+      "set": "SV: Shrouded Fable",
+      "number": "036/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560346.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560347-holofoil",
+      "name": "Munkidori ex - 037/064",
+      "set": "SV: Shrouded Fable",
+      "number": "037/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560347.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560348-holofoil",
+      "name": "Fezandipiti ex - 038/064",
+      "set": "SV: Shrouded Fable",
+      "number": "038/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560348.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560349-holofoil",
+      "name": "Pecharunt ex - 039/064",
+      "set": "SV: Shrouded Fable",
+      "number": "039/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560349.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560350-normal",
+      "name": "Genesect",
+      "set": "SV: Shrouded Fable",
+      "number": "040/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560350.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560351-normal",
+      "name": "Cufant - 041/064",
+      "set": "SV: Shrouded Fable",
+      "number": "041/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560351.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560352-holofoil",
+      "name": "Copperajah",
+      "set": "SV: Shrouded Fable",
+      "number": "042/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560352.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560353-normal",
+      "name": "Varoom",
+      "set": "SV: Shrouded Fable",
+      "number": "043/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560353.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560354-normal",
+      "name": "Axew",
+      "set": "SV: Shrouded Fable",
+      "number": "044/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560354.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560355-normal",
+      "name": "Fraxure - 045/064",
+      "set": "SV: Shrouded Fable",
+      "number": "045/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560355.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560356-holofoil",
+      "name": "Haxorus",
+      "set": "SV: Shrouded Fable",
+      "number": "046/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560356.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560358-normal",
+      "name": "Kyurem",
+      "set": "SV: Shrouded Fable",
+      "number": "047/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560358.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560359-normal",
+      "name": "Meowth",
+      "set": "SV: Shrouded Fable",
+      "number": "048/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560359.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560360-normal",
+      "name": "Persian - 049/064",
+      "set": "SV: Shrouded Fable",
+      "number": "049/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560360.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560361-normal",
+      "name": "Eevee",
+      "set": "SV: Shrouded Fable",
+      "number": "050/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560361.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560362-normal",
+      "name": "Furfrou",
+      "set": "SV: Shrouded Fable",
+      "number": "051/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560362.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560363-normal",
+      "name": "Stufful",
+      "set": "SV: Shrouded Fable",
+      "number": "052/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560363.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560364-normal",
+      "name": "Bewear - 053/064",
+      "set": "SV: Shrouded Fable",
+      "number": "053/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560364.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-shrouded-fable-560365-normal",
+      "name": "Academy at Night",
+      "set": "SV: Shrouded Fable",
+      "number": "054/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560365.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560366-normal",
+      "name": "Binding Mochi",
+      "set": "SV: Shrouded Fable",
+      "number": "055/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560366.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560367-normal",
+      "name": "Cassiopeia - 056/064",
+      "set": "SV: Shrouded Fable",
+      "number": "056/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560367.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560368-normal",
+      "name": "Colress's Tenacity - 057/064",
+      "set": "SV: Shrouded Fable",
+      "number": "057/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560368.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560369-holofoil",
+      "name": "Dangerous Laser",
+      "set": "SV: Shrouded Fable",
+      "number": "058/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560369.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560370-normal",
+      "name": "Janine's Secret Art - 059/064",
+      "set": "SV: Shrouded Fable",
+      "number": "059/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560370.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560371-holofoil",
+      "name": "Neutralization Zone",
+      "set": "SV: Shrouded Fable",
+      "number": "060/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560371.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560372-normal",
+      "name": "Night Stretcher",
+      "set": "SV: Shrouded Fable",
+      "number": "061/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560372.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560373-holofoil",
+      "name": "Poke Vital A",
+      "set": "SV: Shrouded Fable",
+      "number": "062/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560373.jpg",
+      "rarity": "ACE SPEC Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560374-normal",
+      "name": "Powerglass - 063/064",
+      "set": "SV: Shrouded Fable",
+      "number": "063/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560374.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560375-normal",
+      "name": "Xerosic's Machinations - 064/064",
+      "set": "SV: Shrouded Fable",
+      "number": "064/064",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/shrouded-fable/560375.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-shrouded-fable-560376-holofoil",
+      "name": "Tapu Bulu - 065/064",
+      "set": "SV: Shrouded Fable",
+      "number": "065/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560376.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560377-holofoil",
+      "name": "Houndoom - 066/064",
+      "set": "SV: Shrouded Fable",
+      "number": "066/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560377.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560378-holofoil",
+      "name": "Horsea - 067/064",
+      "set": "SV: Shrouded Fable",
+      "number": "067/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560378.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560379-holofoil",
+      "name": "Duskull - 068/064",
+      "set": "SV: Shrouded Fable",
+      "number": "068/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560379.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560380-holofoil",
+      "name": "Dusclops - 069/064",
+      "set": "SV: Shrouded Fable",
+      "number": "069/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560380.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560381-holofoil",
+      "name": "Dusknoir - 070/064",
+      "set": "SV: Shrouded Fable",
+      "number": "070/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560381.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560382-holofoil",
+      "name": "Cresselia - 071/064",
+      "set": "SV: Shrouded Fable",
+      "number": "071/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560382.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560383-holofoil",
+      "name": "Munkidori",
+      "set": "SV: Shrouded Fable",
+      "number": "072/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560383.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560384-holofoil",
+      "name": "Fezandipiti",
+      "set": "SV: Shrouded Fable",
+      "number": "073/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560384.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560385-holofoil",
+      "name": "Okidogi",
+      "set": "SV: Shrouded Fable",
+      "number": "074/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560385.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560386-holofoil",
+      "name": "Zorua - 075/064",
+      "set": "SV: Shrouded Fable",
+      "number": "075/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560386.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560387-holofoil",
+      "name": "Cufant - 076/064",
+      "set": "SV: Shrouded Fable",
+      "number": "076/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560387.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560388-holofoil",
+      "name": "Fraxure - 077/064",
+      "set": "SV: Shrouded Fable",
+      "number": "077/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560388.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560389-holofoil",
+      "name": "Persian - 078/064",
+      "set": "SV: Shrouded Fable",
+      "number": "078/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560389.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560390-holofoil",
+      "name": "Bewear - 079/064",
+      "set": "SV: Shrouded Fable",
+      "number": "079/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560390.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560391-holofoil",
+      "name": "Kingdra ex - 080/064",
+      "set": "SV: Shrouded Fable",
+      "number": "080/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560391.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560392-holofoil",
+      "name": "Revavroom ex - 081/064",
+      "set": "SV: Shrouded Fable",
+      "number": "081/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560392.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560393-holofoil",
+      "name": "Okidogi ex - 082/064",
+      "set": "SV: Shrouded Fable",
+      "number": "082/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560393.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560394-holofoil",
+      "name": "Munkidori ex - 083/064",
+      "set": "SV: Shrouded Fable",
+      "number": "083/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560394.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560395-holofoil",
+      "name": "Fezandipiti ex - 084/064",
+      "set": "SV: Shrouded Fable",
+      "number": "084/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560395.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560396-holofoil",
+      "name": "Pecharunt ex - 085/064",
+      "set": "SV: Shrouded Fable",
+      "number": "085/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560396.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560397-holofoil",
+      "name": "Cassiopeia - 086/064",
+      "set": "SV: Shrouded Fable",
+      "number": "086/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560397.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560398-holofoil",
+      "name": "Colress's Tenacity - 087/064",
+      "set": "SV: Shrouded Fable",
+      "number": "087/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560398.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560399-holofoil",
+      "name": "Janine's Secret Art - 088/064",
+      "set": "SV: Shrouded Fable",
+      "number": "088/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560399.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560400-holofoil",
+      "name": "Xerosic's Machinations - 089/064",
+      "set": "SV: Shrouded Fable",
+      "number": "089/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560400.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560401-holofoil",
+      "name": "Okidogi ex - 090/064",
+      "set": "SV: Shrouded Fable",
+      "number": "090/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560401.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560402-holofoil",
+      "name": "Munkidori ex - 091/064",
+      "set": "SV: Shrouded Fable",
+      "number": "091/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560402.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560403-holofoil",
+      "name": "Fezandipiti ex - 092/064",
+      "set": "SV: Shrouded Fable",
+      "number": "092/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560403.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560404-holofoil",
+      "name": "Pecharunt ex - 093/064",
+      "set": "SV: Shrouded Fable",
+      "number": "093/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560404.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560405-holofoil",
+      "name": "Cassiopeia - 094/064",
+      "set": "SV: Shrouded Fable",
+      "number": "094/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560405.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560406-holofoil",
+      "name": "Pecharunt ex - 095/064",
+      "set": "SV: Shrouded Fable",
+      "number": "095/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560406.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560407-holofoil",
+      "name": "Earthen Vessel",
+      "set": "SV: Shrouded Fable",
+      "number": "096/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560407.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560408-holofoil",
+      "name": "Powerglass - 097/064",
+      "set": "SV: Shrouded Fable",
+      "number": "097/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560408.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560409-holofoil",
+      "name": "Basic Darkness Energy",
+      "set": "SV: Shrouded Fable",
+      "number": "098/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560409.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-shrouded-fable-560410-holofoil",
+      "name": "Basic Metal Energy",
+      "set": "SV: Shrouded Fable",
+      "number": "099/064",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/shrouded-fable/560410.jpg",
+      "rarity": "Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-21",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-21",
+      "url": "https://tcgcsv.com/tcgplayer/3/23529/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2024-08-02",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-21. The index start date is 2 August 2024. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "8b7a1d8d5467c7f31239408bf64f72a17d75f9ab90d3707da68db4f60270ed6d"
+}

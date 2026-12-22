@@ -1,0 +1,2687 @@
+{
+  "schemaVersion": 2,
+  "available": true,
+  "index": "paradox-rift",
+  "sourceSystem": "shared-cards-market",
+  "grade": "Raw",
+  "currency": "USD",
+  "measure": "tcgcsv_market",
+  "cards": [
+    {
+      "key": "en-paradox-rift-523584-normal",
+      "name": "Surskit",
+      "set": "SV04: Paradox Rift",
+      "number": "001/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523584.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523585-normal",
+      "name": "Masquerain",
+      "set": "SV04: Paradox Rift",
+      "number": "002/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523585.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523587-holofoil",
+      "name": "Froslass ex - 003/182",
+      "set": "SV04: Paradox Rift",
+      "number": "003/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523587.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523603-normal",
+      "name": "Pansage",
+      "set": "SV04: Paradox Rift",
+      "number": "004/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523603.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523604-normal",
+      "name": "Simisage",
+      "set": "SV04: Paradox Rift",
+      "number": "005/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523604.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523605-normal",
+      "name": "Dwebble",
+      "set": "SV04: Paradox Rift",
+      "number": "006/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523605.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523606-normal",
+      "name": "Crustle - 007/182",
+      "set": "SV04: Paradox Rift",
+      "number": "007/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523606.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523607-normal",
+      "name": "Bounsweet",
+      "set": "SV04: Paradox Rift",
+      "number": "008/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523607.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523608-normal",
+      "name": "Steenee",
+      "set": "SV04: Paradox Rift",
+      "number": "009/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523608.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523609-normal",
+      "name": "Blipbug",
+      "set": "SV04: Paradox Rift",
+      "number": "010/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523609.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523610-normal",
+      "name": "Dottler - 011/182",
+      "set": "SV04: Paradox Rift",
+      "number": "011/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523610.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523611-normal",
+      "name": "Orbeetle",
+      "set": "SV04: Paradox Rift",
+      "number": "012/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523611.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523612-normal",
+      "name": "Nymble - 013/182",
+      "set": "SV04: Paradox Rift",
+      "number": "013/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523612.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523614-normal",
+      "name": "Nymble - 014/182",
+      "set": "SV04: Paradox Rift",
+      "number": "014/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523614.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523615-normal",
+      "name": "Toedscool - 015/182",
+      "set": "SV04: Paradox Rift",
+      "number": "015/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523615.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523616-normal",
+      "name": "Toedscool - 016/182",
+      "set": "SV04: Paradox Rift",
+      "number": "016/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523616.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523617-normal",
+      "name": "Toedscruel - 017/182",
+      "set": "SV04: Paradox Rift",
+      "number": "017/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523617.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523618-holofoil",
+      "name": "Wo-Chien",
+      "set": "SV04: Paradox Rift",
+      "number": "018/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523618.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523619-normal",
+      "name": "Magby - 019/182",
+      "set": "SV04: Paradox Rift",
+      "number": "019/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523619.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523621-normal",
+      "name": "Pansear",
+      "set": "SV04: Paradox Rift",
+      "number": "020/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523621.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523622-normal",
+      "name": "Simisear",
+      "set": "SV04: Paradox Rift",
+      "number": "021/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523622.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523625-holofoil",
+      "name": "Volcanion",
+      "set": "SV04: Paradox Rift",
+      "number": "022/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523625.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523630-normal",
+      "name": "Fuecoco",
+      "set": "SV04: Paradox Rift",
+      "number": "023/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523630.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523631-normal",
+      "name": "Crocalor",
+      "set": "SV04: Paradox Rift",
+      "number": "024/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523631.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523633-normal",
+      "name": "Charcadet - 025/182",
+      "set": "SV04: Paradox Rift",
+      "number": "025/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523633.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523634-normal",
+      "name": "Charcadet - 026/182",
+      "set": "SV04: Paradox Rift",
+      "number": "026/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523634.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523636-holofoil",
+      "name": "Armarouge ex",
+      "set": "SV04: Paradox Rift",
+      "number": "027/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523636.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523637-holofoil",
+      "name": "Iron Moth - 028/182",
+      "set": "SV04: Paradox Rift",
+      "number": "028/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523637.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523638-holofoil",
+      "name": "Chi-Yu",
+      "set": "SV04: Paradox Rift",
+      "number": "029/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523638.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523639-normal",
+      "name": "Horsea",
+      "set": "SV04: Paradox Rift",
+      "number": "030/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523639.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523640-normal",
+      "name": "Seadra",
+      "set": "SV04: Paradox Rift",
+      "number": "031/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523640.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523641-holofoil",
+      "name": "Kingdra",
+      "set": "SV04: Paradox Rift",
+      "number": "032/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523641.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523642-normal",
+      "name": "Remoraid",
+      "set": "SV04: Paradox Rift",
+      "number": "033/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523642.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523643-normal",
+      "name": "Octillery",
+      "set": "SV04: Paradox Rift",
+      "number": "034/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523643.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523644-normal",
+      "name": "Feebas",
+      "set": "SV04: Paradox Rift",
+      "number": "035/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523644.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523645-holofoil",
+      "name": "Milotic",
+      "set": "SV04: Paradox Rift",
+      "number": "036/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523645.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523646-normal",
+      "name": "Snorunt - 037/182",
+      "set": "SV04: Paradox Rift",
+      "number": "037/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523646.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523647-holofoil",
+      "name": "Garchomp ex - 038/182",
+      "set": "SV04: Paradox Rift",
+      "number": "038/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523647.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523648-normal",
+      "name": "Mantyke - 039/182",
+      "set": "SV04: Paradox Rift",
+      "number": "039/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523648.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523649-holofoil",
+      "name": "Palkia",
+      "set": "SV04: Paradox Rift",
+      "number": "040/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523649.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523650-normal",
+      "name": "Panpour",
+      "set": "SV04: Paradox Rift",
+      "number": "041/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523650.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523651-normal",
+      "name": "Simipour",
+      "set": "SV04: Paradox Rift",
+      "number": "042/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523651.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523652-normal",
+      "name": "Vanillite",
+      "set": "SV04: Paradox Rift",
+      "number": "043/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523652.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523653-normal",
+      "name": "Vanillish - 044/182",
+      "set": "SV04: Paradox Rift",
+      "number": "044/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523653.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523654-normal",
+      "name": "Vanilluxe",
+      "set": "SV04: Paradox Rift",
+      "number": "045/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523654.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523655-holofoil",
+      "name": "Tsareena ex - 046/182",
+      "set": "SV04: Paradox Rift",
+      "number": "046/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523655.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523656-normal",
+      "name": "Wimpod - 047/182",
+      "set": "SV04: Paradox Rift",
+      "number": "047/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523656.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523657-normal",
+      "name": "Wimpod - 048/182",
+      "set": "SV04: Paradox Rift",
+      "number": "048/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523657.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523659-holofoil",
+      "name": "Golisopod",
+      "set": "SV04: Paradox Rift",
+      "number": "049/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523659.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523660-holofoil",
+      "name": "Golisopod ex - 050/182",
+      "set": "SV04: Paradox Rift",
+      "number": "050/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523660.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523661-normal",
+      "name": "Wiglett - 051/182",
+      "set": "SV04: Paradox Rift",
+      "number": "051/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523661.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523662-normal",
+      "name": "Wiglett - 052/182",
+      "set": "SV04: Paradox Rift",
+      "number": "052/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523662.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523663-normal",
+      "name": "Wugtrio",
+      "set": "SV04: Paradox Rift",
+      "number": "053/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523663.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523664-normal",
+      "name": "Veluza - 054/182",
+      "set": "SV04: Paradox Rift",
+      "number": "054/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523664.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523665-normal",
+      "name": "Dondozo",
+      "set": "SV04: Paradox Rift",
+      "number": "055/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523665.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523666-normal",
+      "name": "Iron Bundle",
+      "set": "SV04: Paradox Rift",
+      "number": "056/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523666.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523668-holofoil",
+      "name": "Chien-Pao",
+      "set": "SV04: Paradox Rift",
+      "number": "057/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523668.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523670-holofoil",
+      "name": "Mewtwo ex",
+      "set": "SV04: Paradox Rift",
+      "number": "058/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523670.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523671-normal",
+      "name": "Elekid",
+      "set": "SV04: Paradox Rift",
+      "number": "059/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523671.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523673-normal",
+      "name": "Plusle - 060/182",
+      "set": "SV04: Paradox Rift",
+      "number": "060/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523673.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523674-normal",
+      "name": "Minun - 061/182",
+      "set": "SV04: Paradox Rift",
+      "number": "061/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523674.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523675-normal",
+      "name": "Blitzle - 062/182",
+      "set": "SV04: Paradox Rift",
+      "number": "062/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523675.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523679-normal",
+      "name": "Zebstrika",
+      "set": "SV04: Paradox Rift",
+      "number": "063/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523679.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523698-normal",
+      "name": "Joltik - 064/182",
+      "set": "SV04: Paradox Rift",
+      "number": "064/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523698.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523699-normal",
+      "name": "Galvantula",
+      "set": "SV04: Paradox Rift",
+      "number": "065/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523699.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523700-holofoil",
+      "name": "Zekrom",
+      "set": "SV04: Paradox Rift",
+      "number": "066/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523700.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523702-normal",
+      "name": "Oricorio",
+      "set": "SV04: Paradox Rift",
+      "number": "067/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523702.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523703-holofoil",
+      "name": "Tapu Koko ex - 068/182",
+      "set": "SV04: Paradox Rift",
+      "number": "068/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523703.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523705-normal",
+      "name": "Toxel",
+      "set": "SV04: Paradox Rift",
+      "number": "069/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523705.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523706-holofoil",
+      "name": "Iron Hands ex - 070/182",
+      "set": "SV04: Paradox Rift",
+      "number": "070/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523706.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523707-normal",
+      "name": "Natu",
+      "set": "SV04: Paradox Rift",
+      "number": "071/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523707.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523725-holofoil",
+      "name": "Xatu",
+      "set": "SV04: Paradox Rift",
+      "number": "072/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523725.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523727-holofoil",
+      "name": "Latios",
+      "set": "SV04: Paradox Rift",
+      "number": "073/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523727.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523734-holofoil",
+      "name": "Deoxys",
+      "set": "SV04: Paradox Rift",
+      "number": "074/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523734.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523735-normal",
+      "name": "Yamask",
+      "set": "SV04: Paradox Rift",
+      "number": "075/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523735.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523736-holofoil",
+      "name": "Cofagrigus ex",
+      "set": "SV04: Paradox Rift",
+      "number": "076/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523736.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523743-normal",
+      "name": "Pumpkaboo",
+      "set": "SV04: Paradox Rift",
+      "number": "077/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523743.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523744-normal",
+      "name": "Gourgeist",
+      "set": "SV04: Paradox Rift",
+      "number": "078/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523744.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523745-normal",
+      "name": "Flittle - 079/182",
+      "set": "SV04: Paradox Rift",
+      "number": "079/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523745.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523746-normal",
+      "name": "Flittle - 080/182",
+      "set": "SV04: Paradox Rift",
+      "number": "080/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523746.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523747-holofoil",
+      "name": "Espathra - 081/182",
+      "set": "SV04: Paradox Rift",
+      "number": "081/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523747.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523748-normal",
+      "name": "Tinkatink - 082/182",
+      "set": "SV04: Paradox Rift",
+      "number": "082/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523748.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523749-normal",
+      "name": "Tinkatink - 083/182",
+      "set": "SV04: Paradox Rift",
+      "number": "083/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523749.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523750-normal",
+      "name": "Tinkatuff",
+      "set": "SV04: Paradox Rift",
+      "number": "084/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523750.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523751-normal",
+      "name": "Tinkaton",
+      "set": "SV04: Paradox Rift",
+      "number": "085/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523751.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523752-normal",
+      "name": "Scream Tail",
+      "set": "SV04: Paradox Rift",
+      "number": "086/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523752.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523753-normal",
+      "name": "Gimmighoul - 087/182",
+      "set": "SV04: Paradox Rift",
+      "number": "087/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523753.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523754-normal",
+      "name": "Gimmighoul - 088/182",
+      "set": "SV04: Paradox Rift",
+      "number": "088/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523754.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523756-holofoil",
+      "name": "Iron Valiant ex - 089/182",
+      "set": "SV04: Paradox Rift",
+      "number": "089/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523756.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523757-normal",
+      "name": "Onix",
+      "set": "SV04: Paradox Rift",
+      "number": "090/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523757.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523758-normal",
+      "name": "Gligar",
+      "set": "SV04: Paradox Rift",
+      "number": "091/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523758.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523759-normal",
+      "name": "Gliscor",
+      "set": "SV04: Paradox Rift",
+      "number": "092/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523759.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523762-holofoil",
+      "name": "Groudon - 093/182",
+      "set": "SV04: Paradox Rift",
+      "number": "093/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523762.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523764-normal",
+      "name": "Gible",
+      "set": "SV04: Paradox Rift",
+      "number": "094/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523764.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523765-normal",
+      "name": "Gabite",
+      "set": "SV04: Paradox Rift",
+      "number": "095/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523765.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523766-normal",
+      "name": "Mienfoo",
+      "set": "SV04: Paradox Rift",
+      "number": "096/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523766.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523767-normal",
+      "name": "Mienshao - 097/182",
+      "set": "SV04: Paradox Rift",
+      "number": "097/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523767.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523768-holofoil",
+      "name": "Hoopa ex",
+      "set": "SV04: Paradox Rift",
+      "number": "098/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523768.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523769-normal",
+      "name": "Minior - 099/182",
+      "set": "SV04: Paradox Rift",
+      "number": "099/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523769.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523770-holofoil",
+      "name": "Toxtricity ex",
+      "set": "SV04: Paradox Rift",
+      "number": "100/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523770.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523771-normal",
+      "name": "Nacli - 101/182",
+      "set": "SV04: Paradox Rift",
+      "number": "101/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523771.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523772-normal",
+      "name": "Nacli - 102/182",
+      "set": "SV04: Paradox Rift",
+      "number": "102/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523772.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523773-normal",
+      "name": "Naclstack",
+      "set": "SV04: Paradox Rift",
+      "number": "103/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523773.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523774-holofoil",
+      "name": "Garganacl - 104/182",
+      "set": "SV04: Paradox Rift",
+      "number": "104/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523774.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523777-normal",
+      "name": "Klawf",
+      "set": "SV04: Paradox Rift",
+      "number": "105/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523777.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523778-normal",
+      "name": "Flamigo",
+      "set": "SV04: Paradox Rift",
+      "number": "106/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523778.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523779-normal",
+      "name": "Slither Wing - 107/182",
+      "set": "SV04: Paradox Rift",
+      "number": "107/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523779.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523780-holofoil",
+      "name": "Sandy Shocks ex - 108/182",
+      "set": "SV04: Paradox Rift",
+      "number": "108/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523780.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523781-holofoil",
+      "name": "Ting-Lu",
+      "set": "SV04: Paradox Rift",
+      "number": "109/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523781.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523783-normal",
+      "name": "Zubat",
+      "set": "SV04: Paradox Rift",
+      "number": "110/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523783.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523784-normal",
+      "name": "Golbat",
+      "set": "SV04: Paradox Rift",
+      "number": "111/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523784.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523786-normal",
+      "name": "Crobat",
+      "set": "SV04: Paradox Rift",
+      "number": "112/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523786.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523787-normal",
+      "name": "Absol",
+      "set": "SV04: Paradox Rift",
+      "number": "113/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523787.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523788-normal",
+      "name": "Purrloin",
+      "set": "SV04: Paradox Rift",
+      "number": "114/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523788.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523789-normal",
+      "name": "Liepard",
+      "set": "SV04: Paradox Rift",
+      "number": "115/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523789.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523790-normal",
+      "name": "Trubbish",
+      "set": "SV04: Paradox Rift",
+      "number": "116/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523790.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523791-normal",
+      "name": "Garbodor - 117/182",
+      "set": "SV04: Paradox Rift",
+      "number": "117/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523791.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523793-holofoil",
+      "name": "Yveltal - 118/182",
+      "set": "SV04: Paradox Rift",
+      "number": "118/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523793.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523794-normal",
+      "name": "Nickit",
+      "set": "SV04: Paradox Rift",
+      "number": "119/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523794.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523795-holofoil",
+      "name": "Thievul",
+      "set": "SV04: Paradox Rift",
+      "number": "120/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523795.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523796-holofoil",
+      "name": "Morpeko - 121/182",
+      "set": "SV04: Paradox Rift",
+      "number": "121/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523796.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523797-holofoil",
+      "name": "Lokix",
+      "set": "SV04: Paradox Rift",
+      "number": "122/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523797.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523799-holofoil",
+      "name": "Brute Bonnet - 123/182",
+      "set": "SV04: Paradox Rift",
+      "number": "123/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523799.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523800-holofoil",
+      "name": "Roaring Moon ex",
+      "set": "SV04: Paradox Rift",
+      "number": "124/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523800.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523801-holofoil",
+      "name": "Steelix - 125/182",
+      "set": "SV04: Paradox Rift",
+      "number": "125/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523801.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523803-normal",
+      "name": "Jirachi",
+      "set": "SV04: Paradox Rift",
+      "number": "126/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523803.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523804-normal",
+      "name": "Ferroseed",
+      "set": "SV04: Paradox Rift",
+      "number": "127/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523804.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523805-normal",
+      "name": "Ferrothorn - 128/182",
+      "set": "SV04: Paradox Rift",
+      "number": "128/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523805.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523806-normal",
+      "name": "Durant",
+      "set": "SV04: Paradox Rift",
+      "number": "129/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523806.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523807-normal",
+      "name": "Honedge - 130/182",
+      "set": "SV04: Paradox Rift",
+      "number": "130/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523807.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523808-normal",
+      "name": "Honedge - 131/182",
+      "set": "SV04: Paradox Rift",
+      "number": "131/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523808.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523809-normal",
+      "name": "Doublade - 132/182",
+      "set": "SV04: Paradox Rift",
+      "number": "132/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523809.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523810-normal",
+      "name": "Doublade - 133/182",
+      "set": "SV04: Paradox Rift",
+      "number": "133/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523810.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523813-holofoil",
+      "name": "Aegislash - 134/182",
+      "set": "SV04: Paradox Rift",
+      "number": "134/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523813.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523814-holofoil",
+      "name": "Aegislash ex",
+      "set": "SV04: Paradox Rift",
+      "number": "135/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523814.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523815-holofoil",
+      "name": "Zacian",
+      "set": "SV04: Paradox Rift",
+      "number": "136/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523815.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523816-holofoil",
+      "name": "Skeledirge ex",
+      "set": "SV04: Paradox Rift",
+      "number": "137/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523816.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523817-normal",
+      "name": "Orthworm",
+      "set": "SV04: Paradox Rift",
+      "number": "138/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523817.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523818-holofoil",
+      "name": "Gholdengo ex - 139/182",
+      "set": "SV04: Paradox Rift",
+      "number": "139/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523818.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523821-holofoil",
+      "name": "Altaria ex",
+      "set": "SV04: Paradox Rift",
+      "number": "140/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523821.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523822-normal",
+      "name": "Tatsugiri",
+      "set": "SV04: Paradox Rift",
+      "number": "141/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523822.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523823-normal",
+      "name": "Porygon",
+      "set": "SV04: Paradox Rift",
+      "number": "142/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523823.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523824-normal",
+      "name": "Porygon2",
+      "set": "SV04: Paradox Rift",
+      "number": "143/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523824.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523825-holofoil",
+      "name": "Porygon-Z",
+      "set": "SV04: Paradox Rift",
+      "number": "144/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523825.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523826-normal",
+      "name": "Aipom - 145/182",
+      "set": "SV04: Paradox Rift",
+      "number": "145/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523826.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523827-normal",
+      "name": "Ambipom",
+      "set": "SV04: Paradox Rift",
+      "number": "146/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523827.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523828-normal",
+      "name": "Miltank",
+      "set": "SV04: Paradox Rift",
+      "number": "147/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523828.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523829-normal",
+      "name": "Whismur",
+      "set": "SV04: Paradox Rift",
+      "number": "148/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523829.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523830-normal",
+      "name": "Loudred",
+      "set": "SV04: Paradox Rift",
+      "number": "149/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523830.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523831-normal",
+      "name": "Exploud",
+      "set": "SV04: Paradox Rift",
+      "number": "150/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523831.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523832-normal",
+      "name": "Spinda",
+      "set": "SV04: Paradox Rift",
+      "number": "151/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523832.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523833-normal",
+      "name": "Swablu - 152/182",
+      "set": "SV04: Paradox Rift",
+      "number": "152/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523833.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523834-normal",
+      "name": "Tandemaus - 153/182",
+      "set": "SV04: Paradox Rift",
+      "number": "153/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523834.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523835-normal",
+      "name": "Tandemaus - 154/182",
+      "set": "SV04: Paradox Rift",
+      "number": "154/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523835.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523836-holofoil",
+      "name": "Maushold ex",
+      "set": "SV04: Paradox Rift",
+      "number": "155/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523836.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523837-holofoil",
+      "name": "Bombirdier ex",
+      "set": "SV04: Paradox Rift",
+      "number": "156/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523837.jpg",
+      "rarity": "Double Rare"
+    },
+    {
+      "key": "en-paradox-rift-523838-normal",
+      "name": "Cyclizar - 157/182",
+      "set": "SV04: Paradox Rift",
+      "number": "157/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523838.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523839-holofoil",
+      "name": "Iron Jugulis - 158/182",
+      "set": "SV04: Paradox Rift",
+      "number": "158/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523839.jpg",
+      "rarity": "Rare"
+    },
+    {
+      "key": "en-paradox-rift-523840-normal",
+      "name": "Ancient Booster Energy Capsule",
+      "set": "SV04: Paradox Rift",
+      "number": "159/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523840.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523841-normal",
+      "name": "Counter Catcher",
+      "set": "SV04: Paradox Rift",
+      "number": "160/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523841.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523842-normal",
+      "name": "Cursed Duster",
+      "set": "SV04: Paradox Rift",
+      "number": "161/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523842.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523843-normal",
+      "name": "Defiance Vest",
+      "set": "SV04: Paradox Rift",
+      "number": "162/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523843.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523844-normal",
+      "name": "Earthen Vessel",
+      "set": "SV04: Paradox Rift",
+      "number": "163/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523844.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523845-normal",
+      "name": "Future Booster Energy Capsule",
+      "set": "SV04: Paradox Rift",
+      "number": "164/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523845.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523846-normal",
+      "name": "Larry",
+      "set": "SV04: Paradox Rift",
+      "number": "165/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523846.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523847-normal",
+      "name": "Luxurious Cape",
+      "set": "SV04: Paradox Rift",
+      "number": "166/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523847.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523848-normal",
+      "name": "Mela",
+      "set": "SV04: Paradox Rift",
+      "number": "167/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523848.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523849-normal",
+      "name": "Norman",
+      "set": "SV04: Paradox Rift",
+      "number": "168/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523849.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523850-normal",
+      "name": "Parasol Lady",
+      "set": "SV04: Paradox Rift",
+      "number": "169/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523850.jpg",
+      "rarity": "Common"
+    },
+    {
+      "key": "en-paradox-rift-523851-normal",
+      "name": "Professor Sada's Vitality",
+      "set": "SV04: Paradox Rift",
+      "number": "170/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523851.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523852-normal",
+      "name": "Professor Turo's Scenario",
+      "set": "SV04: Paradox Rift",
+      "number": "171/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523852.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523853-normal",
+      "name": "Rika",
+      "set": "SV04: Paradox Rift",
+      "number": "172/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523853.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523854-normal",
+      "name": "Roark",
+      "set": "SV04: Paradox Rift",
+      "number": "173/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523854.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523855-normal",
+      "name": "Shauntal",
+      "set": "SV04: Paradox Rift",
+      "number": "174/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523855.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523856-normal",
+      "name": "Snorlax Doll",
+      "set": "SV04: Paradox Rift",
+      "number": "175/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523856.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523857-normal",
+      "name": "Technical Machine: Blindside",
+      "set": "SV04: Paradox Rift",
+      "number": "176/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523857.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523858-normal",
+      "name": "Technical Machine: Devolution",
+      "set": "SV04: Paradox Rift",
+      "number": "177/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523858.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523859-normal",
+      "name": "Technical Machine: Evolution",
+      "set": "SV04: Paradox Rift",
+      "number": "178/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523859.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523860-normal",
+      "name": "Technical Machine: Turbo Energize",
+      "set": "SV04: Paradox Rift",
+      "number": "179/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523860.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523861-normal",
+      "name": "Techno Radar",
+      "set": "SV04: Paradox Rift",
+      "number": "180/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523861.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523862-normal",
+      "name": "Tulip",
+      "set": "SV04: Paradox Rift",
+      "number": "181/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523862.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523863-normal",
+      "name": "Medical Energy",
+      "set": "SV04: Paradox Rift",
+      "number": "182/182",
+      "language": "English",
+      "printing": "Normal",
+      "image": "assets/paradox-rift/523863.jpg",
+      "rarity": "Uncommon"
+    },
+    {
+      "key": "en-paradox-rift-523864-holofoil",
+      "name": "Crustle - 183/182",
+      "set": "SV04: Paradox Rift",
+      "number": "183/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523864.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523865-holofoil",
+      "name": "Dottler - 184/182",
+      "set": "SV04: Paradox Rift",
+      "number": "184/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523865.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523866-holofoil",
+      "name": "Toedscruel - 185/182",
+      "set": "SV04: Paradox Rift",
+      "number": "185/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523866.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523867-holofoil",
+      "name": "Magby - 186/182",
+      "set": "SV04: Paradox Rift",
+      "number": "186/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523867.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523868-holofoil",
+      "name": "Iron Moth - 187/182",
+      "set": "SV04: Paradox Rift",
+      "number": "187/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523868.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523869-holofoil",
+      "name": "Snorunt - 188/182",
+      "set": "SV04: Paradox Rift",
+      "number": "188/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523869.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523870-holofoil",
+      "name": "Mantyke - 189/182",
+      "set": "SV04: Paradox Rift",
+      "number": "189/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523870.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523871-holofoil",
+      "name": "Vanillish - 190/182",
+      "set": "SV04: Paradox Rift",
+      "number": "190/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523871.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523872-holofoil",
+      "name": "Wimpod - 191/182",
+      "set": "SV04: Paradox Rift",
+      "number": "191/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523872.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523873-holofoil",
+      "name": "Veluza - 192/182",
+      "set": "SV04: Paradox Rift",
+      "number": "192/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523873.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523874-holofoil",
+      "name": "Plusle - 193/182",
+      "set": "SV04: Paradox Rift",
+      "number": "193/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523874.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523875-holofoil",
+      "name": "Minun - 194/182",
+      "set": "SV04: Paradox Rift",
+      "number": "194/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523875.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523876-holofoil",
+      "name": "Blitzle - 195/182",
+      "set": "SV04: Paradox Rift",
+      "number": "195/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523876.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523877-holofoil",
+      "name": "Joltik - 196/182",
+      "set": "SV04: Paradox Rift",
+      "number": "196/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523877.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523878-holofoil",
+      "name": "Espathra - 197/182",
+      "set": "SV04: Paradox Rift",
+      "number": "197/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523878.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523879-holofoil",
+      "name": "Gimmighoul - 198/182",
+      "set": "SV04: Paradox Rift",
+      "number": "198/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523879.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523880-holofoil",
+      "name": "Groudon - 199/182",
+      "set": "SV04: Paradox Rift",
+      "number": "199/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523880.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523881-holofoil",
+      "name": "Mienshao - 200/182",
+      "set": "SV04: Paradox Rift",
+      "number": "200/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523881.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523882-holofoil",
+      "name": "Minior - 201/182",
+      "set": "SV04: Paradox Rift",
+      "number": "201/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523882.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523883-holofoil",
+      "name": "Garganacl - 202/182",
+      "set": "SV04: Paradox Rift",
+      "number": "202/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523883.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523884-holofoil",
+      "name": "Slither Wing - 203/182",
+      "set": "SV04: Paradox Rift",
+      "number": "203/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523884.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523885-holofoil",
+      "name": "Garbodor - 204/182",
+      "set": "SV04: Paradox Rift",
+      "number": "204/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523885.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523886-holofoil",
+      "name": "Yveltal - 205/182",
+      "set": "SV04: Paradox Rift",
+      "number": "205/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523886.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523887-holofoil",
+      "name": "Morpeko - 206/182",
+      "set": "SV04: Paradox Rift",
+      "number": "206/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523887.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523888-holofoil",
+      "name": "Brute Bonnet - 207/182",
+      "set": "SV04: Paradox Rift",
+      "number": "207/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523888.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523889-holofoil",
+      "name": "Steelix - 208/182",
+      "set": "SV04: Paradox Rift",
+      "number": "208/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523889.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523890-holofoil",
+      "name": "Ferrothorn - 209/182",
+      "set": "SV04: Paradox Rift",
+      "number": "209/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523890.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523891-holofoil",
+      "name": "Aegislash - 210/182",
+      "set": "SV04: Paradox Rift",
+      "number": "210/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523891.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523892-holofoil",
+      "name": "Aipom - 211/182",
+      "set": "SV04: Paradox Rift",
+      "number": "211/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523892.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523893-holofoil",
+      "name": "Loudred - 212/182",
+      "set": "SV04: Paradox Rift",
+      "number": "212/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523893.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523894-holofoil",
+      "name": "Swablu - 213/182",
+      "set": "SV04: Paradox Rift",
+      "number": "213/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523894.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523895-holofoil",
+      "name": "Porygon-Z - 214/182",
+      "set": "SV04: Paradox Rift",
+      "number": "214/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523895.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523896-holofoil",
+      "name": "Cyclizar - 215/182",
+      "set": "SV04: Paradox Rift",
+      "number": "215/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523896.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523897-holofoil",
+      "name": "Iron Jugulis - 216/182",
+      "set": "SV04: Paradox Rift",
+      "number": "216/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523897.jpg",
+      "rarity": "Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523898-holofoil",
+      "name": "Froslass ex - 217/182",
+      "set": "SV04: Paradox Rift",
+      "number": "217/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523898.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523899-holofoil",
+      "name": "Armarouge ex - 218/182",
+      "set": "SV04: Paradox Rift",
+      "number": "218/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523899.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523900-holofoil",
+      "name": "Garchomp ex - 219/182",
+      "set": "SV04: Paradox Rift",
+      "number": "219/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523900.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523901-holofoil",
+      "name": "Tsareena ex - 220/182",
+      "set": "SV04: Paradox Rift",
+      "number": "220/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523901.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523902-holofoil",
+      "name": "Golisopod ex - 221/182",
+      "set": "SV04: Paradox Rift",
+      "number": "221/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523902.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523903-holofoil",
+      "name": "Tapu Koko ex - 222/182",
+      "set": "SV04: Paradox Rift",
+      "number": "222/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523903.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523904-holofoil",
+      "name": "Iron Hands ex - 223/182",
+      "set": "SV04: Paradox Rift",
+      "number": "223/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523904.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523905-holofoil",
+      "name": "Cofagrigus ex - 224/182",
+      "set": "SV04: Paradox Rift",
+      "number": "224/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523905.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523906-holofoil",
+      "name": "Iron Valiant ex - 225/182",
+      "set": "SV04: Paradox Rift",
+      "number": "225/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523906.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523907-holofoil",
+      "name": "Hoopa ex - 226/182",
+      "set": "SV04: Paradox Rift",
+      "number": "226/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523907.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523908-holofoil",
+      "name": "Toxtricity ex - 227/182",
+      "set": "SV04: Paradox Rift",
+      "number": "227/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523908.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523909-holofoil",
+      "name": "Sandy Shocks ex - 228/182",
+      "set": "SV04: Paradox Rift",
+      "number": "228/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523909.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523910-holofoil",
+      "name": "Roaring Moon ex - 229/182",
+      "set": "SV04: Paradox Rift",
+      "number": "229/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523910.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523911-holofoil",
+      "name": "Aegislash ex - 230/182",
+      "set": "SV04: Paradox Rift",
+      "number": "230/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523911.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523912-holofoil",
+      "name": "Gholdengo ex - 231/182",
+      "set": "SV04: Paradox Rift",
+      "number": "231/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523912.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523913-holofoil",
+      "name": "Altaria ex - 232/182",
+      "set": "SV04: Paradox Rift",
+      "number": "232/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523913.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523914-holofoil",
+      "name": "Maushold ex - 233/182",
+      "set": "SV04: Paradox Rift",
+      "number": "233/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523914.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523915-holofoil",
+      "name": "Bombirdier ex - 234/182",
+      "set": "SV04: Paradox Rift",
+      "number": "234/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523915.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523916-holofoil",
+      "name": "Larry - 235/182",
+      "set": "SV04: Paradox Rift",
+      "number": "235/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523916.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523917-holofoil",
+      "name": "Mela - 236/182",
+      "set": "SV04: Paradox Rift",
+      "number": "236/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523917.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523918-holofoil",
+      "name": "Norman - 237/182",
+      "set": "SV04: Paradox Rift",
+      "number": "237/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523918.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523919-holofoil",
+      "name": "Parasol Lady - 238/182",
+      "set": "SV04: Paradox Rift",
+      "number": "238/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523919.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523920-holofoil",
+      "name": "Professor Sada's Vitality - 239/182",
+      "set": "SV04: Paradox Rift",
+      "number": "239/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523920.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523921-holofoil",
+      "name": "Professor Turo's Scenario - 240/182",
+      "set": "SV04: Paradox Rift",
+      "number": "240/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523921.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523922-holofoil",
+      "name": "Rika - 241/182",
+      "set": "SV04: Paradox Rift",
+      "number": "241/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523922.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523923-holofoil",
+      "name": "Roark - 242/182",
+      "set": "SV04: Paradox Rift",
+      "number": "242/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523923.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523924-holofoil",
+      "name": "Shauntal - 243/182",
+      "set": "SV04: Paradox Rift",
+      "number": "243/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523924.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523925-holofoil",
+      "name": "Tulip - 244/182",
+      "set": "SV04: Paradox Rift",
+      "number": "244/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523925.jpg",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "key": "en-paradox-rift-523926-holofoil",
+      "name": "Garchomp ex - 245/182",
+      "set": "SV04: Paradox Rift",
+      "number": "245/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523926.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523927-holofoil",
+      "name": "Golisopod ex - 246/182",
+      "set": "SV04: Paradox Rift",
+      "number": "246/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523927.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523928-holofoil",
+      "name": "Tapu Koko ex - 247/182",
+      "set": "SV04: Paradox Rift",
+      "number": "247/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523928.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523929-holofoil",
+      "name": "Iron Hands ex - 248/182",
+      "set": "SV04: Paradox Rift",
+      "number": "248/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523929.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523930-holofoil",
+      "name": "Iron Valiant ex - 249/182",
+      "set": "SV04: Paradox Rift",
+      "number": "249/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523930.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523931-holofoil",
+      "name": "Sandy Shocks ex - 250/182",
+      "set": "SV04: Paradox Rift",
+      "number": "250/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523931.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523932-holofoil",
+      "name": "Roaring Moon ex - 251/182",
+      "set": "SV04: Paradox Rift",
+      "number": "251/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523932.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523933-holofoil",
+      "name": "Gholdengo ex - 252/182",
+      "set": "SV04: Paradox Rift",
+      "number": "252/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523933.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523934-holofoil",
+      "name": "Altaria ex - 253/182",
+      "set": "SV04: Paradox Rift",
+      "number": "253/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523934.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523935-holofoil",
+      "name": "Mela - 254/182",
+      "set": "SV04: Paradox Rift",
+      "number": "254/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523935.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523936-holofoil",
+      "name": "Parasol Lady - 255/182",
+      "set": "SV04: Paradox Rift",
+      "number": "255/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523936.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523937-holofoil",
+      "name": "Professor Sada's Vitality - 256/182",
+      "set": "SV04: Paradox Rift",
+      "number": "256/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523937.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523938-holofoil",
+      "name": "Professor Turo's Scenario - 257/182",
+      "set": "SV04: Paradox Rift",
+      "number": "257/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523938.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523939-holofoil",
+      "name": "Rika - 258/182",
+      "set": "SV04: Paradox Rift",
+      "number": "258/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523939.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523940-holofoil",
+      "name": "Tulip - 259/182",
+      "set": "SV04: Paradox Rift",
+      "number": "259/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523940.jpg",
+      "rarity": "Special Illustration Rare"
+    },
+    {
+      "key": "en-paradox-rift-523941-holofoil",
+      "name": "Garchomp ex - 260/182",
+      "set": "SV04: Paradox Rift",
+      "number": "260/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523941.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-paradox-rift-523942-holofoil",
+      "name": "Iron Valiant ex - 261/182",
+      "set": "SV04: Paradox Rift",
+      "number": "261/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523942.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-paradox-rift-523943-holofoil",
+      "name": "Roaring Moon ex - 262/182",
+      "set": "SV04: Paradox Rift",
+      "number": "262/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523943.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-paradox-rift-523944-holofoil",
+      "name": "Beach Court - 263/182",
+      "set": "SV04: Paradox Rift",
+      "number": "263/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523944.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-paradox-rift-523945-holofoil",
+      "name": "Counter Catcher - 264/182",
+      "set": "SV04: Paradox Rift",
+      "number": "264/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523945.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-paradox-rift-523946-holofoil",
+      "name": "Luxurious Cape - 265/182",
+      "set": "SV04: Paradox Rift",
+      "number": "265/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523946.jpg",
+      "rarity": "Hyper Rare"
+    },
+    {
+      "key": "en-paradox-rift-523947-holofoil",
+      "name": "Reversal Energy - 266/182",
+      "set": "SV04: Paradox Rift",
+      "number": "266/182",
+      "language": "English",
+      "printing": "Holofoil",
+      "image": "assets/paradox-rift/523947.jpg",
+      "rarity": "Hyper Rare"
+    }
+  ],
+  "sourceDate": "2026-12-21",
+  "source": "https://tcgcsv.com/faq",
+  "sources": [
+    {
+      "day": "2026-12-21",
+      "url": "https://tcgcsv.com/tcgplayer/3/23286/prices"
+    }
+  ],
+  "baseline": {
+    "date": "2023-11-03",
+    "usd": null,
+    "proposed": false
+  },
+  "preview": true,
+  "previewNote": "One current Raw guide per card, dated 2026-12-21. The index start date is 3 November 2023. That launch-day set of guides is not in this file, so the index stays at — . No launch-day price was invented.",
+  "sourceVersion": "f78d68b0914a02f15f6e15e2c146e43bf0271fa1d0d02e9e97b16e928fd9474d"
+}
