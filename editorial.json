@@ -1,6 +1,6 @@
 {
   "edition": "001",
-  "preparedAt": "2026-12-21T12:35:00Z",
+  "preparedAt": "2026-12-22T12:35:00Z",
   "status": "published",
   "articles": [
     {
@@ -3149,6 +3149,142 @@
     }
   ],
   "wire": [
+    {
+      "id": "psa-graded-38-percent-of-all-pokemon-cards-in-2026-2026-12-22",
+      "eventKey": "psa-2026-annual-grading-report-pokemon-38-percent-2026-12-21",
+      "date": "2026-12-22",
+      "displayDate": "22 Dec · Grading data",
+      "category": "Grading & rules",
+      "kind": "Official report",
+      "title": "PSA Graded 38% of ALL Pokémon Slabs This Year",
+      "summary": "More than 38% of all Pokémon cards ever graded by PSA were graded in 2026 alone, according to PSA's 2026 Annual Grading Report released on 21 December.\n\nAcross all categories, PSA graded more than 28 million cards during its 2026 reporting year. To mark Pokémon's 30th anniversary, PSA highlighted the milestone on X alongside PSA 10 slabs of the three 30th Celebration English RGB Rare Mew cards.\n\nTrading card games drove the surge across the board. In a separate post from the same report, PSA said it graded 2.8 million One Piece cards in 2026 — a 627% jump year over year — overtaking both basketball and football, with roughly one in every 30 cards graded featuring Monkey D. Luffy.\n\nWhy it matters: More than a third of PSA's entire three-decade Pokémon population landed in a single year, showing how heavily modern submissions are expanding graded supply while chase cards from 30th Celebration sit above US$3,000 raw.\n\nUsual note: PSA's headline totals combine every era and grade, so overall submission volume does not tell you PSA 10 gem rates on any single card.\n\nThe numbers\n\nAs of 21 Dec 2026 (PSA 2026 Annual Grading Report & @PSAcard on X): 28M+ total cards graded by PSA in 2026; more than 38% of all Pokémon cards ever graded by PSA were graded in 2026 alone; 2.8 million One Piece cards graded (+627% year over year).\n\n30th Celebration RGB Rare Mew raw guide prices (TCGplayer market price via TCGCSV, buytrigger.cards market cache, as of 21 Dec 2026, USD, guide prices not completed sales):\n\nMew - B/RGB: US$3,974.88 as of 21 Dec 2026 (vs US$3,828.14 on 15 Dec 2026).\n\nMew - R/RGB: US$3,799.84 as of 21 Dec 2026 (vs US$3,961.33 on 15 Dec 2026).\n\nMew - G/RGB: US$3,083.34 as of 21 Dec 2026 (vs US$3,195.51 on 15 Dec 2026).\n\nSources: PSA 2026 Annual Grading Report (psacard.com/info/grading-report) and @PSAcard on X (21 Dec 2026). Not buy or sell advice.",
+      "sourceLabel": "PSA (2026 Annual Grading Report & @PSAcard)",
+      "url": "https://www.psacard.com/info/grading-report",
+      "checkedAt": "2026-12-22T12:35:00Z",
+      "sourcePublishedAt": "2026-12-21",
+      "ctaUrl": "prices/thirtieth-anniversary/",
+      "ctaLabel": "Check 30th Celebration RGB Mew prices →",
+      "visual": "source-media",
+      "image": "assets/newsroom-20261222/psa-graded-38-percent-of-all-pokemon-cards-in-2026-2026-12-22-hero.webp",
+      "imageAlt": "Curated BuyTrigger.Cards graphic showing official 30th Celebration Mew R/RGB, G/RGB and B/RGB cards beside PSA's 2026 Annual Grading Report headline: over 38% of all Pokémon cards ever graded by PSA were graded in 2026, out of 28M+ total cards graded, released 21 Dec 2026.",
+      "imageCredit": "Card images: Pokémon / TPCi. Graphic: BuyTrigger.Cards",
+      "imageSourceUrl": "https://www.psacard.com/info/grading-report",
+      "author": {
+        "id": "zara-chen",
+        "name": "Zara Chen",
+        "type": "named_ai_correspondent",
+        "label": "Correspondent",
+        "beat": "Global, US & grading"
+      },
+      "newsRevision": 1,
+      "chase_cards": [
+        {
+          "name": "Mew - R/RGB",
+          "image": "assets/thirtieth/717607.jpg",
+          "alt": "30th Celebration Mew R/RGB card.",
+          "set": "30th Celebration",
+          "number": "R/RGB",
+          "link": "https://buytrigger.cards/prices/thirtieth-anniversary/#card-717607"
+        },
+        {
+          "name": "Mew - G/RGB",
+          "image": "assets/thirtieth/717608.jpg",
+          "alt": "30th Celebration Mew G/RGB card.",
+          "set": "30th Celebration",
+          "number": "G/RGB",
+          "link": "https://buytrigger.cards/prices/thirtieth-anniversary/#card-717608"
+        },
+        {
+          "name": "Mew - B/RGB",
+          "image": "assets/thirtieth/717609.jpg",
+          "alt": "30th Celebration Mew B/RGB card.",
+          "set": "30th Celebration",
+          "number": "B/RGB",
+          "link": "https://buytrigger.cards/prices/thirtieth-anniversary/#card-717609"
+        }
+      ],
+      "chase_cards_credit": "Official English 30th Celebration RGB Rare Mew card images: Pokémon / TCGplayer. Price links go to buytrigger.cards raw price trackers.",
+      "ebay_cards": [
+        {
+          "name": "Mew - R/RGB",
+          "number": "R/RGB",
+          "set": "30th Celebration"
+        },
+        {
+          "name": "Mew - G/RGB",
+          "number": "G/RGB",
+          "set": "30th Celebration"
+        },
+        {
+          "name": "Mew - B/RGB",
+          "number": "B/RGB",
+          "set": "30th Celebration"
+        }
+      ]
+    },
+    {
+      "id": "team-up-lovebirds-latias-latios-gx-jumps-15-percent-2026-12-22",
+      "eventKey": "tcgcsv-team-up-latias-latios-gx-170-181-jump-2026-12-21",
+      "date": "2026-12-22",
+      "displayDate": "22 Dec · Price move",
+      "category": "Prices & market",
+      "kind": "Market move",
+      "title": "Team Up's LOVEBIRDS Just Jumped 15% in a Week",
+      "summary": "Sun & Moon: Team Up's Latias & Latios GX Alternate Full Art (170/181) jumped 15.1% in a week on TCGplayer's raw market guide, rising from US$4,141.06 on 14 December to US$4,766.24 as of 21 December 2026.\n\nThe card — widely known as Lovebirds — sat flat at US$4,141.06 for seven straight days from 12 to 18 December before stepping up by US$625.18 on 19 December and holding at US$4,766.24 through 21 December, according to buytrigger.cards' daily TCGCSV cache.\n\nThat puts the 2019 Tag Team grail 23.5% above its US$3,857.80 raw guide on 22 November 2026. The move stands out in a week where several newer 30th Celebration promos softened, including Espeon ex 108 (-15.0% since 15 Dec) and Pikachu ex 149/128 (-12.1%).\n\nWhy it matters: Even while fresh holiday promos cool off, flagship Sun & Moon alt arts are still pushing higher into year-end.\n\nUsual note: TCGplayer market prices are guide snapshots rather than individual completed sales, and thin supply on four-figure raw copies means a small run of trades can move the guide sharply.\n\nThe numbers\n\nAs of 21 Dec 2026. TCGplayer market price via TCGCSV (buytrigger.cards market cache, raw Holofoil, USD, guide prices not completed sales).\n\nLatias & Latios GX (Alternate Full Art, SM Team Up 170/181): US$4,766.24 as of 21 Dec 2026 (+15.1% vs US$4,141.06 on 14 Dec 2026; +23.5% vs US$3,857.80 on 22 Nov 2026).\n\nFor context, 30th Celebration Espeon ex 108: US$22.54 as of 21 Dec 2026 (-15.0% vs US$26.51 on 15 Dec 2026); Pikachu ex 149/128: US$30.33 as of 21 Dec 2026 (-12.1% vs US$34.51 on 15 Dec 2026).\n\nSource: TCGplayer via TCGCSV (buytrigger.cards market cache, 21 Dec 2026). Not buy or sell advice.",
+      "sourceLabel": "TCGplayer via TCGCSV (market cache)",
+      "url": "https://buytrigger.cards/prices/tcg-modern/#card-183899",
+      "checkedAt": "2026-12-22T12:35:00Z",
+      "sourcePublishedAt": "2026-12-21",
+      "ctaUrl": "prices/tcg-modern/",
+      "ctaLabel": "Track Latias & Latios GX in Modern Chase →",
+      "visual": "source-media",
+      "image": "assets/newsroom-20261222/team-up-lovebirds-latias-latios-gx-jumps-15-percent-2026-12-22-hero.webp",
+      "imageAlt": "Curated BuyTrigger.Cards graphic showing Latias & Latios GX Alternate Full Art 170/181 from Sun & Moon Team Up beside its 7-day raw market guide jump of +15.1% to US$4,766.24 as of 21 Dec 2026 (up from US$4,141.06 on 14 Dec 2026).",
+      "imageCredit": "Card image: Pokémon / TPCi. Graphic: BuyTrigger.Cards",
+      "imageSourceUrl": "https://buytrigger.cards/prices/tcg-modern/#card-183899",
+      "author": {
+        "id": "elliot-reed",
+        "name": "Elliot Reed",
+        "type": "named_ai_correspondent",
+        "label": "Correspondent",
+        "beat": "Markets, auctions & prices"
+      },
+      "newsRevision": 1,
+      "chase_cards": [
+        {
+          "name": "Latias & Latios GX",
+          "image": "assets/modern-001-low.webp",
+          "alt": "Sun & Moon Team Up Latias & Latios GX Alternate Full Art 170/181.",
+          "set": "Team Up",
+          "number": "170/181",
+          "link": "https://buytrigger.cards/prices/tcg-modern/#card-183899"
+        },
+        {
+          "name": "Espeon ex",
+          "image": "assets/thirtieth/713258.jpg",
+          "alt": "30th Celebration Espeon ex 108 promo.",
+          "set": "30th Celebration",
+          "number": "108",
+          "link": "https://buytrigger.cards/prices/thirtieth-anniversary/#card-713258"
+        },
+        {
+          "name": "Pikachu ex",
+          "image": "assets/thirtieth/712953.jpg",
+          "alt": "30th Celebration Pikachu ex 149/128.",
+          "set": "30th Celebration",
+          "number": "149/128",
+          "link": "https://buytrigger.cards/prices/thirtieth-anniversary/#card-712953"
+        }
+      ],
+      "chase_cards_credit": "Official English Pokémon card images: Pokémon / TCGplayer. Price links go to buytrigger.cards raw price trackers.",
+      "ebay_cards": [
+        {
+          "name": "Latias & Latios GX",
+          "number": "170/181",
+          "set": "Team Up"
+        }
+      ]
+    },
     {
       "id": "charizard-ex-crash-or-crease-ep10-2026-12-22",
       "eventKey": "crash-or-crease-ep10-charizard-ex-2026-12-22",

@@ -1,0 +1,123 @@
+{
+  "reviewer": "Vault Newsroom (Ino)",
+  "review_date": "2026-12-22",
+  "rights_basis": "Official English Pok\u00e9mon card scans already shipped in buytrigger-card-desk (assets/thirtieth/717607-717609.jpg and assets/modern-001-low.webp), credited to Pok\u00e9mon / TPCi, composed with approved BuyTrigger.Cards brand assets unchanged.",
+  "crops_checked": [
+    "1600x900 website hero full size",
+    "~393px phone width",
+    "72x64 desktop and 48x40 phone rail thumbnails",
+    "1080x1350 Mobile Bold social graphic (X/Threads/IG/FB)"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (Python), WebP quality 90 / PNG",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261222/psa-graded-38-percent-of-all-pokemon-cards-in-2026-2026-12-22-hero.webp",
+      "sha256": "9341400ea43e1545bc6caec08774ac94ea0e92d1d898482172c7e848f3d0af49",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "credit_line": "Card images: Pok\u00e9mon / TPCi. Graphic: BuyTrigger.Cards",
+      "inputs": [
+        {
+          "path": "assets/thirtieth/717607.jpg",
+          "sha256": "1d62d5464c0595c690dac5d536d11f2605da3f949df73cdb03d9f9719efbacbc",
+          "class": "permitted-media"
+        },
+        {
+          "path": "assets/thirtieth/717608.jpg",
+          "sha256": "ef56285a393e7d0f483fcfb447ecb1757a295c1e14beb43166582b51632fa350",
+          "class": "permitted-media"
+        },
+        {
+          "path": "assets/thirtieth/717609.jpg",
+          "sha256": "1c92b80f8eefee6664a7a3f1612ca4083ea0e9f61c0454019b703163abce8cd5",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ]
+    },
+    {
+      "path": "/home/box/private/buytrigger/social/newsroom-20261222/psa-graded-38-percent-of-all-pokemon-cards-in-2026-2026-12-22-social.png",
+      "sha256": "88265968e0e07663d63e19474b8cae889aa77cc761746a685fcd996367fee41e",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "credit_line": "Card images: Pok\u00e9mon / TPCi. Graphic: BuyTrigger.Cards",
+      "inputs": [
+        {
+          "path": "assets/thirtieth/717607.jpg",
+          "sha256": "1d62d5464c0595c690dac5d536d11f2605da3f949df73cdb03d9f9719efbacbc",
+          "class": "permitted-media"
+        },
+        {
+          "path": "assets/thirtieth/717608.jpg",
+          "sha256": "ef56285a393e7d0f483fcfb447ecb1757a295c1e14beb43166582b51632fa350",
+          "class": "permitted-media"
+        },
+        {
+          "path": "assets/thirtieth/717609.jpg",
+          "sha256": "1c92b80f8eefee6664a7a3f1612ca4083ea0e9f61c0454019b703163abce8cd5",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ]
+    },
+    {
+      "path": "assets/newsroom-20261222/team-up-lovebirds-latias-latios-gx-jumps-15-percent-2026-12-22-hero.webp",
+      "sha256": "e6e3304aa03157413ad924579d30c333bd61ed58f2dfc60e17b002a58ed69721",
+      "size_px": [
+        1600,
+        900
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "credit_line": "Card image: Pok\u00e9mon / TPCi. Graphic: BuyTrigger.Cards",
+      "inputs": [
+        {
+          "path": "assets/modern-001-low.webp",
+          "sha256": "e9ed0769799c2263ce953dc02aad067f2201b5c4c5cd9cad483f1785e34866bc",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ]
+    },
+    {
+      "path": "/home/box/private/buytrigger/social/newsroom-20261222/team-up-lovebirds-latias-latios-gx-jumps-15-percent-2026-12-22-social.png",
+      "sha256": "e2710024cdef03c86e24dd17f0dd80d871a5b9a13c41ef2def5093d9f19cfe84",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "credit_line": "Card image: Pok\u00e9mon / TPCi. Graphic: BuyTrigger.Cards",
+      "inputs": [
+        {
+          "path": "assets/modern-001-low.webp",
+          "sha256": "e9ed0769799c2263ce953dc02aad067f2201b5c4c5cd9cad483f1785e34866bc",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ]
+    }
+  ]
+}
