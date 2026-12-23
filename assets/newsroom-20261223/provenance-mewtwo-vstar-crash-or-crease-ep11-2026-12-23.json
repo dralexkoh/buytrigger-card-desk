@@ -1,0 +1,32 @@
+{
+  "reviewer": "Vault Captain executor (Crash or Crease ep11 run)",
+  "review_date": "2026-12-23",
+  "rights_basis": "Brand assets used unchanged. Card scan is the official printing image, credited. No sold-copy photos used (eBay UK returned HTTP 403 to this box).",
+  "credit_line": "Card pictures: official Mewtwo VSTAR GG44/GG70 scan (TCGdex), not the sold copies. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "1080x1350 full size",
+    "~393px phone width",
+    "Instagram 3:4 centre crop (34px each side)",
+    "72x90 and 48x60 rail thumbnails"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (episode folder build_card.py), WebP conversion quality 90",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261223/mewtwo-vstar-crash-or-crease-ep11-2026-12-23-hero.webp",
+      "sha256": "be4f6d7e77b9d1b341c9a198b7f3c8548ff566b1695d69230ae659f1403caec1",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/news/series/crash-or-crease/ep11-mewtwo-vstar/card-1080x1350.png",
+          "sha256": "fcf3648b9922add17811948ecb1ee542d66073ee9fbfa6009b77d127e8794645",
+          "class": "episode card (official card scan + brand assets)"
+        }
+      ]
+    }
+  ]
+}

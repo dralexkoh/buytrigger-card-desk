@@ -73,8 +73,8 @@ class CardImages(unittest.TestCase):
         self.images = card_images(ROOT)
 
     def test_blocks_match_shipped_files_and_leave_three_without_a_picture(self):
-        self.assertEqual(len(self.cards), 151)
-        self.assertEqual(len(self.images), 102)
+        self.assertEqual(len(self.cards), 152)
+        self.assertEqual(len(self.images), 103)
         keys = {f"{card['name']}|{card['number']}|{card['set']}" for card in self.cards}
         self.assertEqual(set(self.images) | MISSING, keys)
         for key in MISSING:
