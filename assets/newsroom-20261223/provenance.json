@@ -1,0 +1,63 @@
+{
+  "batch": "newsroom-20261223",
+  "created_at": "2026-12-23T12:35:00Z",
+  "reviewer": "Vault Newsroom (Ino)",
+  "review_date": "2026-12-23",
+  "crops_checked": [
+    "1600x900 desktop hero",
+    "1080x1350 social portrait",
+    "393px mobile"
+  ],
+  "items": [
+    {
+      "output_path": "assets/newsroom-20261223/delta-reign-mega-rayquaza-ex-drops-14-percent-2026-12-23-hero.webp",
+      "sha256": "fbafc8afa13c2642aeb2b2eaf0f10a8fe477235b808af017631982260eb7eee9",
+      "social_output_path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-23-01-delta-reign-mega-rayquaza-drops-14.png",
+      "social_sha256": "0d4df5a8819d38791733cf7046394eb70efdd7ea5463bbf9008a0d86ab93bb67",
+      "inputs": [
+        {
+          "path": "assets/delta-reign/728062.jpg",
+          "sha256": "922b839b892ab8d9e53dac19b2dad9cd84865e2d664a033e3976758c37360524",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/workspace/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ],
+      "rights_basis": "Official English Pok\u00e9mon TCG card scan from repo market-cache asset + owner-locked BuyTrigger.Cards brand assets.",
+      "credit_line": "Card image: Pok\u00e9mon / TPCi. Source: TCGplayer via TCGCSV (as of 22 Dec 2026). Graphic: BuyTrigger.Cards"
+    },
+    {
+      "output_path": "assets/newsroom-20261223/thirtieth-celebration-espeon-gengar-mew-ex-slide-2026-12-23-hero.webp",
+      "sha256": "00c64e5cbdabad7d601bcb8d813c02e9ee827ea797c0a5e9fc11631704135e58",
+      "social_output_path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-23-02-thirtieth-espeon-gengar-mew-slide.png",
+      "social_sha256": "0edd2e984cec9fb10c2f6a083154c50a5dd005be02a2629f78ecd9c128881f9d",
+      "inputs": [
+        {
+          "path": "assets/thirtieth/713258.jpg",
+          "sha256": "8abaff3a2aa0c0921fdf816fc67c2c2c009b1f2a5eb354d605441b233c5e5f4e",
+          "class": "permitted-media"
+        },
+        {
+          "path": "assets/thirtieth/717610.jpg",
+          "sha256": "76a61620f52ba95d5b47f159ab91dc509ece90b1ae61ee1d6fbb42046c65fc2d",
+          "class": "permitted-media"
+        },
+        {
+          "path": "assets/thirtieth/696688.jpg",
+          "sha256": "1e4bee7432fcba16c7ad5d2692297754b0eef8b215ba28ef2def522b19c59b38",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/workspace/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ],
+      "rights_basis": "Official English Pok\u00e9mon TCG card scans from repo market-cache assets + owner-locked BuyTrigger.Cards brand assets.",
+      "credit_line": "Card images: Pok\u00e9mon / TPCi. Source: TCGplayer via TCGCSV (as of 22 Dec 2026). Graphic: BuyTrigger.Cards"
+    }
+  ]
+}
