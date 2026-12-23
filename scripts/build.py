@@ -301,7 +301,7 @@ future_roster=json.loads((P/'future-grails.json').read_text())
 future=BeautifulSoup((P/'index.html').read_text(),'html.parser');future.body['data-route']='future-grails'
 future_title='Future Grails'
 future.title.string=future_title+' · BuyTrigger.Cards'
-future_description='Low-Gem English Future Grails: 31 verified English cards with English PSA 10 pop, gem rate and PSA 10 / raw multipliers. Prices from PriceCharting, checked 23 Dec 2026. Pop from the PSA Population Report, updated 22 Dec 2026.'
+future_description='Low-Gem English Future Grails: 33 verified English cards with English PSA 10 pop, gem rate and PSA 10 / raw multipliers. Prices from PriceCharting, checked 23 Dec 2026. Pop from the PSA Population Report, updated 22 Dec 2026.'
 for tag,key,value in [('link[rel=canonical]','href',BASE+'undervalued-future-grails.html'),('meta[property="og:url"]','content',BASE+'undervalued-future-grails.html'),('meta[property="og:title"]','content',future_title+' · BuyTrigger.Cards'),('meta[property="og:description"]','content',future_description),('meta[name=description]','content',future_description)]:
  future.select_one(tag)[key]=value
 future.select_one('main').clear();future.select_one('main').append(BeautifulSoup(future_grails_html(future_roster),'html.parser'))

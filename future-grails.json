@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Future Grails",
-  "summary": "Low-Gem English Future Grails: 31 verified English cards where rough print runs and scarce PSA 10 pops create PSA 10 multipliers from about 5.5× to 54×, starting with sub-22% gem-rate Illustration Rares.",
+  "summary": "Low-Gem English Future Grails: 33 verified English cards where rough print runs and scarce PSA 10 pops create PSA 10 multipliers from about 5.5× to 54×, starting with sub-22% gem-rate Illustration Rares.",
   "defaultSort": "gemRateAsc",
   "priceSource": "PriceCharting",
   "priceCheckedAt": "2026-12-23",
@@ -534,6 +534,40 @@
       "gradedPop": 16940,
       "gemRate": 33.6,
       "thesis": "Temporal Forces Gengar-line chase Illustration Rare at 33.6% English gem rate (~6.6× raw)."
+    },
+    {
+      "id": "mimikyu-paf-160-en",
+      "slug": "mimikyu-paf",
+      "name": "Mimikyu",
+      "set": "Paldean Fates",
+      "setCode": "PAF",
+      "number": "160/091",
+      "language": "en",
+      "image": "assets/public-targets/future-grail-mimikyu-paf-en.webp",
+      "rawUsd": 50.41,
+      "psa10Usd": 576.37,
+      "multiplier": 11.4,
+      "psa10Pop": 515,
+      "gradedPop": 1395,
+      "gemRate": 36.9,
+      "thesis": "Popular Paldean Fates Baby Shiny Mimikyu (~10 PSA 10 sales in 3 months) with an 11.4× PSA 10 spread and 36.9% English gem rate."
+    },
+    {
+      "id": "mimikyu-v-bst-148-en",
+      "slug": "mimikyu-v",
+      "name": "Mimikyu V",
+      "set": "Battle Styles",
+      "setCode": "BST",
+      "number": "148/163",
+      "language": "en",
+      "image": "assets/public-targets/future-grail-mimikyu-v-en.webp",
+      "rawUsd": 50.0,
+      "psa10Usd": 496.7,
+      "multiplier": 9.9,
+      "psa10Pop": 621,
+      "gradedPop": 1055,
+      "gemRate": 58.9,
+      "thesis": "High-liquidity Mimikyu V Full Art (~2 PSA 10 sales/week) combining a ~10× PSA 10 spread with a 58.9% gem rate on clean copies."
     }
   ]
 }
