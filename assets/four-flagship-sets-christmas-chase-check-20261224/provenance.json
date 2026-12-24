@@ -1,0 +1,395 @@
+{
+  "slug": "four-flagship-sets-christmas-chase-check",
+  "created": "2026-12-24 (JST)",
+  "status": "published 24 Dec 2026; Alex approved via Vault Captain 24 Dec 2026 19:10 JST: headline \"Only ONE of Four Flagship Pokémon Sets Climbed Into Christmas\", TCGplayer guide-price basis labelled as guide prices, not completed sales, and credited official TCGplayer scans",
+  "price_basis": "TCGplayer market price (guide), raw, mixed condition, USD, via TCGCSV. Baselines: 16 Nov 2026 (SV 151, Prismatic Evolutions, Delta Reign) and 14 Nov 2026 (30th Celebration). Current: 23 Dec 2026 20:03 GMT. Guide prices, not completed sales.",
+  "inputs": [
+    {
+      "path": "art/502556.jpg",
+      "sha256": "df9e35c4c887c56c27c694e27d1c1457b7cccefd16ef96c23ab59b8d7735ba95",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/502556_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "art/517045.jpg",
+      "sha256": "49ab157be44087673a1e9aca4ab8b3bc91d5740519a73688ca92c035a813d11e",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/517045_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "art/517048.jpg",
+      "sha256": "50b85922070a0c44506b60a013ea1fb6ac3dee15087c9e69138eed58a80bcf5d",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/517048_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "art/610510.jpg",
+      "sha256": "eccf145158df0a2571e203bf6a6ebeb32e39a374faab6b7e2fe86deb07b6056f",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/610510_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "art/610511.jpg",
+      "sha256": "a155120165a518ee1db0264b009a5ec2ec2a6224bfe0c967ff9c5e4d1955c1a4",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/610511_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "art/610516.jpg",
+      "sha256": "a4043f249af0ffb52f4676649c7aa224dc8158c76f1ca0ecf1b8cb88d0ed9b86",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/610516_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "art/713258.jpg",
+      "sha256": "049adcd8086f37fc968e2ba181bda31ede12c86e916a501d62518b98660b978a",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/713258_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "art/714372.jpg",
+      "sha256": "80fbbccfb625e62d3b29c39f1a263efb201527333723773b5e8888995eb228ce",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/714372_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "art/714386.jpg",
+      "sha256": "bd8dc3095ea1f27cdd31afb213dc895b32026ea02100124f62d8a9eb97f209cd",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/714386_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "art/717609.jpg",
+      "sha256": "af17f5e9cebf6f9fbbf54932812546383cdd2949d88322b5e6d850a34b38e3f2",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/717609_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "art/726574.jpg",
+      "sha256": "baae80d136c1e45b235af8e384e5c20af2fcc417a85ef2efea4a26b27756bf2f",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/726574_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "art/728061.jpg",
+      "sha256": "aa46c56d3c1d73a760e54eb0071bacde4110d03ede036bc013706edb8ed99823",
+      "class": "permitted-media",
+      "source_url": "https://tcgplayer-cdn.tcgplayer.com/product/728061_in_1000x1000.jpg",
+      "accessed": "2026-12-24",
+      "rights_basis": "Official TCGplayer product card scan (permitted per buytrigger-brand and chase-content-plan)",
+      "credit": "Card image: TCGplayer. Card artwork © Pokémon."
+    },
+    {
+      "path": "previews/assets/logo-gengar-vaporeon-v1.png",
+      "sha256": "303e7a82ef8ebe755375d864029ab623c55b6272c44cec15462539cc5c25a4fa",
+      "class": "brand-asset",
+      "rights_basis": "Owner-locked BuyTrigger.Cards brand asset used unchanged",
+      "credit": "Brand asset: BuyTrigger.Cards"
+    },
+    {
+      "path": "previews/assets/buytrigger-cards-wordmark-v2.svg",
+      "sha256": "5379189634f34830db980e66a7a6eebd6953188c30b223584d3ae4663ae0c040",
+      "class": "brand-asset",
+      "rights_basis": "Owner-locked BuyTrigger.Cards brand asset used unchanged",
+      "credit": "Brand asset: BuyTrigger.Cards"
+    },
+    {
+      "path": "previews/assets/family.png",
+      "sha256": "9fbeb09c2c00aa27bc87264483a79d307ce29e47216acbb2aa449ab7efd03e14",
+      "class": "brand-asset",
+      "rights_basis": "Owner-locked BuyTrigger.Cards brand asset used unchanged",
+      "credit": "Brand asset: BuyTrigger.Cards"
+    }
+  ],
+  "outputs": [
+    {
+      "output": "PREVIEW-for-Alex.pdf",
+      "sha256": "533bb18ccc9d1c43ab6ba9b2082de1853c5ddfb0a2ba8196ba391c25ef675f05",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": false,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "hero-1600x900.png",
+      "sha256": "82bb661ce2ccbc832e6f3d25e2f46c33017f9479b47c9e541bc040af323c26d8",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": true,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "hero-1080x1350.png",
+      "sha256": "e42f0fd209b46fd44e684fd49eed6ca024c8087ee6b5148e8c54f6092d76fdc8",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": true,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "live/hero-1600x900.png",
+      "sha256": "2a8bc37494a0026bf216b7894e9ffa2b43cd5ca200446effff5413bdb151545e",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": false,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "live/hero-1080x1350.png",
+      "sha256": "0b111f940912785f7ee397db7c489c21e0a22053f8996f8dca9d696ae6780b8b",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": false,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "figures/fig-four-sets-total-change-1600x900.png",
+      "sha256": "a0373fdecdef028fb75300b5f330012050b9aed92aaf4847e7f82bfc334527db",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": true,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "figures/fig-four-sets-total-change-1080x1350.png",
+      "sha256": "a28714fad986713262484950dad4d55bece6850c820740b3ece04f02826b4e4f",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": true,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "live/figures/fig-four-sets-total-change-1600x900.png",
+      "sha256": "3f54f4f47fdf651e18f2183e52d98be39872dd5524cd79664980b21d4b2e0382",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": false,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "live/figures/fig-four-sets-total-change-1080x1350.png",
+      "sha256": "b8ce7037ad1ff6f10e1696c8bac02e6bfa35c2309dbf193bfbe1195a35ca1784",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": false,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "figures/fig-top-movers-40-cards-1600x900.png",
+      "sha256": "16316397925b55d3ad35980e142114fe395fcb526f5237eeb2ea835cea731ddd",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": true,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "figures/fig-top-movers-40-cards-1080x1350.png",
+      "sha256": "f79944864f51a56fc301e6d7d469d553ac49ffd88935dc32c29c730c2acd2075",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": true,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "live/figures/fig-top-movers-40-cards-1600x900.png",
+      "sha256": "2031c2c90574607f8d1e7451177a3bc18e3a0f2517cd2ac480bc35b1f2b57ad3",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": false,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "live/figures/fig-top-movers-40-cards-1080x1350.png",
+      "sha256": "352cc9bf7084ad6acb9d463231186c59c11d7e54de2b0e722591aa24a2926992",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": false,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "previews/desktop-1366.png",
+      "sha256": "4d24c9a02b4a5607b3714c586e73d603162016d53c79576b63972ff085f6b001",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": false,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "previews/mobile-390.png",
+      "sha256": "c7f59b51def033cc8dfa3730de574cc64320d61da80d4a159d9273f52012c1cd",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": false,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    },
+    {
+      "output": "previews/contact-sheet.png",
+      "sha256": "992690d81f2131245dbd12f1ce2f3478fbbb20251f9d187b5fdcac1413eac112",
+      "tool": "Headless google-chrome + Python/Pillow (build/make_graphics.py, build/render_preview.py); no AI image generation",
+      "draftWatermark": false,
+      "credit": "Card images: TCGplayer. Card artwork © Pokémon. Graphic: BuyTrigger.Cards.",
+      "reviewer": "Vault Newsroom · Ino",
+      "review_date": "2026-12-24",
+      "crops_checked": [
+        "full",
+        "393px-phone",
+        "72x64-rail",
+        "48x40-rail",
+        "instagram-3x4-grid"
+      ]
+    }
+  ]
+}

@@ -38,9 +38,9 @@ test('current edition rail is the three newest published Features after the home
   const cards=select(editorial);
   assert.equal(cards.length,3);
   assert.deepEqual(cards.map(a=>a.slug),[
+    'four-flagship-sets-christmas-chase-check',
     'japan-chase-budget-tiers-yen',
     'psa-london-modern-chase-grading-maths',
-    'japanese-vs-english-same-art-chase-prices',
   ]);
   assert.ok(cards.every(a=>a.slug!==editorial.featuredArticle&&a.status==='published'));
   const stamps=cards.map(a=>a.publishedAt);

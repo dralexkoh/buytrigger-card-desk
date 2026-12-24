@@ -106,9 +106,9 @@ test('current edition more-features rail and week filters follow live editorial 
   const api=select(editorial);
   assert.equal(api.desk,'psa-value-returns');
   assert.deepEqual(api.more.map(a=>a.slug),[
+    'four-flagship-sets-christmas-chase-check',
     'japan-chase-budget-tiers-yen',
     'psa-london-modern-chase-grading-maths',
-    'japanese-vs-english-same-art-chase-prices',
   ]);
   assert.ok(api.more.every(a=>a.slug!==editorial.featuredArticle&&a.slug!==api.desk&&a.status==='published'));
   assert.deepEqual(api.weeks,[
@@ -120,5 +120,6 @@ test('current edition more-features rail and week filters follow live editorial 
     ['2026-11-30','30 Nov–6 Dec'],
     ['2026-12-07','7–13 Dec'],
     ['2026-12-14','14–20 Dec'],
+    ['2026-12-21','21–27 Dec'],
   ]);
 });
