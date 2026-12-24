@@ -1,0 +1,32 @@
+{
+  "reviewer": "Vault Captain executor (Crash or Crease ep12 run)",
+  "review_date": "2026-12-24",
+  "rights_basis": "Brand assets used unchanged. Card scan is the official printing image, credited. No sold-copy photos used (eBay UK returned HTTP 403 to this box).",
+  "credit_line": "Card pictures: official Umbreon ex 161/131 scan (TCGdex), not the sold copies. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "1080x1350 full size",
+    "~393px phone width",
+    "Instagram 3:4 centre crop (34px each side)",
+    "72x90 and 48x60 rail thumbnails"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (episode folder build_card.py), WebP conversion quality 90",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261224/umbreon-ex-crash-or-crease-ep12-2026-12-24-hero.webp",
+      "sha256": "f15d1581a53430bf2b7b89130be9cbce955926cfd266821def10312f23269d16",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/news/series/crash-or-crease/ep12-umbreon-ex/card-1080x1350.png",
+          "sha256": "3ae4c7caf7ff71014076ed20dc386654164452c621e2a9e17aaabfd96700bfef",
+          "class": "episode card (official card scan + brand assets)"
+        }
+      ]
+    }
+  ]
+}
