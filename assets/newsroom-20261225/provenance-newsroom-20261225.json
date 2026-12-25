@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-25",
+  "reviewer": "Vault Newsroom (Ino)",
+  "reviewDate": "2026-12-25",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261225/gold-star-umbreon-psa-10-hits-4-86m-on-alt-2026-12-25-hero.webp",
+      "sha256": "bf7cfd9915832164f40540f7a82845d546f8c97047273008be2521d9e7666ba5",
+      "size": "1600x900",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        },
+        {
+          "path": "/workspace/newsroom-2026-12-25/alt-umbreon-gs.jpg",
+          "sha256": "d1209b42947daeadf70e4d9d5b181572c9d470c0632102dfb2f6ec3595f4039e",
+          "class": "permitted-media",
+          "sourceUrl": "https://alt.xyz/itm/248ad12a-2986-47d2-961e-4ccfef1fa24d"
+        }
+      ],
+      "rightsBasis": "Editorial reporting on Alt auction lot with credit",
+      "credit": "Image: Alt (alt.xyz). Graphic: BuyTrigger.Cards"
+    },
+    {
+      "path": "assets/newsroom-20261225/alt-umbreon-gold-star-026-psa10-152362403.webp",
+      "sha256": "1e1af60112c6eb865749e835f0cd74041d808dd4c98f6631eca25a7382139522",
+      "inputs": [
+        {
+          "path": "/workspace/newsroom-2026-12-25/alt-umbreon-gs.jpg",
+          "sha256": "d1209b42947daeadf70e4d9d5b181572c9d470c0632102dfb2f6ec3595f4039e",
+          "class": "permitted-media",
+          "sourceUrl": "https://alt.xyz/itm/248ad12a-2986-47d2-961e-4ccfef1fa24d"
+        }
+      ],
+      "rightsBasis": "Editorial reporting on Alt auction lot with credit",
+      "credit": "Image: Alt (alt.xyz)"
+    },
+    {
+      "path": "assets/newsroom-20261225/mewtwo-tekno-topps-chrome-psa-10-sells-110k-2026-12-25-hero.webp",
+      "sha256": "32a83a12ceb3a9c299372c7195cfb6a38490f599802de7051731108fb91fb513",
+      "size": "1600x900",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        },
+        {
+          "path": "/workspace/newsroom-2026-12-25/psa-mewtwo-tekno.jpg",
+          "sha256": "5d68a63717f83875cd3c54e31ea93e9cd702356742f75e78fc4d4b2e04bcb5fd",
+          "class": "permitted-media",
+          "sourceUrl": "https://x.com/PSAcard/status/2136205274566303752"
+        }
+      ],
+      "rightsBasis": "Editorial reporting on PSA official X announcement with credit",
+      "credit": "Image: PSA (@PSAcard). Graphic: BuyTrigger.Cards"
+    },
+    {
+      "path": "assets/newsroom-20261225/psa-topps-chrome-mewtwo-tekno-150-psa10-100397616.webp",
+      "sha256": "cfa4cc8a8d7b31a07c193d53702f0f9bf22ce47dff7f03878fab12a687cad510",
+      "inputs": [
+        {
+          "path": "/workspace/newsroom-2026-12-25/psa-mewtwo-tekno.jpg",
+          "sha256": "5d68a63717f83875cd3c54e31ea93e9cd702356742f75e78fc4d4b2e04bcb5fd",
+          "class": "permitted-media",
+          "sourceUrl": "https://x.com/PSAcard/status/2136205274566303752"
+        }
+      ],
+      "rightsBasis": "Editorial reporting on PSA official X announcement with credit",
+      "credit": "Image: PSA (@PSAcard)"
+    }
+  ]
+}
