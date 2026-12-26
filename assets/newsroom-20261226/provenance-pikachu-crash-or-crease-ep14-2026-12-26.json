@@ -1,0 +1,32 @@
+{
+  "reviewer": "Vault Captain executor (Crash or Crease ep14 run)",
+  "review_date": "2026-12-26",
+  "rights_basis": "Brand assets used unchanged. Card scan is the official printing image, credited. No sold-copy photos used (eBay UK returned HTTP 403 to this box).",
+  "credit_line": "Card pictures: official Pikachu 131/091 scan (TCGdex), not the sold copies. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "1080x1350 full size",
+    "~393px phone width",
+    "Instagram 3:4 centre crop (34px each side)",
+    "72x90 and 48x60 rail thumbnails"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (episode folder build_card.py), WebP conversion quality 90",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261226/pikachu-crash-or-crease-ep14-2026-12-26-hero.webp",
+      "sha256": "927d3c3674310abc48134823c4feb26a49b95122231685c32bc41650d0389630",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/news/series/crash-or-crease/ep14-pikachu/card-1080x1350.png",
+          "sha256": "3a84e37015b823068ee554a1c9838786b6677bccd1701631af24e9729335def5",
+          "class": "episode card (official card scan + brand assets)"
+        }
+      ]
+    }
+  ]
+}
