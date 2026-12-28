@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-28",
+  "reviewer": "Vault Newsroom (Ino)",
+  "reviewDate": "2026-12-28",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261228/psa-graded-1-7-million-pikachu-2026-report-2026-12-28-hero.webp",
+      "sha256": "94717b2881177de10ffa3e0aeb6606a12f5584e6ea9e73aaffbf0b8fdeb3edbe",
+      "size": "1600x900",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        },
+        {
+          "path": "/workspace/newsroom-20261228/psa-pikachu-graded.jpg",
+          "sha256": "e5e924c6b16cb67e544b7b6f6f82e6b272b28f495bddcbf08d7635b194b3b68f",
+          "class": "permitted-media",
+          "sourceUrl": "https://x.com/PSAcard/status/2136235474297421853",
+          "mediaUrl": "https://pbs.twimg.com/media/HaR4U9cXMAAF3-y.jpg"
+        }
+      ],
+      "rightsBasis": "Editorial reporting on PSA's own published grading report media with credit",
+      "credit": "Image: PSA. Graphic: BuyTrigger.Cards"
+    },
+    {
+      "path": "assets/newsroom-20261228/psa-pikachu-ex-30th-150-128-psa10-177161345.webp",
+      "sha256": "f44a38c55f2750a7dba9d1a6e6575816f1821461453a35162c51392c6a5fe441",
+      "inputs": [
+        {
+          "path": "/workspace/newsroom-20261228/psa-pikachu-graded.jpg",
+          "sha256": "e5e924c6b16cb67e544b7b6f6f82e6b272b28f495bddcbf08d7635b194b3b68f",
+          "class": "permitted-media",
+          "sourceUrl": "https://x.com/PSAcard/status/2136235474297421853",
+          "mediaUrl": "https://pbs.twimg.com/media/HaR4U9cXMAAF3-y.jpg"
+        }
+      ],
+      "rightsBasis": "Editorial reporting on PSA's own published grading report media with credit",
+      "credit": "Slab photo: PSA"
+    }
+  ]
+}
