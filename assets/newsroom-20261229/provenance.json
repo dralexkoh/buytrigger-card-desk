@@ -1,0 +1,43 @@
+{
+  "batch": "newsroom-20261229",
+  "created_at": "2026-12-29T12:45:00Z",
+  "reviewer": "Vault Newsroom (Ino)",
+  "review_date": "2026-12-29",
+  "crops_checked": [
+    "1600x900 desktop hero",
+    "1080x1350 social portrait",
+    "393px mobile"
+  ],
+  "items": [
+    {
+      "output_path": "assets/newsroom-20261229/thirtieth-celebration-espeon-promo-bounces-30-percent-2026-12-29-hero.webp",
+      "sha256": "2eeb265cc8839abe5cb023cef1db6dda0c90c282dad0d8bb5c7675f174e35e2f",
+      "social_output_path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-29-01-thirtieth-espeon-promo-bounces-30.png",
+      "social_sha256": "8ff0622b0c154f6e9224ea300e2ae9f6d6a2c2997184a6a3c99831d368e01613",
+      "inputs": [
+        {
+          "path": "assets/thirtieth/713256.jpg",
+          "sha256": "bb30fc872803d4499d541a9177e004a8ca54a934cebed14e9020bbc5ecef5d2f",
+          "class": "permitted-media"
+        },
+        {
+          "path": "assets/thirtieth/713258.jpg",
+          "sha256": "8abaff3a2aa0c0921fdf816fc67c2c2c009b1f2a5eb354d605441b233c5e5f4e",
+          "class": "permitted-media"
+        },
+        {
+          "path": "assets/thirtieth/713259.jpg",
+          "sha256": "d0d2ed913aa19c519beba3ede125f749ea5fe4bb3b8ecf611298d0ecc11efeb5",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ],
+      "rights_basis": "Official English Pokémon TCG card scans from repo market-cache assets + owner-locked BuyTrigger.Cards brand assets.",
+      "credit_line": "Card images: Pokémon / TPCi. Source: TCGplayer via TCGCSV (as of 28 Dec 2026). Graphic: BuyTrigger.Cards"
+    }
+  ]
+}
