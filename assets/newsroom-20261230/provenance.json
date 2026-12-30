@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-30",
+  "reviewer": "Vault Newsroom (Ino)",
+  "reviewDate": "2026-12-30",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261230/arceus-design-contest-psa-10-sells-880k-on-alt-2026-12-30-hero.webp",
+      "sha256": "11f4cfdea8f5d39f4fdbbc1c476af2524e973e51137fdf7f3675ae6b70703f7b",
+      "size": "1600x900",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        },
+        {
+          "path": "/workspace/newsroom-2026-12-30/alt-arceus-6th.jpg",
+          "sha256": "57a6c658279744f897613dd523844fbeff04009d841ffd06a074cac105734195",
+          "class": "permitted-media",
+          "sourceUrl": "https://alt.xyz/itm/6944be2f-deb2-4c87-af31-80d3cd281fe7"
+        }
+      ],
+      "rightsBasis": "Editorial reporting on Alt auction lot with credit",
+      "credit": "Image: Alt (alt.xyz). Graphic: BuyTrigger.Cards"
+    },
+    {
+      "path": "assets/newsroom-20261230/alt-arceus-design-contest-6th-grade-psa10-62892650.webp",
+      "sha256": "848ad1092816b6ee3aef0ac20b662adcb84924abd2d69ccb2c827c34a3f8789f",
+      "inputs": [
+        {
+          "path": "/workspace/newsroom-2026-12-30/alt-arceus-6th.jpg",
+          "sha256": "57a6c658279744f897613dd523844fbeff04009d841ffd06a074cac105734195",
+          "class": "permitted-media",
+          "sourceUrl": "https://alt.xyz/itm/6944be2f-deb2-4c87-af31-80d3cd281fe7"
+        }
+      ],
+      "rightsBasis": "Editorial reporting on Alt auction lot with credit",
+      "credit": "Image: Alt (alt.xyz)"
+    }
+  ]
+}
