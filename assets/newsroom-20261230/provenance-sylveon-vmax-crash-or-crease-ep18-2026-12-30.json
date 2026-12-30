@@ -1,0 +1,32 @@
+{
+  "reviewer": "Vault Captain executor (Crash or Crease ep18 run)",
+  "review_date": "2026-12-30",
+  "rights_basis": "Brand assets used unchanged. Card scan is the official printing image, credited. No sold-copy photos used (eBay UK returned HTTP 403 to this box).",
+  "credit_line": "Card pictures: official Sylveon VMAX 212/203 scan (TCGdex), not the sold copies. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "1080x1350 full size",
+    "~393px phone width",
+    "Instagram 3:4 centre crop (34px each side)",
+    "72x90 and 48x60 rail thumbnails"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (episode folder build_card.py), WebP conversion quality 90",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20261230/sylveon-vmax-crash-or-crease-ep18-2026-12-30-hero.webp",
+      "sha256": "10aaa091cd7d8d999f6394f3ab68826b1eda2d601ea008ad1e791c09b69fc708",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/news/series/crash-or-crease/ep18-sylveon-vmax/card-1080x1350.png",
+          "sha256": "26399d5dd152ca6d6e571f2e3707908fb3ff556ffcac73755510bc7d4ef27581",
+          "class": "episode card (official card scan + brand assets)"
+        }
+      ]
+    }
+  ]
+}
