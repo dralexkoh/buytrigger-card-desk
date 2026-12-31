@@ -1,0 +1,34 @@
+{
+  "batch": "newsroom-20261231",
+  "created_at": "2026-12-31T12:50:00Z",
+  "reviewer": "Vault Newsroom (Ino)",
+  "review_date": "2026-12-31",
+  "crops_checked": [
+    "1600x900 desktop hero",
+    "1080x1350 social portrait",
+    "393px mobile"
+  ],
+  "items": [
+    {
+      "output_path": "assets/newsroom-20261231/mega-gengar-ex-284-ascended-heroes-keeps-climbing-2026-12-31-hero.webp",
+      "sha256": "caf2ce7a3e6c3eb8ea78910570e90e53cc41fb80ae6ebd700dba40926bd10462",
+      "social_output_path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2026-12-31-01-mega-gengar-ex-keeps-climbing.png",
+      "social_sha256": "935c85c9a1e9bd04f2005c9b983372a94440937e84692eb2b70d23395e728fc8",
+      "inputs": [
+        {
+          "path": "assets/ascended-heroes/676096.jpg",
+          "sha256": "c0f4ad8460dcd820e5ae447df34b4c6c9925547a8bde77c2d1f0df52510705e8",
+          "class": "permitted-media"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ],
+      "generation": "Composed with Pillow (/workspace/newsroom-run/hero.py); no generative tools. Wordmark set in Gelasio Bold (Georgia not installed), flagged.",
+      "rights_basis": "Official English Pokémon TCG card scan from repo market-cache assets + owner-locked BuyTrigger.Cards brand assets.",
+      "credit_line": "Card image: Pokémon / TPCi. Source: TCGplayer via TCGCSV (as of 30 Dec 2026). Graphic: BuyTrigger.Cards"
+    }
+  ]
+}
