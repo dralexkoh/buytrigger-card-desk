@@ -3229,6 +3229,42 @@
   ],
   "wire": [
     {
+      "id": "rayquaza-v-crash-or-crease-ep20-2027-01-01",
+      "eventKey": "crash-or-crease-ep20-rayquaza-v-2027-01-01",
+      "date": "2027-01-01",
+      "displayDate": "1 Jan · Crash or Crease",
+      "category": "Price action",
+      "kind": "Crash or Crease",
+      "title": "Rayquaza V 'crash'? The cheap copy was tagged LP",
+      "summary": "Crash or Crease, episode 20: Rayquaza V, 194/203 (Evolving Skies), the Alternate Full Art Ultra Rare illustrated by Ryuta Fuse. On 22 Dec 2026, a UK-located eBay UK auction copy sold for €197.58, about £165.19 at the ECB rate of €1 = £0.83609 on 22 Dec 2026. lastsold.com tags that sale LP. On 7 Dec 2026, another UK-located eBay UK auction copy sold for €341.12, about £285.42 at the ECB rate of €1 = £0.8367 on 7 Dec 2026. lastsold.com tags that one NM.\n\nSame card, same format, both UK-located eBay UK auctions: about £120.23 between them. The LP-tagged copy went for about 58% of the price of the NM-tagged one. The sales are 15 days apart, and the cheap one came later. LP and NM are lastsold.com's tags, not the sellers' words and not grades. Neither title states a condition. We don't have photos of either sold copy, so we can't show you the wear.\n\nSo is Rayquaza V crashing, or just the played copies? A week before the cheap sale, on 15 Dec 2026, another UK-located LP-tagged auction copy sold for €275.33, about £230.41 (ECB €1 = £0.83685 on 15 Dec 2026). lastsold.com puts the English near-mint market value at £304.39 as of 1 Jan 2027, based on 296 sales, and a PSA 10 at around £704.\n\nCounterpoint: on 8 Dec 2026, the day after the £285.42 sale, a UK-located auction copy tagged NM sold for €198.61, about £165.82 (ECB €1 = £0.8349 on 8 Dec 2026). That is almost exactly what the LP-tagged copy made. So the condition tag doesn't explain the whole gap: December auctions on this card swung hard, whatever the tag. The pound figures are conversions from euro-recorded auctions, and auctions and buy-it-now sales are not like for like.\n\nCheeky bit: Rayquaza V didn't crash in December. A copy tagged LP went for about £165, and a copy tagged NM made about £285. That crash was in the creases, with a side order of auction luck.\n\nTie-in: one cheap raw worth a look. Rayquaza VMAX, 111/203 from the same Evolving Skies set (the regular Ultra Rare, not an alternate art), sold on eBay UK (a UK-located copy) at auction for €13.79, about £11.50 (ECB €1 = £0.83413 on 4 Dec 2026), on 4 Dec 2026, tagged NM, as recorded on lastsold.com's UK sales feed (near-mint market value £11.49 as of 1 Jan 2027, based on 796 sales). The eBay link above is an affiliate link.\n\nThe numbers\n\nAs of 1 Jan 2027. LP and NM are lastsold.com condition tags, not grades. Not buying advice.\n\nCheap copy: eBay UK item 377736480525, titled \"Rayquaza V (Alternate Full Art) 194/203 Swsh07: Evolving Skies Holo\", auction, €197.58 (about £165.19), 22 Dec 2026, tagged LP.\n\nCleaner copy: eBay UK item 366859117552, titled \"Pokémon TCG Rayquaza V 194/203 - SWSH07 Evolving Skies Full Art Holo UR\", auction, €341.12 (about £285.42), 7 Dec 2026, tagged NM.\n\nContext: lastsold.com English near-mint market value £304.39 from 296 sales; PSA 10 around £704; as of 1 Jan 2027.\n\nSource: lastsold.com UK sales feeds, captured 1 Jan 2027; eBay UK item and sold pages and 130point not used (eBay UK and 130point returned HTTP 403 to this check). Euro-to-pound conversion uses the ECB euro reference rate (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml).\n\nPictures: official Rayquaza V 194/203 scan (TCGdex), not the sold copies. Graphic: BuyTrigger.Cards.",
+      "sourceLabel": "lastsold.com UK sales feed of eBay UK completed sales, 7 and 22 Dec 2026 (captured 1 Jan 2027)",
+      "url": "https://lastsold.com/uk/sets/evolving-skies/rayquaza-v-194",
+      "checkedAt": "2027-01-01T11:40:00Z",
+      "sourcePublishedAt": "2026-12-22",
+      "ctaUrl": "stories/the-pokemon-card-crash-is-a-crease/",
+      "ctaLabel": "Read the Crash or Crease explainer →",
+      "visual": "source-media",
+      "image": "assets/newsroom-20270101/rayquaza-v-crash-or-crease-ep20-2027-01-01-hero.webp",
+      "imageAlt": "Crash or Crease episode 20 card for Rayquaza V 194/203 with logo A, a wordmark with a crease through CRASH. Two UK-located eBay UK auction sales as recorded on lastsold.com: about £165.19 (€197.58) on 22 December 2026 for a copy tagged LP, and about £285.42 (€341.12) on 7 December 2026 for a copy tagged NM. Pictures are the official scan of the printing, not the sold copies.",
+      "imageCredit": "Card pictures: official Rayquaza V 194/203 scan (TCGdex), not the sold copies. Graphic: BuyTrigger.Cards",
+      "imageSourceUrl": "https://buytrigger.cards/assets/newsroom-20270101/rayquaza-v-crash-or-crease-ep20-2027-01-01-hero.webp",
+      "author": {
+        "id": "elliot-reed",
+        "name": "Elliot Reed",
+        "type": "named_ai_correspondent",
+        "label": "Correspondent",
+        "beat": "Markets & auctions"
+      },
+      "newsRevision": 1,
+      "ebay_cards": [
+        {
+          "name": "Rayquaza VMAX",
+          "number": "111/203",
+          "set": "Evolving Skies"
+        }
+      ]
+    },
+    {
       "id": "mega-gengar-ex-284-ascended-heroes-keeps-climbing-2026-12-31",
       "eventKey": "tcgcsv-ascended-heroes-mega-gengar-ex-284-dec-2026-climb",
       "date": "2026-12-31",

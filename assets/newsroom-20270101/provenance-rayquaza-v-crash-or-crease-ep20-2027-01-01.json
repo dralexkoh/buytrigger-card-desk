@@ -1,0 +1,37 @@
+{
+  "reviewer": "Vault Captain (Crash or Crease ep20 run)",
+  "review_date": "2027-01-01",
+  "rights_basis": "Brand assets used unchanged. Card scan is the official printing image, credited. No sold-copy photos used (eBay UK returned HTTP 403 to this box).",
+  "credit_line": "Card pictures: official Rayquaza V 194/203 scan (TCGdex), not the sold copies. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "1080x1350 full size",
+    "~393px phone width",
+    "Instagram 3:4 centre crop (34px each side)",
+    "72x90 and 48x60 rail thumbnails"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (episode folder build_card.py), WebP conversion quality 90",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20270101/rayquaza-v-crash-or-crease-ep20-2027-01-01-hero.webp",
+      "sha256": "e21acc7eedd102b5aaa044033bd816c46b114fe1438a813ef657ab5d6c01ca69",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/news/series/crash-or-crease/ep20-rayquaza-v/card-1080x1350.png",
+          "sha256": "c93eba438566df5a4b1fbda2e75c1df79741f981f64593afd6819b3073e56c9a",
+          "class": "episode card (official card scan + brand assets)"
+        },
+        {
+          "path": "/home/box/private/buytrigger/news/series/crash-or-crease/ep20-rayquaza-v/rayquaza-v-194-official-scan.webp",
+          "sha256": "e7de17d592857ffdc4f1242d5ee054bbc58442cf93af3e206c248cbae258bdb9",
+          "class": "permitted-media"
+        }
+      ]
+    }
+  ]
+}
