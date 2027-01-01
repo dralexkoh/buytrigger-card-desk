@@ -1,0 +1,95 @@
+{
+  "batch": "newsroom-20270101-daily",
+  "created_at": "2027-01-01T12:40:00Z",
+  "reviewer": "Vault Newsroom",
+  "review_date": "2027-01-01",
+  "crops_checked": [
+    "1600x900 desktop hero",
+    "1080x1350 social portrait",
+    "393px mobile"
+  ],
+  "items": [
+    {
+      "output_path": "assets/newsroom-20270101/pokemon-stole-four-of-psas-biggest-sales-2027-01-01-hero.webp",
+      "sha256": "27bc96545f8c1ce7ee646253760cfdeb9b485054d854ede3bf211f8ce8085bf2",
+      "social_output_path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2027-01-01-01-pokemon-stole-four-psa-top-sales.png",
+      "social_sha256": "e8bfbef1c5d839a34776d3973c9339bca951ef3c56e077e504e87d98acdc1c98",
+      "inputs": [
+        {
+          "path": "https://pbs.twimg.com/media/Ha04VccbEAAVpz6.jpg",
+          "note": "PSA year-end graphic, rank #1",
+          "class": "source-media"
+        },
+        {
+          "path": "https://pbs.twimg.com/media/Ha04VdcbwAE2x6o.jpg",
+          "note": "PSA year-end graphic, rank #8",
+          "class": "source-media"
+        },
+        {
+          "path": "https://pbs.twimg.com/media/Ha04Vc1aIAAg6gS.jpg",
+          "note": "PSA year-end graphic, rank #9",
+          "class": "source-media"
+        },
+        {
+          "path": "https://pbs.twimg.com/media/Ha04VchbgAACOuw.jpg",
+          "note": "PSA year-end graphic, rank #10",
+          "class": "source-media"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ],
+      "derived": [
+        {
+          "path": "assets/newsroom-20270101/psa-pikachu-illustrator-psa10-23000982.webp",
+          "sha256": "65cf401746614298326ee159a45cfd708e5455944f64ea0559860c7d166af247"
+        },
+        {
+          "path": "assets/newsroom-20270101/psa-pikachu-illustrator-psa9-83914162.webp",
+          "sha256": "94eb8a7c52acf6938ab0f45c5258f523fce14af09a8e976f43cb03cdb1f013c2"
+        },
+        {
+          "path": "assets/newsroom-20270101/psa-mudkip-art-academy-xy-p-psa10-176246498.webp",
+          "sha256": "7a15e3c3340714e10b9711768db4a7ec4683ea5e93689d23663c6c3fe199c7dc"
+        },
+        {
+          "path": "assets/newsroom-20270101/psa-umbreon-gold-star-026-psa10-152362403.webp",
+          "sha256": "692519f6ae0376dee48cfa2815102ce8b837a05fc37cd81db971d8b4f72bc30a"
+        }
+      ],
+      "generation": "Slab crops cut from PSA's own year-end graphics (x.com/PSAcard/status/2138772200916443588) and composed with Pillow; no generative tools. Wordmark set in Gelasio Bold (Georgia not installed), flagged.",
+      "rights_basis": "Source media from the story's original source (PSA post), credited, following the repo's news practice for auction and grader lot photos (Alt 25 Dec, Goldin 30 Nov) + owner-locked BuyTrigger.Cards brand assets.",
+      "credit_line": "Slab images: PSA (@PSAcard). Figures: PSA's list, rounded, as of 31 Dec 2026. Graphic: BuyTrigger.Cards"
+    },
+    {
+      "output_path": "assets/newsroom-20270101/corocoro-ichiban-promo-magazine-is-ending-2027-01-01-hero.webp",
+      "sha256": "1675cf401a500b685437304205b5640f7105cd614f5a9a0ac4794d00f231f324",
+      "social_output_path": "/home/box/private/buytrigger/ops/queue/hooks-img/hook-2027-01-01-02-corocoro-ichiban-is-ending.png",
+      "social_sha256": "8becdf0d445d10c6bbce8a3dbe9c1889de2c99a2b6c9cab44db4e9b4012a8418",
+      "inputs": [
+        {
+          "path": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/049633_P_ROKETTODANNONIXYASU.jpg",
+          "sha256": "8bc14db074947cf3f69d99304fb3910ad82b01c4aff974e19392289a407bb6cd",
+          "class": "permitted-media",
+          "note": "Official card image, Team Rocket's Meowth 259/SV-P (pokemon-card.com card 49633)"
+        },
+        {
+          "path": "/home/box/private/buytrigger/full/BuyTrigger-Cards-Grok-Handover-2026-11-10/workspace/brand/buytrigger-cards/skill/assets/buytrigger-badge-gengar-vaporeon-master.png",
+          "sha256": "3b2ea7958da46b596737fa7f377cfa7018ee43cf015ee6745274b7022b5d528a",
+          "class": "brand-asset"
+        }
+      ],
+      "derived": [
+        {
+          "path": "assets/newsroom-20270101/pokemon-card-com-team-rockets-meowth-259-sv-p-49633.webp",
+          "sha256": "922e58a161fab6e7e48ba0a7da90c0baff11d1ebae860ba6845f006496822fca"
+        }
+      ],
+      "generation": "Composed with Pillow; no generative tools. Wordmark set in Gelasio Bold (Georgia not installed), flagged.",
+      "rights_basis": "Official Japanese Pokémon card image from pokemon-card.com, credited + owner-locked BuyTrigger.Cards brand assets.",
+      "credit_line": "Card image: The Pokémon Company / pokemon-card.com. Graphic: BuyTrigger.Cards"
+    }
+  ]
+}
