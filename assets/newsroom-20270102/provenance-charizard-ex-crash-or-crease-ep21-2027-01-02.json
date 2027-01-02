@@ -1,0 +1,37 @@
+{
+  "reviewer": "Vault Captain (Crash or Crease ep21 run)",
+  "review_date": "2027-01-02",
+  "rights_basis": "Brand assets used unchanged. Card scan is the official printing image, credited. No sold-copy photos used (eBay UK returned HTTP 403 to this box).",
+  "credit_line": "Card pictures: official Charizard ex 223/197 scan (TCGdex), not the sold copies. Graphic: BuyTrigger.Cards",
+  "crops_checked": [
+    "1080x1350 full size",
+    "~393px phone width",
+    "Instagram 3:4 centre crop (34px each side)",
+    "72x90 and 48x60 rail thumbnails"
+  ],
+  "generation_prompt": null,
+  "tool": "Pillow composition (episode folder build_card.py), WebP conversion quality 90",
+  "outputs": [
+    {
+      "path": "assets/newsroom-20270102/charizard-ex-crash-or-crease-ep21-2027-01-02-hero.webp",
+      "sha256": "4a6d03346970dbefd29f25aa09a73e919931c3a376eca408e9984520b4d60d96",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "class": "permitted-media + brand-asset composition",
+      "inputs": [
+        {
+          "path": "/home/box/private/buytrigger/news/series/crash-or-crease/ep21-charizard-ex/card-1080x1350.png",
+          "sha256": "11bc41c195903d9c8894ec0a9de45be5164fc409682615f750be3a4cc51e96c5",
+          "class": "episode card (official card scan + brand assets)"
+        },
+        {
+          "path": "/home/box/private/buytrigger/news/series/crash-or-crease/ep21-charizard-ex/charizard-ex-223-official-scan.webp",
+          "sha256": "ab0a97fbb2b53201ef70354be5e55cb5db0472bc734031ba56771b7619dd6065",
+          "class": "permitted-media"
+        }
+      ]
+    }
+  ]
+}
